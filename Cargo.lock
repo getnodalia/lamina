@@ -3178,6 +3178,7 @@ dependencies = [
  "log",
  "nodalia-assistant",
  "nodalia-theme",
+ "nodalia-typography",
  "nodalia-ui",
  "nodalia-update",
  "serde",
@@ -3801,6 +3802,11 @@ dependencies = [
  "serde",
  "thiserror 2.0.21",
 ]
+
+[[package]]
+name = "nodalia-typography"
+version = "0.1.0-alpha.1"
+source = "git+https://github.com/getnodalia/nodalia-design?rev=98ba93fc31f0dfd842a86c08479c7f8e34c5c883#98ba93fc31f0dfd842a86c08479c7f8e34c5c883"
 
 [[package]]
 name = "nodalia-ui"

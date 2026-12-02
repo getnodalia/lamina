@@ -175,7 +175,8 @@ pub fn apply(ctx: &egui::Context, t: &Tokens) {
     });
 }
 
-/// UI fonts: Inter (from nodalia-fonts) when embedded, a Japanese UI face for CJK, then egui's.
+/// UI fonts: Inter (Nodalia's interface typeface, from `nodalia-typography`), a Japanese UI face for
+/// CJK, then egui's.
 pub fn install_fonts(ctx: &egui::Context) {
     install_fonts_with(ctx, &[]);
 }
@@ -187,13 +188,15 @@ pub fn install_fonts_with(ctx: &egui::Context, extra: &[std::sync::Arc<lamina_fo
     ctx.set_fonts(font_definitions(extra));
 }
 
+const INTER_REGULAR: &str = "ndl-inter-400";
+const INTER_SEMIBOLD: &str = "ndl-inter-600";
+
 /// The interface font definitions; see [`install_fonts_with`].
 pub fn font_definitions(extra: &[std::sync::Arc<lamina_fonts::FontFace>]) -> FontDefinitions {
     let mut defs = FontDefinitions::default();
     let mut names = vec![];
     for (i, f) in lamina_fonts::NODALIA_FONTS.iter().enumerate() {
-        let wanted = (f.family == "Inter" && (f.style == "Regular" || f.style == "SemiBold" || f.style == "Bold"))
-            || (f.family == "BIZ UDPGothic" && f.style == "Regular")
+        let wanted = (f.family == "BIZ UDPGothic" && f.style == "Regular")
             // Exact nodalia-fonts family names: the Korean face is "NanumGothic" (no space), and
             // the symbol faces are "Noto Sans Symbols" / "Noto Sans Symbols 2". A near-miss here
             // would leave Hangul and the ◉ laser toggle without a glyph. Hebrew backs the
@@ -209,14 +212,24 @@ pub fn font_definitions(extra: &[std::sync::Arc<lamina_fonts::FontFace>]) -> Fon
         defs.font_data.insert(name.clone(), std::sync::Arc::new(FontData::from_static(f.bytes)));
         names.push((f.family, f.style, name));
     }
-    let regular: Vec<String> = names.iter().filter(|(fam, st, _)| !(*fam == "Inter" && *st != "Regular")).map(|(_, _, n)| n.clone()).collect();
+    let regular: Vec<String> = names.iter().map(|(_, _, n)| n.clone()).collect();
     if let Some(list) = defs.families.get_mut(&FontFamily::Proportional) {
         for (k, n) in regular.iter().enumerate() {
             list.insert(k, n.clone());
         }
     }
+    // Inter leads, so the interface looks the same on every desktop; the faces above and egui's
+    // stay behind it for what Inter lacks.
+    for (key, weight) in [(INTER_REGULAR, nodalia_typography::weight::REGULAR), (INTER_SEMIBOLD, nodalia_typography::weight::SEMIBOLD)] {
+        let mut data = FontData::from_static(nodalia_typography::INTER);
+        data.tweak.coords = egui::epaint::text::VariationCoords::new([(*b"wght", weight)]);
+        defs.font_data.insert(key.to_string(), std::sync::Arc::new(data));
+    }
+    if let Some(list) = defs.families.get_mut(&FontFamily::Proportional) {
+        list.insert(0, INTER_REGULAR.to_string());
+    }
     // A bold family for headings and selected tabs.
-    let mut bold: Vec<String> = names.iter().filter(|(fam, st, _)| *fam == "Inter" && *st == "SemiBold").map(|(_, _, n)| n.clone()).collect();
+    let mut bold: Vec<String> = vec![INTER_SEMIBOLD.to_string()];
     bold.extend(defs.families.get(&FontFamily::Proportional).cloned().unwrap_or_default());
     defs.families.insert(FontFamily::Name("bold".into()), bold);
     // Hack is already bundled for Monospace and covers the interface's arrows and triangles.
@@ -272,6 +285,15 @@ pub fn to_color32(c: lamina_color::Rgba) -> Color32 {
 
 #[cfg(test)]
 mod tests {
+
+    #[test]
+    fn the_interface_chains_lead_with_inter() {
+        let defs = font_definitions(&[]);
+        let first = |fam: FontFamily| defs.families.get(&fam).and_then(|c| c.first()).cloned();
+        assert_eq!(first(FontFamily::Proportional).as_deref(), Some("ndl-inter-400"));
+        assert_eq!(first(FontFamily::Name("bold".into())).as_deref(), Some("ndl-inter-600"));
+        assert!(defs.font_data.contains_key("ndl-inter-400") && defs.font_data.contains_key("ndl-inter-600"));
+    }
     use super::*;
 
     /// Each character of `text` laid out in the interface fonts at interface sizes, and whether it
