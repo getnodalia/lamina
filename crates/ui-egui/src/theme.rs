@@ -164,6 +164,8 @@ pub fn apply(ctx: &egui::Context, t: &Tokens) {
     v.window_shadow = egui::epaint::Shadow { offset: [0, 4], blur: 18, spread: 0, color: t.shadow };
     v.popup_shadow = egui::epaint::Shadow { offset: [0, 3], blur: 12, spread: 0, color: t.shadow };
     ctx.set_visuals(v);
+    // Lists and side bars stop at their ends: no stretching past the top or bottom on a trackpad.
+    ctx.all_styles_mut(|s| s.spacing.scroll.kinetic.rubber_band = false);
     ctx.global_style_mut(|s| {
         s.spacing.item_spacing = egui::vec2(6.0, 4.0);
         s.spacing.button_padding = egui::vec2(6.0, 3.0);
