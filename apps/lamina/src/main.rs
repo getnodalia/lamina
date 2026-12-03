@@ -50,7 +50,7 @@ impl eframe::App for App {
         #[cfg(target_os = "linux")]
         if let Some(menu) = &self.2 {
             for cmd in menu.drain() {
-                let _ = self.0.run(cmd, serde_json::json!({}));
+                let _ = self.0.run(&cmd, serde_json::json!({}));
             }
         }
         self.0.logic(ctx);

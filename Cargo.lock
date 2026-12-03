@@ -2942,13 +2942,12 @@ dependencies = [
  "lamina-media",
  "lamina-ui-egui",
  "log",
+ "nodalia-global-menu",
  "nodalia-open",
  "rfd",
- "serde",
  "serde_json",
  "winit",
  "winresource",
- "zbus",
 ]
 
 [[package]]
@@ -3586,6 +3585,15 @@ dependencies = [
 name = "nodalia-fonts-build"
 version = "0.1.0"
 source = "git+https://github.com/getnodalia/foundation?rev=46d6d9970a609c064cb7f632477d4cf68c7e4eb0#46d6d9970a609c064cb7f632477d4cf68c7e4eb0"
+
+[[package]]
+name = "nodalia-global-menu"
+version = "0.1.0-alpha.1"
+source = "git+https://github.com/getnodalia/nodalia-design?rev=fa9f561bd22930a4f75dad023234125e4f8192ae#fa9f561bd22930a4f75dad023234125e4f8192ae"
+dependencies = [
+ "serde",
+ "zbus",
+]
 
 [[package]]
 name = "nodalia-i18n"
