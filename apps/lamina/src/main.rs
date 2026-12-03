@@ -14,8 +14,6 @@
 #![deny(clippy::unwrap_used, clippy::expect_used, clippy::panic, clippy::unimplemented, clippy::todo, clippy::unreachable)]
 #![forbid(unsafe_code)]
 
-#[cfg(target_os = "macos")]
-mod apple_events;
 mod audio;
 mod control_server;
 #[cfg(all(unix, not(target_os = "macos")))]
@@ -25,6 +23,7 @@ mod graphics;
 #[cfg(target_os = "linux")]
 mod linux_menu;
 mod logging;
+mod open_requests;
 #[cfg(not(target_arch = "wasm32"))]
 mod pasteboard;
 
@@ -33,9 +32,8 @@ use lamina_ui_egui::{Services, SlideApp};
 
 struct App(
     SlideApp,
-    /// Files opened from Finder and quit requests (see `apple_events`).
-    #[cfg(target_os = "macos")]
-    fmv_macos_events::Inbox,
+    /// Files the file manager opened with the running app and quit requests (see `open_requests`).
+    nodalia_open::Inbox,
     /// The menus in the desktop's top bar (see `linux_menu`).
     #[cfg(target_os = "linux")]
     Option<linux_menu::GlobalMenu>,
@@ -48,10 +46,9 @@ impl eframe::App for App {
         visuals.panel_fill.to_normalized_gamma_f32()
     }
     fn logic(&mut self, ctx: &egui::Context, _frame: &mut eframe::Frame) {
-        #[cfg(target_os = "macos")]
-        apple_events::poll(&self.1, &mut self.0, ctx);
+        open_requests::poll(&self.1, &mut self.0, ctx);
         #[cfg(target_os = "linux")]
-        if let Some(menu) = &self.1 {
+        if let Some(menu) = &self.2 {
             for cmd in menu.drain() {
                 let _ = self.0.run(cmd, serde_json::json!({}));
             }
@@ -297,11 +294,18 @@ fn main() -> eframe::Result {
     #[cfg(target_os = "windows")]
     graphics::configure(&mut options, eframe::wgpu::Backends::from_env(), eframe::wgpu::Dx12Compiler::from_env());
     // Registered before the event loop starts, so it catches the Finder event that launched us as
-    // well as later ones. Lives until the event loop returns; the app creator only borrows it.
-    #[cfg(target_os = "macos")]
-    let apple_events = apple_events::AppleEvents::install();
-    #[cfg(target_os = "macos")]
-    let apple_events = &apple_events;
+    // well as later ones, and on Linux and Windows hands a launch that only names files to the
+    // Lámina already running. Lives until the event loop returns; the app creator only borrows it.
+    // An automation run (`--control`) keeps a window of its own.
+    let opener = match nodalia_open::Config::new("dev.danielmiguelt.Lamina")
+        .hand_over(control_port.is_none())
+        .handle_quit(true)
+        .start(std::env::args_os().skip(1))
+    {
+        nodalia_open::Launch::Forwarded => return Ok(()),
+        nodalia_open::Launch::Run(opener) => opener,
+    };
+    let opener = &opener;
     eframe::run_native(
         "Lámina",
         options,
@@ -350,8 +354,11 @@ fn main() -> eframe::Result {
             }
             Ok(Box::new(App(
                 app,
-                #[cfg(target_os = "macos")]
-                apple_events.connect(&cc.egui_ctx),
+                {
+                    let ctx = cc.egui_ctx.clone();
+                    opener.set_wake(move || ctx.request_repaint());
+                    opener.inbox()
+                },
                 #[cfg(target_os = "linux")]
                 linux_menu::install(&cc.egui_ctx, native_wayland),
             )))
@@ -370,8 +377,7 @@ mod tests {
         if std::env::var_os("LAMINA_TEST_ON_EXIT").is_some() {
             let mut app = App(
                 SlideApp::new(Session::new(), Services::default()),
-                #[cfg(target_os = "macos")]
-                fmv_macos_events::Inbox::default(),
+                nodalia_open::Inbox::default(),
                 #[cfg(target_os = "linux")]
                 None,
             );
