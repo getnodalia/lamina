@@ -83,7 +83,7 @@ nodalia-update = { git = "https://github.com/getnodalia/nodalia-design", rev = "
 # The AI assistant, shared by the office apps (nodalia-design packages/assistant).
 nodalia-assistant = { git = "https://github.com/getnodalia/nodalia-design", rev = "55ef2eccee0ca0fda67bd1d31bfabb1a82ea098f", features = ["egui"] }
 nodalia-theme = { git = "https://github.com/getnodalia/nodalia-design", rev = "55ef2eccee0ca0fda67bd1d31bfabb1a82ea098f", features = ["egui", "creator"] }
-nodalia-typography = { git = "https://github.com/getnodalia/nodalia-design", rev = "98ba93fc31f0dfd842a86c08479c7f8e34c5c883" }
+nodalia-typography = { git = "https://github.com/getnodalia/nodalia-design", rev = "b074532239ef2316d963b1cbf36b00eb3a7d4159" }
 nodalia-ui = { git = "https://github.com/getnodalia/foundation", rev = "46d6d9970a609c064cb7f632477d4cf68c7e4eb0", version = "=0.1.0" }
 i_overlay = "9"
 quick-xml = "0.41"
