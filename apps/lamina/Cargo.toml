@@ -37,6 +37,5 @@ cpal = "0.16"
 winit = { version = "0.30", default-features = false, features = ["x11"] }
 
 [target.'cfg(target_os = "linux")'.dependencies]
-# The global menu on the desktop's top bar (`linux_menu`): already in the lock through rfd.
-zbus = { version = "=5.19.0", default-features = false, features = ["blocking-api"] }
-serde = { workspace = true }
+# The global menu on the desktop's top bar (`linux_menu`): the shared exporter from nodalia-design.
+nodalia-global-menu = { git = "https://github.com/getnodalia/nodalia-design", rev = "fa9f561bd22930a4f75dad023234125e4f8192ae" }
