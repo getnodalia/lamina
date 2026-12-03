@@ -28,6 +28,7 @@ web-time = { workspace = true }
 
 # Nodalia Design: tokens, icons and window controls (pure Rust, builds for wasm too).
 nodalia-theme = { workspace = true }
+nodalia-typography = { workspace = true }
 
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
 sys-locale = "0.3"

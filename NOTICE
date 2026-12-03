@@ -22,6 +22,9 @@ list (author, source, license) is in ATTRIBUTION.md.
   WenKai Lite 1.530 under OFL-1.1; its OFL text ships with release packages, and the exact font
   and licence files are retained in nodalia-fonts with the LXGW Reserved Font Names. That face is
   not in the web payload.
+- Inter (the interface typeface of Nodalia Design, unmodified variable font via nodalia-design's
+  nodalia-typography crate; https://github.com/rsms/inter) — SIL Open Font License 1.1, Copyright
+  The Inter Project Authors. Its licence text ships with release packages and with the crate.
 - Lucide icon paths embedded in crates/engine/src/icon_data.rs (Insert › Icons), release 1.56.0,
   commit 440a1e1dfb1e712505308da46bead3c28b1f1398, https://github.com/lucide-icons/lucide.
   ISC License, Copyright (c) 2026 Lucide Icons and Contributors. Icons Lucide derives from Feather
