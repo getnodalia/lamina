@@ -1,6 +1,6 @@
 //! The host bridge, for pages that embed Lámina and keep its files (a Nextcloud app, a personal
 //! file server). The messages and the two transports are `nodalia-web-host`'s
-//! (getnodalia/foundation (nodalia/libs)), the same contract as the other Craft apps' bridges, with the
+//! (getnodalia/foundation (nodalia/libs)), the same contract as the other Nodalia apps' bridges, with the
 //! `lamina:` prefix. This module is Lámina's part of it.
 //!
 //! - `?host=parent` (an `<iframe>`) talks to the same-origin parent over `postMessage`;

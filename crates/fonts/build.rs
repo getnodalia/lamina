@@ -48,7 +48,7 @@ impl FontInput {
 fn main() {
     println!("cargo::rerun-if-env-changed=NODALIA_FONTS_DIR");
     println!("cargo::rerun-if-env-changed=NODALIA_FONTS_REQUIRED");
-    let mut src = String::from("pub static NODALIA_FONTS: &[CraftFont] = &[\n");
+    let mut src = String::from("pub static NODALIA_FONTS: &[NodaliaFont] = &[\n");
     let dir = std::env::var_os("NODALIA_FONTS_DIR").map(PathBuf::from);
     let required = std::env::var_os("NODALIA_FONTS_REQUIRED").is_some();
     let wasm = std::env::var("CARGO_CFG_TARGET_ARCH").is_ok_and(|a| a == "wasm32");
@@ -64,7 +64,7 @@ fn main() {
     }
 }
 
-/// One `CraftFont { .. }` initialiser per manifest line.
+/// One `NodaliaFont { .. }` initialiser per manifest line.
 fn input_fonts(dir: Option<&std::path::Path>, wasm: bool, required: bool) -> Result<String, String> {
     load_fonts(dir, wasm, required).map(|input| input.source)
 }
@@ -158,7 +158,7 @@ fn manifest(dir: &std::path::Path, manifest: &std::path::Path, wasm: bool) -> Re
         input.faces.push(((*family).to_owned(), (*style).to_owned()));
         let _ = writeln!(
             input.source,
-            "    CraftFont {{ family: {family:?}, style: {style:?}, scripts: &[{}], bytes: include_bytes!({:?}) }},",
+            "    NodaliaFont {{ family: {family:?}, style: {style:?}, scripts: &[{}], bytes: include_bytes!({:?}) }},",
             scripts.join(", "),
             path.display().to_string(),
         );
@@ -358,7 +358,7 @@ mod tests {
         }
         fixture.optional(CHINESE_ROW);
         let native = input_fonts(Some(&fixture.0), false, true).unwrap();
-        assert!(native.contains("CraftFont { family: \"LXGW WenKai Lite\", style: \"Regular\""), "{native}");
+        assert!(native.contains("NodaliaFont { family: \"LXGW WenKai Lite\", style: \"Regular\""), "{native}");
         assert!(native.contains("BIZ UDPGothic") && native.contains("Inter"), "the rest of the required catalog is retained");
     }
 
@@ -394,7 +394,7 @@ mod tests {
         fixture.latin(include_str!("tests/fixtures/latin-families.txt"));
         fixture.optional(CHINESE_ROW);
         let native = input_fonts(Some(&fixture.0), false, true).unwrap();
-        assert_eq!(native.matches("CraftFont {").count(), 46, "43 permitted Latin faces plus BIZ Regular/Bold and LXGW");
+        assert_eq!(native.matches("NodaliaFont {").count(), 46, "43 permitted Latin faces plus BIZ Regular/Bold and LXGW");
         for family in [
             "Carlito",
             "Caladea",
@@ -411,7 +411,7 @@ mod tests {
             assert!(native.contains(family), "missing prior presentation family {family}");
         }
         let web = input_fonts(Some(&fixture.0), true, true).unwrap();
-        assert_eq!(web.matches("CraftFont {").count(), 3, "Inter Regular/Bold and BIZ only");
+        assert_eq!(web.matches("NodaliaFont {").count(), 3, "Inter Regular/Bold and BIZ only");
         for catalog in [&native, &web] {
             assert!(!catalog.contains("Source Sans 3"));
             assert!(!catalog.contains("Source Serif 4"));
@@ -488,7 +488,7 @@ mod tests {
         let e = input_fonts(Some(&fixture.0), false, true).unwrap_err();
         assert!(e.contains("BIZ UDPGothic Bold"), "required native build accepted a Regular-only catalog: {e}");
         let web = input_fonts(Some(&fixture.0), true, true).unwrap();
-        assert_eq!(web.matches("CraftFont {").count(), 3, "wasm keeps Inter Regular/Bold and BIZ Regular only");
+        assert_eq!(web.matches("NodaliaFont {").count(), 3, "wasm keeps Inter Regular/Bold and BIZ Regular only");
     }
 
     /// Required checks accept either static Inter Regular+Bold or a single Variable face, together
