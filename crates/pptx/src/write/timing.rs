@@ -592,6 +592,48 @@ fn shape_index<'a>(shapes: &'a [Shape], depth: usize, out: &mut std::collections
     }
 }
 
+/// The media clips of the tree whose playback options live in the timing tree (volume, mute, loop,
+/// hide while not playing, full screen), with their file ids, in document order. A clip at volume
+/// zero with no other option is left out: the reader cannot tell it from a clip that never had a
+/// media node, and writing `mute` there would silence a file that did not ask for it.
+fn media_nodes<'a>(shapes: &'a [Shape], idmap: &IdMap, depth: usize, out: &mut Vec<(u32, &'a lamina_model::MediaClip)>) {
+    if depth > 64 {
+        return;
+    }
+    for s in shapes {
+        if let ShapeKind::Media(c) = &s.kind {
+            let set = c.volume > 0.0 || c.loop_play || c.hide_while_not_playing || c.full_screen;
+            if let (true, Some(spid)) = (set, idmap.get(s.id)) {
+                if out.len() < 10_000 {
+                    out.push((spid, c));
+                }
+            }
+        }
+        media_nodes(s.children(), idmap, depth + 1, out);
+    }
+}
+
+/// One `p:video`/`p:audio` node carrying a clip's playback options, which `read::timing::media_settings` reads back.
+fn media_node(w: &mut W, ids: &mut Ids, spid: u32, c: &lamina_model::MediaClip) {
+    let tag = if c.video { "p:video" } else { "p:audio" };
+    let vol = (c.volume.clamp(0.0, 1.0) * 100_000.0).round() as u32;
+    w.open(tag, A::new().o("fullScrn", (c.video && c.full_screen).then_some(1)));
+    w.open(
+        "p:cMediaNode",
+        A::new().o("vol", (vol > 0).then_some(vol)).o("mute", (vol == 0).then_some(1)).o("showWhenStopped", c.hide_while_not_playing.then_some(0)),
+    );
+    w.open("p:cTn", A::new().a("id", ids.next()).o("repeatCount", c.loop_play.then_some("indefinite")).a("fill", "hold").a("display", 0));
+    w.open0("p:stCondLst");
+    w.empty("p:cond", A::new().a("delay", "indefinite"));
+    w.close("p:stCondLst");
+    w.close("p:cTn");
+    w.open0("p:tgtEl");
+    w.empty("p:spTgt", A::new().a("spid", spid));
+    w.close("p:tgtEl");
+    w.close("p:cMediaNode");
+    w.close(tag);
+}
+
 /// Write `p:timing` for a slide's animations.
 pub fn timing(w: &mut W, x: &mut Exp, anims: &[Animation], shapes: &[Shape], idmap: &IdMap) {
     let mut grp_count: std::collections::HashMap<u32, u32> = Default::default();
@@ -686,7 +728,9 @@ pub fn timing(w: &mut W, x: &mut Exp, anims: &[Animation], shapes: &[Shape], idm
             None => main.extend(effs),
         }
     }
-    if main.is_empty() && triggered.is_empty() {
+    let mut media = vec![];
+    media_nodes(shapes, idmap, 0, &mut media);
+    if main.is_empty() && triggered.is_empty() && media.is_empty() {
         return;
     }
     let mut ids = Ids(0);
@@ -756,6 +800,9 @@ pub fn timing(w: &mut W, x: &mut Exp, anims: &[Animation], shapes: &[Shape], idm
         trig_cond(w);
         w.close("p:nextCondLst");
         w.close("p:seq");
+    }
+    for (spid, clip) in media {
+        media_node(w, &mut ids, spid, clip);
     }
     w.close("p:childTnLst");
     w.close("p:cTn");
