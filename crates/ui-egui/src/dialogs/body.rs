@@ -1376,13 +1376,14 @@ pub(crate) fn preference_controls(app: &mut SlideApp, ui: &mut Ui, d: &mut Dialo
         let name = ui.label(lang.tr("Interface language:"));
         let label = match app.ui.language {
             None => lang.tr("Automatic"),
-            Some(crate::i18n::Language::En) => "English",
-            Some(crate::i18n::Language::Es) => "Español",
+            Some(chosen) => chosen.name(),
         };
         let response = nodalia_ui::ComboBox::from_id_salt("interface-language").selected_text(label).show_ui(ui, |ui| {
             ui.selectable_value(&mut app.ui.language, None, lang.tr("Automatic"));
-            ui.selectable_value(&mut app.ui.language, Some(crate::i18n::Language::En), crate::i18n::t("English"));
-            ui.selectable_value(&mut app.ui.language, Some(crate::i18n::Language::Es), crate::i18n::t("Español"));
+            // Each language under its own name, whatever language the interface is in.
+            for choice in crate::i18n::Language::for_picker() {
+                ui.selectable_value(&mut app.ui.language, Some(choice), choice.name());
+            }
         });
         let _ = response.response.labelled_by(name.id);
     });

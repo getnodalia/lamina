@@ -15,9 +15,16 @@ const DATE_LANGS: &[(&str, &str)] = &[
 
 /// The date language a new dialog starts in: the interface language's.
 pub(super) fn default_date_language() -> &'static str {
+    use crate::i18n::Language;
     match crate::i18n::current() {
-        crate::i18n::Language::Es => "es-ES",
-        crate::i18n::Language::En => "en-US",
+        Language::Es => "es-ES",
+        Language::Fr => "fr-FR",
+        Language::De => "de-DE",
+        Language::It => "it-IT",
+        Language::PtBr => "pt-BR",
+        Language::Ja => "ja-JP",
+        Language::Sv => "sv-SE",
+        _ => "en-US",
     }
 }
 
