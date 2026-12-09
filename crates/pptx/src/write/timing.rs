@@ -603,10 +603,8 @@ fn media_nodes<'a>(shapes: &'a [Shape], idmap: &IdMap, depth: usize, out: &mut V
     for s in shapes {
         if let ShapeKind::Media(c) = &s.kind {
             let set = c.volume > 0.0 || c.loop_play || c.hide_while_not_playing || c.full_screen;
-            if let (true, Some(spid)) = (set, idmap.get(s.id)) {
-                if out.len() < 10_000 {
-                    out.push((spid, c));
-                }
+            if let (true, Some(spid), true) = (set, idmap.get(s.id), out.len() < 10_000) {
+                out.push((spid, c));
             }
         }
         media_nodes(s.children(), idmap, depth + 1, out);
