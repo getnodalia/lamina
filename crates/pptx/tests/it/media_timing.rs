@@ -41,8 +41,11 @@ fn clips(nodes: impl Fn(u32, u32) -> String) -> Vec<MediaClip> {
         let mut d = vec![];
         f.read_to_end(&mut d).expect("read");
         if f.name().expect("valid zip entry name") == "ppt/slides/slide1.xml" {
-            let s = String::from_utf8(d).expect("utf8");
-            assert!(!s.contains("<p:timing"));
+            let mut s = String::from_utf8(d).expect("utf8");
+            // The export writes its own media nodes; the test splices a hand-written tree instead.
+            if let (Some(a), Some(b)) = (s.find("<p:timing"), s.find("</p:timing>")) {
+                s.replace_range(a..b + "</p:timing>".len(), "");
+            }
             let end = s.rfind("</p:sld>").expect("end");
             d = format!("{}{timing}{}", &s[..end], &s[end..]).into_bytes();
         }
@@ -73,4 +76,44 @@ fn muted_audio_has_no_volume_and_other_clips_keep_theirs() {
     let c = clips(|_, a| node("audio", "", a, r#" vol="50000" mute="1""#, ""));
     assert_eq!(c[0].volume, 1.0);
     assert_eq!((c[1].volume, c[1].loop_play, c[1].full_screen), (0.0, false, false));
+}
+
+#[test]
+fn playback_options_survive_an_export_and_import_without_animations() {
+    let mut p = defaults::new_presentation(None);
+    let video = p.add_media("clip.mp4", "video/mp4", b"video".to_vec()).expect("media");
+    let audio = p.add_media("clip.m4a", "audio/mp4", b"audio".to_vec()).expect("media");
+    let mut names = vec![];
+    for (media, is_video, volume, looped) in [(video, true, 0.6, true), (audio, false, 1.0, false)] {
+        let id = ShapeId(p.alloc_id().expect("id"));
+        names.push(id);
+        let s = lamina_model::Shape {
+            id,
+            name: "Clip".into(),
+            xfrm: Some(Xfrm::new(40.0, 40.0, 200.0, 100.0)),
+            kind: ShapeKind::Media(MediaClip {
+                media,
+                video: is_video,
+                volume,
+                loop_play: looped,
+                hide_while_not_playing: is_video,
+                full_screen: is_video,
+                ..Default::default()
+            }),
+            ..Default::default()
+        };
+        Arc::make_mut(&mut p.slides[0]).shapes.push(s);
+    }
+    let q = lamina_pptx::import(&lamina_pptx::export(&p).expect("export")).expect("import");
+    let c: Vec<&MediaClip> = q.slides[0]
+        .shapes
+        .iter()
+        .filter_map(|s| match &s.kind {
+            ShapeKind::Media(m) => Some(m),
+            _ => None,
+        })
+        .collect();
+    assert_eq!(c.len(), 2);
+    assert_eq!((c[0].volume, c[0].loop_play, c[0].hide_while_not_playing, c[0].full_screen), (0.6, true, true, true));
+    assert_eq!((c[1].volume, c[1].loop_play, c[1].hide_while_not_playing, c[1].full_screen), (1.0, false, false, false));
 }
