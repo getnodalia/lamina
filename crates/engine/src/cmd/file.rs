@@ -708,7 +708,9 @@ fn close(s: &mut Session, p: &Value) -> Result<Value> {
         // A programmatic close (CLI, MCP, control channel) must not throw away edits unseen: the app
         // asks first (Save, Don't Save, Cancel) and then passes `discard`.
         if !p.get("discard").and_then(Value::as_bool).unwrap_or(false) && s.doc().is_ok_and(|d| d.is_dirty()) {
-            return Err(EngineError::Other("the presentation has unsaved changes: save it first, or pass {\"discard\": true} to close it without saving".into()));
+            return Err(EngineError::Other(
+                "the presentation has unsaved changes: save it first, or pass {\"discard\": true} to close it without saving".into(),
+            ));
         }
         s.close_document(i);
     }
