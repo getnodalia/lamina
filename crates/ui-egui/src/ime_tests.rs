@@ -851,7 +851,7 @@ fn a_second_window_keeps_the_canvas_owner_and_closing_the_last_document_tears_it
     h.state_mut().run("view.newWindow", json!({"on": false})).unwrap();
     h.run_steps(1);
 
-    h.state_mut().run("file.close", json!({})).unwrap();
+    h.state_mut().run("file.close", json!({"discard": true})).unwrap();
     h.run_steps(1);
     assert!(h.state().session.active().is_none(), "the last presentation closed");
     assert_eq!(h.state().ime_viewport, None, "its viewport's IME state is released");
@@ -1035,7 +1035,7 @@ fn closing_the_last_document_clears_a_pending_preedit_terminal() {
     clear_pending_preedit(&mut h);
     assert!(h.state().ime_terminal_pending.is_some());
 
-    h.state_mut().run("file.close", json!({})).unwrap();
+    h.state_mut().run("file.close", json!({"discard": true})).unwrap();
     assert!(h.state().session.active().is_none(), "the last presentation closed");
     // An interruption observed after the document disappeared has no destination at all. It must
     // stay distinct from "not interrupted yet", which would compare against the retired origin
