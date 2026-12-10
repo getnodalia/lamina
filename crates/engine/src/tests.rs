@@ -7588,3 +7588,18 @@ fn shape_adjust_and_quick_style_reject_invalid_index() {
     assert_eq!(s.doc().unwrap().shape(id).unwrap().style, before.style);
     s.execute("shape.adjust", &json!({"value": 0.4})).unwrap();
 }
+
+/// Closing an edited presentation through a command (CLI, MCP, control channel) is refused until
+/// the caller says to discard; the app asks the person first and then passes `discard`.
+#[test]
+fn closing_an_edited_presentation_needs_discard() {
+    let mut s = Session::new();
+    sample::open_sample(&mut s).unwrap();
+    s.execute("slide.new", &json!({"layout": "blank"})).unwrap();
+    assert!(s.doc().unwrap().is_dirty());
+    let before = s.documents().len();
+    assert!(s.execute("file.close", &json!({})).is_err());
+    assert_eq!(s.documents().len(), before, "the presentation must stay open");
+    s.execute("file.close", &json!({"discard": true})).unwrap();
+    assert_eq!(s.documents().len(), before - 1);
+}
