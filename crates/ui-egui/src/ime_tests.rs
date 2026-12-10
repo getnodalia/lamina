@@ -1926,7 +1926,7 @@ fn close_new_then_edit_before_a_pass_keeps_the_old_terminal_fence_until_exact_re
     // Replace the active document and enter its first editor without an intervening pass
     // observing `None`. Blindly clearing on the uid change would let the old platform suffix
     // land in the new document, so the old terminal must stay bound to its old owner.
-    h.state_mut().run("file.close", json!({})).unwrap();
+    h.state_mut().run("file.close", json!({"discard": true})).unwrap();
     h.state_mut().run("file.new", json!({})).unwrap();
     let new_uid = h.state().session.active().unwrap().uid;
     assert_ne!(old_uid, new_uid);
