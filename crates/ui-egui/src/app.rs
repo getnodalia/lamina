@@ -92,6 +92,8 @@ impl SlideApp {
             updates_rt: updates_ui::Runtime::default(),
             #[cfg(not(target_arch = "wasm32"))]
             assistant: None,
+            #[cfg(not(target_arch = "wasm32"))]
+            assistant_open_docs: Default::default(),
             pending_copy: None,
             capture: capture::Capture::default(),
             styled: false,

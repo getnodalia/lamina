@@ -237,3 +237,20 @@ fn the_button_and_the_panel_draw_in_a_frame() {
         frame(&mut a);
     }
 }
+
+/// The chat is open for the presentation it was opened in; another one starts with it closed and
+/// the first one still has it open when it comes back.
+#[test]
+fn the_chat_is_open_per_presentation() {
+    let mut a = app();
+    let ctx = egui::Context::default();
+    assert!(a.show_assistant(&ctx, Some(true)));
+    a.session.execute("file.new", &serde_json::Value::Null).unwrap();
+    a.assistant_show_for_document();
+    assert!(!a.assistant.as_ref().unwrap().open, "the new presentation starts with the chat closed");
+    a.show_assistant(&ctx, Some(true));
+    a.show_assistant(&ctx, Some(false));
+    a.session.set_active(0);
+    a.assistant_show_for_document();
+    assert!(a.assistant.as_ref().unwrap().open, "closing it in the second leaves the first open");
+}
