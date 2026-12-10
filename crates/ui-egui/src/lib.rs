@@ -307,6 +307,10 @@ pub struct SlideApp {
     /// The AI assistant (`assistant.rs`), made the first time it is shown.
     #[cfg(not(target_arch = "wasm32"))]
     assistant: Option<nodalia_assistant::Assistant>,
+    /// The documents with the assistant\'s chat open: the chat is one for the app, but whether it
+    /// shows belongs to the document in front, so another document starts with it closed.
+    #[cfg(not(target_arch = "wasm32"))]
+    assistant_open_docs: std::collections::HashSet<u64>,
     /// Text for the system clipboard from a Copy or Cut command, handed over on the next frame.
     pending_copy: Option<String>,
     /// Bounded screenshot completion slots for the control channel (egui 0.37 callbacks).
