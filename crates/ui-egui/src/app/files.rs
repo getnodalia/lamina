@@ -173,7 +173,7 @@ impl SlideApp {
             None => {}
             Some(d) if d.is_dirty() => self.dialog = Some(dialogs::Dialog::new("close")),
             Some(_) => {
-                let _ = self.run("file.close", json!({}));
+                let _ = self.run("file.close", json!({"discard": true}));
             }
         }
     }

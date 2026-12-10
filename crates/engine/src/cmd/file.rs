@@ -57,7 +57,7 @@ pub fn specs() -> Vec<CommandSpec> {
             has_doc,
             color_at
         ),
-        cmd!(noundo "file.close", "Close", ["File"], Some("Cmd+W"), "{}", has_doc, close),
+        cmd!(noundo "file.close", "Close", ["File"], Some("Cmd+W"), "{discard?: bool (close even with unsaved changes; default false: refused)}", has_doc, close),
         cmd!(
             "file.properties",
             "Properties",
@@ -703,8 +703,15 @@ fn info(s: &mut Session, _p: &Value) -> Result<Value> {
     }))
 }
 
-fn close(s: &mut Session, _p: &Value) -> Result<Value> {
+fn close(s: &mut Session, p: &Value) -> Result<Value> {
     if let Some(i) = s.active_index() {
+        // A programmatic close (CLI, MCP, control channel) must not throw away edits unseen: the app
+        // asks first (Save, Don't Save, Cancel) and then passes `discard`.
+        if !p.get("discard").and_then(Value::as_bool).unwrap_or(false) && s.doc().is_ok_and(|d| d.is_dirty()) {
+            return Err(EngineError::Other(
+                "the presentation has unsaved changes: save it first, or pass {\"discard\": true} to close it without saving".into(),
+            ));
+        }
         s.close_document(i);
     }
     ok()
