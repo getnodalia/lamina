@@ -96,7 +96,7 @@ pub fn title_bar(app: &mut SlideApp, ui: &mut Ui) {
         }
         #[cfg(not(target_arch = "wasm32"))]
         if crate::assistant::offered(app, right.ctx()) {
-            crate::assistant::button(app, &mut right);
+            crate::assistant::button(app, &mut right, control_h);
         }
         if icon_toggle(&mut right, Icon::CommentsBubble, "Comments", has_doc, app.ui.pane.as_deref() == Some("comments")).clicked() {
             let _ = app.run("view.pane", json!({"pane": "comments", "toggle": true}));
