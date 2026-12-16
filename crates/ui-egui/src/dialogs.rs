@@ -229,7 +229,6 @@ mod body;
 mod chart_from_sheet;
 mod columns;
 mod date_time;
-mod equation;
 mod export;
 mod find;
 mod font;

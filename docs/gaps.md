@@ -268,8 +268,20 @@ and starts at that effect. The pane has an advanced timeline with draggable bars
 - **Estimate:** 2–4 h.
 
 ### Equations
-- **Evidence:** checklist row missing; PR #55 (OMML editor, +10.5k lines) is open.
-- **Estimate:** 3–6 h to review, land and round-trip.
+- **State (2026-12-16):** OMML equations are laid out as mathematics (fractions, radicals, scripts,
+  n-ary operators, stretched delimiters, matrices, accents, functions) with the layout shared with
+  Letra and the OpenType MATH table of STIX Two Math; they keep their OMML through a PPTX save, in
+  text boxes and in table cells; Insert ▸ Equation builds one from linear text (`insert.equation`).
+- **Missing:** editing inside an equation (caret in the structure, the Equation tab and its
+  galleries: an equation is replaced as a whole); an inline equation never breaks across lines;
+  diagonal strikes (`m:borderBox` strikes) are not drawn; the web build has no math font (fixed
+  proportions with a text face); the typeface is STIX Two Math, not Cambria Math, so glyph shapes
+  differ slightly; the fallback picture PowerPoint writes for old readers is replaced by plain text.
+- **Evidence:** `crates/text/src/math/tests.rs`, `crates/pptx/tests/it/math_ns.rs`,
+  `engine::tests::insert_equation_makes_a_math_run_that_survives_pptx`; compared by eye against
+  the pictures PowerPoint itself stores as the fallback of each equation in a user's deck (not
+  committed).
+- **Estimate:** 10–16 h for in-place editing with the Equation tab.
 
 ### Smaller missing rows
 Zoom: live thumbnails, the zoom-in animation and the native `p166:sldZm` element (3–5 h;
@@ -358,6 +370,7 @@ Detail in [localization-parity.md](localization-parity.md).
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-16 | minor | Equations: drawn as mathematics, kept on save, inserted from linear text; the entry now lists what is left (in-place editing, line breaks, web font) |
 | 2026-11-25 | minor | SVG pictures (draw, insert, PowerPoint icons) and charts from a spreadsheet land and Print goes straight to the printer (0.4.0); the SVG gap is closed, the print gap narrowed |
 | 2026-11-02 | trivial | Run alternate-language metadata now survives native and PPTX saves; UI and proofing gaps remain; scores unchanged |
 | 2026-11-02 | trivial | PPTX reflection geometry is retained through native and PPTX resaves; no rendering parity claim |

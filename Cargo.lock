@@ -3142,6 +3142,7 @@ dependencies = [
  "lamina-fonts",
  "lamina-geom",
  "lamina-model",
+ "nodalia-math",
  "unicode-bidi",
  "unicode-linebreak",
  "unicode-segmentation",
@@ -3666,6 +3667,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "nodalia-math"
+version = "0.1.0"
+source = "git+https://github.com/getnodalia/foundation?rev=cc4a0d8d7e54ccbc4de8858d813129011336eaad#cc4a0d8d7e54ccbc4de8858d813129011336eaad"
+dependencies = [
+ "nodalia-xml 0.1.0 (git+https://github.com/getnodalia/foundation?rev=cc4a0d8d7e54ccbc4de8858d813129011336eaad)",
+ "serde",
+]
+
+[[package]]
 name = "nodalia-media"
 version = "0.1.0"
 source = "git+https://github.com/getnodalia/foundation?rev=46d6d9970a609c064cb7f632477d4cf68c7e4eb0#46d6d9970a609c064cb7f632477d4cf68c7e4eb0"
@@ -3929,6 +3939,16 @@ dependencies = [
 name = "nodalia-xml"
 version = "0.1.0"
 source = "git+https://github.com/getnodalia/foundation?rev=91ab24c9fe626e44641f8ba42b2557728b114446#91ab24c9fe626e44641f8ba42b2557728b114446"
+dependencies = [
+ "quick-xml",
+ "serde",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "nodalia-xml"
+version = "0.1.0"
+source = "git+https://github.com/getnodalia/foundation?rev=cc4a0d8d7e54ccbc4de8858d813129011336eaad#cc4a0d8d7e54ccbc4de8858d813129011336eaad"
 dependencies = [
  "quick-xml",
  "serde",

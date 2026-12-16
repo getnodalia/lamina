@@ -224,12 +224,12 @@ pub struct FontFace {
 /// the process; unlike cloning an `Arc`, copying it touches no shared reference count (which made
 /// parallel composition scale negatively).
 #[derive(Clone, Copy)]
-pub struct FaceRef(&'static FontFace);
+pub struct FaceRef(&'static Arc<FontFace>);
 
 impl FaceRef {
     /// The handle for a loaded face (memoised per face).
     pub fn of(face: &Arc<FontFace>) -> FaceRef {
-        static LEAKED: RwLock<Vec<Option<&FontFace>>> = RwLock::new(Vec::new());
+        static LEAKED: RwLock<Vec<Option<&Arc<FontFace>>>> = RwLock::new(Vec::new());
         let id = face.id as usize;
         if let Some(Some(f)) = LEAKED.read().unwrap_or_else(std::sync::PoisonError::into_inner).get(id) {
             return FaceRef(f);
@@ -238,15 +238,16 @@ impl FaceRef {
         if w.len() <= id {
             w.resize(id + 1, None);
         }
-        let f: &'static FontFace = w[id].unwrap_or_else(|| {
-            let keep: &'static Arc<FontFace> = Box::leak(Box::new(face.clone()));
-            keep
-        });
+        let f: &'static Arc<FontFace> = w[id].unwrap_or_else(|| Box::leak(Box::new(face.clone())));
         w[id] = Some(f);
         FaceRef(f)
     }
     pub fn get(self) -> &'static FontFace {
         self.0
+    }
+    /// The shared face behind the handle.
+    pub fn arc(self) -> Arc<FontFace> {
+        self.0.clone()
     }
 }
 

@@ -83,6 +83,9 @@ pub(crate) struct Cell {
     pub(crate) boundary: bool,
     /// Drawn upright in East Asian vertical text.
     pub(crate) upright: bool,
+    /// Heads an equation: the index of its layout in [`ParaShaped::maths`]. The equation is one
+    /// cluster, as wide as the layout; the other characters of its run are empty cells.
+    pub(crate) math: Option<usize>,
 }
 
 impl Cell {
@@ -108,6 +111,11 @@ pub(crate) struct ParaShaped {
     pub(crate) level: u8,
     /// Right-to-left paragraph (`a:pPr/@rtl`).
     pub(crate) rtl: bool,
+    /// The paragraph's equations, laid out ([`Cell::math`] indexes them).
+    pub(crate) maths: Vec<Arc<crate::math::MathLayout>>,
+    /// A display equation alone in its paragraph is placed by its own justification
+    /// (`m:oMathParaPr/m:jc`), not the paragraph's alignment.
+    pub(crate) math_align: Option<super::Align>,
 }
 
 fn style_name(bold: bool, italic: bool) -> &'static str {
