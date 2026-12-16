@@ -288,7 +288,7 @@ fn group_chart_type(name: &str, g: &El) -> Option<ChartType> {
         }
         "lineChart" | "line3DChart" => {
             let markers = g.child_val("marker").is_some_and(|v| v == "1" || v == "true")
-                && g.children_named("ser").all(|s| s.path(&["marker", "symbol"]).and_then(|m| m.attr("val")) != Some("none"));
+                && g.children_named("ser").any(|s| s.path(&["marker", "symbol"]).and_then(|m| m.attr("val")) != Some("none"));
             match grouping {
                 "stacked" | "percentStacked" => ChartType::StackedLine,
                 _ if markers => ChartType::LineMarkers,
@@ -384,7 +384,8 @@ fn read_series(s: &El, g: &El, group: (ChartType, bool, Option<bool>), categorie
         fill: simple_fill(s.child("spPr")),
         line: simple_line(s.child("spPr")),
         smooth: s.child("smooth").and_then(|v| v.bool("val")).unwrap_or(false),
-        marker: s.path(&["marker", "symbol"]).and_then(|m| m.attr("val")).filter(|m| *m != "none").map(String::from),
+        // "none" is kept: it is how a file says "the line alone" (a scatter with straight lines).
+        marker: s.path(&["marker", "symbol"]).and_then(|m| m.attr("val")).map(String::from),
         kind: Some(kind),
         secondary_axis: secondary,
         ..Default::default()
