@@ -117,7 +117,7 @@ pub fn draw(ctx: &mut RenderContext, rctx: &Ctx, c: &Chart, m: Affine, area: Rec
             ctx.set_paint(color(col, 1.0));
             ctx.set_stroke(kurbo::Stroke::new(lw).with_join(kurbo::Join::Round));
             ctx.stroke_path(&p);
-            if s.marker.is_some() {
+            if s.marker.as_deref().is_some_and(|m| m != "none") {
                 for q in &pts {
                     ctx.fill_path(&kurbo::Circle::new(*q, 3.5).to_path(0.1));
                 }

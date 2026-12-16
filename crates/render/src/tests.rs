@@ -3313,6 +3313,11 @@ fn scatter_joins_points_unless_markers_only() {
             .count()
     };
     let joined = ink(&chart);
+    // A marker symbol of "none" leaves the line alone, as PowerPoint's "straight lines" scatter.
+    chart.series[0].marker = Some("none".into());
+    let line_only = ink(&chart);
+    assert!(line_only + 60 < joined && line_only > 100, "line only {line_only} joined {joined}");
+    chart.series[0].marker = None;
     chart.series[0].line = Some(lamina_model::Line { fill: Some(lamina_model::style::Fill::None), ..Default::default() });
     let points_only = ink(&chart);
     assert!(joined > points_only + 100, "joined {joined} points {points_only}");

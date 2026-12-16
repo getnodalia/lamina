@@ -956,7 +956,9 @@ fn draw_lines(ctx: &mut RenderContext, draw: &mut LineDrawing<'_, '_>) {
             ctx.set_stroke(kurbo::Stroke::new(lw).with_join(kurbo::Join::Round).with_caps(kurbo::Cap::Round));
             ctx.stroke_path(&p);
         }
-        if matches!(kind, ChartType::LineMarkers | ChartType::Scatter | ChartType::Bubble) {
+        // A series whose marker symbol is "none" is its line alone, as PowerPoint draws it.
+        let no_marker = kind != ChartType::Bubble && s.marker.as_deref() == Some("none");
+        if matches!(kind, ChartType::LineMarkers | ChartType::Scatter | ChartType::Bubble) && !no_marker {
             ctx.set_paint(color(col, 1.0));
             for q in &pts {
                 ctx.fill_path(&kurbo::Circle::new(*q, 3.5).to_path(0.1));
