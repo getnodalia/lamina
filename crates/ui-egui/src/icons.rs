@@ -312,6 +312,7 @@ icons! {
     Image => "image",
     Sparkle => "sparkle",
     Palette => "palette",
+    DarkMode => "dark-mode",
     Grid => "grid",
     List => "list",
     Collapse => "collapse",
@@ -353,7 +354,9 @@ pub fn paint(painter: &egui::Painter, rect: egui::Rect, icon: Icon, ink: egui::C
     }
     let square = egui::Rect::from_center_size(rect.center(), vec2(size, size));
     if let Some(ndl) = nodalia_theme::icons::get(icon.ndl_name()) {
-        let ink = if disabled { ink.gamma_multiply(0.35) } else { ink };
+        // A disabled tool is the plain glyph in an opaque ink: a translucent one darkens where
+        // strokes cross and softens the edges, which reads as blur.
+        let ink = if disabled { nodalia_theme::office_chrome::disabled_ink_on_ribbon(painter, ink) } else { ink };
         if nodalia_theme::icons::office::paint_office(painter, square, ndl, ink, !disabled) {
             return;
         }
@@ -397,6 +400,7 @@ impl Icon {
             "comments-small" => "comments",
             "convert-smart-art" => "smart-art",
             "corrections" => "contrast",
+            "dark-mode" => "moon",
             "date-time" => "calendar",
             "decrease-indent" => "outdent",
             "delete-comment" => "comment-delete",
@@ -441,8 +445,8 @@ impl Icon {
             "new-file" => "new",
             "new-window" => "window",
             "next-comment" => "comment-next",
-            "notes" => "panel-bottom",
-            "notes-small" => "panel-bottom",
+            "notes" => "notes-pane",
+            "notes-small" => "notes-pane",
             "numbering" => "list-numbers",
             "open-folder" => "open",
             "picture" => "image",
@@ -479,12 +483,9 @@ impl Icon {
             "variants" => "grid-view",
             "video" => "film",
             "view-normal-small" => "view-normal",
-            "view-outline" => "list-view",
-            "view-reading" => "book",
-            "view-reading-small" => "book",
+            "view-reading-small" => "view-reading",
             "view-show-small" => "present",
-            "view-sorter" => "grid-view",
-            "view-sorter-small" => "grid-view",
+            "view-sorter-small" => "view-sorter",
             "zoom-glass" => "search",
             "zoom-in" => "zoom",
             _ => name,

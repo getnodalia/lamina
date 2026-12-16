@@ -1,7 +1,7 @@
 //! Renders the whole Lámina window offscreen (wgpu, no window) to a PNG, so the interface can be
 //! looked at in light and dark without a display.
 //!
-//! `cargo run -p lamina-ui-egui --example snapshot -- [--sample] [--dark] [--size 1440x900]
+//! `cargo run -p lamina-ui-egui --example snapshot -- [--sample] [--dark] [--tab View] [--dialog id] [--size 1440x900]
 //!  [--scale 1] [--cmd 'id={json}']… out.png` (each `--cmd` runs an engine command first)
 
 use lamina_engine::Session;
@@ -11,6 +11,8 @@ fn main() {
     let args: Vec<String> = std::env::args().skip(1).collect();
     let mut sample = false;
     let mut dark = false;
+    let mut tab: Option<String> = None;
+    let mut dialog: Option<String> = None;
     let mut size = (1440.0f32, 900.0f32);
     let mut scale = 1.0f32;
     let mut out = "snapshot.png".to_string();
@@ -20,6 +22,14 @@ fn main() {
         match args[i].as_str() {
             "--sample" => sample = true,
             "--dark" => dark = true,
+            "--tab" => {
+                i += 1;
+                tab = args.get(i).cloned();
+            }
+            "--dialog" => {
+                i += 1;
+                dialog = args.get(i).cloned();
+            }
             "--size" => {
                 i += 1;
                 if let Some((w, h)) = args.get(i).and_then(|s| s.split_once('x')) {
@@ -63,6 +73,12 @@ fn main() {
                 let mut app = SlideApp::new(session, Services::default());
                 if dark {
                     app.ui.brightness = lamina_ui_egui::theme::Brightness::Dark;
+                }
+                if let Some(tab) = tab {
+                    app.ui.tab = tab;
+                }
+                if let Some(id) = dialog {
+                    app.dialog = Some(lamina_ui_egui::dialogs::Dialog::new(&id));
                 }
                 app
             },

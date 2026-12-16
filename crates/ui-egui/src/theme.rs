@@ -67,9 +67,9 @@ pub fn ndl(c: nodalia_theme::Rgba) -> Color32 {
     nodalia_theme::for_egui::color(c)
 }
 
-/// The Nodalia palette with Lámina's accent.
+/// The Nodalia office palette (dark chrome a few steps lighter than NDL's) with Lámina's accent.
 pub fn palette(dark: bool) -> nodalia_theme::Palette {
-    if dark { nodalia_theme::Mode::Dark } else { nodalia_theme::Mode::Light }.palette_with(ACCENT)
+    nodalia_theme::office_chrome::palette(if dark { nodalia_theme::Mode::Dark } else { nodalia_theme::Mode::Light }, ACCENT)
 }
 
 impl Tokens {
