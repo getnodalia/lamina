@@ -58,6 +58,7 @@ vello_cpu = "0.2"
 vello_common = { version = "0.2", default-features = false }
 image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp", "gif", "tiff", "bmp"] }
 # Base64 for command payloads (engine); base64_compat keeps the legacy lenient decoder. Same rev as nodalia-lamina-format.
+nodalia-math = { git = "https://github.com/getnodalia/foundation", rev = "cc4a0d8d7e54ccbc4de8858d813129011336eaad", version = "=0.1.0" }
 nodalia-mime = { git = "https://github.com/getnodalia/foundation", rev = "049560c6017d516cd64ddd0c46d85a40f68067ef", version = "=0.1.0" }
 # nodalia-media, nodalia-audio and nodalia-video share types and stay on one rev.
 # The .lamina package layer (identity, manifest, member names, bounded reads); crates/format maps the presentation onto it.

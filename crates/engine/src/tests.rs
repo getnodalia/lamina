@@ -7603,3 +7603,38 @@ fn closing_an_edited_presentation_needs_discard() {
     s.execute("file.close", &json!({"discard": true})).unwrap();
     assert_eq!(s.documents().len(), before - 1);
 }
+
+/// Insert ▸ Equation makes a real equation (OMML), not text dressed with superscript digits.
+#[test]
+fn insert_equation_makes_a_math_run_that_survives_pptx() {
+    use lamina_model::text::RunKind;
+    let mut s = session();
+    let r = s.execute("insert.equation", &json!({"linear": "x=(-b±√(b^2-4ac))/2a", "size": 24})).unwrap();
+    let id = lamina_model::ShapeId(r["id"].as_u64().unwrap() as u32);
+    let doc = &s.active().unwrap().doc;
+    let math = |p: &lamina_model::Presentation| {
+        let mut found = None;
+        for slide in &p.slides {
+            lamina_model::walk(&slide.shapes, &mut |x, _| {
+                if let Some(run) = x.text.as_ref().and_then(|t| t.paragraphs.first()).and_then(|p| p.runs.first())
+                    && let RunKind::Math { omml } = &run.kind
+                {
+                    found = Some((omml.clone(), run.props.size, x.id));
+                }
+            });
+        }
+        found.expect("an equation")
+    };
+    let (omml, size, shape) = math(doc);
+    assert_eq!(shape, id);
+    assert_eq!(size, Some(24.0));
+    assert!(omml.contains("<m:f>") && omml.contains("<m:rad>"), "{omml}");
+    let back = lamina_pptx::import(&lamina_pptx::export(doc).unwrap()).unwrap();
+    let (omml2, size2, _) = math(&back);
+    assert!(omml2.contains("<m:f>") && omml2.contains("<m:rad>"), "{omml2}");
+    assert_eq!(size2, Some(24.0));
+    // No equation, an oversized one and junk are errors or text, never a panic.
+    assert!(s.execute("insert.equation", &json!({})).is_err());
+    assert!(s.execute("insert.equation", &json!({"linear": "x".repeat(3000)})).is_err());
+    s.execute("insert.equation", &json!({"linear": "((((^^__//", "size": f64::MAX, "rect": [0, 0, 0, 0]})).unwrap();
+}

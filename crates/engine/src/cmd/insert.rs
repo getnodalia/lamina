@@ -55,6 +55,15 @@ pub fn specs() -> Vec<CommandSpec> {
         cmd!(query "shape.presets", "Shape Gallery", [], None, "{} → [{name, label, category}]", always, presets),
         cmd!("insert.textBox", "Text Box", ["Insert", "Text"], None, "{rect?: [x,y,w,h], text?: string}", has_slide, text_box),
         cmd!(
+            "insert.equation",
+            "Equation",
+            ["Insert", "Symbols"],
+            None,
+            "{linear: string (a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a), size?: points, rect?: [x,y,w,h]}",
+            has_slide,
+            equation
+        ),
+        cmd!(
             "insert.picture",
             "Picture from File…",
             ["Insert", "Images", "Pictures"],
@@ -347,6 +356,32 @@ fn text_box(s: &mut Session, p: &Value) -> Result<Value> {
             sel.text = Some(crate::TextSel { shape: id, ..Default::default() });
         })?;
     }
+    Ok(json!({"id": id}))
+}
+
+/// A text box holding one display equation, built from its linear form.
+fn equation(s: &mut Session, p: &Value) -> Result<Value> {
+    use lamina_model::text::{Paragraph, Run, RunKind, RunProps};
+    let linear = str_param(p, "linear").map(str::trim).unwrap_or("");
+    if linear.is_empty() {
+        return Err(EngineError::BadParams {
+            cmd: "insert.equation".into(),
+            msg: "`linear` is required: the equation in linear form, like a^2+b^2=c^2".into(),
+        });
+    }
+    if linear.chars().count() > 2000 {
+        return Err(EngineError::BadParams { cmd: "insert.equation".into(), msg: "the equation is longer than 2000 characters".into() });
+    }
+    let size = p.get("size").and_then(Value::as_f64).filter(|v| v.is_finite()).unwrap_or(28.0).clamp(1.0, 4000.0);
+    let rect = rect_param(p, "rect").unwrap_or_else(|| default_rect(s, 360.0, 60.0));
+    let omml = lamina_text::math::omml_from_linear(linear, size as f32, None);
+    let mut shape = new_text_box(rect, "");
+    if let Some(t) = shape.text.as_mut() {
+        let props = RunProps { size: Some(size), ..RunProps::default() };
+        t.paragraphs = vec![Paragraph { runs: vec![Run { text: linear.to_string(), props, kind: RunKind::Math { omml } }], ..Default::default() }];
+    }
+    let id = add_shape(s, "insert.equation", shape, true)?;
+    super::text::fit_text_box(s, id)?;
     Ok(json!({"id": id}))
 }
 

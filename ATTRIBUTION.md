@@ -95,3 +95,14 @@ in nodalia-fonts, including the LXGW Reserved Font Names and original Klee notic
 | Family | Author | Source | Licence | Use |
 |---|---|---|---|---|
 | LXGW WenKai Lite Regular 1.530 | LXGW; original Klee Project Authors / Fontworks | https://github.com/lxgw/LxgwWenKai-Lite/tree/b712c83d98acf977bacfb7fb010207802808bda9 | OFL-1.1, unmodified upstream font | Native Chinese glyph fallback after existing UI faces; font SHA256 `f799a538a3355877e597a0ae04050e897932c9ae7689eb9227c2953c5dd549ea`, OFL SHA256 `0333a85fe077b6849f8e417acc44e8bd879442ceb681e271acf93e2d57fd4e2e` |
+
+### Optional native math font
+
+Native builds also read nodalia-fonts' `fonts/math-manifest.txt` when present, for equation
+layout (the font's OpenType MATH table). It does not enter the wasm font allowlist; without it
+equations are laid out with fixed proportions and a text face. Font bytes and the full licence
+remain in nodalia-fonts.
+
+| Family | Author | Source | Licence | Use |
+|---|---|---|---|---|
+| STIX Two Math Regular 2.13 b171 | The STIX Fonts Project Authors | https://github.com/stipub/stixfonts/tree/744a22a4dd626cd14d75728aef34fc8ad7c85db0/fonts/static_otf | OFL-1.1, unmodified upstream font | Equations (glyphs, script sizes, stretched delimiters and radicals); font SHA256 `3a5f3f26f40d5698b3c62dd085d48d6663696a3f80825aab8b553d5097518e8c`, OFL SHA256 `0c8825913b60d858aacdb33c4ca6660a7d64b0d6464702efbb19313f5765861a` |

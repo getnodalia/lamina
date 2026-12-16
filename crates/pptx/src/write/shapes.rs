@@ -393,11 +393,26 @@ pub fn shape(w: &mut W, x: &mut Exp, o: &mut Out, cx: &mut Ctx, s: &Shape, depth
         }
         ShapeKind::Table(t) => {
             let id = cx.id_for(s);
-            frame_open(w, x, o, id, s);
-            w.open("a:graphicData", A::new().a("uri", "http://schemas.openxmlformats.org/drawingml/2006/table"));
-            table(w, x, o, t);
-            w.close("a:graphicData");
-            frame_close(w);
+            let frame = |w: &mut W, x: &mut Exp, o: &mut Out, math: bool| {
+                frame_open(w, x, o, id, s);
+                w.open("a:graphicData", A::new().a("uri", "http://schemas.openxmlformats.org/drawingml/2006/table"));
+                table(w, x, o, t, math);
+                w.close("a:graphicData");
+                frame_close(w);
+            };
+            if t.rows.iter().flat_map(|r| &r.cells).any(|c| dml::has_math(&c.text)) {
+                // Equations in cells: the whole frame twice, as PowerPoint writes it.
+                w.open("mc:AlternateContent", A::new().a("xmlns:mc", NS_MC));
+                w.open("mc:Choice", A::new().a("xmlns:a14", crate::opc::NS_A14).a("Requires", "a14"));
+                frame(w, x, o, true);
+                w.close("mc:Choice");
+                w.open0("mc:Fallback");
+                frame(w, x, o, false);
+                w.close("mc:Fallback");
+                w.close("mc:AlternateContent");
+            } else {
+                frame(w, x, o, false);
+            }
         }
         ShapeKind::Chart(c) => {
             let id = cx.id_for(s);
@@ -715,7 +730,7 @@ fn frame_close(w: &mut W) {
     w.close("p:graphicFrame");
 }
 
-fn table(w: &mut W, x: &mut Exp, o: &mut Out, t: &Table) {
+fn table(w: &mut W, x: &mut Exp, o: &mut Out, t: &Table, math: bool) {
     x.table_over_cap |= t.over_cap();
     let t = t.normalized();
     w.open0("a:tbl");
@@ -755,7 +770,7 @@ fn table(w: &mut W, x: &mut Exp, o: &mut Out, t: &Table) {
                     .t("hMerge", c.h_merge)
                     .t("vMerge", c.v_merge),
             );
-            dml::text_body(w, x, o, "a:txBody", &c.text, false);
+            dml::text_body(w, x, o, "a:txBody", &c.text, math);
             let mut a = A::new();
             if let Some(m) = c.margins {
                 a = a.a("marL", emu(m[0])).a("marR", emu(m[1])).a("marT", emu(m[2])).a("marB", emu(m[3]));

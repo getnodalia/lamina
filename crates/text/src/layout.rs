@@ -356,6 +356,11 @@ fn line_extent(p: &ParaShaped, rl: &RawLine) -> (f64, f64, f64) {
             desc = desc.max(d);
             size = size.max(sz);
         }
+        // An equation is as tall as it is built (fractions, radicals, limits).
+        if let Some(m) = c.math.and_then(|i| p.maths.get(i)) {
+            asc = asc.max(f64::from(m.ascent));
+            desc = desc.max(f64::from(m.descent));
+        }
     }
     if size == 0.0 {
         // PowerPoint sizes an empty line by the mark that ends it: the `a:rPr` of the
@@ -521,7 +526,7 @@ fn place_line(env: &ParaEnv, pi: usize, rl: &RawLine, li: usize, is_last: bool, 
     let n = rl.end.saturating_sub(rl.start);
     let line_cells = p.cells.get(rl.start..rl.end).unwrap_or(&[]);
     let (mut adv, width) = line_advances(env, rl, is_last, x0);
-    let align = props.align.unwrap_or(Align::Left);
+    let align = p.math_align.unwrap_or(props.align.unwrap_or(Align::Left));
     let slack = (avail - width).max(0.0);
     let stretch = !is_last && g.wrap && slack > 0.0;
     let (kashida, filled) = justify_line(p, rl, &mut adv, align, slack, stretch);
@@ -708,6 +713,14 @@ fn emit_line_runs(out: &mut TextLayout, p: &ParaShaped, line: &LineInfo, place: 
         let small = st.caps == Caps::Small && cell.ch.is_lowercase();
         let size = if small { size * 0.8 } else { size };
         let pos = CellPos { k, ci, cx, cx1, base_y, size };
+        if let Some(m) = cell.math.and_then(|i| p.maths.get(i)) {
+            if let Some(r) = cur.take() {
+                out.runs.push(r);
+            }
+            cur_key = (usize::MAX, usize::MAX, false, false);
+            emit_equation(out, m, cell, st, line, &pos);
+            continue;
+        }
         // Small capitals are drawn smaller than the capitals beside them: a run of their own.
         let key = (cell.style, cell.face, small, cell.upright);
         if key != cur_key {
@@ -728,6 +741,48 @@ fn emit_line_runs(out: &mut TextLayout, p: &ParaShaped, line: &LineInfo, place: 
     if let Some(r) = cur.take() {
         out.runs.push(r);
     }
+}
+
+/// Emits an equation's glyphs and rules with its left edge at the cell's and its baseline on the
+/// line's, in the run's colour and effects.
+fn emit_equation(out: &mut TextLayout, m: &crate::math::MathLayout, cell: &Cell, st: &Style, line: &LineInfo, pos: &CellPos) {
+    use crate::math::MItem;
+    let (x0, y0) = (pos.cx, line.baseline);
+    let mut rule = |x: f32, y: f32, w: f32, h: f32| {
+        let rect = Rect::new(x0 + f64::from(x), y0 - f64::from(y + h), x0 + f64::from(x + w), y0 - f64::from(y));
+        if rect.width() > 0.0 && rect.height() > 0.0 {
+            out.decos.push(Deco { rect, color: st.color, behind: false, para: line.para, line: DecoLine::Solid });
+        }
+    };
+    let mut runs = Vec::new();
+    for item in &m.items {
+        match item {
+            MItem::Glyphs { face, size, synth_bold, synth_italic, glyphs, .. } => {
+                let mut r = new_run(cell, st, &face.arc(), line.para, pos);
+                r.size = f64::from(*size);
+                r.fake_bold = *synth_bold;
+                r.fake_italic = *synth_italic;
+                r.upright = false;
+                for (gid, gx, gy) in glyphs {
+                    r.glyphs.push((*gid, x0 + f64::from(*gx), y0 - f64::from(*gy)));
+                    r.cells.push((pos.ci, cell.ch));
+                }
+                runs.push(r);
+            }
+            MItem::Rect { x, y, w, h, .. } => rule(*x, *y, *w, *h),
+            // Straight strikes are rules; a diagonal one has no rule to stand for it.
+            MItem::Line { x0: ax, y0: ay, x1: bx, y1: by, width, dotted: false, .. } => {
+                if (ay - by).abs() < 0.01 {
+                    rule(ax.min(*bx), ay - width / 2.0, (bx - ax).abs(), *width);
+                } else if (ax - bx).abs() < 0.01 {
+                    rule(ax - width / 2.0, ay.min(*by), *width, (by - ay).abs());
+                }
+            }
+            // Placeholders and prompts are an editor's affair.
+            MItem::Line { .. } | MItem::ScreenOnly(_) => {}
+        }
+    }
+    out.runs.extend(runs);
 }
 
 /// Appends the glyphs a cell draws to the run `r`.

@@ -33,6 +33,8 @@ pub(crate) fn shape_para(
             bullet: None,
             level: 0,
             rtl: false,
+            maths: vec![],
+            math_align: None,
         };
     };
     let props = resolve::para(ctx, shape, para);
@@ -42,6 +44,8 @@ pub(crate) fn shape_para(
     // The logical paragraph: its text and each character's style.
     let mut text = String::new();
     let mut char_style: Vec<usize> = vec![];
+    // Equations: (first character, character count, layout and justification).
+    let mut math_runs: Vec<(usize, usize, Equation)> = vec![];
     for run in &para.runs {
         let rp = resolve::run(ctx, shape, para, &run.props);
         let st = make_style(ctx, &rp, scale, opts.prompt_color);
@@ -49,14 +53,26 @@ pub(crate) fn shape_para(
             RunKind::Text => run.text.clone(),
             RunKind::Break => "\u{b}".into(),
             RunKind::Field { field } => opts.fields.field_in(field, rp.lang.as_deref()).unwrap_or_else(|| run.text.clone()),
-            RunKind::Math { .. } => run.text.clone(),
+            RunKind::Math { omml } => match equation(omml, &st, opts) {
+                // An equation is one cluster of stand-in letters, as many as its linear text has
+                // characters (carets and selections count those).
+                Some(eq) if !run.text.is_empty() => {
+                    let n = run.text.chars().count();
+                    math_runs.push((text.chars().count(), n, eq));
+                    "x".repeat(n)
+                }
+                _ => run.text.clone(),
+            },
         };
         let si = styles.len();
         styles.push(st);
         char_style.extend(std::iter::repeat_n(si, t.chars().count()));
         text.push_str(&t);
     }
-    let cells = shape_cells(ctx, &text, &char_style, &styles, &mut faces, rtl, vertical);
+    let mut cells = shape_cells(ctx, &text, &char_style, &styles, &mut faces, rtl, vertical);
+    let only_math = math_runs.len() == 1 && para.runs.iter().all(|r| matches!(r.kind, RunKind::Math { .. }) || r.text.trim().is_empty());
+    let math_align = math_runs.first().filter(|_| only_math).and_then(|m| m.2.align);
+    let maths = place_equations(&mut cells, math_runs);
     let lead = para.runs.first().map(|r| resolve::run(ctx, shape, para, &r.props)).unwrap_or_else(|| resolve::run(ctx, shape, para, &para.end_props));
     let lead_style = make_style(ctx, &lead, scale, opts.prompt_color);
     let lead_size = lead_style.size;
@@ -114,7 +130,81 @@ pub(crate) fn shape_para(
         }
         _ => None,
     };
-    ParaShaped { cells, styles, faces, props, lead_size, lead_face, end_size, end_face, bullet, level: para.level, rtl }
+    ParaShaped { cells, styles, faces, props, lead_size, lead_face, end_size, end_face, bullet, level: para.level, rtl, maths, math_align }
+}
+
+/// An equation ready to place: its layout and, for a display equation, where it sits on the line.
+struct Equation {
+    layout: Arc<crate::math::MathLayout>,
+    align: Option<super::Align>,
+}
+
+/// Parsed equations by their OMML: a slide lays its text out on every redraw and autofit pass.
+fn parsed_equation(omml: &str) -> Option<Arc<(nodalia_math::math::Math, bool)>> {
+    type Memo = HashMap<String, Option<Arc<(nodalia_math::math::Math, bool)>>>;
+    static CACHE: std::sync::OnceLock<std::sync::Mutex<Memo>> = std::sync::OnceLock::new();
+    const MAX_ENTRIES: usize = 512;
+    const MAX_KEY: usize = 1 << 20;
+    let cache = CACHE.get_or_init(Default::default);
+    if let Some(m) = cache.lock().unwrap_or_else(std::sync::PoisonError::into_inner).get(omml) {
+        return m.clone();
+    }
+    let display = omml.contains("oMathPara");
+    let parsed = nodalia_math::omml::read_str(omml).filter(|m| !m.nodes.is_empty()).map(|m| Arc::new((m, display)));
+    if omml.len() <= MAX_KEY {
+        let mut c = cache.lock().unwrap_or_else(std::sync::PoisonError::into_inner);
+        if c.len() >= MAX_ENTRIES {
+            c.clear();
+        }
+        c.insert(omml.to_string(), parsed.clone());
+    }
+    parsed
+}
+
+/// Lays out the equation in `omml` in the run style `st`. `None` when the OMML holds no
+/// equation: the run is then drawn as its linear text.
+fn equation(omml: &str, st: &Style, opts: &Opts) -> Option<Equation> {
+    use nodalia_math::math::MathJc;
+    if omml.is_empty() {
+        return None;
+    }
+    let parsed = parsed_equation(omml)?;
+    let (math, display) = (&parsed.0, parsed.1);
+    let style =
+        crate::math::MathStyle { size: st.size as f32, color: nodalia_math::Rgb(st.color.r, st.color.g, st.color.b), font: st.face.family.clone() };
+    // A display equation wider than the text box wraps at its operators, as PowerPoint wraps it.
+    let avail = (opts.rect.width() - 14.4).clamp(36.0, 1e5) as f32;
+    let layout = crate::math::layout_equation(math, "", &style, display, avail, &Default::default(), &mut 0);
+    let align = display.then_some(match math.jc {
+        MathJc::Left => super::Align::Left,
+        MathJc::Right => super::Align::Right,
+        _ => super::Align::Center,
+    });
+    Some(Equation { layout: Arc::new(layout), align })
+}
+
+/// Turns the stand-in cells of each equation into one cluster as wide as its layout.
+fn place_equations(cells: &mut [Cell], runs: Vec<(usize, usize, Equation)>) -> Vec<Arc<crate::math::MathLayout>> {
+    let mut maths = Vec::with_capacity(runs.len());
+    for (start, n, eq) in runs {
+        let level = cells.get(start).map(|c| c.level).unwrap_or(0);
+        for (k, c) in cells.iter_mut().skip(start).take(n).enumerate() {
+            c.ch = '\u{FFFC}';
+            c.glyphs.clear();
+            c.adv = 0.0;
+            c.head = start;
+            c.boundary = k == 0;
+            c.level = level;
+            c.upright = false;
+            c.math = None;
+        }
+        if let Some(c) = cells.get_mut(start) {
+            c.adv = f64::from(eq.layout.width);
+            c.math = Some(maths.len());
+        }
+        maths.push(eq.layout);
+    }
+    maths
 }
 
 /// A face that draws the bullet `label` when the bullet's own can't (circled numbers ①, arrows
@@ -234,6 +324,7 @@ fn shape_cells(
             head: i,
             boundary: boundary.get(i).copied().unwrap_or(true),
             upright: false,
+            math: None,
         })
         .collect();
     // In East Asian vertical text, ideographs, kana, Hangul, full-width forms and the like stand

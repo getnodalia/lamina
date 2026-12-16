@@ -2,7 +2,7 @@
 //! looked at in light and dark without a display.
 //!
 //! `cargo run -p lamina-ui-egui --example snapshot -- [--sample] [--dark] [--size 1440x900]
-//!  [--scale 1] out.png`
+//!  [--scale 1] [--cmd 'id={json}']… out.png` (each `--cmd` runs an engine command first)
 
 use lamina_engine::Session;
 use lamina_ui_egui::{Services, SlideApp};
@@ -14,6 +14,7 @@ fn main() {
     let mut size = (1440.0f32, 900.0f32);
     let mut scale = 1.0f32;
     let mut out = "snapshot.png".to_string();
+    let mut cmds: Vec<String> = Vec::new();
     let mut i = 0;
     while i < args.len() {
         match args[i].as_str() {
@@ -24,6 +25,10 @@ fn main() {
                 if let Some((w, h)) = args.get(i).and_then(|s| s.split_once('x')) {
                     size = (w.parse().unwrap_or(size.0), h.parse().unwrap_or(size.1));
                 }
+            }
+            "--cmd" => {
+                i += 1;
+                cmds.extend(args.get(i).cloned());
             }
             "--scale" => {
                 i += 1;
@@ -36,6 +41,17 @@ fn main() {
     let mut session = Session::with_new();
     if sample && let Err(e) = lamina_engine::sample::open_sample(&mut session) {
         eprintln!("sample: {e}");
+    }
+    for cmd in &cmds {
+        let (id, params) = cmd.split_once('=').unwrap_or((cmd, "{}"));
+        match serde_json::from_str(params) {
+            Ok(params) => {
+                if let Err(e) = session.execute(id, &params) {
+                    eprintln!("{id}: {e}");
+                }
+            }
+            Err(e) => eprintln!("{id}: {e}"),
+        }
     }
     let mut harness =
         egui_kittest::Harness::builder().with_size(egui::vec2(size.0, size.1)).with_pixels_per_point(scale).with_max_steps(12).wgpu().build_ui_state(

@@ -680,7 +680,7 @@ fn push_text_runs(para: &mut Paragraph, props: RunProps, text: &str) {
 }
 
 /// Appends an Office Math (a14:m) run: its plain text and its OMML.
-fn push_math_run(para: &mut Paragraph, part: &Part, e: &El) {
+fn push_math_run(para: &mut Paragraph, part: &Part, e: &El) -> bool {
     if para.runs.len() < MAX_PARAGRAPH_RUNS {
         // The text of the outermost `t` elements: a `t` nested in another is already part of
         // the outer one's text, and taking it again would copy it once per nesting level.
@@ -700,7 +700,24 @@ fn push_math_run(para: &mut Paragraph, part: &Part, e: &El) {
         outer_t(e, 0, &mut text);
         let omml = e.elements().map(|c| part.keep_inner(c)).collect::<String>();
         para.runs.push(Run { text, props: RunProps::default(), kind: RunKind::Math { omml } });
+        return true;
     }
+    false
+}
+
+/// An equation's size and colour: they are on the DrawingML run properties inside its runs
+/// (`a:rPr`, beside `m:rPr`), and the first one stands for the whole equation. Its typeface is
+/// the math font, which the layout picks itself.
+fn math_props(imp: &mut Imp, part: &Part, e: &El) -> RunProps {
+    fn first_rpr(e: &El, depth: usize) -> Option<&El> {
+        if depth > crate::xml::MAX_DEPTH {
+            return None;
+        }
+        e.elements().find_map(|c| if c.is("rPr") && c.prefix() == "a" { Some(c) } else { first_rpr(c, depth + 1) })
+    }
+    let Some(r) = first_rpr(e, 0) else { return RunProps::default() };
+    let p = rpr(imp, part, r);
+    RunProps { size: p.size, fill: p.fill, ..RunProps::default() }
 }
 
 pub fn paragraph(imp: &mut Imp, part: &Part, p: &El) -> Paragraph {
@@ -729,7 +746,13 @@ pub fn paragraph(imp: &mut Imp, part: &Part, p: &El) -> Paragraph {
                 let text = e.child("t").map(|t| t.text()).unwrap_or_default();
                 para.runs.push(Run { text, props, kind: RunKind::Field { field: e.attr("type").unwrap_or("").to_string() } });
             }
-            "m" => push_math_run(&mut para, part, e),
+            "m" => {
+                if push_math_run(&mut para, part, e)
+                    && let Some(run) = para.runs.last_mut()
+                {
+                    run.props = math_props(imp, part, e);
+                }
+            }
             "endParaRPr" => para.end_props = rpr(imp, part, e),
             _ => {}
         }

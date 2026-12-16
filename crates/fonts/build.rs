@@ -128,6 +128,18 @@ fn nodalia_fonts(dir: &std::path::Path, wasm: bool, required: bool) -> Result<Fo
             return Err(format!("{}: NODALIA_FONTS_REQUIRED is set but the simplified-Chinese font manifest is missing", chinese.display()));
         }
     }
+    // The math font (equations) is native-only and always optional: without it equations fall
+    // back to fixed proportions with a text face, and older nodalia-fonts pins lack the manifest.
+    if !wasm {
+        let math = dir.join("fonts/math-manifest.txt");
+        println!("cargo::rerun-if-changed={}", math.display());
+        if math.try_exists().unwrap_or(false) {
+            match manifest(dir, &math, false) {
+                Ok(entries) => input.append(entries),
+                Err(e) => println!("cargo::warning=skipping optional math fonts: {e}"),
+            }
+        }
+    }
     if required {
         validate_required_faces(&input.faces, wasm)?;
     }
@@ -293,6 +305,23 @@ mod tests {
         assert_eq!(input_fonts(Some(&fixture.0), true, true).unwrap(), before);
         fixture.optional("malformed row");
         assert_eq!(input_fonts(Some(&fixture.0), true, true).unwrap(), before);
+    }
+
+    /// The math manifest is embedded on native builds only, and a broken one never costs the
+    /// main catalogue, even in a required build.
+    #[test]
+    fn math_manifest_is_native_only_and_never_required() {
+        let fixture = InputFixture::new();
+        fixture.valid_latin();
+        fixture.optional(CHINESE_ROW);
+        let before_native = input_fonts(Some(&fixture.0), false, true).unwrap();
+        let before_wasm = input_fonts(Some(&fixture.0), true, true).unwrap();
+        let math = fixture.0.join("fonts/math-manifest.txt");
+        std::fs::write(&math, CHINESE_ROW.replace("LXGW WenKai Lite", "STIX Two Math")).unwrap();
+        assert!(input_fonts(Some(&fixture.0), false, true).unwrap().contains("STIX Two Math"));
+        assert_eq!(input_fonts(Some(&fixture.0), true, true).unwrap(), before_wasm);
+        std::fs::write(&math, "malformed row").unwrap();
+        assert_eq!(input_fonts(Some(&fixture.0), false, true).unwrap(), before_native);
     }
 
     /// Required native builds fail without the Chinese manifest; optional native and wasm builds

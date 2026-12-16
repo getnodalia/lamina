@@ -13,6 +13,7 @@ lamina-model = { workspace = true }
 lamina-geom = { workspace = true }
 lamina-color = { workspace = true }
 lamina-fonts = { workspace = true }
+nodalia-math = { workspace = true }
 unicode-linebreak = { workspace = true }
 unicode-segmentation = { workspace = true }
 unicode-bidi = { workspace = true }
