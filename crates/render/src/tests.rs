@@ -323,6 +323,8 @@ fn trendlines_draw_through_the_points_with_a_label() {
     // A scatter fit uses the real x values and still paints the dash.
     let mut scatter = trend_chart("Scatter", ChartType::Scatter, &[2.0, 4.0, 6.0, 8.0], trend_line(TrendlineType::Linear), 10.0);
     scatter.series[0].x_values = (1..=4).map(|x| Some(x as f64)).collect();
+    // Markers only, so the fit is the one line drawn.
+    scatter.series[0].line = Some(lamina_model::Line { fill: Some(lamina_model::style::Fill::None), ..Default::default() });
     let sh = Shape {
         id: ShapeId(810),
         xfrm: Some(Xfrm::new(0.0, 0.0, 480.0, 360.0)),
@@ -3288,4 +3290,19 @@ fn a_shape_whose_outline_is_not_finite_is_not_drawable() {
     let mut quad = geo(&[(0.0, 0.0), (1.0, 1.0)]);
     quad.paths[0].path = path;
     assert!(!crate::geometry::drawable(&quad, m, 100.0, 50.0));
+}
+
+#[test]
+fn scatter_joins_points_unless_markers_only() {
+    let mut chart = trend_chart("Scatter", ChartType::Scatter, &[2.0, 8.0, 3.0, 9.0], trend_line(TrendlineType::Linear), 10.0);
+    chart.series[0].trendlines.clear();
+    chart.series[0].x_values = (1..=4).map(|x| Some(x as f64)).collect();
+    let ink = |c: &Chart| {
+        let sh = Shape { id: ShapeId(811), xfrm: Some(Xfrm::new(0.0, 0.0, 480.0, 360.0)), kind: ShapeKind::Chart(Box::new(c.clone())), ..Default::default() };
+        render_slide(&deck_with(vec![sh]), 0, &RenderOpts { scale: 1.0, ..Default::default() }).pixels.as_chunks::<4>().0.iter().filter(|p| p[0] < 250 || p[1] < 250).count()
+    };
+    let joined = ink(&chart);
+    chart.series[0].line = Some(lamina_model::Line { fill: Some(lamina_model::style::Fill::None), ..Default::default() });
+    let points_only = ink(&chart);
+    assert!(joined > points_only + 100, "joined {joined} points {points_only}");
 }
