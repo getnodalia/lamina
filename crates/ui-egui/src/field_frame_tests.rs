@@ -30,15 +30,23 @@ fn distance(a: Color32, b: Color32) -> u8 {
     a.r().abs_diff(b.r()).max(a.g().abs_diff(b.g())).max(a.b().abs_diff(b.b()))
 }
 
-/// The frame egui painted for the text field at `field` (its fill and outline).
+/// The frame painted for the text field at `field` (its fill and outline): egui's own frame around
+/// a plain field, or the box a combo draws around its field and arrow (the Nodalia Office combo
+/// lays one box under the text and the chevron). Of the boxes that wrap the field closely, the
+/// most opaque is taken.
 fn frame_at(h: &Harness<'_, SlideApp>, field: Rect) -> (Color32, Stroke) {
     h.output()
         .shapes
         .iter()
-        .find_map(|c| match &c.shape {
-            Shape::Rect(r) if r.rect.min.distance(field.min) < 2.0 && r.rect.max.distance(field.max) < 2.0 => Some((r.fill, r.stroke)),
+        .filter_map(|c| match &c.shape {
+            Shape::Rect(r) => {
+                let wraps =
+                    r.rect.expand(2.0).contains_rect(field) && r.rect.width() <= field.width() + 40.0 && r.rect.height() <= field.height() + 8.0;
+                wraps.then_some((r.fill, r.stroke))
+            }
             _ => None,
         })
+        .max_by_key(|(fill, stroke)| u16::from(fill.a()) + if stroke.width > 0.0 { u16::from(stroke.color.a()) } else { 0 })
         .unwrap_or_else(|| panic!("no frame painted for the field at {field:?}"))
 }
 
@@ -91,6 +99,8 @@ fn light_text_fields_show_in_dialogs_panes_and_the_ribbon() {
 
     // Home › Find: "Find what:" in the dialog card.
     let mut h = harness(SlideApp::new(Session::with_new(), Services::default()));
+    // Home's Font and Font size boxes are text fields on the ribbon, not in the dialog.
+    h.state_mut().ui.tab = "Insert".into();
     h.state_mut().run("app.find", json!({})).unwrap();
     h.run_steps(3);
     assert_visible(&h, "Find and Replace", h.ctx.global_style().visuals.window_fill);

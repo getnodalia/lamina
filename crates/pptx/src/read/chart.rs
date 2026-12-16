@@ -390,7 +390,10 @@ fn read_series(s: &El, g: &El, group: (ChartType, bool, Option<bool>), categorie
         ..Default::default()
     };
     // A scatter group in the "marker" (or "none") style draws points only, whatever the series says.
-    if kind == ChartType::Scatter && matches!(g.child_val("scatterStyle"), Some("marker" | "none")) && ser.line.as_ref().is_none_or(|l| l.fill.is_none()) {
+    if kind == ChartType::Scatter
+        && matches!(g.child_val("scatterStyle"), Some("marker" | "none"))
+        && ser.line.as_ref().is_none_or(|l| l.fill.is_none())
+    {
         ser.line.get_or_insert_with(Default::default).fill = Some(Fill::None);
     }
     // `<c:dLbls><c:delete val="1"/>` hides every label of the series, whatever the group says.

@@ -3298,8 +3298,19 @@ fn scatter_joins_points_unless_markers_only() {
     chart.series[0].trendlines.clear();
     chart.series[0].x_values = (1..=4).map(|x| Some(x as f64)).collect();
     let ink = |c: &Chart| {
-        let sh = Shape { id: ShapeId(811), xfrm: Some(Xfrm::new(0.0, 0.0, 480.0, 360.0)), kind: ShapeKind::Chart(Box::new(c.clone())), ..Default::default() };
-        render_slide(&deck_with(vec![sh]), 0, &RenderOpts { scale: 1.0, ..Default::default() }).pixels.as_chunks::<4>().0.iter().filter(|p| p[0] < 250 || p[1] < 250).count()
+        let sh = Shape {
+            id: ShapeId(811),
+            xfrm: Some(Xfrm::new(0.0, 0.0, 480.0, 360.0)),
+            kind: ShapeKind::Chart(Box::new(c.clone())),
+            ..Default::default()
+        };
+        render_slide(&deck_with(vec![sh]), 0, &RenderOpts { scale: 1.0, ..Default::default() })
+            .pixels
+            .as_chunks::<4>()
+            .0
+            .iter()
+            .filter(|p| p[0] < 250 || p[1] < 250)
+            .count()
     };
     let joined = ink(&chart);
     chart.series[0].line = Some(lamina_model::Line { fill: Some(lamina_model::style::Fill::None), ..Default::default() });
