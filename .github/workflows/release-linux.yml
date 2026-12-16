@@ -69,7 +69,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: getnodalia/foundation # nodalia-fonts, kept at nodalia/fonts
-          ref: 9e13bf6e232a13661469a46157aff67eda350e91
+          ref: 3c847046d5a563537f4d2946e7fdc4723a4c3571
           path: nodalia-fonts
           persist-credentials: false
 

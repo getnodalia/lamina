@@ -66,6 +66,7 @@ families excluded by `crates/fonts/build.rs`:
 | BIZ UDPGothic, BIZ UDMincho, Shippori Mincho | OFL-1.1 | Japanese text |
 | Noto Sans Arabic, Noto Sans Hebrew | OFL-1.1 | Arabic and Hebrew text |
 | Noto Sans Thai, Noto Sans Georgian | OFL-1.1 | Thai and Georgian text |
+| Noto Sans Devanagari, Bengali, Gurmukhi, Gujarati, Oriya, Tamil, Telugu, Kannada, Malayalam | OFL-1.1 | Indic scripts |
 | NanumGothic | OFL-1.1 | Korean text and interface fallback |
 | Noto Sans Symbols, Noto Sans Symbols 2 | OFL-1.1 | Interface symbol fallback |
 
