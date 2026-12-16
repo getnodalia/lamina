@@ -403,14 +403,15 @@ pub fn show(app: &mut SlideApp, ui: &mut Ui) {
         selected: Some(bs.page.id()),
     };
     let picked = nodalia_theme::office::file_view(ui, &look, &nav, |ui| {
-        // Fields, boxes and buttons sit on the page island: outline them so they show.
-        ui.visuals_mut().text_edit_bg_color = Some(t.field_bg);
+        // Fields, boxes and buttons sit on the page island: a shade darker than it, with no outline.
+        let fill = t.hover.lerp_to_gamma(t.field_bg, 0.5);
+        ui.visuals_mut().text_edit_bg_color = Some(fill);
         let w = &mut ui.visuals_mut().widgets;
-        w.inactive.bg_fill = t.field_bg;
-        w.inactive.weak_bg_fill = t.field_bg;
-        w.inactive.bg_stroke = Stroke::new(1.0, t.border);
-        w.hovered.bg_stroke = Stroke::new(1.0, t.accent);
-        w.active.bg_stroke = Stroke::new(1.0, t.accent);
+        w.inactive.bg_fill = fill;
+        w.inactive.weak_bg_fill = fill;
+        w.inactive.bg_stroke = Stroke::NONE;
+        w.hovered.bg_stroke = Stroke::NONE;
+        w.active.bg_stroke = Stroke::NONE;
         nodalia_theme::office::page(ui, &look, language.tr(bs.page.label()), |ui| {
             // Errors raised on a backstage page (a missing recent file, a failed open) would
             // otherwise vanish: the status bar only draws once the backstage is closed (#172).

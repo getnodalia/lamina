@@ -354,7 +354,7 @@ pub fn paint(painter: &egui::Painter, rect: egui::Rect, icon: Icon, ink: egui::C
     let square = egui::Rect::from_center_size(rect.center(), vec2(size, size));
     if let Some(ndl) = nodalia_theme::icons::get(icon.ndl_name()) {
         let ink = if disabled { ink.gamma_multiply(0.35) } else { ink };
-        if nodalia_theme::icons::paint(painter, square, ndl, nodalia_theme::icons::Style::bold(ink)) {
+        if nodalia_theme::icons::office::paint_office(painter, square, ndl, ink, !disabled) {
             return;
         }
     }
