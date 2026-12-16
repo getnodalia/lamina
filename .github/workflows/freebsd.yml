@@ -31,4 +31,4 @@ jobs:
       # qualify the required Chinese input after the pin advances; that gate stays explicitly
       # pending in docs/egui-037-migration-plan.md section 5.1.
       fonts-repository: getnodalia/foundation
-      fonts-ref: 9e13bf6e232a13661469a46157aff67eda350e91
+      fonts-ref: 3c847046d5a563537f4d2946e7fdc4723a4c3571

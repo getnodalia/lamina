@@ -24,7 +24,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       # Same nodalia-fonts commit as the release-*.yml workflows.
-      NODALIA_FONTS_REF: 9e13bf6e232a13661469a46157aff67eda350e91
+      NODALIA_FONTS_REF: 3c847046d5a563537f4d2946e7fdc4723a4c3571
     steps:
       - name: Check out nodalia-fonts
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -54,7 +54,7 @@ jobs:
     with:
       # Same nodalia-fonts commit as the release-*.yml workflows.
       fonts-repository: getnodalia/foundation
-      fonts-ref: 9e13bf6e232a13661469a46157aff67eda350e91
+      fonts-ref: 3c847046d5a563537f4d2946e7fdc4723a4c3571
       packages: >-
         libasound2-dev libxkbcommon-dev libwayland-dev libx11-dev libxrandr-dev libxi-dev
         libgl1-mesa-dev
