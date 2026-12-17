@@ -594,6 +594,90 @@ fn by_files() -> &'static Mutex<HashMap<PathBuf, Arc<Dictionary>>> {
     M.get_or_init(Default::default)
 }
 
+/// The proofing language of text that names none: the system's, set once at startup by the
+/// app; US English until then.
+static DEFAULT_LANG: Mutex<Option<String>> = Mutex::new(None);
+
+/// The language the deck itself sets for new text (`format.languageAll` on an empty deck), if
+/// any: it wins over the system's.
+pub fn deck_default_language(doc: &lamina_model::Presentation) -> Option<String> {
+    doc.default_text_style.level(0).and_then(|l| l.run.lang.clone())
+}
+
+/// A BCP-47 proofing tag from a system locale (`es_ES.UTF-8`, `fr`, `pt-BR`): encoding and
+/// modifier dropped, a bare language given its usual region. `None` for a locale that isn't one.
+pub fn tag_from_locale(locale: &str) -> Option<String> {
+    let base = locale.split(['.', '@']).next().unwrap_or("").replace('_', "-");
+    let mut parts = base.split('-').filter(|p| !p.is_empty());
+    let lang = parts.next()?.to_ascii_lowercase();
+    if !(2..=3).contains(&lang.len()) || !lang.chars().all(|c| c.is_ascii_lowercase()) || lang == "c" || lang == "posix" {
+        return None;
+    }
+    // A script (`Latn`) and a region (`RS`, or the numeric `419`) are kept as written; only a
+    // bare language gets its usual region.
+    let mut script = None;
+    let mut region = None;
+    for p in parts {
+        if script.is_none() && region.is_none() && p.len() == 4 && p.chars().all(|c| c.is_ascii_alphabetic()) {
+            let mut c = p.chars();
+            script = c.next().map(|f| format!("{}{}", f.to_ascii_uppercase(), c.as_str().to_ascii_lowercase()));
+        } else if region.is_none()
+            && ((p.len() == 2 && p.chars().all(|c| c.is_ascii_alphabetic())) || (p.len() == 3 && p.chars().all(|c| c.is_ascii_digit())))
+        {
+            region = Some(p.to_ascii_uppercase());
+        }
+    }
+    if script.is_some() || region.is_some() {
+        let mut tag = lang;
+        for part in [script, region].into_iter().flatten() {
+            tag.push('-');
+            tag.push_str(&part);
+        }
+        return Some(tag);
+    }
+    let region = region.or_else(|| {
+        let r = match lang.as_str() {
+            "en" => "US",
+            "es" => "ES",
+            "fr" => "FR",
+            "de" => "DE",
+            "it" => "IT",
+            "pt" => "PT",
+            "nl" => "NL",
+            "ca" => "ES",
+            "pl" => "PL",
+            "ru" => "RU",
+            "sv" => "SE",
+            "da" => "DK",
+            "nb" | "no" => "NO",
+            "fi" => "FI",
+            "cs" => "CZ",
+            "tr" => "TR",
+            "ja" => "JP",
+            "ko" => "KR",
+            "zh" => "CN",
+            _ => return None,
+        };
+        Some(r.to_string())
+    });
+    Some(match region {
+        Some(r) => format!("{lang}-{r}"),
+        None => lang,
+    })
+}
+
+/// Sets the proofing language for text that names none (the system's, from `tag_from_locale`).
+pub fn set_default_language(tag: &str) {
+    if valid_lang(tag) {
+        *DEFAULT_LANG.lock().unwrap_or_else(std::sync::PoisonError::into_inner) = Some(tag.to_string());
+    }
+}
+
+/// The proofing language of text that names none.
+pub fn default_language() -> String {
+    DEFAULT_LANG.lock().unwrap_or_else(std::sync::PoisonError::into_inner).clone().unwrap_or_else(|| "en-US".into())
+}
+
 /// The dictionary for `lang` (a BCP-47 tag such as `en-US`), loaded once per process.
 pub fn dictionary(lang: &str) -> Option<Arc<Dictionary>> {
     let cache = cache();
@@ -1074,5 +1158,20 @@ SFX D Y 1\nSFX D 0 ed/S .\n";
         assert_eq!(stem("en-US").as_deref(), Some("en_GB"));
         assert_eq!(stem("fr-FR"), None);
         let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn a_system_locale_becomes_a_proofing_tag() {
+        assert_eq!(tag_from_locale("es_ES.UTF-8").as_deref(), Some("es-ES"));
+        assert_eq!(tag_from_locale("es").as_deref(), Some("es-ES"));
+        assert_eq!(tag_from_locale("pt_BR").as_deref(), Some("pt-BR"));
+        assert_eq!(tag_from_locale("en-GB").as_deref(), Some("en-GB"));
+        assert_eq!(tag_from_locale("de_DE@euro").as_deref(), Some("de-DE"));
+        assert_eq!(tag_from_locale("es-419").as_deref(), Some("es-419"));
+        assert_eq!(tag_from_locale("sr_Latn_RS").as_deref(), Some("sr-Latn-RS"));
+        assert_eq!(tag_from_locale("zh-hant").as_deref(), Some("zh-Hant"));
+        assert_eq!(tag_from_locale("C"), None);
+        assert_eq!(tag_from_locale(""), None);
+        assert_eq!(tag_from_locale("123"), None);
     }
 }

@@ -311,6 +311,7 @@ fn main() -> eframe::Result {
         options,
         Box::new(move |cc| {
             lamina_ui_egui::install_ime_pass_hooks(&cc.egui_ctx);
+            lamina_ui_egui::i18n::use_system_proofing_language();
             let mut app = SlideApp::new(Session::new(), services(native_wayland));
             // Presenter View asks winit how many displays there are when a show starts.
             #[cfg(all(unix, not(target_os = "macos")))]
