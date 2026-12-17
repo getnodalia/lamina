@@ -1,4 +1,4 @@
-use super::files::{place_row, square_button};
+use super::files::place_row;
 use super::info::SAVE_TYPES;
 use super::{
     Align2, Backstage, Color32, CornerRadius, ExportTask, Icon, PrintScope, Rect, RichText, Sense, SlideApp, Stroke, StrokeKind, Tokens, Ui, Value,
@@ -129,7 +129,6 @@ const LAYOUTS: [(&str, &str); 8] = [
 
 /// Print: the Print button and settings on the left, a preview of each page on the right.
 pub(super) fn print(app: &mut SlideApp, ui: &mut Ui, bs: &mut Backstage) {
-    let t = Tokens::get(ui.ctx());
     let Some((doc, current)) = app.session.active().map(|d| (d.doc.clone(), d.selection.slide)) else {
         dim(ui, "No presentation is open.");
         return;
@@ -146,7 +145,7 @@ pub(super) fn print(app: &mut SlideApp, ui: &mut Ui, bs: &mut Backstage) {
         ui.vertical(|ui| {
             ui.set_width(250.0);
             let ok = slides.as_ref().is_ok_and(|s| !s.is_empty());
-            if square_button(ui, Icon::Print, "Print", ok).clicked()
+            if super::primary(ui, Icon::Print, "Print", ok).clicked()
                 && let Ok(s) = &slides
             {
                 let mut params = print_params(bs, s);
@@ -161,7 +160,7 @@ pub(super) fn print(app: &mut SlideApp, ui: &mut Ui, bs: &mut Backstage) {
             }
             ui.add_space(6.0);
             if direct {
-                if ui.link(crate::i18n::t("Open as PDF Instead")).clicked()
+                if super::quiet(ui, Icon::File, "Open as PDF Instead", true).clicked()
                     && let Ok(s) = &slides
                 {
                     app.print_pdf(print_params(bs, s));
@@ -263,14 +262,11 @@ pub(super) fn print(app: &mut SlideApp, ui: &mut Ui, bs: &mut Backstage) {
             }
             ui.checkbox(&mut bs.print_frame, crate::i18n::t("Frame Slides"));
             ui.add_space(6.0);
-            if ui.link(crate::i18n::t("Edit Header & Footer")).clicked() {
+            if super::quiet(ui, Icon::HeaderFooter, "Edit Header & Footer", true).clicked() {
                 let _ = app.run("app.dialog", json!({"id": "headerFooter"}));
             }
         });
-        ui.add_space(20.0);
-        let (r, _) = ui.allocate_exact_size(vec2(1.0, 560.0), Sense::hover());
-        ui.painter().line_segment([r.center_top(), r.center_bottom()], Stroke::new(1.0, t.separator));
-        ui.add_space(20.0);
+        ui.add_space(28.0);
         ui.vertical(|ui| match &slides {
             Err(e) => dim(ui, crate::i18n::t(e)),
             Ok(s) if s.is_empty() => dim(ui, crate::i18n::t("Nothing to print: every slide in the range is hidden.")),
@@ -293,9 +289,12 @@ fn preview(app: &mut SlideApp, ui: &mut Ui, bs: &mut Backstage, doc: &lamina_mod
     // Full-page slides print on slide-shaped pages; notes and handouts on the chosen paper.
     let (pw, ph) = print_page_size(bs, doc);
     let avail_w = ui.available_width().clamp(200.0, 760.0);
-    let scale = (avail_w / pw.max(1.0)).min(520.0 / ph.max(1.0));
-    let (area, _) = ui.allocate_exact_size(vec2(avail_w, ph * scale + 24.0), Sense::hover());
-    ui.painter().rect_filled(area, CornerRadius::same(2), t.canvas);
+    // The sheet keeps a margin of the stage on every side.
+    let scale = ((avail_w - 48.0) / pw.max(1.0)).min(520.0 / ph.max(1.0));
+    // The stage the sheet stands on, as in every office app's Print page: a sunken, rounded
+    // ground that sets the paper off without an outline around it.
+    let (area, _) = ui.allocate_exact_size(vec2(avail_w, (ph * scale + 48.0).max(420.0)), Sense::hover());
+    ui.painter().rect_filled(area, CornerRadius::same(14), nodalia_theme::for_egui::color(super::look(ui).palette.surface_sunken));
     let page = Rect::from_center_size(area.center(), vec2(pw * scale, ph * scale));
     let p = ui.painter();
     p.rect_filled(page.translate(vec2(2.0, 3.0)), 0.0, t.shadow);
@@ -384,6 +383,7 @@ fn preview(app: &mut SlideApp, ui: &mut Ui, bs: &mut Backstage, doc: &lamina_mod
 /// exports aren't offered.
 pub(super) fn export(app: &mut SlideApp, ui: &mut Ui, bs: &mut Backstage) {
     let t = Tokens::get(ui.ctx());
+    super::summary(app, ui);
     ui.horizontal_top(|ui| {
         ui.vertical(|ui| {
             ui.set_width(250.0);
@@ -397,9 +397,7 @@ pub(super) fn export(app: &mut SlideApp, ui: &mut Ui, bs: &mut Backstage) {
                 }
             }
         });
-        let (r, _) = ui.allocate_exact_size(vec2(1.0, 420.0), Sense::hover());
-        ui.painter().line_segment([r.center_top(), r.center_bottom()], Stroke::new(1.0, t.separator));
-        ui.add_space(24.0);
+        ui.add_space(28.0);
         ui.vertical(|ui| {
             ui.set_max_width(560.0);
             match bs.export {
@@ -411,7 +409,7 @@ pub(super) fn export(app: &mut SlideApp, ui: &mut Ui, bs: &mut Backstage) {
                     );
                     ui.checkbox(&mut bs.pdf_hidden, crate::i18n::t("Include hidden slides"));
                     ui.add_space(10.0);
-                    if square_button(ui, Icon::File, "Create PDF", true).clicked() {
+                    if super::primary(ui, Icon::File, "Create PDF", true).clicked() {
                         app.export_as("pdf", json!({"includeHidden": bs.pdf_hidden}));
                     }
                 }
@@ -430,7 +428,7 @@ pub(super) fn export(app: &mut SlideApp, ui: &mut Ui, bs: &mut Backstage) {
                         });
                     combo.response.widget_info(|| egui::WidgetInfo::labeled(egui::Role::ComboBox, true, crate::i18n::t("Slides per page")));
                     ui.add_space(10.0);
-                    if square_button(ui, Icon::Notes, "Create Handouts", true).clicked() {
+                    if super::primary(ui, Icon::Notes, "Create Handouts", true).clicked() {
                         app.export_as("pdf", json!({"layout": "handouts", "perPage": bs.handouts_per_page}));
                     }
                 }
@@ -472,7 +470,7 @@ pub(super) fn export(app: &mut SlideApp, ui: &mut Ui, bs: &mut Backstage) {
                             .on_hover_text(crate::i18n::t("Leave the slide background out: only what is on the slide is drawn"));
                         ui.add_space(8.0);
                     }
-                    if square_button(ui, Icon::SaveAs, "Save As", true).clicked() {
+                    if super::primary(ui, Icon::SaveAs, "Save As", true).clicked() {
                         let extra = if png && bs.png_transparent { json!({"transparentBackground": true}) } else { json!({}) };
                         app.export_as(bs.file_type, extra);
                     }

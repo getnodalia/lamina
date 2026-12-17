@@ -1,7 +1,7 @@
 //! Renders the whole Lámina window offscreen (wgpu, no window) to a PNG, so the interface can be
 //! looked at in light and dark without a display.
 //!
-//! `cargo run -p lamina-ui-egui --example snapshot -- [--sample] [--dark] [--tab View] [--dialog id] [--size 1440x900]
+//! `cargo run -p lamina-ui-egui --example snapshot -- [--sample] [--dark] [--spanish] [--tab View] [--file-page info] [--dialog id] [--size 1440x900]
 //!  [--scale 1] [--cmd 'id={json}']… out.png` (each `--cmd` runs an engine command first)
 
 use lamina_engine::Session;
@@ -13,6 +13,8 @@ fn main() {
     let mut dark = false;
     let mut tab: Option<String> = None;
     let mut dialog: Option<String> = None;
+    let mut file_page: Option<String> = None;
+    let mut spanish = false;
     let mut size = (1440.0f32, 900.0f32);
     let mut scale = 1.0f32;
     let mut out = "snapshot.png".to_string();
@@ -26,6 +28,11 @@ fn main() {
                 i += 1;
                 tab = args.get(i).cloned();
             }
+            "--file-page" => {
+                i += 1;
+                file_page = args.get(i).cloned();
+            }
+            "--spanish" => spanish = true,
             "--dialog" => {
                 i += 1;
                 dialog = args.get(i).cloned();
@@ -76,6 +83,14 @@ fn main() {
                 }
                 if let Some(tab) = tab {
                     app.ui.tab = tab;
+                }
+                if spanish {
+                    app.ui.language = Some(lamina_ui_egui::i18n::Language::Es);
+                }
+                if let Some(page) = file_page
+                    && let Err(e) = app.run("app.backstage", serde_json::json!({ "page": page }))
+                {
+                    eprintln!("app.backstage: {e}");
                 }
                 if let Some(id) = dialog {
                     app.dialog = Some(lamina_ui_egui::dialogs::Dialog::new(&id));

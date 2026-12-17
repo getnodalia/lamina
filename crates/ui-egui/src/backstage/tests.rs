@@ -848,3 +848,33 @@ fn about_has_product_links_without_account_controls() {
     assert!(h.query_by_label("Source code").is_some());
     assert!(h.query_by_label("Models").is_none(), "no upstream credits tabs");
 }
+
+/// Info, Save As and Export say which presentation they are about and offer their commands as
+/// the suite's filled buttons and action cards, not as outlined squares.
+#[test]
+fn pages_name_the_presentation_and_offer_their_commands() {
+    let mut h = harness(new_app());
+    let title = h.state().session.active().unwrap().title();
+    for (p, command) in [(Page::Info, "Check for Issues"), (Page::SaveAs, "Save"), (Page::Export, "Create PDF"), (Page::Print, "Print")] {
+        h.state_mut().run("app.backstage", json!({"page": p.id()})).unwrap();
+        h.run_steps(3);
+        if p != Page::Print {
+            assert!(h.query_all_by_label_contains(&format!("{title}: ")).next().is_some(), "{} names the presentation", p.id());
+        }
+        assert!(h.query_all_by_role_and_label(Role::Button, command).next().is_some(), "{} offers {command}", p.id());
+    }
+}
+
+/// Home is a shortcut, not a second New page: one row of themes with a link to the rest, and no
+/// templates of its own.
+#[test]
+fn home_shows_one_row_of_themes_and_leaves_templates_to_new() {
+    let mut h = harness(new_app());
+    h.state_mut().run("app.backstage", json!({"page": "home"})).unwrap();
+    h.run_steps(3);
+    assert!(h.query_by_label("Blank Presentation").is_some());
+    assert!(h.query_by_label("Briefing").is_none(), "templates are on New");
+    let themes = lamina_model::theme::builtin_themes();
+    assert!(h.query_by_label(&themes[2].name).is_some() && h.query_by_label(&themes[3].name).is_none(), "three themes after the blank one");
+    assert!(h.query_all_by_label_contains("More themes and templates").next().is_some());
+}

@@ -32,40 +32,27 @@ pub(super) fn info(app: &mut SlideApp, ui: &mut Ui, bs: &mut Backstage) {
         return;
     };
     let path = v.get("path").and_then(Value::as_str).map(str::to_string);
-    let title = v.get("title").and_then(Value::as_str).unwrap_or("").to_string();
     let dirty = v.get("dirty").and_then(Value::as_bool).unwrap_or(false);
-    ui.label(RichText::new(&title).font(theme::font(24.0)).color(t.accent));
-    match &path {
-        Some(p) => dim(ui, p),
-        None => dim(ui, crate::i18n::t("Not saved yet")),
-    }
+    super::summary(app, ui);
     if let Some(p) = &path {
-        ui.add_space(8.0);
         ui.horizontal(|ui| {
-            if ui.button(crate::i18n::t("Copy path")).clicked() {
+            if super::quiet(ui, Icon::Copy, "Copy path", true).clicked() {
                 ui.ctx().copy_text(p.clone());
                 app.set_status("Copied the path");
             }
             #[cfg(not(target_arch = "wasm32"))]
             if let Some(dir) = std::path::Path::new(p).parent().and_then(std::path::Path::to_str)
-                && ui.button(crate::i18n::t("Open file location")).clicked()
+                && super::quiet(ui, Icon::OpenFolder, "Open file location", true).clicked()
             {
                 app.open_url(&format!("file:///{}", dir.replace('\\', "/").trim_start_matches('/')));
             }
         });
     }
-    ui.add_space(20.0);
+    ui.add_space(4.0);
     ui.horizontal_top(|ui| {
         ui.vertical(|ui| {
             ui.set_width(440.0);
-            if task(
-                ui,
-                Icon::Accessibility,
-                "Check for Issues",
-                "Inspect Presentation",
-                "Before you share it, check the presentation for things people with disabilities might find hard to read.",
-                true,
-            ) {
+            if task(ui, Icon::Accessibility, "Check for Issues", "Find what could be hard to read before you share it.", true) {
                 let _ = app.run("app.dialog", json!({"id": "accessibility"}));
             }
             let (detail, can_revert) = match (dirty, path.is_some()) {
@@ -73,7 +60,7 @@ pub(super) fn info(app: &mut SlideApp, ui: &mut Ui, bs: &mut Backstage) {
                 (true, true) => ("This presentation has unsaved changes. Revert goes back to the saved file.", true),
                 (true, false) => ("This presentation has never been saved.", false),
             };
-            if task(ui, Icon::ResetSlide, "Revert", "Manage Presentation", detail, can_revert) {
+            if task(ui, Icon::ResetSlide, "Revert", detail, can_revert) {
                 let _ = app.run("file.revert", json!({}));
             }
         });
@@ -148,11 +135,7 @@ pub fn format_bytes(b: u64) -> String {
 /// Save As: the file type, then the system Save dialog (desktop) or a download (web). A
 /// presentation saved as .pptx or .lamina takes the new file; the other types are copies.
 pub(super) fn save_as(app: &mut SlideApp, ui: &mut Ui, bs: &mut Backstage, out: &mut Outcome) {
-    let t = Tokens::get(ui.ctx());
-    let (title, path) = app.session.active().map(|d| (d.title(), d.path.clone())).unwrap_or_default();
-    ui.label(RichText::new(&title).font(theme::font(15.0)).color(t.text));
-    dim(ui, &path.clone().unwrap_or_else(|| crate::i18n::t("Not saved yet").to_string()));
-    ui.add_space(14.0);
+    super::summary(app, ui);
     let current = SAVE_TYPES.iter().find(|s| s.0 == bs.file_type).map_or(SAVE_TYPES[0].1, |s| s.1);
     ui.horizontal(|ui| {
         nodalia_ui::ComboBox::from_id_salt("backstage_save_type")
@@ -170,7 +153,7 @@ pub(super) fn save_as(app: &mut SlideApp, ui: &mut Ui, bs: &mut Backstage, out: 
         // A page that keeps the files (`host_save`) saves; plain web downloads.
         let web = app.services.pick_save.is_none() && app.services.host_save.is_none();
         let label = if web { "Download" } else { "Save" };
-        let save = ui.add(egui::Button::new(RichText::new(crate::i18n::t(label)).color(t.accent_text)).fill(t.accent).min_size(vec2(84.0, 26.0)));
+        let save = super::primary(ui, Icon::Save, label, true);
         if save
             .on_hover_text(crate::i18n::t(if web {
                 "Download the file"
@@ -220,7 +203,7 @@ pub(super) fn about(app: &mut SlideApp, ui: &mut Ui) {
             dim(ui, &crate::dialogs::version_line());
             dim(ui, crate::i18n::t("Part of Nodalia. Open source under MIT OR Apache-2.0."));
             ui.add_space(14.0);
-            if task(ui, Icon::Help, "About Lámina", "About Lámina", "Version, links and licence.", true) {
+            if task(ui, Icon::Help, "About Lámina", "Version, links and licence.", true) {
                 let _ = app.run("app.about", json!({}));
             }
             ui.hyperlink_to(crate::i18n::t("Report a problem or suggest an idea"), lamina_engine::links::DISCORD);

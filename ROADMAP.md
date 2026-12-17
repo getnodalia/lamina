@@ -154,6 +154,7 @@ app's JSON control channel (`lamina --control PORT`).
 
 | Date | What landed |
 |---|---|
+| 2026-12-17 | 0.14.0: File screen redesign shared with Celdas and Letra (`nodalia_theme::office_file`): Home shows one row of themes and leaves templates to New; Info, Save As and Export open with a summary of the presentation; filled primary and quiet buttons replace the outlined squares; Check for Issues and Revert are action cards; the print preview stands on a sunken stage. Scores unchanged. Checked with light and dark screenshots on Linux only |
 | 2026-12-17 | 0.13.0: 23 designs with their own personality (Harbor, Ember, Meadow, Nocturne, Paper, Coral Reef, Slate and 16 new ones) that bring their own background, artwork, fonts and title placement on the master and every layout, with colour variants; applying one restyles the whole deck, the gallery shows each design's cover and has an All themes menu |
 | 2026-12-16 | 0.10.0: lighter dark mode, visible colour swatches, filled dialog buttons, sharp icons for unavailable tools, new font-size and View tab icons |
 | 2026-12-17 | 0.11.0: one-colour status-bar icons, theme fonts listed as "(Headings)" / "(Body)" and kept as references, status-bar proofing language follows the deck, proofing defaults to the system language |

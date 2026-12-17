@@ -19,7 +19,7 @@ fn tile(ui: &mut Ui, label: &str, theme: Option<&lamina_model::Theme>, big: bool
         Some(th) => crate::ribbon::paint_theme_tile(p, thumb, th),
         None => {
             p.rect_filled(thumb, CornerRadius::same(2), Color32::WHITE);
-            p.rect_stroke(thumb, CornerRadius::same(2), Stroke::new(1.0, Color32::from_gray(200)), StrokeKind::Inside);
+            p.rect_stroke(thumb, CornerRadius::same(2), Stroke::new(1.0, t.separator), StrokeKind::Inside);
         }
     }
     if resp.hovered() {
@@ -170,56 +170,30 @@ fn recent_list(app: &mut SlideApp, ui: &mut Ui, query: &str, limit: usize) {
     }
 }
 
-/// A large square command button (Print, Create PDF, Check for Issues…).
-pub(super) fn square_button(ui: &mut Ui, icon: Icon, label: &str, enabled: bool) -> egui::Response {
-    let label = crate::i18n::t(label);
-    let t = Tokens::get(ui.ctx());
-    let (rect, resp) = ui.allocate_exact_size(vec2(88.0, 80.0), if enabled { Sense::click() } else { Sense::hover() });
-    resp.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, enabled, label));
-    let p = ui.painter();
-    p.rect_filled(rect, CornerRadius::same(3), if resp.hovered() && enabled { t.hover } else { t.card });
-    p.rect_stroke(rect, CornerRadius::same(3), Stroke::new(1.0, if resp.hovered() && enabled { t.accent } else { t.border }), StrokeKind::Inside);
-    icons::paint(p, Rect::from_center_size(pos2(rect.center().x, rect.top() + 26.0), vec2(26.0, 26.0)), icon, t.text, !enabled);
-    let ink = if enabled { t.text } else { t.text_faint };
-    let galley = p.layout(label.to_string(), theme::font(12.0), ink, rect.width() - 8.0);
-    p.galley(pos2(rect.center().x - galley.size().x / 2.0, rect.top() + 46.0), galley, ink);
-    resp
-}
-
-/// A row of a page's own list on the left (Open's places, Export's tasks).
+/// A row of a page's own list on the left (Open's places, Export's tasks): filled when chosen,
+/// with no outline, like the File menu's own rows.
 pub(super) fn place_row(ui: &mut Ui, icon: Icon, label: &str, selected: bool, width: f32) -> egui::Response {
     let label = crate::i18n::t(label);
     let t = Tokens::get(ui.ctx());
-    let (rect, resp) = ui.allocate_exact_size(vec2(width, 44.0), Sense::click());
+    let (rect, resp) = ui.allocate_exact_size(vec2(width, 40.0), Sense::click());
     resp.widget_info(|| egui::WidgetInfo::selected(egui::Role::Button, true, selected, label));
     let p = ui.painter();
     if selected {
-        p.rect_filled(rect, CornerRadius::same(2), t.selected);
-        p.rect_stroke(rect, CornerRadius::same(2), Stroke::new(1.0, t.border), StrokeKind::Inside);
+        p.rect_filled(rect, CornerRadius::same(10), t.selected);
     } else if resp.hovered() {
-        p.rect_filled(rect, CornerRadius::same(2), t.hover);
+        p.rect_filled(rect, CornerRadius::same(10), t.hover);
     }
-    icons::paint(p, Rect::from_center_size(pos2(rect.left() + 22.0, rect.center().y), vec2(24.0, 24.0)), icon, t.text, false);
-    p.text(pos2(rect.left() + 46.0, rect.center().y), Align2::LEFT_CENTER, label, theme::font(13.5), t.text);
-    resp
+    icons::paint(p, Rect::from_center_size(pos2(rect.left() + 20.0, rect.center().y), vec2(20.0, 20.0)), icon, t.text, false);
+    p.text(pos2(rect.left() + 42.0, rect.center().y), Align2::LEFT_CENTER, label, theme::font(13.5), t.text);
+    resp.on_hover_cursor(egui::CursorIcon::PointingHand)
 }
 
-/// A square button with its title and description beside it (Info, Export).
-pub(super) fn task(ui: &mut Ui, icon: Icon, button: &str, title: &str, detail: &str, enabled: bool) -> bool {
-    let button = crate::i18n::t(button);
-    let title = crate::i18n::t(title);
-    let t = Tokens::get(ui.ctx());
-    let mut clicked = false;
-    ui.horizontal_top(|ui| {
-        clicked = square_button(ui, icon, button, enabled).clicked();
-        ui.add_space(12.0);
-        ui.vertical(|ui| {
-            ui.add_space(4.0);
-            ui.label(RichText::new(title).font(theme::font(15.0)).color(t.text));
-            dim(ui, detail);
-        });
-    });
-    ui.add_space(14.0);
+/// A command with what it does under its name (Info, About): the office apps' action card.
+pub(super) fn task(ui: &mut Ui, icon: Icon, title: &str, detail: &str, enabled: bool) -> bool {
+    let look = super::look(ui);
+    let action = nodalia_theme::office_file::Action::new(icon.ndl_name(), crate::i18n::t(title), crate::i18n::t(detail)).enabled(enabled);
+    let clicked = nodalia_theme::office_file::action(ui, &look, &action).clicked();
+    ui.add_space(8.0);
     clicked
 }
 
@@ -232,24 +206,14 @@ pub(super) fn home(app: &mut SlideApp, ui: &mut Ui, bs: &mut Backstage, out: &mu
     ui.horizontal(|ui| {
         ui.label(RichText::new(crate::i18n::t("New")).font(theme::bold(16.0)).color(t.text));
         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-            if arrow_link(ui, "More themes") {
+            if arrow_link(ui, "More themes and templates") {
                 out.page = Some(Page::New);
             }
         });
     });
     ui.add_space(6.0);
-    new_tiles(app, ui, "", 5, true);
-    ui.add_space(22.0);
-    ui.horizontal(|ui| {
-        ui.label(RichText::new(crate::i18n::t("Templates")).font(theme::bold(16.0)).color(t.text));
-        ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-            if arrow_link(ui, "More templates") {
-                out.page = Some(Page::New);
-            }
-        });
-    });
-    ui.add_space(6.0);
-    template_tiles(app, ui, "", 3);
+    // One row is a shortcut; the whole gallery and the templates are New's, a click away.
+    new_tiles(app, ui, "", 3, true);
     ui.add_space(22.0);
     ui.horizontal(|ui| {
         ui.label(RichText::new(crate::i18n::t("Recent")).font(theme::bold(16.0)).color(t.text));
