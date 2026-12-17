@@ -170,7 +170,7 @@ fn every_page_renders() {
         (Page::Print, "Print Hidden Slides"),
         (Page::Export, "Create PDF Document"),
         (Page::About, "Product Information"),
-        (Page::Options, "Show smart guides"),
+        (Page::Options, "Display theme"),
     ];
     for (p, marker) in checks {
         h.state_mut().run("app.backstage", json!({"page": p.id()})).unwrap();
@@ -783,6 +783,8 @@ fn options_in_backstage_opens_preferences_page() {
     assert_eq!(page(&h), Some(Page::Options));
     assert!(h.state().dialog.is_none());
     let before = h.state().session.prefs.smart_guides;
+    h.get_by_role_and_label(egui::accesskit::Role::Tab, "Editing").click();
+    h.run_steps(2);
     h.get_by_label("Show smart guides").click();
     h.run_steps(2);
     assert_ne!(h.state().session.prefs.smart_guides, before);
@@ -801,6 +803,8 @@ fn preferences_page_can_be_shown_in_spanish() {
     h.state_mut().run("app.preferences", json!({})).unwrap();
     h.run_steps(3);
     assert_eq!(page(&h), Some(Page::Options));
+    h.get_by_role_and_label(egui::accesskit::Role::Tab, "Edición").click();
+    h.run_steps(2);
     assert!(h.query_by_label("Mostrar guías inteligentes").is_some());
     assert!(h.query_all_by_label("Preferencias").any(|n| in_nav(n.rect())));
 }

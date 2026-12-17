@@ -1,3 +1,6 @@
+use nodalia_theme::office;
+use nodalia_theme::office_prefs::{self, Pane};
+
 use super::{Dialog, SlideApp, Value, json, theme};
 
 /// What the Preferences dialog can change, as it was when the dialog opened.
@@ -35,4 +38,174 @@ pub(super) fn restore_preferences(app: &mut SlideApp, d: &Dialog) {
     if let Some(prefs) = before.get("prefs").and_then(|p| serde_json::from_value(p.clone()).ok()) {
         app.session.prefs = prefs;
     }
+}
+
+/// The Preferences panes, as (id, label, icon). The first is shown when Preferences opens.
+pub(crate) const PREFERENCE_PANES: [(&str, &str, &str); 6] = [
+    ("general", "General", "settings"),
+    ("editing", "Editing", "pencil"),
+    ("proofing", "Proofing", "spellcheck"),
+    ("save", "Save", "save"),
+    ("assistant", "AI assistant", "sparkle"),
+    ("advanced", "Advanced", "workspace"),
+];
+
+/// Shared controls for the Preferences page and the legacy dialog: the panes of every Nodalia
+/// office app, each setting applying as it changes. Returns false when a control replaced the
+/// dialog (AutoCorrect Options…), so the caller opens that one instead.
+pub(crate) fn preference_controls(app: &mut SlideApp, ui: &mut egui::Ui, d: &mut Dialog) -> bool {
+    let lang = app.ui.language.unwrap_or_else(crate::i18n::Language::system);
+    let look = crate::backstage::office_look(app.ui.brightness == theme::Brightness::Dark);
+    let pane = d.get("pane", PREFERENCE_PANES[0].0);
+    let pane = PREFERENCE_PANES.iter().map(|(id, ..)| *id).find(|id| *id == pane).unwrap_or(PREFERENCE_PANES[0].0);
+    let panes: Vec<Pane> = PREFERENCE_PANES.iter().map(|(id, label, icon)| Pane::new(id, lang.tr(label), icon)).collect();
+    let mut keep = true;
+    let picked = office_prefs::preferences(ui, &look, &panes, pane, |ui| match pane {
+        "editing" => editing_pane(app, ui, lang, &look),
+        "proofing" => keep = proofing_pane(app, ui, d, lang, &look),
+        "save" => save_pane(app, ui, lang, &look),
+        "assistant" => assistant_pane(app, ui),
+        "advanced" => advanced_pane(app, ui, lang, &look),
+        _ => general_pane(app, ui, d, lang, &look),
+    });
+    if let Some(id) = picked {
+        d.fields.insert("pane".into(), id);
+    }
+    keep
+}
+
+/// The display theme, window controls, interface language and size, the Start screen, and the
+/// name comments are made under.
+fn general_pane(app: &mut SlideApp, ui: &mut egui::Ui, d: &mut Dialog, lang: crate::i18n::Language, look: &office::Look) {
+    office::settings(ui, "preferences_general", |ui| {
+        let dark = app.ui.brightness == theme::Brightness::Dark;
+        let items = [("light", "sun", lang.tr("Light")), ("dark", "moon", lang.tr("Dark"))];
+        if let Some(value) = office_prefs::segmented_row(ui, look, lang.tr("Display theme"), if dark { "dark" } else { "light" }, &items) {
+            let _ = app.run("view.dark", json!({"on": value == "dark"}));
+        }
+        if app.client_frame {
+            let options = [("nodalia", lang.tr("Nodalia")), ("system", lang.tr("Use the desktop's"))];
+            let current = if app.ui.window_controls == crate::WindowControls::Nodalia { "nodalia" } else { "system" };
+            if let Some(value) = office_prefs::dropdown_row(ui, look, lang.tr("Window controls"), "window_controls", current, &options) {
+                app.ui.window_controls = if value == "nodalia" { crate::WindowControls::Nodalia } else { crate::WindowControls::System };
+            }
+        }
+        let options = [("auto", lang.tr("Automatic")), ("en", "English"), ("es", "Español")];
+        let current = match app.ui.language {
+            None => "auto",
+            Some(crate::i18n::Language::En) => "en",
+            Some(crate::i18n::Language::Es) => "es",
+        };
+        if let Some(value) = office_prefs::dropdown_row(ui, look, lang.tr("Interface language"), "language", current, &options) {
+            app.ui.language = match value.as_str() {
+                "en" => Some(crate::i18n::Language::En),
+                "es" => Some(crate::i18n::Language::Es),
+                _ => None,
+            };
+        }
+        let sizes = [("75", "75%"), ("90", "90%"), ("100", lang.tr("Automatic")), ("110", "110%"), ("125", "125%"), ("150", "150%"), ("175", "175%")];
+        let current = format!("{}", (app.ui.ui_scale * 100.0).round() as i32);
+        let near = sizes
+            .iter()
+            .map(|(v, _)| *v)
+            .min_by_key(|v| v.parse::<i32>().map_or(i32::MAX, |n| (n - current.parse::<i32>().unwrap_or(100)).abs()))
+            .unwrap_or("100");
+        if let Some(value) = office_prefs::dropdown_row(ui, look, lang.tr("Interface size"), "interface_size", near, &sizes) {
+            app.ui.ui_scale = value.parse::<f32>().unwrap_or(100.0) / 100.0;
+        }
+        if d.id == "preferences" {
+            let mut author = app.session.prefs.author.clone();
+            if office_prefs::text_row(ui, look, lang.tr("Your name (comments)"), &mut author) {
+                app.session.prefs.author = author;
+            }
+        }
+    });
+    ui.add_space(10.0);
+    office_prefs::toggle(ui, look, lang.tr("Show the Start screen when Lámina starts"), None, &mut app.ui.start_screen);
+}
+
+/// The unit the rulers and size fields show, snapping and guides, the grid, and the undo depth.
+fn editing_pane(app: &mut SlideApp, ui: &mut egui::Ui, lang: crate::i18n::Language, look: &office::Look) {
+    use lamina_geom::Unit;
+    office::settings(ui, "preferences_editing", |ui| {
+        let units = [("in", lang.tr("Inches")), ("cm", lang.tr("Centimeters")), ("pt", lang.tr("Points")), ("px", lang.tr("Pixels"))];
+        let code = |u: Unit| match u {
+            Unit::Inches => "in",
+            Unit::Centimeters => "cm",
+            Unit::Points => "pt",
+            Unit::Pixels => "px",
+        };
+        if let Some(value) = office_prefs::dropdown_row(ui, look, lang.tr("Measurement units"), "units", code(app.session.prefs.units), &units) {
+            app.session.prefs.units = match value.as_str() {
+                "cm" => Unit::Centimeters,
+                "pt" => Unit::Points,
+                "px" => Unit::Pixels,
+                _ => Unit::Inches,
+            };
+        }
+        let unit = app.session.prefs.units;
+        let per = unit.points_per_unit();
+        let suffix = format!(" {}", super::slide_size::unit_abbr(unit));
+        let mut spacing = app.session.prefs.grid_spacing / per;
+        if office_prefs::number_row(ui, look, lang.tr("Grid spacing"), &mut spacing, 0.01..=1000.0 / per, 0.01, &suffix) {
+            app.session.prefs.grid_spacing = (spacing * per).clamp(0.5, 1000.0);
+        }
+        let mut offset = app.session.prefs.duplicate_offset / per;
+        if office_prefs::number_row(ui, look, lang.tr("Offset of duplicates and pasted objects"), &mut offset, 0.0..=1000.0 / per, 0.01, &suffix) {
+            app.session.prefs.duplicate_offset = (offset * per).clamp(0.0, 1000.0);
+        }
+        let mut undo = app.session.prefs.undo_limit as f64;
+        if office_prefs::number_row(ui, look, lang.tr("Undo levels"), &mut undo, 1.0..=lamina_engine::MAX_UNDO_LIMIT as f64, 1.0, "") {
+            app.session.prefs.undo_limit = undo as usize;
+        }
+    });
+    ui.add_space(10.0);
+    office_prefs::toggle(ui, look, lang.tr("Show smart guides"), None, &mut app.session.prefs.smart_guides);
+    office_prefs::toggle(ui, look, lang.tr("Snap objects to grid"), None, &mut app.session.prefs.snap_to_grid);
+}
+
+/// AutoCorrect and smart quotes. False when AutoCorrect Options… replaced the dialog.
+fn proofing_pane(app: &mut SlideApp, ui: &mut egui::Ui, d: &mut Dialog, lang: crate::i18n::Language, look: &office::Look) -> bool {
+    office_prefs::toggle(ui, look, lang.tr("Replace straight quotes with smart quotes"), None, &mut app.session.prefs.smart_quotes);
+    office_prefs::toggle(ui, look, lang.tr("AutoCorrect as you type"), None, &mut app.session.prefs.autocorrect);
+    ui.add_space(4.0);
+    if ui.button(lang.tr("AutoCorrect Options…")).clicked() {
+        *d = Dialog::new("autocorrect");
+        return false;
+    }
+    true
+}
+
+/// How often unsaved presentations are kept for recovery.
+fn save_pane(app: &mut SlideApp, ui: &mut egui::Ui, lang: crate::i18n::Language, look: &office::Look) {
+    office::settings(ui, "preferences_save", |ui| {
+        let mut minutes = app.session.prefs.recovery_minutes;
+        if office_prefs::number_row(
+            ui,
+            look,
+            lang.tr("Save AutoRecover information every"),
+            &mut minutes,
+            0.2..=120.0,
+            0.1,
+            &format!(" {}", lang.tr("min")),
+        ) {
+            app.session.prefs.recovery_minutes = minutes;
+        }
+    });
+    office::hint(ui, look, lang.tr("Unsaved presentations are kept so they can be recovered after a crash."));
+}
+
+fn assistant_pane(app: &mut SlideApp, ui: &mut egui::Ui) {
+    #[cfg(not(target_arch = "wasm32"))]
+    crate::assistant::preferences(app, ui);
+    #[cfg(target_arch = "wasm32")]
+    let _ = (app, ui);
+}
+
+/// Where Lámina keeps its files and what it runs on.
+fn advanced_pane(app: &mut SlideApp, ui: &mut egui::Ui, lang: crate::i18n::Language, look: &office::Look) {
+    let _ = app;
+    office::section(ui, look, lang.tr("About this copy"), |ui| {
+        office::hint(ui, look, &format!("Lámina {} · {} ({})", env!("CARGO_PKG_VERSION"), std::env::consts::OS, std::env::consts::ARCH));
+    });
 }

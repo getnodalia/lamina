@@ -1,20 +1,18 @@
 //! The Preferences (Options) dialog: controls apply as they change and Cancel, Esc and the
 //! window's close button put the settings back the way they were (#752, reported as #878).
 
+use egui_kittest::Harness;
 use egui_kittest::kittest::Queryable;
-use egui_kittest::{Harness, Node};
 use lamina_engine::Session;
 use serde_json::json;
 
 use crate::theme::Brightness;
 use crate::{Services, SlideApp};
 
-/// The slider itself, not the label drawn beside it.
-fn interface_size<'a>(h: &'a Harness<'_, SlideApp>) -> Node<'a> {
-    let mut sliders = h.query_all_by_role_and_label(egui::accesskit::Role::Slider, "Interface size");
-    let slider = sliders.next().expect("the slider is there");
-    assert!(sliders.next().is_none(), "exactly one Interface size slider");
-    slider
+/// Go to one of the Preferences sections (they are the tabs of the column beside the controls).
+pub(crate) fn pane(h: &mut Harness<'_, SlideApp>, label: &str) {
+    h.get_by_role_and_label(egui::accesskit::Role::Tab, label).click();
+    h.run_steps(2);
 }
 
 fn harness() -> Harness<'static, SlideApp> {
@@ -45,6 +43,7 @@ fn options_cancel_undoes_the_changes() {
     let mut h = harness();
     let was = h.state().session.prefs.smart_guides;
     open_options(&mut h);
+    pane(&mut h, "Editing");
 
     h.query_by_label("Show smart guides").expect("the checkbox is there").click();
     h.run_steps(2);
@@ -64,17 +63,19 @@ fn options_cancel_undoes_every_editing_setting() {
     let before = h.state().session.prefs.clone();
     open_options(&mut h);
 
-    for label in ["Snap objects to grid", "Replace straight quotes with smart quotes", "AutoCorrect as you type"] {
-        h.query_by_label(label).unwrap_or_else(|| panic!("the {label} checkbox is there")).click();
-        h.run_steps(1);
-    }
-    // The name field: it writes into the settings as it is typed.
-    // The name field is the last text input of the dialog (the label is a separate widget).
+    // The name field (General): it writes into the settings as it is typed.
     let name = h.get_all_by_role(egui::accesskit::Role::TextInput).last().expect("the name field is there");
     name.click();
     h.run_steps(1);
     h.event(egui::Event::Text("Z".into()));
     h.run_steps(1);
+    for (section, label) in
+        [("Editing", "Snap objects to grid"), ("Proofing", "Replace straight quotes with smart quotes"), ("Proofing", "AutoCorrect as you type")]
+    {
+        pane(&mut h, section);
+        h.query_by_label(label).unwrap_or_else(|| panic!("the {label} checkbox is there")).click();
+        h.run_steps(1);
+    }
     let changed = h.state().session.prefs.clone();
     assert_ne!(
         (changed.snap_to_grid, changed.smart_quotes, changed.autocorrect),
@@ -103,8 +104,10 @@ fn options_cancel_puts_the_appearance_and_scale_back() {
     h.run_steps(2);
     assert!(dark(h.state()), "the appearance applies as it is toggled");
 
-    // Clicking the slider's middle sets it near the middle of its range, away from the default.
-    interface_size(&h).click();
+    // Choosing another size in the dropdown applies it at once.
+    h.get_by_role_and_label(egui::accesskit::Role::ComboBox, "Interface size").click();
+    h.run_steps(2);
+    h.get_by_label(if scale_before > 1.4 { "75%" } else { "150%" }).click();
     h.run_steps(2);
     let scale_in_dialog = h.state().ui.ui_scale;
     assert!((scale_in_dialog - scale_before).abs() > 1e-3, "the slider applied a new size");
@@ -122,6 +125,7 @@ fn options_close_button_restores_the_settings() {
     let mut h = harness();
     let was = h.state().session.prefs.smart_guides;
     open_options(&mut h);
+    pane(&mut h, "Editing");
 
     h.query_by_label("Show smart guides").expect("the checkbox is there").click();
     h.run_steps(2);

@@ -193,7 +193,8 @@ fn preferences_choose_the_units_and_cancel_puts_them_back() {
     app.dialog = Some(crate::dialogs::Dialog::new("preferences"));
     let mut h = harness(app);
     h.run_steps(3);
-    h.get_by_label("Inches").click();
+    crate::dialogs::preferences_tests::pane(&mut h, "Editing");
+    h.get_by_role_and_label(Role::ComboBox, "Measurement units").click();
     h.run_steps(2);
     h.get_by_label("Centimeters").click();
     h.run_steps(2);
