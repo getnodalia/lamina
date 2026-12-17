@@ -200,3 +200,7 @@ version (no `-dev`) and adds its notes in `docs/release-notes/vX.Y.Z.md` (`docs/
 has the format; `scripts/check-release-notes.sh` checks it) is all a release takes: once it merges,
 `release-auto.yml` tags the version through Foundation's `release-tag` workflow, builds the Linux,
 macOS (DMG) and Windows packages, and publishes the release with those notes. Nobody pushes tags.
+
+## Parity and superiority directive
+
+This repository follows Foundation's [parity and superiority directive](https://github.com/getnodalia/foundation/blob/main/standards/parity-directive.md): a pull request that implements, fixes or validates a feature updates the matching rows of this repository's parity matrix in the same PR ([schema](https://github.com/getnodalia/foundation/blob/main/standards/parity-matrix-schema.md)). The matrix in this repository is the source of truth.
