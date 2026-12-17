@@ -152,15 +152,11 @@ fn theme(s: &mut Session, p: &Value) -> Result<Value> {
     let name = str_param(p, "name").ok_or_else(|| bad("design.theme", "missing `name`"))?;
     let t =
         builtin_themes().into_iter().find(|t| t.name.eq_ignore_ascii_case(name)).ok_or_else(|| bad("design.theme", format!("no theme `{name}`")))?;
-    s.edit(|doc, sel| {
-        let mi = master_index(doc, sel);
-        let m = doc.masters.get_mut(mi).ok_or_else(|| bad("design.theme", "no master"))?;
-        let m = Arc::make_mut(m);
-        m.theme = t.clone();
-        m.name = t.name.clone();
-        m.color_map = vec![];
-        Ok(())
-    })?;
+    // As in PowerPoint, a theme brings its own slide master and layouts (background, artwork,
+    // title placement), not only colours and fonts; slides keep their layout by name.
+    let size = s.active().map(|d| d.doc.slide_size).ok_or_else(|| bad("design.theme", "no presentation"))?;
+    let src = lamina_model::defaults::blank_presentation(size, t, false);
+    apply_master(s, &src)?;
     Ok(json!({"theme": name}))
 }
 

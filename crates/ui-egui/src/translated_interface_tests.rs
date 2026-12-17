@@ -173,7 +173,10 @@ fn spanish_interface_has_no_untranslated_label() {
 /// Words that read the same in Spanish, and text that belongs to the document or to the user's
 /// machine rather than to the interface (a new deck's names, the example slide, font names).
 const SAME_IN_SPANISH: &[&str] = &[
+    "Atlas",
     "Audio",
+    "Aurora",
+    "Bauhaus",
     "Claude",
     "claude-sonnet-5-5",
     "Color",
