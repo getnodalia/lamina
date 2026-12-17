@@ -292,9 +292,13 @@ fn compose_slide_builds_a_whole_slide_as_one_undo_step() {
 fn compose_slide_names_the_element_that_failed_and_what_was_built() {
     let mut a = app();
     let mut h = host(&mut a);
+    let slides_before = h.context().unwrap()["slides"].as_array().unwrap().len();
+    let depth = h.undo_depth();
     let err =
         h.call("compose_slide", &json!({"elements": [{"type": "text", "text": "ok", "rect": [10, 10, 100, 40]}, {"type": "sparkles"}]})).unwrap_err();
     assert!(err.contains("element 1") && err.contains("sparkles") && err.contains("Built before it"), "{err}");
+    assert_eq!(h.context().unwrap()["slides"].as_array().unwrap().len(), slides_before, "a failed call changes nothing");
+    assert_eq!(h.undo_depth(), depth, "and leaves no step behind");
     let many: Vec<Value> = (0..45).map(|i| json!({"type": "text", "text": "x", "rect": [i, i, 10, 10]})).collect();
     assert!(h.call("compose_slide", &json!({"elements": many})).unwrap_err().contains("at most"));
 }

@@ -492,9 +492,10 @@ impl LaminaHost<'_> {
         }
         if existing && let Some(t) = input.get("title").and_then(Value::as_str) {
             let current = self.run("slide.inspect", json!({}))?;
-            if let Some(id) = title_of(&current) {
-                self.run("text.set", json!({"id": id, "text": t}))?;
-            }
+            let Some(id) = title_of(&current) else {
+                return Err("this slide has no title placeholder to set `title` on: leave `title` out and add a text box in `elements`, or change the layout first".into());
+            };
+            self.run("text.set", json!({"id": id, "text": t}))?;
         }
         if let Some(style) = input.get("titleStyle").filter(|v| v.is_object()) {
             let current = self.run("slide.inspect", json!({}))?;
@@ -1213,6 +1214,13 @@ impl Host for LaminaHost<'_> {
             && d.history.undo.len() > start + 1
         {
             d.history.undo.truncate(start + 1);
+        }
+        // A call that failed halfway changes nothing: its one step is undone and dropped.
+        if result.is_err() && self.undo_depth() > start {
+            let _ = self.undo(1);
+            if let Some(d) = self.app.session.active_mut() {
+                d.history.redo.clear();
+            }
         }
         result
     }

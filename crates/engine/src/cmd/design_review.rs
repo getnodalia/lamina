@@ -21,8 +21,6 @@ use crate::{Result, Session};
 
 /// Most findings one answer carries; a deck with more has the same few problems everywhere.
 const MAX_FINDINGS: usize = 80;
-/// Slides one call looks at.
-const MAX_SLIDES: usize = 400;
 /// Text smaller than this cannot be read from a distance.
 const MIN_POINTS: f64 = 12.0;
 /// Shrink-to-fit below this scale means the box holds too much text.
@@ -58,7 +56,7 @@ fn design(s: &mut Session, p: &Value) -> Result<Value> {
     let mut out: Vec<Value> = Vec::new();
     let mut families: BTreeSet<String> = BTreeSet::new();
     let mut looked = 0usize;
-    for (i, slide) in doc.slides.iter().enumerate().take(MAX_SLIDES) {
+    for (i, slide) in doc.slides.iter().enumerate() {
         if only.is_some_and(|o| o != i) || slide.hidden {
             continue;
         }
