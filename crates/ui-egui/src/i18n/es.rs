@@ -1944,6 +1944,8 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("{label} hex", "Hex de {label}"),
     ("{label} value", "Valor de {label}"),
     ("{name}  (dictionary)", "{name}  (diccionario)"),
+    ("{name} (Body)", "{name} (Cuerpo)"),
+    ("{name} (Headings)", "{name} (Encabezados)"),
     ("{n} Column", "{n} columna"),
     ("{n} Columns", "{n} columnas"),
     ("{n} slides per page", "{n} diapositivas por página"),

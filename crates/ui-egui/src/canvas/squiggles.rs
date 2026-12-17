@@ -151,7 +151,7 @@ fn worker(rx: Receiver<Job>, tx: Sender<Done>) {
     }
 }
 
-fn default_lang(st: &DocState) -> String {
+pub(crate) fn default_lang(st: &DocState) -> String {
     for sl in &st.doc.slides {
         let mut found = None;
         lamina_model::walk(&sl.shapes, &mut |sh, _| {
@@ -165,7 +165,7 @@ fn default_lang(st: &DocState) -> String {
             return l;
         }
     }
-    "en-US".into()
+    lamina_engine::spell::default_language()
 }
 
 /// A word under a squiggle: `(tag, start, end)`.
