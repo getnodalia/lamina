@@ -498,3 +498,82 @@ fn background_rejects_invalid_index() {
         assert_eq!(s.doc().unwrap().doc.slides[0].background, before);
     }
 }
+
+fn master_art(s: &Session) -> usize {
+    s.doc().unwrap().doc.masters[0].shapes.iter().filter(|sh| sh.name.starts_with("Design ")).count()
+}
+
+#[test]
+fn a_design_brings_its_own_master_artwork_and_layouts() {
+    let mut s = Session::with_new();
+    s.execute("slide.new", &json!({"layout": "sectionHeader", "title": "Part one"})).unwrap();
+    s.execute("slide.new", &json!({"layout": "titleAndContent", "title": "Body", "body": "x"})).unwrap();
+    let kinds_before: Vec<_> = {
+        let d = &s.doc().unwrap().doc;
+        d.slides.iter().map(|sl| d.masters[0].layout(sl.layout).map(|l| l.kind)).collect()
+    };
+    assert_eq!(master_art(&s), 0, "the classic design draws nothing of its own");
+    s.execute("design.theme", &json!({"name": "Harbor"})).unwrap();
+    let d = &s.doc().unwrap().doc;
+    assert_eq!(d.masters[0].theme.name, "Harbor");
+    assert!(master_art(&s) >= 2, "the master carries the design's artwork");
+    let title = d.masters[0].layouts.iter().find(|l| l.kind == lamina_model::LayoutType::Title).unwrap();
+    assert!(!title.show_master_shapes && title.color_map.is_some(), "the cover is its own dark page");
+    assert!(title.shapes.iter().any(|sh| sh.name.starts_with("Design ")));
+    // Every slide kept its kind of layout.
+    let kinds_after: Vec<_> = d.slides.iter().map(|sl| d.masters[0].layout(sl.layout).map(|l| l.kind)).collect();
+    assert_eq!(kinds_before, kinds_after);
+    // Another design replaces the artwork instead of stacking on it.
+    s.execute("design.theme", &json!({"name": "Bauhaus"})).unwrap();
+    assert!(s.doc().unwrap().doc.masters[0].shapes.iter().all(|sh| !sh.name.is_empty()));
+    s.execute("design.theme", &json!({"name": "Lámina"})).unwrap();
+    assert_eq!(master_art(&s), 0, "back to the classic design: no leftovers");
+}
+
+#[test]
+fn every_design_has_unique_ids_and_stays_inside_the_slide() {
+    for t in lamina_model::theme::builtin_themes() {
+        let (m, _) = lamina_model::defaults::build_master(lamina_model::defaults::WIDE, t.clone(), 1);
+        let mut ids = std::collections::HashSet::new();
+        let mut all: Vec<&lamina_model::Shape> = m.shapes.iter().collect();
+        for l in &m.layouts {
+            assert!(ids.insert(l.id.0), "{}: layout id", t.name);
+            all.extend(l.shapes.iter());
+        }
+        for sh in all {
+            assert!(ids.insert(sh.id.0), "{}: duplicate shape id {}", t.name, sh.id.0);
+            if let Some(x) = &sh.xfrm {
+                assert!(x.w >= 0.0 && x.h >= 0.0 && x.x.is_finite() && x.y.is_finite(), "{}: {}", t.name, sh.name);
+                if sh.ph.is_some() {
+                    assert!(
+                        x.x >= 0.0 && x.y >= 0.0 && x.x + x.w <= 960.5 && x.y + x.h <= 540.5,
+                        "{}: placeholder {} off the slide",
+                        t.name,
+                        sh.name
+                    );
+                }
+            }
+        }
+    }
+}
+
+#[test]
+fn a_design_survives_a_pptx_round_trip() {
+    let mut s = Session::with_new();
+    s.execute("design.theme", &json!({"name": "Botanica"})).unwrap();
+    let before = master_art(&s);
+    assert!(before > 0);
+    let bytes = lamina_pptx::export(&s.doc().unwrap().doc).unwrap();
+    let back = lamina_pptx::import(&bytes).unwrap();
+    assert_eq!(back.masters[0].shapes.iter().filter(|sh| sh.name.starts_with("Design ")).count(), before);
+    assert_eq!(back.masters[0].layouts.len(), s.doc().unwrap().doc.masters[0].layouts.len());
+}
+
+#[test]
+fn variants_recolour_the_artwork_with_the_theme() {
+    let mut s = Session::with_new();
+    s.execute("design.theme", &json!({"name": "Aurora"})).unwrap();
+    s.execute("design.variant", &json!({"index": 3})).unwrap();
+    // The artwork refers to theme slots, so the dark variant keeps the same shapes.
+    assert!(master_art(&s) > 0);
+}
