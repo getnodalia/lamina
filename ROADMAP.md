@@ -154,6 +154,7 @@ app's JSON control channel (`lamina --control PORT`).
 
 | Date | What landed |
 |---|---|
+| 2026-12-16 | The AI assistant builds finished decks from prompts alone (0.10.0): `compose_slide`, `set_design`, `view_slide` (picture of the slide), `add_icon`, `review.design` (Check Design) run after its changes; autonomous by default, one undo step per call, shared and per-app settings for the Nodalia Launcher. Tested with scripted tool calls; no real model provider was exercised. |
 | 2026-12-16 | 0.9.0: equations are drawn as mathematics (fractions, roots, scripts, sums and integrals, stretched brackets, matrices) from the file's OMML with an open math font, keep their OMML on save in text boxes and table cells, and Insert ▸ Equation makes a real equation from linear text |
 | 2026-11-25 | 0.4.0: SVG pictures draw at the size the slide needs and insert from `.svg`/`.svgz` (PowerPoint's icons draw from their SVG); Insert ▸ Chart ▸ From Spreadsheet… builds a chart from a `.xlsx`, `.csv` or `.tsv` range and Update from Source re-reads it keeping the formatting; Backstage ▸ Print sends slides, handouts or notes to a printer with range, copies and two-sided; six more starter decks in English and Spanish |
 | 2026-11-19 | Spanish: an audit of the running interface found and fixed untranslated text in the dialogs, the ribbon galleries, the panes, the status bar, the Backstage pages (Info, Save As, Print) and fixed strings in the code; the table grows to ~1,800 entries and a test keeps the Backstage pages in Spanish |

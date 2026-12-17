@@ -6,6 +6,7 @@ pub mod artistic;
 pub mod background;
 pub mod compress;
 pub mod design;
+pub mod design_review;
 pub mod edit;
 pub mod file;
 pub mod find;
@@ -187,6 +188,7 @@ pub fn command_specs() -> &'static [CommandSpec] {
         v.extend(table::specs());
         v.extend(find::specs());
         v.extend(review::specs());
+        v.extend(design_review::specs());
         v.extend(inspect::specs());
         v.extend(media::specs());
         v.extend(artistic::specs());
