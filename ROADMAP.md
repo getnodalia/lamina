@@ -154,6 +154,7 @@ app's JSON control channel (`lamina --control PORT`).
 
 | Date | What landed |
 |---|---|
+| 2026-12-17 | 0.13.0: 23 designs with their own personality (Harbor, Ember, Meadow, Nocturne, Paper, Coral Reef, Slate and 16 new ones) that bring their own background, artwork, fonts and title placement on the master and every layout, with colour variants; applying one restyles the whole deck, the gallery shows each design's cover and has an All themes menu |
 | 2026-12-16 | 0.10.0: lighter dark mode, visible colour swatches, filled dialog buttons, sharp icons for unavailable tools, new font-size and View tab icons |
 | 2026-12-16 | 0.9.0: equations are drawn as mathematics (fractions, roots, scripts, sums and integrals, stretched brackets, matrices) from the file's OMML with an open math font, keep their OMML on save in text boxes and table cells, and Insert ▸ Equation makes a real equation from linear text |
 | 2026-11-25 | 0.4.0: SVG pictures draw at the size the slide needs and insert from `.svg`/`.svgz` (PowerPoint's icons draw from their SVG); Insert ▸ Chart ▸ From Spreadsheet… builds a chart from a `.xlsx`, `.csv` or `.tsv` range and Update from Source re-reads it keeping the formatting; Backstage ▸ Print sends slides, handouts or notes to a printer with range, copies and two-sided; six more starter decks in English and Spanish |
