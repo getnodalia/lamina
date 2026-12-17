@@ -40,8 +40,26 @@ fn the_status_bar_language_follows_the_deck_with_nothing_selected() {
 fn the_presenter_view_speaks_spanish() {
     use crate::i18n::Language;
     for label in [
-        "Presenter View", "End Show", "Next ▶", "Previous", "Resume", "Pause", "Reset", "Black", "Black on", "White", "White on", "All slides",
-        "All slides on", "Zoom", "Zoom…", "Zoom on", "Next", "End of slide show", "Notes", "No notes.",
+        "Presenter View",
+        "End Show",
+        "Next ▶",
+        "Previous",
+        "Resume",
+        "Pause",
+        "Reset",
+        "Black",
+        "Black on",
+        "White",
+        "White on",
+        "All slides",
+        "All slides on",
+        "Zoom",
+        "Zoom…",
+        "Zoom on",
+        "Next",
+        "End of slide show",
+        "Notes",
+        "No notes.",
     ] {
         assert_ne!(Language::Es.tr(label), label, "{label} has no Spanish");
     }
