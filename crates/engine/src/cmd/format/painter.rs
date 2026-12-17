@@ -104,9 +104,14 @@ pub(super) fn state(s: &mut Session, _p: &Value) -> Result<Value> {
     let r = current_run(s);
     let pp = current_para(s);
     let st = s.doc()?;
-    let family = crate::cmd::text::ctx_for(&st.doc, &st.selection).map(|c| resolve::font_family(&c, &r)).unwrap_or_default();
+    let ctx = crate::cmd::text::ctx_for(&st.doc, &st.selection);
+    let family = ctx.as_ref().map(|c| resolve::font_family(c, &r)).unwrap_or_default();
+    // The theme the selection is under (its slide's master, or the one being edited), so the Font
+    // box labels "(Headings)" and "(Body)" with the right families in a multi-master deck.
+    let theme_fonts = ctx.as_ref().map(|c| json!({"major": c.master.theme.fonts.major.latin, "minor": c.master.theme.fonts.minor.latin}));
     Ok(json!({
         "font": family,
+        "themeFonts": theme_fonts,
         "fontRef": r.font,
         "size": r.size,
         "bold": r.bold.unwrap_or(false),

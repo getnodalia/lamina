@@ -278,6 +278,22 @@ pub fn icon_toggle(ui: &mut Ui, icon: Icon, tip: &str, enabled: bool, on: bool) 
     resp.on_hover_text(tip)
 }
 
+/// An [`icon_toggle`] drawn as the plain one-ink glyph: the title bar's Quick Access Toolbar and
+/// Comments button, which read as one monochrome row.
+pub fn plain_icon_toggle(ui: &mut Ui, icon: Icon, tip: &str, enabled: bool, on: bool) -> Response {
+    let tip = crate::i18n::t(tip);
+    let t = Tokens::get(ui.ctx());
+    let (rect, resp) = ui.allocate_exact_size(vec2(24.0, 22.0), if enabled { Sense::click() } else { Sense::hover() });
+    let painter = ui.painter_at(rect);
+    if let Some(c) = bg(ui, &resp, on, &t) {
+        painter.rect_filled(rect, CornerRadius::same(4), c);
+    }
+    let ink = if enabled { t.text } else { t.text_faint };
+    icons::paint_plain(&painter, rect.shrink(3.0), icon, ink);
+    resp.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, enabled, tip));
+    resp.on_hover_text(tip)
+}
+
 /// Icon with a colour bar under it and a dropdown arrow (Font Color, Highlight, Shape Fill…).
 pub fn color_split(ui: &mut Ui, icon: Icon, tip: &str, color: Color32, enabled: bool) -> (Response, Response) {
     let tip = crate::i18n::t(tip);
