@@ -474,6 +474,35 @@ pub fn show(app: &mut SlideApp, ui: &mut Ui) {
 
 // ---------------------------------------------------------------- shared pieces
 
+/// The office File view's look for this frame: the pieces of `nodalia_theme::office_file` take it.
+pub(crate) fn look(ui: &Ui) -> nodalia_theme::office::Look {
+    let t = Tokens::get(ui.ctx());
+    nodalia_theme::office::Look::new(theme::palette(t.dark)).with_bold(egui::FontFamily::Name("bold".into()))
+}
+
+/// The page's one main command: a filled button in the app's colour, as in Celdas and Letra.
+fn primary(ui: &mut Ui, icon: Icon, label: &str, enabled: bool) -> egui::Response {
+    let look = look(ui);
+    nodalia_theme::office_file::button(ui, &look, icon.ndl_name(), crate::i18n::t(label), nodalia_theme::office_file::ButtonKind::Primary, enabled)
+}
+
+/// A secondary command: a softly filled button with no outline.
+fn quiet(ui: &mut Ui, icon: Icon, label: &str, enabled: bool) -> egui::Response {
+    let look = look(ui);
+    nodalia_theme::office_file::button(ui, &look, icon.ndl_name(), crate::i18n::t(label), nodalia_theme::office_file::ButtonKind::Quiet, enabled)
+}
+
+/// Which presentation the page is about: its name over where it is saved.
+fn summary(app: &SlideApp, ui: &mut Ui) {
+    let (title, path) = app.session.active().map(|d| (d.title(), d.path.clone())).unwrap_or_default();
+    let place = path.unwrap_or_else(|| crate::i18n::t("Not saved yet").to_string());
+    let look = look(ui);
+    // The summary is painted; this names it for screen readers and tests.
+    let drawn = ui.scope(|ui| nodalia_theme::office_file::summary(ui, &look, Icon::File.ndl_name(), &title, &place)).response;
+    drawn.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Label, true, format!("{title}: {place}")));
+    ui.add_space(16.0);
+}
+
 fn heading(ui: &mut Ui, text: &str) {
     let text = crate::i18n::t(text);
     let t = Tokens::get(ui.ctx());

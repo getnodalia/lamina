@@ -284,12 +284,14 @@ impl Textures {
         // The GPU's (or software fallback's) texture limit: a larger canvas texture panics in egui.
         let max_side = max_side(ctx);
         let want = fit_texture(lamina_render::pasteboard_region(size, scale, reach, visible), visible, max_side);
+        let prompts = if edit { crate::i18n::prompts() } else { None };
         let key = Key {
             slide: Arc::as_ptr(&slide) as usize,
             master: master.as_ref().map(|m| Arc::as_ptr(m) as usize).unwrap_or(0),
             size,
             edit,
-            extra: extra ^ grayscale as u64 ^ anim_key(anim),
+            // The prompts of empty placeholders are drawn in the interface language.
+            extra: extra ^ grayscale as u64 ^ anim_key(anim) ^ ((prompts.is_some() as u64) << 62),
             want,
             editing_text,
         };
@@ -311,6 +313,7 @@ impl Textures {
                 size: Some(region.size()),
                 state,
                 editing_text,
+                prompts,
                 ..Default::default()
             };
             lamina_render::render_slide_drawn(p, index, &opts)
