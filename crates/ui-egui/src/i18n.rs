@@ -85,6 +85,15 @@ pub fn tf(english: &str, args: &[(&str, &dyn std::fmt::Display)]) -> String {
     out
 }
 
+/// Makes the system's language the proofing language of text that names none (Review ›
+/// Language still sets it per run). Called once by the desktop app at startup.
+pub fn use_system_proofing_language() {
+    #[cfg(not(target_arch = "wasm32"))]
+    if let Some(tag) = sys_locale::get_locale().as_deref().and_then(lamina_engine::spell::tag_from_locale) {
+        lamina_engine::spell::set_default_language(&tag);
+    }
+}
+
 #[cfg(test)]
 mod tests {
     #![allow(clippy::unwrap_used, clippy::expect_used)]

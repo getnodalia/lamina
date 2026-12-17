@@ -140,7 +140,7 @@ pub fn show(app: &mut SlideApp, ui: &mut Ui) {
     for (i, q) in items.iter().enumerate() {
         let on = q.id == "app.home" && app.backstage_open();
         let en = is_enabled(app, &q.id);
-        let r = crate::widgets::icon_toggle(ui, q.icon(), &tip(q, i, mac), en, on);
+        let r = crate::widgets::plain_icon_toggle(ui, q.icon(), &tip(q, i, mac), en, on);
         if r.clicked() {
             run(app, q);
         }
@@ -151,7 +151,7 @@ pub fn show(app: &mut SlideApp, ui: &mut Ui) {
             }
         });
     }
-    let r = crate::widgets::icon_toggle(ui, Icon::ChevronDown, "Customize Quick Access Toolbar", true, false);
+    let r = crate::widgets::plain_icon_toggle(ui, Icon::ChevronDown, "Customize Quick Access Toolbar", true, false);
     egui::Popup::menu(&r).show(|ui| {
         ui.label(egui::RichText::new(crate::i18n::t("Customize Quick Access Toolbar")).strong());
         for c in common() {
