@@ -71,7 +71,7 @@ pub fn title_bar(app: &mut SlideApp, ui: &mut Ui) {
         let dirty = app.session.active().is_some_and(|d| d.is_dirty());
         crate::qat::show(app, &mut child);
         let title = app.session.active().map(|d| format!("{}{}", d.title(), if dirty { " — Edited" } else { "" })).unwrap_or_else(|| "Lámina".into());
-        ui.painter().text(rect.center(), Align2::CENTER_CENTER, title, theme::bold(13.0), t.text);
+        let left_end = child.min_rect().max.x;
         // Right side.
         let mut right_edge = rect.max.x - theme::ISLAND_GAP - 2.0;
         if app.draws_window_controls() {
@@ -104,7 +104,31 @@ pub fn title_bar(app: &mut SlideApp, ui: &mut Ui) {
         if search_field(&mut right, control_h).clicked() {
             app.palette = Some((String::new(), 0));
         }
+        // The title is centred, but never runs into the menu on its left or the search field on
+        // its right: a long name is shortened with an ellipsis instead.
+        paint_title(ui, rect, left_end, right.min_rect().min.x, &title, t.text);
     });
+}
+
+/// Space kept between the title and the controls on either side of it.
+const TITLE_GAP: f32 = 16.0;
+
+/// Left edge of a title `width` wide: centred on `center` unless that would bring it within
+/// `TITLE_GAP` of the controls that end at `left` or start at `right`.
+fn title_x(center: f32, width: f32, left: f32, right: f32) -> f32 {
+    let min = left + TITLE_GAP;
+    (center - width / 2.0).clamp(min, (right - TITLE_GAP - width).max(min))
+}
+
+/// Draws `title` centred in the bar, shortened with an ellipsis so that it stays between `left`
+/// and `right` (the edges of the controls on each side) with `TITLE_GAP` to spare.
+fn paint_title(ui: &Ui, bar: Rect, left: f32, right: f32, title: &str, color: egui::Color32) {
+    let room = (right - left - 2.0 * TITLE_GAP).max(0.0);
+    let mut job = egui::text::LayoutJob::simple_singleline(title.to_owned(), theme::bold(13.0), color);
+    job.wrap = egui::text::TextWrapping { max_width: room, max_rows: 1, break_anywhere: true, overflow_character: Some('…') };
+    let galley = ui.painter().layout_job(job);
+    let x = title_x(bar.center().x, galley.size().x, left, right);
+    ui.painter().galley(pos2(x, bar.center().y - galley.size().y / 2.0), galley, color);
 }
 
 /// The app menu (the "hamburger"), the same in every Nodalia office app: Preferences, Keyboard
@@ -195,4 +219,20 @@ fn window_controls(ui: &Ui, rect: Rect, side: Side) {
         None => return,
     };
     ui.ctx().send_viewport_cmd(cmd);
+}
+
+#[cfg(test)]
+mod title_tests {
+    use super::*;
+
+    #[test]
+    fn a_title_stays_clear_of_the_controls_on_both_sides() {
+        // Room to spare: centred.
+        assert_eq!(title_x(500.0, 100.0, 100.0, 900.0), 450.0);
+        // A wide title pushed right by the menu, and left by the search field.
+        assert_eq!(title_x(300.0, 400.0, 250.0, 900.0), 250.0 + TITLE_GAP);
+        assert_eq!(title_x(800.0, 300.0, 100.0, 900.0), 900.0 - TITLE_GAP - 300.0);
+        // No room at all never goes left of the menu.
+        assert_eq!(title_x(500.0, 300.0, 400.0, 500.0), 400.0 + TITLE_GAP);
+    }
 }

@@ -126,6 +126,8 @@ pub fn show(app: &mut SlideApp, ctx: &egui::Context) {
             });
         });
         ui.add_space(10.0);
+        // Every button of the dialog is filled a step off the window, so it reads as a button.
+        nodalia_theme::office_chrome::dialog_style(ui, &crate::theme::palette(ui.visuals().dark_mode));
         close = body(app, ui, &mut d);
     });
     let escape = ctx.input(|i| i.key_pressed(egui::Key::Escape));
@@ -150,15 +152,14 @@ fn buttons(ui: &mut Ui, ok_label: &str) -> (bool, bool) {
     let mut cancel = false;
     ui.add_space(8.0);
     ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-        let t = Tokens::get(ui.ctx());
-        if ui
-            .add(egui::Button::new(egui::RichText::new(crate::i18n::t(ok_label)).color(t.accent_text)).fill(t.accent).min_size(vec2(72.0, 24.0)))
-            .clicked()
+        let p = crate::theme::palette(ui.visuals().dark_mode);
+        nodalia_theme::office_chrome::footer_style(ui, &p);
+        if ui.add(nodalia_theme::office_chrome::primary_button(&p, crate::i18n::t(ok_label))).clicked()
             || ui.input(|i| i.key_pressed(egui::Key::Enter))
         {
             ok = true;
         }
-        if ui.add(egui::Button::new(crate::i18n::t("Cancel")).min_size(vec2(72.0, 24.0))).clicked() {
+        if ui.add(egui::Button::new(crate::i18n::t("Cancel")).min_size(vec2(nodalia_theme::office_chrome::BUTTON_MIN_WIDTH, 0.0))).clicked() {
             cancel = true;
         }
     });

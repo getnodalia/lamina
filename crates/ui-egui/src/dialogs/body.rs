@@ -305,7 +305,8 @@ fn dlg_quit(app: &mut SlideApp, ui: &mut Ui, _d: &mut Dialog) -> bool {
     ui.add_space(8.0);
     let mut done = false;
     ui.horizontal(|ui| {
-        let t = Tokens::get(ui.ctx());
+        let p = crate::theme::palette(ui.visuals().dark_mode);
+        nodalia_theme::office_chrome::footer_style(ui, &p);
         if ui.add(egui::Button::new(crate::i18n::t("Don't Save")).min_size(vec2(84.0, 24.0))).clicked() {
             let _ = app.session.execute("file.recovery.discard", &json!({}));
             app.quit_confirmed = true;
@@ -313,8 +314,7 @@ fn dlg_quit(app: &mut SlideApp, ui: &mut Ui, _d: &mut Dialog) -> bool {
             done = true;
         }
         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-            let save =
-                ui.add(egui::Button::new(egui::RichText::new(crate::i18n::t("Save")).color(t.accent_text)).fill(t.accent).min_size(vec2(72.0, 24.0)));
+            let save = ui.add(nodalia_theme::office_chrome::primary_button(&p, crate::i18n::t("Save")));
             if save.clicked() || ui.input(|i| i.key_pressed(egui::Key::Enter)) {
                 if app.save_all() {
                     app.quit_confirmed = true;
@@ -338,14 +338,14 @@ fn dlg_close(app: &mut SlideApp, ui: &mut Ui, _d: &mut Dialog) -> bool {
     ui.add_space(8.0);
     let mut done = false;
     ui.horizontal(|ui| {
-        let t = Tokens::get(ui.ctx());
+        let p = crate::theme::palette(ui.visuals().dark_mode);
+        nodalia_theme::office_chrome::footer_style(ui, &p);
         if ui.add(egui::Button::new(crate::i18n::t("Don't Save")).min_size(vec2(84.0, 24.0))).clicked() {
             run(app, "file.close", json!({"discard": true}));
             done = true;
         }
         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-            let save =
-                ui.add(egui::Button::new(egui::RichText::new(crate::i18n::t("Save")).color(t.accent_text)).fill(t.accent).min_size(vec2(72.0, 24.0)));
+            let save = ui.add(nodalia_theme::office_chrome::primary_button(&p, crate::i18n::t("Save")));
             if save.clicked() || ui.input(|i| i.key_pressed(egui::Key::Enter)) {
                 app.save();
                 // In the browser a save is a download: the presentation stays "unsaved". A page

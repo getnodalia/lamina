@@ -299,10 +299,12 @@ pub fn color_split(ui: &mut Ui, icon: Icon, tip: &str, color: Color32, enabled: 
         painter.rect_filled(arrow.rect, CornerRadius::same(4), c);
     }
     icons::paint(&painter, Rect::from_min_size(rect.min + vec2(3.0, 1.0), vec2(17.0, 15.0)), icon, t.text, !enabled);
-    painter.rect_filled(
+    // The colour the tool applies; edged when it is close to the ribbon's (dark on a dark ribbon).
+    nodalia_theme::office_chrome::paint_color_bar(
+        &painter,
         Rect::from_min_size(rect.min + vec2(4.0, 17.0), vec2(15.0, 3.5)),
-        CornerRadius::ZERO,
         if enabled { color } else { t.text_faint },
+        t.card,
     );
     chevron(&painter, pos2(rect.max.x - 5.5, rect.center().y), 2.6, t.text_dim);
     (main.on_hover_text(tip), arrow)
@@ -407,15 +409,18 @@ pub fn color_grid(ui: &mut Ui, scheme: &ColorScheme, none_label: Option<&str>) -
         SchemeSlot::Accent5,
         SchemeSlot::Accent6,
     ];
-    let cell = 18.0;
+    let cell = 20.0;
+    let pal = theme::palette(t.dark);
     let sw = |ui: &mut Ui, c: Rgba, tip: &str| -> bool {
         let (r, resp) = ui.allocate_exact_size(vec2(cell, cell), Sense::click());
-        ui.painter().rect(
-            r.shrink(1.0),
-            CornerRadius::same(2),
+        // An edge that keeps a dark swatch apart from a dark menu and a light one from a light menu.
+        nodalia_theme::office_chrome::paint_swatch(
+            ui.painter(),
+            r.shrink(2.0),
             theme::to_color32(c),
-            Stroke::new(if resp.hovered() { 2.0 } else { 1.0 }, if resp.hovered() { t.accent } else { t.border }),
-            egui::StrokeKind::Inside,
+            ui.visuals().window_fill,
+            &pal,
+            nodalia_theme::office_chrome::Swatch { hovered: resp.hovered() || resp.has_focus(), selected: false },
         );
         resp.on_hover_text(tip).clicked()
     };

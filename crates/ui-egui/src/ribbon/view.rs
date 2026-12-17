@@ -3,6 +3,7 @@ use super::{Icon, SlideApp, Target, Ui, big_button, big_button_ex, group, json, 
 pub(super) fn view(app: &mut SlideApp, ui: &mut Ui) {
     use crate::ViewMode;
     group(ui, |ui| {
+        ui.spacing_mut().item_spacing.x = 5.0;
         for (icon, label, id, mode) in [
             (Icon::ViewNormal, "Normal", "view.normal", Some(ViewMode::Normal)),
             (Icon::ViewOutline, "Outline\nView", "view.outline", Some(ViewMode::Outline)),
@@ -17,6 +18,7 @@ pub(super) fn view(app: &mut SlideApp, ui: &mut Ui) {
         }
     });
     group(ui, |ui| {
+        ui.spacing_mut().item_spacing.x = 5.0;
         let in_master = app.session.active().is_some_and(|d| d.selection.target != Target::Slides);
         if big_button_ex(ui, Icon::SlideMaster, "Slide\nMaster", true, false, in_master).0.clicked() {
             let _ = app.run(if in_master { "view.closeMaster" } else { "view.slideMaster" }, json!({}));
@@ -31,6 +33,7 @@ pub(super) fn view(app: &mut SlideApp, ui: &mut Ui) {
         }
     });
     group(ui, |ui| {
+        ui.spacing_mut().item_spacing.x = 5.0;
         rows(ui, |ui| {
             let mut r = app.ui.ruler;
             if ui.checkbox(&mut r, crate::i18n::t("Ruler")).changed() {
@@ -54,6 +57,7 @@ pub(super) fn view(app: &mut SlideApp, ui: &mut Ui) {
         }
     });
     group(ui, |ui| {
+        ui.spacing_mut().item_spacing.x = 5.0;
         let (main, arrow) = big_button_ex(ui, Icon::ZoomGlass, "Zoom", true, true, false);
         if main.on_hover_text(crate::i18n::t("Zoom")).clicked() {
             let _ = app.run("view.zoomDialog", json!({}));
@@ -77,6 +81,7 @@ pub(super) fn view(app: &mut SlideApp, ui: &mut Ui) {
         }
     });
     group(ui, |ui| {
+        ui.spacing_mut().item_spacing.x = 5.0;
         let has = app.session.active().is_some();
         let on = app.doc_window.is_some();
         let resp = big_button_ex(ui, Icon::NewWindow, "New\nWindow", has, false, on).0;
@@ -85,12 +90,13 @@ pub(super) fn view(app: &mut SlideApp, ui: &mut Ui) {
         }
     });
     group(ui, |ui| {
+        ui.spacing_mut().item_spacing.x = 5.0;
         let gs = app.ui.grayscale;
         if big_button_ex(ui, Icon::Grayscale, "Grayscale", true, false, gs).0.clicked() {
             app.ui.grayscale = !gs;
         }
         let dark = app.ui.brightness == theme::Brightness::Dark;
-        if big_button_ex(ui, Icon::Palette, "Dark\nMode", true, false, dark).0.clicked() {
+        if big_button_ex(ui, Icon::DarkMode, "Dark\nMode", true, false, dark).0.clicked() {
             let _ = app.run("view.dark", json!({}));
         }
     });
