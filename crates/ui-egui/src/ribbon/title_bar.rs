@@ -1,4 +1,4 @@
-use super::{Align2, Icon, Rect, Sense, SlideApp, Tokens, Ui, icon_toggle, json, pos2, theme, vec2};
+use super::{Align2, Icon, Rect, Sense, SlideApp, Tokens, Ui, json, pos2, theme, vec2};
 use crate::widgets::ndl_icon_button;
 use nodalia_theme::titlebar::{self, Placement, Side};
 
@@ -98,7 +98,7 @@ pub fn title_bar(app: &mut SlideApp, ui: &mut Ui) {
         if crate::assistant::offered(app, right.ctx()) {
             crate::assistant::button(app, &mut right, control_h);
         }
-        if icon_toggle(&mut right, Icon::CommentsBubble, "Comments", has_doc, app.ui.pane.as_deref() == Some("comments")).clicked() {
+        if crate::widgets::plain_icon_toggle(&mut right, Icon::CommentsBubble, "Comments", has_doc, app.ui.pane.as_deref() == Some("comments")).clicked() {
             let _ = app.run("view.pane", json!({"pane": "comments", "toggle": true}));
         }
         if search_field(&mut right, control_h).clicked() {
