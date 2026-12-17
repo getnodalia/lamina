@@ -68,6 +68,7 @@ pub(super) fn layout_menu(app: &mut SlideApp, ui: &mut Ui, cmd: &str) {
                         &lamina_render::RenderOpts {
                             scale: 192.0 / d.doc.slide_size.width.max(1.0),
                             edit: true,
+                            prompts: crate::i18n::prompts(),
                             size: Some((192, 108)),
                             ..Default::default()
                         },
@@ -75,6 +76,8 @@ pub(super) fn layout_menu(app: &mut SlideApp, ui: &mut Ui, cmd: &str) {
                     let tex = crate::textures::upload_editor(ui.ctx(), format!("layout-{li}"), crate::textures::to_color_image(&img, false));
                     let at = crate::textures::device_pixel_rect(rect, ui.ctx().pixels_per_point());
                     ui.painter().image(tex.id(), at, Rect::from_min_max(pos2(0.0, 0.0), pos2(1.0, 1.0)), Color32::WHITE);
+                    // The picture is painted after this menu is laid out: keep it until the next frame replaces it.
+                    ui.data_mut(|d| d.insert_temp(egui::Id::unique(("layout-picture", li)), tex));
                 }
                 let t = Tokens::get(ui.ctx());
                 ui.painter().rect_stroke(
@@ -83,7 +86,7 @@ pub(super) fn layout_menu(app: &mut SlideApp, ui: &mut Ui, cmd: &str) {
                     Stroke::new(if resp.hovered() { 2.0 } else { 1.0 }, if resp.hovered() { t.accent } else { t.border }),
                     egui::StrokeKind::Outside,
                 );
-                ui.add_sized(vec2(96.0, 14.0), egui::Label::new(egui::RichText::new(name).size(10.5)).truncate());
+                ui.add_sized(vec2(96.0, 14.0), egui::Label::new(egui::RichText::new(crate::i18n::t(name)).size(10.5)).truncate());
                 resp
             });
             if resp.inner.clicked() {
@@ -133,7 +136,7 @@ fn new_slide_menu(app: &mut SlideApp, ui: &mut Ui) {
     }
     let desktop = app.services.pick_open.is_some();
     for (label, keep) in [("Reuse Slides…", false), ("Reuse Slides (Keep Source Formatting)…", true)] {
-        let r = ui.add_enabled(desktop, egui::Button::new(label));
+        let r = ui.add_enabled(desktop, egui::Button::new(crate::i18n::t(label)));
         if r.clicked() {
             run(app, "app.reuseSlidesDialog", json!({"keepFormatting": keep}));
         }

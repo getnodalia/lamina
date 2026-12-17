@@ -381,7 +381,15 @@ fn master_tex(
         doc,
         master,
         layout,
-        &lamina_render::RenderOpts { scale, edit: true, editing_text, offset: region.offset(), size: Some(region.size()), ..Default::default() },
+        &lamina_render::RenderOpts {
+            scale,
+            edit: true,
+            prompts: crate::i18n::prompts(),
+            editing_text,
+            offset: region.offset(),
+            size: Some(region.size()),
+            ..Default::default()
+        },
     );
     Some((crate::textures::upload_editor(ctx, "master-canvas", crate::textures::to_color_image(&img, false)), region))
 }

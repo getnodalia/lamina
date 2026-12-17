@@ -75,6 +75,19 @@ pub fn t(english: &str) -> &str {
     current().tr(english)
 }
 
+/// The renderer's hook for placeholder prompts (`RenderOpts::prompts`) in the language of the frame
+/// being drawn, or `None` for the built-in English. The language is settled here, on the interface
+/// thread: the renderer may draw on worker threads, which have no frame language of their own.
+pub fn prompts() -> Option<fn(&'static str) -> &'static str> {
+    fn spanish(english: &'static str) -> &'static str {
+        Language::Es.tr(english)
+    }
+    match current() {
+        Language::Es => Some(spanish),
+        Language::En => None,
+    }
+}
+
 /// Translate a sentence with named placeholders and fill them in: `tf("Saved {name}", &[("name", &n)])`.
 /// The English template is the table key, so a placeholder keeps its name in every language.
 pub fn tf(english: &str, args: &[(&str, &dyn std::fmt::Display)]) -> String {
@@ -184,5 +197,64 @@ mod tests {
         assert_eq!(super::slide_of(3, 8), "Slide 3 of 8");
         super::set_current(Language::Es);
         assert_eq!(super::slide_of(3, 8), "Diapositiva 3 de 8");
+    }
+
+    /// Every built-in placeholder prompt and every layout name of a new presentation has its
+    /// Spanish: none of them is shown in English on a Spanish interface.
+    #[test]
+    fn placeholder_prompts_and_built_in_layout_names_have_spanish() {
+        use lamina_model::PhType;
+        let kinds = [
+            PhType::Title,
+            PhType::CtrTitle,
+            PhType::SubTitle,
+            PhType::Body,
+            PhType::Obj,
+            PhType::Chart,
+            PhType::Table,
+            PhType::ClipArt,
+            PhType::Diagram,
+            PhType::Media,
+            PhType::Picture,
+            PhType::Date,
+            PhType::Footer,
+            PhType::Header,
+        ];
+        for kind in kinds {
+            let english = kind.prompt();
+            assert_ne!(Language::Es.tr(english), english, "{english:?} has no Spanish");
+        }
+        let session = lamina_engine::Session::with_new();
+        let doc = &session.active().expect("a new presentation").doc;
+        let layouts: Vec<&str> = doc.masters.iter().flat_map(|m| m.layouts.iter().map(|l| l.name.as_str())).collect();
+        assert!(layouts.len() >= 11, "{layouts:?}");
+        for name in layouts {
+            assert_ne!(Language::Es.tr(name), name, "layout {name:?} has no Spanish");
+        }
+        for label in ["Reuse Slides…", "Reuse Slides (Keep Source Formatting)…", "Click to add first slide"] {
+            assert_ne!(Language::Es.tr(label), label, "{label:?} has no Spanish");
+        }
+    }
+
+    /// The editor draws an empty placeholder's prompt in the interface language: the same slide
+    /// drawn with the Spanish prompts differs from the English one, and from one without prompts.
+    #[test]
+    fn the_editor_draws_placeholder_prompts_in_the_interface_language() {
+        let session = lamina_engine::Session::with_new();
+        let doc = &session.active().expect("a new presentation").doc;
+        let draw = |prompts| {
+            let opts = lamina_render::RenderOpts { scale: 0.5, edit: true, prompts, ..Default::default() };
+            lamina_render::render_slide(doc, 0, &opts)
+        };
+        super::set_current(Language::Es);
+        let hook = super::prompts();
+        assert_eq!(hook.map(|tr| tr("Click to add title")), Some("Haz clic para añadir un título"));
+        let spanish = draw(hook);
+        super::set_current(Language::En);
+        assert!(super::prompts().is_none(), "English draws the built-in prompts");
+        let english = draw(super::prompts());
+        let plain = draw(None);
+        assert!(english.pixels == plain.pixels, "English prompts are the built-in ones");
+        assert!(spanish.pixels != english.pixels, "the Spanish prompts must be drawn");
     }
 }

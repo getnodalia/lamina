@@ -2,7 +2,8 @@
 //! looked at in light and dark without a display.
 //!
 //! `cargo run -p lamina-ui-egui --example snapshot -- [--sample] [--dark] [--spanish] [--tab View] [--file-page info] [--dialog id] [--size 1440x900]
-//!  [--scale 1] [--cmd 'id={json}']… out.png` (each `--cmd` runs an engine command first)
+//!  [--scale 1] [--cmd 'id={json}']… [--click 'label']… out.png` (each `--cmd` runs an engine command first; each `--click`
+//! clicks the widget with that accessible label once the window is drawn)
 
 use lamina_engine::Session;
 use lamina_ui_egui::{Services, SlideApp};
@@ -19,6 +20,7 @@ fn main() {
     let mut scale = 1.0f32;
     let mut out = "snapshot.png".to_string();
     let mut cmds: Vec<String> = Vec::new();
+    let mut clicks: Vec<String> = Vec::new();
     let mut i = 0;
     while i < args.len() {
         match args[i].as_str() {
@@ -46,6 +48,10 @@ fn main() {
             "--cmd" => {
                 i += 1;
                 cmds.extend(args.get(i).cloned());
+            }
+            "--click" => {
+                i += 1;
+                clicks.extend(args.get(i).cloned());
             }
             "--scale" => {
                 i += 1;
@@ -99,6 +105,14 @@ fn main() {
             },
         );
     harness.run_steps(8);
+    for label in &clicks {
+        use egui_kittest::kittest::Queryable as _;
+        match harness.query_by_label(label) {
+            Some(node) => node.click(),
+            None => eprintln!("--click: nothing is labelled {label:?}"),
+        }
+        harness.run_steps(8);
+    }
     let img = harness.render().expect("render");
     img.save(&out).expect("save png");
     eprintln!("wrote {out} ({}x{})", img.width(), img.height());
