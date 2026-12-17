@@ -249,12 +249,12 @@ mod zoom;
 
 pub use about::{about, paint_logo, version_line};
 use body::body;
-pub(crate) use body::preference_controls;
 #[cfg(test)]
 use hyperlink::{
     CurrentLink, HyperlinkSeed, common_click, hyperlink_command, hyperlink_seed_of, hyperlink_should_apply, link_covering, seed_from, seed_of_link,
 };
 pub use language::selected_language;
+pub(crate) use preferences::preference_controls;
 use preferences::restore_preferences;
 pub use zoom::parse_zoom_percent;
 
@@ -348,4 +348,4 @@ mod spelling_tests;
 mod paragraph_dialog_tests;
 
 #[cfg(test)]
-mod preferences_tests;
+pub(crate) mod preferences_tests;
