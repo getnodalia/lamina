@@ -11,7 +11,7 @@ use super::hyperlink::{hyperlink_command, hyperlink_seed_of, hyperlink_should_ap
 use super::language::selected_language;
 use super::paragraph::paragraph_dialog;
 use super::photo_album::photo_album_dialog;
-use super::preferences::{preferences_snapshot, restore_preferences};
+use super::preferences::{preference_controls, preferences_snapshot, restore_preferences};
 use super::size_position::size_position_dialog;
 use super::slide_size::{put_slide_dim, slide_dim_points, unit_abbr};
 use super::tabs::tabs_dialog;
@@ -1360,106 +1360,6 @@ fn dlg_preferences(app: &mut SlideApp, ui: &mut Ui, d: &mut Dialog) -> bool {
         restore_preferences(app, d);
     }
     ok || cancel
-}
-
-/// Shared controls for the Preferences page and the legacy dialog.
-pub(crate) fn preference_controls(app: &mut SlideApp, ui: &mut Ui, d: &mut Dialog) -> bool {
-    ui.horizontal(|ui| {
-        let lang = app.ui.language.unwrap_or_else(crate::i18n::Language::system);
-        let name = ui.label(lang.tr("Interface language:"));
-        let label = match app.ui.language {
-            None => lang.tr("Automatic"),
-            Some(crate::i18n::Language::En) => "English",
-            Some(crate::i18n::Language::Es) => "Español",
-        };
-        let response = nodalia_ui::ComboBox::from_id_salt("interface-language").selected_text(label).show_ui(ui, |ui| {
-            ui.selectable_value(&mut app.ui.language, None, lang.tr("Automatic"));
-            ui.selectable_value(&mut app.ui.language, Some(crate::i18n::Language::En), crate::i18n::t("English"));
-            ui.selectable_value(&mut app.ui.language, Some(crate::i18n::Language::Es), crate::i18n::t("Español"));
-        });
-        let _ = response.response.labelled_by(name.id);
-    });
-    let lang = app.ui.language.unwrap_or_else(crate::i18n::Language::system);
-    // The office apps share this order: General (the one theme selector, and the window
-    // controls where Lámina draws its own frame), then Editing.
-    ui.label(egui::RichText::new(lang.tr("General")).font(theme::bold(15.0)));
-    ui.add_space(4.0);
-    ui.horizontal(|ui| {
-        ui.label(lang.tr("Display theme:"));
-        let dark = app.ui.brightness == theme::Brightness::Dark;
-        if ui.radio(!dark, lang.tr("Light")).clicked() && dark {
-            let _ = app.run("view.dark", json!({"on": false}));
-        }
-        if ui.radio(dark, lang.tr("Dark")).clicked() && !dark {
-            let _ = app.run("view.dark", json!({"on": true}));
-        }
-    });
-    if app.client_frame {
-        ui.horizontal(|ui| {
-            ui.label(lang.tr("Window controls:"));
-            let wc = &mut app.ui.window_controls;
-            ui.radio_value(wc, crate::WindowControls::Nodalia, crate::i18n::t("Nodalia"));
-            ui.radio_value(wc, crate::WindowControls::System, lang.tr("Use the desktop's"));
-        });
-    }
-    ui.checkbox(&mut app.ui.start_screen, lang.tr("Show the Start screen when Lámina starts"));
-    // While the pointer holds the slider its value only waits in the dialog: applying it
-    // would rescale the slider under the pointer and run it to an end (#767). It applies
-    // on release, and at once from the keyboard.
-    let pending = d.fields.get("uiScale").and_then(|v| v.parse::<f32>().ok());
-    let mut scale = pending.unwrap_or(app.ui.ui_scale);
-    let r = ui
-        .horizontal(|ui| {
-            ui.label(lang.tr("Interface size:"));
-            ui.add(egui::Slider::new(&mut scale, 0.75..=1.75))
-        })
-        .inner;
-    let enabled = r.enabled();
-    r.widget_info(|| egui::WidgetInfo::slider(enabled, f64::from(scale), lang.tr("Interface size")));
-    if r.is_pointer_button_down_on() {
-        if r.changed() || pending.is_some() {
-            d.fields.insert("uiScale".into(), scale.to_string());
-        }
-    } else {
-        if r.changed() || pending.is_some() {
-            app.ui.ui_scale = scale;
-        }
-        d.fields.remove("uiScale");
-    }
-    // PowerPoint takes the unit from the system's measurement setting; Lámina asks here.
-    ui.horizontal(|ui| {
-        ui.label(lang.tr("Measurement units:"));
-        let units = &mut app.session.prefs.units;
-        ui.radio_value(units, lamina_geom::Unit::Inches, lang.tr("Inches"));
-        ui.radio_value(units, lamina_geom::Unit::Centimeters, lang.tr("Centimeters"));
-    });
-    ui.add_space(18.0);
-    ui.label(egui::RichText::new(lang.tr("Editing")).font(theme::bold(15.0)));
-    ui.add_space(4.0);
-    ui.checkbox(&mut app.session.prefs.smart_guides, lang.tr("Show smart guides"));
-    ui.checkbox(&mut app.session.prefs.snap_to_grid, lang.tr("Snap objects to grid"));
-    ui.checkbox(&mut app.session.prefs.smart_quotes, lang.tr("Replace straight quotes with smart quotes"));
-    ui.horizontal(|ui| {
-        ui.checkbox(&mut app.session.prefs.autocorrect, lang.tr("AutoCorrect as you type"));
-        if ui.button(lang.tr("AutoCorrect Options…")).clicked() {
-            *d = Dialog::new("autocorrect");
-        }
-    });
-    if d.id != "preferences" {
-        return false;
-    }
-    ui.horizontal(|ui| {
-        let label = ui.label(lang.tr("Your name (comments):"));
-        // Name the field for assistive technology; a bare text edit next to a label is an
-        // unnamed input in egui 0.37's accessibility tree.
-        let _ = ui.add(egui::TextEdit::singleline(&mut app.session.prefs.author)).labelled_by(label.id);
-    });
-    #[cfg(not(target_arch = "wasm32"))]
-    {
-        ui.add_space(18.0);
-        crate::assistant::preferences(app, ui);
-    }
-    true
 }
 
 /// Keyboard Shortcuts: every command that has one, searchable, in the platform's notation.

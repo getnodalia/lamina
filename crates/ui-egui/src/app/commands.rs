@@ -233,7 +233,13 @@ impl SlideApp {
                 return Err("updates are handled by the browser: reload the page".into());
             }
             "app.palette" => self.palette = Some((String::new(), 0)),
-            "app.preferences" => self.open_backstage(backstage::Page::Options),
+            "app.preferences" => {
+                // `{"pane": "assistant"}` opens that Preferences pane.
+                self.open_backstage(backstage::Page::Options);
+                if let (Some(b), Some(pane)) = (self.backstage.as_mut(), p.get("pane").and_then(Value::as_str)) {
+                    b.show_preferences_pane(pane);
+                }
+            }
             "app.shortcuts" => self.dialog = Some(dialogs::Dialog::new("shortcuts")),
             "app.openDialog" => self.pick_and_open(),
             "app.insertPictureDialog" => self.pick_and_insert("picture", "insert.picture"),

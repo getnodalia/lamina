@@ -178,6 +178,9 @@ pub(crate) fn panel(app: &mut SlideApp, ui: &mut Ui) {
     app.assistant_remember_open();
     if open_preferences {
         app.open_backstage(crate::backstage::Page::Options);
+        if let Some(b) = app.backstage.as_mut() {
+            b.show_preferences_pane("assistant");
+        }
     }
 }
 

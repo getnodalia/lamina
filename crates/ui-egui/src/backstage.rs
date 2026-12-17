@@ -276,6 +276,11 @@ impl Backstage {
         }
         self.page = page;
     }
+
+    /// Shows a Preferences pane by id (an id of [`crate::dialogs::PREFERENCE_PANES`]).
+    pub fn show_preferences_pane(&mut self, pane: &str) {
+        self.preferences.fields.insert("pane".into(), pane.to_string());
+    }
 }
 
 /// What a click asked for, applied after drawing.
@@ -383,6 +388,11 @@ fn office_entries(list: &[Nav], language: crate::i18n::Language) -> Vec<nodalia_
     out
 }
 
+/// The colours and fonts the shared office view draws with.
+pub(crate) fn office_look(dark: bool) -> nodalia_theme::office::Look {
+    nodalia_theme::office::Look::new(theme::palette(dark)).with_bold(egui::FontFamily::Name("bold".into()))
+}
+
 /// Draws the File tab in place of the ribbon, slides and status bar: the office apps' shared
 /// File view (`nodalia_theme::office`), a navigation island beside the page island.
 pub fn show(app: &mut SlideApp, ui: &mut Ui) {
@@ -395,7 +405,7 @@ pub fn show(app: &mut SlideApp, ui: &mut Ui) {
     let mut out = Outcome::default();
     let (top, bottom) = entries(has_doc);
     let language = app.ui.language.unwrap_or_else(crate::i18n::Language::system);
-    let look = nodalia_theme::office::Look::new(theme::palette(t.dark)).with_bold(egui::FontFamily::Name("bold".into()));
+    let look = office_look(t.dark);
     let nav = nodalia_theme::office::Nav {
         back: if has_doc { language.tr("Back") } else { "" },
         top: office_entries(&top, language),

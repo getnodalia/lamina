@@ -2,8 +2,9 @@
 //! looked at in light and dark without a display.
 //!
 //! `cargo run -p lamina-ui-egui --example snapshot -- [--sample] [--dark] [--spanish] [--tab View] [--file-page info] [--dialog id] [--size 1440x900]
-//!  [--scale 1] [--cmd 'id={json}']… [--click 'label']… out.png` (each `--cmd` runs an engine command first; each `--click`
-//! clicks the widget with that accessible label once the window is drawn)
+//!  [--scale 1] [--app 'id={json}']… [--cmd 'id={json}']… [--click 'label']… out.png`
+//! (each `--app` runs an app command, e.g. `app.preferences={"pane":"editing"}`; each `--cmd` runs an engine command first; each
+//! `--click` clicks the widget with that accessible label once the window is drawn)
 
 use lamina_engine::Session;
 use lamina_ui_egui::{Services, SlideApp};
@@ -21,6 +22,7 @@ fn main() {
     let mut out = "snapshot.png".to_string();
     let mut cmds: Vec<String> = Vec::new();
     let mut clicks: Vec<String> = Vec::new();
+    let mut app_cmds: Vec<String> = Vec::new();
     let mut i = 0;
     while i < args.len() {
         match args[i].as_str() {
@@ -52,6 +54,10 @@ fn main() {
             "--click" => {
                 i += 1;
                 clicks.extend(args.get(i).cloned());
+            }
+            "--app" => {
+                i += 1;
+                app_cmds.extend(args.get(i).cloned());
             }
             "--scale" => {
                 i += 1;
@@ -100,6 +106,13 @@ fn main() {
                 }
                 if let Some(id) = dialog {
                     app.dialog = Some(lamina_ui_egui::dialogs::Dialog::new(&id));
+                }
+                for cmd in &app_cmds {
+                    let (id, params) = cmd.split_once('=').unwrap_or((cmd, "{}"));
+                    let params = serde_json::from_str(params).unwrap_or_default();
+                    if let Err(e) = app.run(id, params) {
+                        eprintln!("{id}: {e}");
+                    }
                 }
                 app
             },
