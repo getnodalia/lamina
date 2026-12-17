@@ -366,6 +366,22 @@ pub fn paint(painter: &egui::Painter, rect: egui::Rect, icon: Icon, ink: egui::C
     draw(&pen, icon);
 }
 
+/// A status-bar icon: the NDL glyph in one ink, regular weight, so a row of small icons reads as a
+/// set (the composed colour drawings are for the ribbon). Falls back to the in-code drawing.
+pub fn paint_plain(painter: &egui::Painter, rect: egui::Rect, icon: Icon, ink: egui::Color32) {
+    let size = rect.width().min(rect.height());
+    if !size.is_finite() || size <= 0.5 {
+        return;
+    }
+    let square = egui::Rect::from_center_size(rect.center(), vec2(size, size));
+    if let Some(ndl) = nodalia_theme::icons::get(icon.ndl_name())
+        && nodalia_theme::icons::paint(painter, square, ndl, nodalia_theme::icons::Style::regular(ink))
+    {
+        return;
+    }
+    paint(painter, rect, icon, ink, false);
+}
+
 impl Icon {
     /// The Nodalia Design Language icon this one is drawn with: the same name where NDL has it,
     /// else the NDL icon that means the same thing here.

@@ -346,7 +346,7 @@ fn check_lang(doc: &lamina_model::Presentation, p: &Value) -> String {
             }
         });
     }
-    found.unwrap_or_else(|| "en-US".into())
+    found.or_else(|| crate::spell::deck_default_language(doc)).unwrap_or_else(crate::spell::default_language)
 }
 
 fn spelling(s: &mut Session, p: &Value) -> Result<Value> {
@@ -565,7 +565,7 @@ fn walk_text_mut(shapes: &mut [lamina_model::Shape], depth: usize, f: &mut dyn F
 fn dictionary_info(s: &mut Session, p: &Value) -> Result<Value> {
     let lang = match s.doc() {
         Ok(st) => check_lang(&st.doc, p),
-        Err(_) => str_param(p, "lang").unwrap_or("en-US").to_string(),
+        Err(_) => str_param(p, "lang").map(str::to_string).unwrap_or_else(crate::spell::default_language),
     };
     let dirs = crate::spell::search_dirs();
     let found = crate::spell::find_in(&dirs, &lang).map(|(a, _)| a.with_extension("").display().to_string());

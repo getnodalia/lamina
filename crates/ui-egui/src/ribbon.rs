@@ -18,7 +18,7 @@ mod chart;
 mod design;
 mod draw;
 mod galleries;
-mod home;
+pub(crate) mod home;
 mod insert;
 mod masters;
 mod picture_format;
@@ -453,6 +453,8 @@ mod tests {
 #[cfg(test)]
 mod effects_tests;
 pub mod qat;
+#[cfg(test)]
+mod theme_font_tests;
 
 #[cfg(test)]
 mod master_layout_tests;
