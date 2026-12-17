@@ -155,6 +155,7 @@ app's JSON control channel (`lamina --control PORT`).
 | Date | What landed |
 |---|---|
 | 2026-12-17 | 0.13.0: 23 designs with their own personality (Harbor, Ember, Meadow, Nocturne, Paper, Coral Reef, Slate and 16 new ones) that bring their own background, artwork, fonts and title placement on the master and every layout, with colour variants; applying one restyles the whole deck, the gallery shows each design's cover and has an All themes menu |
+| 2026-12-16 | The AI assistant builds finished decks from prompts alone (0.14.0): `compose_slide`, `set_design`, `view_slide` (picture of the slide), `add_icon`, `review.design` (Check Design) run after its changes; autonomous by default, one undo step per call, shared and per-app settings for the Nodalia Launcher. Tested with scripted tool calls; no real model provider was exercised. |
 | 2026-12-16 | 0.10.0: lighter dark mode, visible colour swatches, filled dialog buttons, sharp icons for unavailable tools, new font-size and View tab icons |
 | 2026-12-17 | 0.11.0: one-colour status-bar icons, theme fonts listed as "(Headings)" / "(Body)" and kept as references, status-bar proofing language follows the deck, proofing defaults to the system language |
 | 2026-12-16 | 0.9.0: equations are drawn as mathematics (fractions, roots, scripts, sums and integrals, stretched brackets, matrices) from the file's OMML with an open math font, keep their OMML on save in text boxes and table cells, and Insert ▸ Equation makes a real equation from linear text |

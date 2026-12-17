@@ -270,6 +270,7 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("Chart…", "Gráfico…"),
     ("Check\nAccessibility", "Comprobar\naccesibilidad"),
     ("Check Accessibility", "Comprobar accesibilidad"),
+    ("Check Design", "Comprobar diseño"),
     ("Check for Issues", "Comprobar si hay problemas"),
     ("Check for Updates…", "Buscar actualizaciones…"),
     ("Check for updates…", "Buscar actualizaciones…"),
