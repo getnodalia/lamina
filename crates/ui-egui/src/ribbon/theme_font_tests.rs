@@ -14,7 +14,8 @@ fn app() -> SlideApp {
 #[test]
 fn theme_fonts_are_listed_with_their_role_and_keep_the_reference() {
     let mut app = app();
-    let entries = crate::ribbon::home::theme_font_entries(&app);
+    let state = app.session.execute("format.state", &json!({})).unwrap();
+    let entries = crate::ribbon::home::theme_font_entries(&app, &state);
     assert_eq!(entries.len(), 2);
     assert!(entries[0].0.ends_with("(Headings)") && entries[0].1 == "+mj-lt", "{entries:?}");
     assert!(entries[1].0.ends_with("(Body)") && entries[1].1 == "+mn-lt", "{entries:?}");
@@ -63,4 +64,12 @@ fn the_presenter_view_speaks_spanish() {
     ] {
         assert_ne!(Language::Es.tr(label), label, "{label} has no Spanish");
     }
+}
+
+#[test]
+fn an_empty_deck_reports_its_own_default_language() {
+    let mut app = app();
+    app.session.execute("format.languageAll", &json!({"lang": "fr-FR"})).unwrap();
+    let st = app.session.active().unwrap();
+    assert_eq!(lamina_engine::spell::deck_default_language(&st.doc).as_deref(), Some("fr-FR"));
 }

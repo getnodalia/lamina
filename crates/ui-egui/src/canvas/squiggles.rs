@@ -165,7 +165,7 @@ pub(crate) fn default_lang(st: &DocState) -> String {
             return l;
         }
     }
-    lamina_engine::spell::default_language()
+    lamina_engine::spell::deck_default_language(&st.doc).unwrap_or_else(lamina_engine::spell::default_language)
 }
 
 /// A word under a squiggle: `(tag, start, end)`.

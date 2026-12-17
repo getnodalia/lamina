@@ -164,10 +164,19 @@ pub fn font_families(app: &SlideApp) -> Vec<String> {
 
 /// The theme's two font entries as the Font box lists them: "Calibri Light (Headings)" and
 /// "Calibri (Body)", each with the theme reference (`+mj-lt`, `+mn-lt`) that choosing it stores.
-pub(crate) fn theme_font_entries(app: &SlideApp) -> Vec<(String, &'static str)> {
-    let Some(m) = app.session.active().and_then(|d| d.doc.masters.first()) else { return vec![] };
-    let major = m.theme.fonts.major.latin.clone();
-    let minor = m.theme.fonts.minor.latin.clone();
+///
+/// `st` is `format.state`: its `themeFonts` is the theme the selection is under; without it the
+/// first master's is listed.
+pub(crate) fn theme_font_entries(app: &SlideApp, st: &Value) -> Vec<(String, &'static str)> {
+    let tf = st.get("themeFonts").filter(|v| v.is_object());
+    let named = |k: &str| tf.and_then(|t| t.get(k)).and_then(Value::as_str).map(str::to_string);
+    let first = app.session.active().and_then(|d| d.doc.masters.first());
+    let (Some(major), Some(minor)) = (
+        named("major").or_else(|| first.map(|m| m.theme.fonts.major.latin.clone())),
+        named("minor").or_else(|| first.map(|m| m.theme.fonts.minor.latin.clone())),
+    ) else {
+        return vec![];
+    };
     vec![(crate::i18n::tf("{name} (Headings)", &[("name", &major)]), "+mj-lt"), (crate::i18n::tf("{name} (Body)", &[("name", &minor)]), "+mn-lt")]
 }
 
@@ -180,7 +189,7 @@ fn font_group(app: &mut SlideApp, ui: &mut Ui, st: &Value) {
                 let mut font = st.get("font").and_then(Value::as_str).unwrap_or("").to_string();
                 let size = st.get("size").and_then(Value::as_f64);
                 // A run that follows the theme shows "Arial (Body)", not just "Arial".
-                let theme_entries = theme_font_entries(app);
+                let theme_entries = theme_font_entries(app, st);
                 let font_ref = st.get("fontRef").and_then(Value::as_str).unwrap_or("");
                 if let Some((label, _)) = theme_entries.iter().find(|(_, r)| font_ref.eq_ignore_ascii_case(r)) {
                     font = label.clone();

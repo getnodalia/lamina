@@ -346,7 +346,7 @@ fn check_lang(doc: &lamina_model::Presentation, p: &Value) -> String {
             }
         });
     }
-    found.unwrap_or_else(crate::spell::default_language)
+    found.or_else(|| crate::spell::deck_default_language(doc)).unwrap_or_else(crate::spell::default_language)
 }
 
 fn spelling(s: &mut Session, p: &Value) -> Result<Value> {
