@@ -1750,6 +1750,7 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("Swivel", "Giro"),
     ("Swoosh", "Estela"),
     ("Symbol", "Símbolo"),
+    ("System", "Sistema"),
     ("Tab", "Tabulación"),
     ("Tab stop position (in):", "Posición de tabulación (pulg.):"),
     ("Tab stops:", "Tabulaciones:"),
