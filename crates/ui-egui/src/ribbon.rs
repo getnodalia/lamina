@@ -302,7 +302,28 @@ fn edge_cue(ui: &mut Ui, rect: Rect, glyph: &str, hint: &str, t: &Tokens) -> boo
     let ink = if resp.hovered() { t.text } else { t.text_dim };
     ui.painter().rect_filled(rect, CornerRadius::ZERO, t.card);
     ui.painter().text(rect.center(), Align2::CENTER_CENTER, glyph, egui::FontId::proportional(18.0), ink);
-    resp.clicked()
+    press_activated(ui, &resp)
+}
+
+/// Whether a ribbon scroll arrow was activated this frame. It fires when the button goes down, so a
+/// trackpad press that drifts a pixel or two before it lifts (macOS taps and physical clicks do)
+/// is not lost to egui's click-versus-drag decision; the release that follows is then ignored. A
+/// click that arrives without a press (an accessibility action) still counts.
+fn press_activated(ui: &Ui, resp: &egui::Response) -> bool {
+    let handled = resp.id.with("press_handled");
+    if resp.hovered() && ui.input(|i| i.pointer.primary_pressed()) {
+        ui.data_mut(|d| d.insert_temp(handled, true));
+        return true;
+    }
+    let was_pressed = ui.data(|d| d.get_temp::<bool>(handled)).unwrap_or(false);
+    if resp.clicked() {
+        ui.data_mut(|d| d.remove_temp::<bool>(handled));
+        return !was_pressed;
+    }
+    if was_pressed && ui.input(|i| i.pointer.primary_released()) {
+        ui.data_mut(|d| d.remove_temp::<bool>(handled));
+    }
+    false
 }
 
 /// Draw a large ribbon command button, honour its enabled state, run the command on click, and
