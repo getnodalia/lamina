@@ -2504,3 +2504,29 @@ fn the_window_colour_is_painted_behind_the_islands() {
     let fill = shapes.iter().position(|c| matches!(&c.shape, egui::Shape::Rect(r) if r.fill == window && r.rect.contains_rect(screen)));
     assert!(fill.is_some_and(|i| i < 3), "the window colour fills the whole window first ({fill:?})");
 }
+
+/// A ribbon scroll arrow answers a press that drifts before it lifts (a macOS trackpad click),
+/// which egui no longer counts as a click.
+#[test]
+fn a_scroll_arrow_scrolls_on_a_press_that_drifts_before_it_lifts() {
+    let mut harness = egui_kittest::Harness::builder().with_size(egui::vec2(420.0, 800.0)).build_ui_state(
+        |ui, app: &mut SlideApp| {
+            app.logic(ui.ctx());
+            app.ui(ui);
+        },
+        SlideApp::new(Session::with_new(), Services::default()),
+    );
+    harness.run_steps(4);
+    assert!(harness.query_by_label("Scroll ribbon left").is_none(), "the ribbon starts at its left edge");
+    let at = harness.get_by_label("Scroll ribbon right").rect().center();
+    let button = |pos, pressed| egui::Event::PointerButton { pos, button: egui::PointerButton::Primary, pressed, modifiers: egui::Modifiers::NONE };
+    harness.event(egui::Event::PointerMoved(at));
+    harness.run_steps(1);
+    harness.event(button(at, true));
+    harness.run_steps(1);
+    harness.event(egui::Event::PointerMoved(at + egui::vec2(8.0, 0.0)));
+    harness.run_steps(1);
+    harness.event(button(at + egui::vec2(8.0, 0.0), false));
+    harness.run_steps(6);
+    assert!(harness.query_by_label("Scroll ribbon left").is_some(), "the press scrolled the ribbon");
+}
