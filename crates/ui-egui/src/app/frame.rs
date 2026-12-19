@@ -17,6 +17,21 @@ impl SlideApp {
             ctx.request_discard("install interface fonts before layout");
             return false;
         }
+        if self.ui.system_theme {
+            if let Some(answer) = self.desktop_theme.take_change() {
+                self.desktop_dark = Some(answer);
+            }
+            let dark = match ctx.system_theme() {
+                Some(egui::Theme::Dark) => Some(true),
+                Some(egui::Theme::Light) => Some(false),
+                None => self.desktop_dark,
+            };
+            let now = if dark == Some(true) { theme::Brightness::Dark } else { theme::Brightness::Light };
+            if now != self.ui.brightness {
+                self.ui.brightness = now;
+                self.restyle = true;
+            }
+        }
         if self.restyle {
             theme::apply(ctx, &theme::Tokens::for_brightness(self.ui.brightness));
             self.restyle = false;

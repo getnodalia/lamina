@@ -17,6 +17,7 @@ pub mod backstage;
 pub mod canvas;
 pub mod capture;
 pub mod control;
+pub mod desktop_theme;
 pub mod dialogs;
 pub mod doc_window;
 pub mod eyedropper;
@@ -115,6 +116,7 @@ pub const UI_COMMANDS: &[(&str, &str, Option<&str>, &str)] = &[
     ("view.tab", "Ribbon Tab", None, "{tab}"),
     ("view.collapseRibbon", "Collapse the Ribbon", Some("Cmd+F1"), "{}"),
     ("view.dark", "Dark Mode", None, "{on?: bool}"),
+    ("view.theme", "Theme: system, light or dark", None, "{mode: \"system\"|\"light\"|\"dark\"}"),
     ("view.grayscale", "Grayscale", None, "{on?: bool}"),
     ("view.newWindow", "New Window", None, "{on?: bool, slide?: index, delta?: int}"),
     ("show.start", "Slide Show", Some("F5"), "{from?: index, custom?: name}"),
@@ -317,6 +319,10 @@ pub struct SlideApp {
     capture: capture::Capture,
     styled: bool,
     restyle: bool,
+    /// Watches the desktop's light/dark choice where winit reports none (Linux); inert until started.
+    desktop_theme: desktop_theme::DesktopTheme,
+    /// The last answer `desktop_theme` gave.
+    desktop_dark: Option<bool>,
     fonts_ready: bool,
     last_time: f64,
     /// When AutoRecover data was last written (monotonic seconds, not wall time).

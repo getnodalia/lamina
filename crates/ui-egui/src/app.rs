@@ -1,10 +1,11 @@
 use super::clock::{monotonic_secs, now_ms};
+#[cfg(not(target_arch = "wasm32"))]
+use super::desktop_theme;
 use super::ime_hooks::ime_in_ui_pass_key;
 use super::services::{InboxEvent, Services};
 use super::state::{
     FilePlace, FilePurpose, ImeDescriptorKey, ImeDestination, ImeTerminalStamp, LocatedPlace, RECENT_MAX, UiState, ViewMode, WindowControls,
 };
-#[cfg(not(target_arch = "wasm32"))]
 use super::updates_ui;
 use super::{
     AnimPreview, ControlRequest, FileTarget, HashMap, ImeCancelled, ImeComposition, ImeResetPhase, ImeTerminalPending, InputTarget, Mods,
@@ -32,6 +33,12 @@ pub use keys::key_name;
 const STATUS_LINGER_MS: f64 = 6000.0;
 
 impl SlideApp {
+    /// Follow the desktop's light/dark choice while the app runs (Linux, where winit reports none).
+    /// The desktop app calls this once; tests and embedders don't start the watcher thread.
+    pub fn watch_desktop_theme(&mut self) {
+        self.desktop_theme = desktop_theme::DesktopTheme::start();
+    }
+
     /// Remove temporary PDFs created for printing.
     pub fn cleanup_print_previews(&mut self) {
         self.print_previews.cleanup();
@@ -98,6 +105,8 @@ impl SlideApp {
             capture: capture::Capture::default(),
             styled: false,
             restyle: true,
+            desktop_theme: desktop_theme::DesktopTheme::default(),
+            desktop_dark: None,
             fonts_ready: false,
             last_time: 0.0,
             last_recovery: 0.0,

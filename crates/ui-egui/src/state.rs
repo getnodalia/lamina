@@ -64,7 +64,12 @@ pub enum WindowControls {
 pub struct UiState {
     /// None follows the desktop language; an explicit choice survives restarts.
     pub language: Option<crate::i18n::Language>,
+    /// The palette in use. While `system_theme` is on it is the desktop's answer, refreshed every frame.
     pub brightness: theme::Brightness,
+    /// Follow the desktop's light/dark choice. A file saved before this existed keeps its explicit
+    /// choice; a first run follows the desktop.
+    #[serde(default = "no")]
+    pub system_theme: bool,
     pub tab: String,
     pub ribbon_collapsed: bool,
     pub view: ViewMode,
@@ -120,6 +125,7 @@ impl Default for UiState {
         UiState {
             language: None,
             brightness: theme::Brightness::Light,
+            system_theme: true,
             tab: "Home".into(),
             ribbon_collapsed: false,
             view: ViewMode::Normal,
@@ -225,4 +231,9 @@ impl ImeDescriptorKey {
     pub(crate) fn new(owner: egui::Id, context_generation: u64, purpose: egui::IMEPurpose) -> Self {
         Self { owner, context_generation, purpose }
     }
+}
+
+/// Serde's default for [`UiState::system_theme`] in a file that predates it.
+fn no() -> bool {
+    false
 }

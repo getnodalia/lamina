@@ -8,6 +8,7 @@ pub(super) fn preferences_snapshot(app: &SlideApp) -> Value {
     json!({
         "language": app.ui.language,
         "dark": app.ui.brightness == theme::Brightness::Dark,
+        "systemTheme": app.ui.system_theme,
         "uiScale": app.ui.ui_scale,
         "windowControls": serde_json::to_value(app.ui.window_controls).unwrap_or(Value::Null),
         "startScreen": app.ui.start_screen,
@@ -21,10 +22,16 @@ pub(super) fn restore_preferences(app: &mut SlideApp, d: &Dialog) {
     if let Some(language) = before.get("language") {
         app.ui.language = serde_json::from_value(language.clone()).unwrap_or(None);
     }
-    if let Some(dark) = before.get("dark").and_then(Value::as_bool)
-        && dark != (app.ui.brightness == theme::Brightness::Dark)
-    {
-        let _ = app.run("view.dark", json!({ "on": dark }));
+    if let Some(dark) = before.get("dark").and_then(Value::as_bool) {
+        let system = before.get("systemTheme").and_then(Value::as_bool).unwrap_or(false);
+        let mode = if system {
+            "system"
+        } else if dark {
+            "dark"
+        } else {
+            "light"
+        };
+        let _ = app.run("view.theme", json!({ "mode": mode }));
     }
     if let Some(scale) = before.get("uiScale").and_then(Value::as_f64) {
         app.ui.ui_scale = scale as f32;
@@ -78,10 +85,16 @@ pub(crate) fn preference_controls(app: &mut SlideApp, ui: &mut egui::Ui, d: &mut
 /// name comments are made under.
 fn general_pane(app: &mut SlideApp, ui: &mut egui::Ui, d: &mut Dialog, lang: crate::i18n::Language, look: &office::Look) {
     office::settings(ui, "preferences_general", |ui| {
-        let dark = app.ui.brightness == theme::Brightness::Dark;
-        let items = [("light", "sun", lang.tr("Light")), ("dark", "moon", lang.tr("Dark"))];
-        if let Some(value) = office_prefs::segmented_row(ui, look, lang.tr("Display theme"), if dark { "dark" } else { "light" }, &items) {
-            let _ = app.run("view.dark", json!({"on": value == "dark"}));
+        let mode = if app.ui.system_theme {
+            "system"
+        } else if app.ui.brightness == theme::Brightness::Dark {
+            "dark"
+        } else {
+            "light"
+        };
+        let labels = [lang.tr("System"), lang.tr("Light"), lang.tr("Dark")];
+        if let Some(value) = office_prefs::theme_row(ui, look, lang.tr("Display theme"), mode, labels) {
+            let _ = app.run("view.theme", json!({"mode": value}));
         }
         if app.client_frame {
             let options = [("nodalia", lang.tr("Nodalia")), ("system", lang.tr("Use the desktop's"))];

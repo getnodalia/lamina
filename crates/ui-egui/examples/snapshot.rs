@@ -92,6 +92,7 @@ fn main() {
                 let mut app = SlideApp::new(session, Services::default());
                 if dark {
                     app.ui.brightness = lamina_ui_egui::theme::Brightness::Dark;
+                    app.ui.system_theme = false;
                 }
                 if let Some(tab) = tab {
                     app.ui.tab = tab;

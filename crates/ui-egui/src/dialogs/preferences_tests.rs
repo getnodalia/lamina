@@ -100,7 +100,7 @@ fn options_cancel_puts_the_appearance_and_scale_back() {
     let (dark_before, scale_before) = (dark(h.state()), h.state().ui.ui_scale);
     open_options(&mut h);
 
-    h.query_by_label(if dark(h.state()) { "Light" } else { "Dark" }).expect("the style radio is there").click();
+    h.get_by_role_and_label(egui::accesskit::Role::RadioButton, if dark(h.state()) { "Light" } else { "Dark" }).click();
     h.run_steps(2);
     assert!(dark(h.state()), "the appearance applies as it is toggled");
 
@@ -135,4 +135,45 @@ fn options_close_button_restores_the_settings() {
     h.run_steps(2);
     assert_eq!(h.state().session.prefs.smart_guides, was, "the close button restores the setting");
     assert!(h.state().dialog.is_none(), "and the dialog closes");
+}
+
+/// The theme row offers System, Light and Dark, and a first run follows the desktop.
+#[test]
+fn the_theme_row_offers_following_the_system() {
+    let mut h = harness();
+    assert!(h.state().ui.system_theme, "a first run follows the desktop");
+    open_options(&mut h);
+    for label in ["System", "Light", "Dark"] {
+        assert!(h.query_all_by_role_and_label(egui::accesskit::Role::RadioButton, label).next().is_some(), "no {label} radio");
+    }
+    h.get_by_role_and_label(egui::accesskit::Role::RadioButton, "Dark").click();
+    h.run_steps(2);
+    assert!(dark(h.state()) && !h.state().ui.system_theme, "an explicit choice stops following the desktop");
+    h.get_by_role_and_label(egui::accesskit::Role::RadioButton, "System").click();
+    h.run_steps(2);
+    assert!(h.state().ui.system_theme, "System follows the desktop again");
+}
+
+/// `view.theme` takes the three modes and refuses anything else.
+#[test]
+fn view_theme_takes_system_light_and_dark() {
+    let mut h = harness();
+    let app = h.state_mut();
+    app.run("view.theme", json!({"mode": "dark"})).unwrap();
+    assert!(dark(app) && !app.ui.system_theme);
+    app.run("view.theme", json!({"mode": "light"})).unwrap();
+    assert!(!dark(app) && !app.ui.system_theme);
+    app.run("view.theme", json!({"mode": "system"})).unwrap();
+    assert!(app.ui.system_theme);
+    assert!(app.run("view.theme", json!({"mode": "sepia"})).is_err());
+    assert!(app.run("view.theme", json!({})).is_err());
+}
+
+/// Settings saved before "System" existed keep the explicit choice they had.
+#[test]
+fn an_older_settings_file_keeps_its_explicit_theme() {
+    let mut state = serde_json::to_value(crate::UiState::default()).unwrap();
+    state.as_object_mut().unwrap().remove("systemTheme");
+    let old: crate::UiState = serde_json::from_value(state).unwrap();
+    assert!(!old.system_theme);
 }

@@ -677,11 +677,7 @@ fn preferences_cancel_restores_the_settings_done_keeps_them() {
         harness.state_mut().run("app.dialog", json!({"id": "preferences"})).unwrap();
         harness.run_steps(2);
         let style = if harness.state().ui.brightness == theme::Brightness::Dark { "Light" } else { "Dark" };
-        harness
-            .query_all_by_role_and_label(egui::accesskit::Role::RadioButton, style)
-            .next()
-            .unwrap_or_else(|| panic!("no {style} radio"))
-            .click_accesskit();
+        harness.get_by_role_and_label(egui::accesskit::Role::RadioButton, style).click_accesskit();
         harness.run_steps(2);
         crate::dialogs::preferences_tests::pane(harness, "Editing");
         for label in ["Show smart guides", "Snap objects to grid"] {

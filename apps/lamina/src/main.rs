@@ -320,6 +320,7 @@ fn main() -> eframe::Result {
             }
             load_prefs(&mut app, saved);
             app.client_frame = CLIENT_FRAME;
+            app.watch_desktop_theme();
             app.decorations_sent = CLIENT_FRAME.then_some(!nodalia_frame);
             app.enable_update_checks();
             // AutoRecover: reopen what a previous run left unsaved, then keep it current.
