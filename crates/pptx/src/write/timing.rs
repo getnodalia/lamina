@@ -593,7 +593,7 @@ fn shape_index<'a>(shapes: &'a [Shape], depth: usize, out: &mut std::collections
 }
 
 /// The media clips of the tree whose playback options live in the timing tree (volume, mute, loop,
-/// hide while not playing, full screen), with their file ids, in document order. A clip at volume
+/// hide while not playing, full screen, play across slides, rewind), with their file ids, in document order. A clip at volume
 /// zero with no other option is left out: the reader cannot tell it from a clip that never had a
 /// media node, and writing `mute` there would silence a file that did not ask for it.
 fn media_nodes<'a>(shapes: &'a [Shape], idmap: &IdMap, depth: usize, out: &mut Vec<(u32, &'a lamina_model::MediaClip)>) {
@@ -602,7 +602,7 @@ fn media_nodes<'a>(shapes: &'a [Shape], idmap: &IdMap, depth: usize, out: &mut V
     }
     for s in shapes {
         if let ShapeKind::Media(c) = &s.kind {
-            let set = c.volume > 0.0 || c.loop_play || c.hide_while_not_playing || c.full_screen;
+            let set = c.volume > 0.0 || c.loop_play || c.hide_while_not_playing || c.full_screen || c.play_across_slides || c.rewind;
             if let (true, Some(spid), true) = (set, idmap.get(s.id), out.len() < 10_000) {
                 out.push((spid, c));
             }
@@ -611,6 +611,24 @@ fn media_nodes<'a>(shapes: &'a [Shape], idmap: &IdMap, depth: usize, out: &mut V
     }
 }
 
+/// The clips that start by themselves, as the Play effects PowerPoint keeps that option in: the
+/// first thing the slide does, all together. `read::timing::autoplay` turns them back into the option.
+fn autoplay_effects(shapes: &[Shape], depth: usize, out: &mut Vec<Animation>) {
+    if depth > 64 {
+        return;
+    }
+    for s in shapes {
+        if matches!(&s.kind, ShapeKind::Media(c) if c.autoplay) && out.len() < 10_000 {
+            let start = if out.is_empty() { AnimStart::AfterPrevious } else { AnimStart::WithPrevious };
+            out.push(Animation { shape: s.id, class: AnimClass::Media, effect: "play".into(), start, duration_ms: 0, ..Default::default() });
+        }
+        autoplay_effects(s.children(), depth + 1, out);
+    }
+}
+
+/// `numSld` of a clip that plays across slides: more slides than are left, as PowerPoint writes it.
+const ACROSS_SLIDES: u32 = 999;
+
 /// One `p:video`/`p:audio` node carrying a clip's playback options, which `read::timing::media_settings` reads back.
 fn media_node(w: &mut W, ids: &mut Ids, spid: u32, c: &lamina_model::MediaClip) {
     let tag = if c.video { "p:video" } else { "p:audio" };
@@ -618,9 +636,15 @@ fn media_node(w: &mut W, ids: &mut Ids, spid: u32, c: &lamina_model::MediaClip) 
     w.open(tag, A::new().o("fullScrn", (c.video && c.full_screen).then_some(1)));
     w.open(
         "p:cMediaNode",
-        A::new().o("vol", (vol > 0).then_some(vol)).o("mute", (vol == 0).then_some(1)).o("showWhenStopped", c.hide_while_not_playing.then_some(0)),
+        A::new()
+            .o("vol", (vol > 0).then_some(vol))
+            .o("mute", (vol == 0).then_some(1))
+            .o("numSld", c.play_across_slides.then_some(ACROSS_SLIDES))
+            .o("showWhenStopped", c.hide_while_not_playing.then_some(0)),
     );
-    w.open("p:cTn", A::new().a("id", ids.next()).o("repeatCount", c.loop_play.then_some("indefinite")).a("fill", "hold").a("display", 0));
+    // As for an effect, Rewind is a node that is removed, not held, at its end.
+    let fill = if c.rewind { "remove" } else { "hold" };
+    w.open("p:cTn", A::new().a("id", ids.next()).o("repeatCount", c.loop_play.then_some("indefinite")).a("fill", fill).a("display", 0));
     w.open0("p:stCondLst");
     w.empty("p:cond", A::new().a("delay", "indefinite"));
     w.close("p:stCondLst");
@@ -642,6 +666,14 @@ pub fn timing(w: &mut W, x: &mut Exp, anims: &[Animation], shapes: &[Shape], idm
     let mut prev_para: Option<(ShapeId, AnimClass, Option<ShapeId>, u32)> = None;
     let mut by_id = std::collections::HashMap::new();
     shape_index(shapes, 0, &mut by_id);
+    let mut autoplay = vec![];
+    autoplay_effects(shapes, 0, &mut autoplay);
+    for a in &autoplay {
+        let Some(spid) = idmap.get(a.shape) else { continue };
+        let grp = grp_count.entry(spid).or_insert(0);
+        main.push(Eff { a, spid, start: a.start, paragraph: None, grp: *grp });
+        *grp += 1;
+    }
     let mut roles_of: std::collections::HashMap<ShapeId, Vec<BuildRole>> = Default::default();
     let mut effect_count = 0usize;
     let mut warned = false;

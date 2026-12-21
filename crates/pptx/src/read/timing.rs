@@ -205,7 +205,7 @@ fn behaviour_auto_reverses(c: &El) -> bool {
     !behaviours.is_empty() && behaviours.iter().all(|b| b.child("cTn").and_then(|t| t.bool("autoRev")).unwrap_or(false))
 }
 
-/// Volume, mute, Loop until Stopped, Hide While Not Playing and Play Full Screen live in the timing tree
+/// Volume, mute, Loop until Stopped, Hide While Not Playing, Play Full Screen, Play Across Slides and Rewind live in the timing tree
 /// (`p:video`/`p:audio` > `p:cMediaNode`), not on the picture: copy them onto the target's `MediaClip`.
 pub fn media_settings(timing: &El, ctx: &IdCtx, shapes: &mut [Shape]) {
     let mut nodes = vec![];
@@ -231,7 +231,37 @@ pub fn media_settings(timing: &El, ctx: &IdCtx, shapes: &mut [Shape]) {
         if node.bool("fullScrn") == Some(true) {
             clip.full_screen = true;
         }
+        if cm.u32("numSld").is_some_and(|n| n > 1) {
+            clip.play_across_slides = true;
+        }
+        if cm.child("cTn").and_then(|c| c.attr("fill")) == Some("remove") {
+            clip.rewind = true;
+        }
     }
+}
+
+/// Start Automatically is a Play effect that opens the slide's main sequence without a click or a
+/// delay. Move those from the effect list to their clips' option; a Play effect that waits for a
+/// click, a delay or another effect keeps its place in the Animation Pane.
+pub fn autoplay(anims: &mut Vec<Animation>, shapes: &mut [Shape]) {
+    let mut taken = 0;
+    for a in anims.iter() {
+        let opens = a.class == AnimClass::Media
+            && a.effect == "play"
+            && a.trigger.is_none()
+            && a.start != AnimStart::OnClick
+            && a.delay_ms == 0
+            && a.repeat <= 1;
+        if !opens {
+            break;
+        }
+        match find_shape_mut(shapes, a.shape).map(|s| &mut s.kind) {
+            Some(ShapeKind::Media(clip)) if !clip.autoplay => clip.autoplay = true,
+            _ => break,
+        }
+        taken += 1;
+    }
+    anims.drain(..taken);
 }
 
 /// Flatten the timing tree into the Animation Pane list.
