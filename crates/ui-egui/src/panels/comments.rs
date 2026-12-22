@@ -118,7 +118,7 @@ fn comment_card(app: &mut SlideApp, ui: &mut Ui, slide: usize, index: usize, c: 
                         focus_comment(app, slide, index);
                     }
                     let when = c.date.replace('T', " ").trim_end_matches('Z').to_string();
-                    let when = if c.resolved { format!("{when} · Resolved") } else { when };
+                    let when = if c.resolved { crate::i18n::tf("{when} · Resolved", &[("when", &when)]) } else { when };
                     ui.label(egui::RichText::new(when).size(10.5).color(t.text_faint));
                 });
             });
@@ -146,7 +146,7 @@ fn comment_card(app: &mut SlideApp, ui: &mut Ui, slide: usize, index: usize, c: 
                             _ => {}
                         }
                     }
-                    if ui.small_button(if c.resolved { "Reopen" } else { "Resolve" }).clicked() {
+                    if ui.small_button(crate::i18n::t(if c.resolved { "Reopen" } else { "Resolve" })).clicked() {
                         focus_comment(app, slide, index);
                         run(app, "comment.resolve", json!({"index": index, "resolved": !c.resolved}));
                     }

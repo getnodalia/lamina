@@ -81,9 +81,10 @@ pub(super) fn smartart_gallery(
             if kinds.is_empty() {
                 continue;
             }
-            ui.label(egui::RichText::new(title).strong());
+            ui.label(egui::RichText::new(crate::i18n::t(title)).strong());
             egui::Grid::new(("smartart_gallery", cat)).num_columns(4).spacing([6.0, 6.0]).show(ui, |ui| {
                 for (i, (k, label)) in kinds.iter().enumerate() {
+                    let label = crate::i18n::t(label);
                     let ctx = ui.ctx().clone();
                     let thumb = app.session.active().and_then(|d| app.textures.smartart(&ctx, &d.doc, slide, (k, style, colors), None, 192));
                     let r = ui
@@ -95,9 +96,9 @@ pub(super) fn smartart_gallery(
                                 }
                                 None => ui.add_sized([96.0, 60.0], egui::Button::new("").selected(*k == current)),
                             };
-                            ui.add(egui::Label::new(egui::RichText::new(*label).small()).truncate().selectable(false));
-                            r.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, true, *label));
-                            r.on_hover_text(*label)
+                            ui.add(egui::Label::new(egui::RichText::new(label).small()).truncate().selectable(false));
+                            r.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, true, label));
+                            r.on_hover_text(label)
                         })
                         .inner;
                     if r.hovered() {
@@ -140,7 +141,7 @@ pub fn shapes_gallery(ui: &mut Ui) -> Option<&'static str> {
                         ui.painter().rect_filled(r, CornerRadius::same(3), t.hover);
                     }
                     paint_preset(ui.painter(), r.shrink(4.0), p.name, Color32::TRANSPARENT, t.text);
-                    if resp.on_hover_text(p.label).clicked() {
+                    if resp.on_hover_text(crate::i18n::t(p.label)).clicked() {
                         out = Some(p.name);
                     }
                 }
@@ -151,7 +152,7 @@ pub fn shapes_gallery(ui: &mut Ui) -> Option<&'static str> {
                             ui.painter().rect_filled(r, CornerRadius::same(3), t.hover);
                         }
                         paint_freeform_icon(ui.painter(), r.shrink(5.0), name, t.text);
-                        if resp.on_hover_text(label).clicked() {
+                        if resp.on_hover_text(crate::i18n::t(label)).clicked() {
                             out = Some(name);
                         }
                     }

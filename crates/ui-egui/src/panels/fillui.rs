@@ -174,7 +174,7 @@ pub fn gradient_editor(ui: &mut Ui, id: &str, g: &Gradient, sc: &ColorScheme) ->
     };
     ui.horizontal(|ui| {
         let field = ui.add_sized(vec2(70.0, 20.0), egui::Label::new(crate::i18n::t("Type")));
-        let combo = nodalia_ui::ComboBox::from_id_salt((id, "kind")).selected_text(kind).width(120.0).show_ui(ui, |ui| {
+        let combo = nodalia_ui::ComboBox::from_id_salt((id, "kind")).selected_text(crate::i18n::t(kind)).width(120.0).show_ui(ui, |ui| {
             for k in ["Linear", "Radial", "Rectangular", "Path"] {
                 if ui.selectable_label(kind == k, crate::i18n::t(k)).clicked() && kind != k {
                     let focus = match &g.shape {
@@ -207,7 +207,7 @@ pub fn gradient_editor(ui: &mut Ui, id: &str, g: &Gradient, sc: &ColorScheme) ->
             GradientShape::Path { path, focus } => {
                 for (l, f) in DIRECTIONS_PATH {
                     let on = focus.iter().zip(f).all(|(a, b)| (a - b).abs() < 1e-3);
-                    if ui.selectable_label(on, l.trim_start_matches("From ")).on_hover_text(l).clicked() {
+                    if ui.selectable_label(on, crate::i18n::t(l.trim_start_matches("From "))).on_hover_text(crate::i18n::t(l)).clicked() {
                         out = Some(Gradient { shape: GradientShape::Path { path: path.clone(), focus: f }, ..g.clone() });
                     }
                 }
@@ -239,7 +239,7 @@ pub fn gradient_editor(ui: &mut Ui, id: &str, g: &Gradient, sc: &ColorScheme) ->
         let x = bar.min.x + pos as f32 * bar.width();
         let r = Rect::from_center_size(pos2(x, marks.center().y), vec2(10.0, 12.0));
         let resp = ui.interact(r, ui.scope_id().with((id, "mark", i)), Sense::click_and_drag());
-        resp.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, true, format!("Gradient stop {}", i + 1)));
+        resp.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, true, crate::i18n::tf("Gradient stop {n}", &[("n", &(i + 1))])));
         let fill = c32(&s.color, sc);
         let stroke = if i == sel { Stroke::new(2.0, t.accent) } else { Stroke::new(1.0, t.handle_stroke) };
         let tri = vec![pos2(x, r.min.y), pos2(r.max.x, r.min.y + 4.0), pos2(r.max.x, r.max.y), pos2(r.min.x, r.max.y), pos2(r.min.x, r.min.y + 4.0)];
@@ -499,7 +499,7 @@ pub fn pattern_editor(ui: &mut Ui, pt: &PatternFill, sc: &ColorScheme) -> Option
             paint_pattern(ui.painter(), r.shrink(2.0), name, fg, bg);
             let stroke = if on || resp.hovered() || resp.has_focus() { Stroke::new(2.0, t.accent) } else { Stroke::new(1.0, t.border) };
             ui.painter().rect_stroke(r.shrink(1.0), CornerRadius::same(2), stroke, egui::StrokeKind::Inside);
-            let label = pattern_label(name);
+            let label = crate::i18n::t(pattern_label(name));
             resp.widget_info(|| egui::WidgetInfo::selected(egui::Role::Button, true, on, label));
             if resp.on_hover_text(label).clicked() && !on {
                 out = Some(PatternFill { preset: name.to_string(), ..pt.clone() });
@@ -508,12 +508,12 @@ pub fn pattern_editor(ui: &mut Ui, pt: &PatternFill, sc: &ColorScheme) -> Option
     });
     for (label, foreground) in [("Foreground", true), ("Background", false)] {
         ui.horizontal(|ui| {
-            ui.add_sized(vec2(80.0, 20.0), egui::Label::new(label));
+            ui.add_sized(vec2(80.0, 20.0), egui::Label::new(crate::i18n::t(label)));
             let cur = if foreground { &pt.fg } else { &pt.bg };
             let (sw, _) = ui.allocate_exact_size(vec2(18.0, 18.0), Sense::hover());
             ui.painter().rect(sw, CornerRadius::same(3), c32(cur, sc), Stroke::new(1.0, t.border), egui::StrokeKind::Inside);
             let r = widgets::drop_button(ui, "", vec2(24.0, 20.0), true);
-            let name = format!("{label} color");
+            let name = crate::i18n::tf("{name} color", &[("name", &crate::i18n::t(label))]);
             r.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, true, &name));
             widgets::color_popup(&r).show(|ui| {
                 if let Some(Some(c)) = widgets::color_grid(ui, sc, None) {

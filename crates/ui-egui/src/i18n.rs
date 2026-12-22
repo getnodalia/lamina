@@ -98,6 +98,93 @@ pub fn tf(english: &str, args: &[(&str, &dyn std::fmt::Display)]) -> String {
     out
 }
 
+/// Translate a finished message: a command's error or a notice the engine composed, which reaches
+/// the interface already filled in ("photo.xyz is not a picture"). The whole text is looked up
+/// first, then as an instance of a table row with placeholders, then sentence by sentence; what
+/// no row covers stays in English.
+pub fn message(text: &str) -> String {
+    match current() {
+        Language::En => text.to_string(),
+        Language::Es => translate_message(text, 0).unwrap_or_else(|| {
+            let sentences: Vec<&str> = text.split_inclusive(". ").collect();
+            sentences
+                .iter()
+                .map(|s| translate_message(s.trim_end(), 0).map_or_else(|| (*s).to_string(), |t| if s.ends_with(' ') { t + " " } else { t }))
+                .collect()
+        }),
+    }
+}
+
+/// A message inside a message ("command … is not available right now: select a picture") is
+/// translated too, at most this deep.
+const MAX_NESTED_MESSAGES: usize = 3;
+
+fn translate_message(text: &str, depth: usize) -> Option<String> {
+    let whole = t(text);
+    if whole != text {
+        return Some(whole.to_string());
+    }
+    if depth >= MAX_NESTED_MESSAGES {
+        return None;
+    }
+    let (template, values) = templates()
+        .iter()
+        .filter_map(|template| fill_of(template, text).map(|values| (template, values)))
+        // The row that says most of the message itself is the one it was made from.
+        .max_by_key(|(template, _)| template.literals.iter().map(|l| l.len()).sum::<usize>())?;
+    let values: Vec<(&str, String)> =
+        template.names.iter().zip(values).map(|(name, v)| (*name, translate_message(v, depth + 1).unwrap_or_else(|| v.to_string()))).collect();
+    let args: Vec<(&str, &dyn std::fmt::Display)> = values.iter().map(|(n, v)| (*n, v as &dyn std::fmt::Display)).collect();
+    Some(tf(template.english, &args))
+}
+
+/// A table row with placeholders, split at them: `literals` has one more entry than `names`.
+struct Template {
+    english: &'static str,
+    literals: Vec<&'static str>,
+    names: Vec<&'static str>,
+}
+
+/// A row with fewer fixed letters than this would match unrelated messages ("{a} and {b}").
+const MIN_TEMPLATE_LETTERS: usize = 9;
+
+fn templates() -> &'static [Template] {
+    static TEMPLATES: std::sync::OnceLock<Vec<Template>> = std::sync::OnceLock::new();
+    TEMPLATES.get_or_init(|| es::TABLE.iter().filter_map(|(english, _)| template(english)).collect())
+}
+
+fn template(english: &'static str) -> Option<Template> {
+    let (mut literals, mut names, mut rest) = (vec![], vec![], english);
+    while let Some((before, after)) = rest.split_once('{') {
+        let (name, tail) = after.split_once('}')?;
+        literals.push(before);
+        names.push(name);
+        rest = tail;
+    }
+    literals.push(rest);
+    let letters: usize = literals.iter().map(|l| l.chars().filter(|c| c.is_alphabetic()).count()).sum();
+    (!names.is_empty() && letters >= MIN_TEMPLATE_LETTERS).then_some(Template { english, literals, names })
+}
+
+/// The values that fill `template` to make `text`, or `None` when it was not made from it.
+fn fill_of<'t>(template: &Template, text: &'t str) -> Option<Vec<&'t str>> {
+    let (first, following) = template.literals.split_first()?;
+    let mut rest = text.strip_prefix(*first)?;
+    let mut values = Vec::with_capacity(template.names.len());
+    for (i, literal) in following.iter().enumerate() {
+        // The last piece must end the text; the others stop at their first occurrence.
+        let at =
+            if i + 1 == following.len() { rest.len().checked_sub(literal.len()).filter(|_| rest.ends_with(literal))? } else { rest.find(literal)? };
+        let value = rest.get(..at)?;
+        if value.is_empty() {
+            return None;
+        }
+        values.push(value);
+        rest = rest.get(at + literal.len()..)?;
+    }
+    Some(values)
+}
+
 /// Makes the system's language the proofing language of text that names none (Review ›
 /// Language still sets it per run). Called once by the desktop app at startup.
 pub fn use_system_proofing_language() {
@@ -119,6 +206,26 @@ mod tests {
         super::set_current(Language::Es);
         assert_eq!(super::tf("{n} slides per page", &[("n", &3)]), "3 diapositivas por página");
         super::set_current(Language::En);
+    }
+
+    #[test]
+    fn messages_the_engine_filled_in_are_translated() {
+        super::set_current(Language::Es);
+        assert_eq!(super::message("nothing to undo"), "no hay nada que deshacer");
+        assert_eq!(super::message("a.xyz is not a picture"), "a.xyz no es una imagen");
+        assert_eq!(
+            super::message("command `picture.crop` is not available right now: select a picture"),
+            "No disponible ahora: selecciona una imagen"
+        );
+        assert_eq!(
+            super::message(
+                "2 slides in this file couldn't be read and were left out. It was opened as a repaired copy; save it under a new name to keep the original file."
+            ),
+            "2 diapositivas de este archivo no se han podido leer y se han omitido. Se ha abierto como copia reparada; guárdala con otro nombre para conservar el archivo original."
+        );
+        assert_eq!(super::message("something nobody wrote a row for"), "something nobody wrote a row for");
+        super::set_current(Language::En);
+        assert_eq!(super::message("a.xyz is not a picture"), "a.xyz is not a picture");
     }
 
     #[test]

@@ -35,7 +35,7 @@ pub(super) fn tabs_dialog(app: &mut SlideApp, ui: &mut Ui, d: &mut Dialog) -> bo
         }
         for (i, (pos, align)) in stops.iter().enumerate() {
             ui.label(format!("{pos:.2}\""));
-            ui.label(TAB_KINDS.iter().find(|k| k.0 == align).map(|k| k.1).unwrap_or("Left"));
+            ui.label(crate::i18n::t(TAB_KINDS.iter().find(|k| k.0 == align).map_or("Left", |k| k.1)));
             if ui
                 .small_button(crate::i18n::t("Clear"))
                 .on_hover_text(crate::i18n::tf("Clear the tab at {pos}\"", &[("pos", &format!("{pos:.2}"))]))
