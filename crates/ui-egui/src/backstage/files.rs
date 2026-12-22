@@ -71,7 +71,7 @@ fn new_tiles(app: &mut SlideApp, ui: &mut Ui, query: &str, limit: usize, blank: 
 fn starter_lang() -> lamina_engine::templates::Lang {
     match crate::i18n::current() {
         crate::i18n::Language::Es => lamina_engine::templates::Lang::Es,
-        _ => lamina_engine::templates::Lang::En,
+        crate::i18n::Language::En => lamina_engine::templates::Lang::En,
     }
 }
 

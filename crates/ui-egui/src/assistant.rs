@@ -73,7 +73,7 @@ fn look(t: &Tokens) -> Look {
 fn lang() -> Lang {
     match crate::i18n::current() {
         crate::i18n::Language::Es => Lang::Spanish,
-        _ => Lang::English,
+        crate::i18n::Language::En => Lang::English,
     }
 }
 
