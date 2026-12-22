@@ -124,6 +124,8 @@ pub struct UiState {
     /// Preferences › General: open on File › Home when Lámina starts with nothing to open, as every
     /// Nodalia office app does; off starts on a blank presentation.
     pub start_screen: bool,
+    /// Preferences › General: recent presentations show their first slide instead of an icon.
+    pub recent_thumbnails: bool,
 }
 
 impl Default for UiState {
@@ -164,6 +166,7 @@ impl Default for UiState {
             qat: qat::defaults(),
             window_controls: WindowControls::Nodalia,
             start_screen: true,
+            recent_thumbnails: true,
         }
     }
 }
