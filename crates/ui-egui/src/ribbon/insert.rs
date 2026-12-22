@@ -110,7 +110,7 @@ pub(super) fn insert(app: &mut SlideApp, ui: &mut Ui) {
         });
     });
     group(ui, |ui| {
-        big(app, ui, Icon::Comment, "Comment", "app.dialog", json!({"id": "comment"}));
+        big(app, ui, Icon::NewComment, "Comment", "app.dialog", json!({"id": "comment"}));
     });
     group(ui, |ui| {
         big(app, ui, Icon::TextBox, "Text\nBox", "insert.textBox", json!({}));

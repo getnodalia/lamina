@@ -222,7 +222,7 @@ pub(super) fn shape_format(app: &mut SlideApp, ui: &mut Ui) {
     arrange_group(app, ui);
     size_group(app, ui);
     group(ui, |ui| {
-        big(app, ui, Icon::FormatBackground, "Format\nPane", "view.pane", json!({"pane": "format"}));
+        big(app, ui, Icon::SetUpShow, "Format\nPane", "view.pane", json!({"pane": "format"}));
     });
 }
 

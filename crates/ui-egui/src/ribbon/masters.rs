@@ -61,7 +61,7 @@ pub(super) fn slide_master(app: &mut SlideApp, ui: &mut Ui) {
                 run(app, "app.browseThemeDialog", json!({}));
             }
         });
-        big(app, ui, Icon::FormatBackground, "Background\nStyles", "view.pane", json!({"pane": "background"}));
+        big(app, ui, Icon::BackgroundStyles, "Background\nStyles", "view.pane", json!({"pane": "background"}));
     });
     group(ui, |ui| {
         if big_button(ui, Icon::Close, "Close\nMaster View", true).clicked() {
@@ -91,7 +91,7 @@ pub(super) fn notes_master(app: &mut SlideApp, ui: &mut Ui) {
         }
     });
     group(ui, |ui| {
-        big(app, ui, Icon::FormatBackground, "Background\nStyles", "view.pane", json!({"pane": "background"}));
+        big(app, ui, Icon::BackgroundStyles, "Background\nStyles", "view.pane", json!({"pane": "background"}));
     });
     group(ui, |ui| {
         if big_button(ui, Icon::Close, "Close\nMaster View", true).clicked() {
@@ -137,7 +137,7 @@ pub(super) fn handout_master(app: &mut SlideApp, ui: &mut Ui) {
         });
     });
     group(ui, |ui| {
-        big(app, ui, Icon::FormatBackground, "Background\nStyles", "view.pane", json!({"pane": "background"}));
+        big(app, ui, Icon::BackgroundStyles, "Background\nStyles", "view.pane", json!({"pane": "background"}));
     });
     group(ui, |ui| {
         if big_button(ui, Icon::Close, "Close\nMaster View", true).clicked() {
