@@ -43,7 +43,14 @@ fn every_catalog_covers_the_interface() {
         }
         let catalog = super::catalog(language);
         let missing: Vec<&&str> = spanish.iter().filter(|english| !catalog.contains_key(**english)).collect();
-        assert!(missing.len() * 50 < spanish.len(), "{} misses {} of {} strings, e.g. {:?}", language.code(), missing.len(), spanish.len(), &missing[..missing.len().min(3)]);
+        assert!(
+            missing.len() * 50 < spanish.len(),
+            "{} misses {} of {} strings, e.g. {:?}",
+            language.code(),
+            missing.len(),
+            spanish.len(),
+            &missing[..missing.len().min(3)]
+        );
     }
 }
 

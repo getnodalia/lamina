@@ -154,6 +154,7 @@ app's JSON control channel (`lamina --control PORT`).
 
 | Date | What landed |
 |---|---|
+| 2026-12-22 | 0.19.0: the interface in 30 languages (28 new draft catalogs awaiting native review) |
 | 2026-12-22 | 0.18.3: the right-click menus, the gallery names and the error messages follow the interface language (Spanish); tests open the menus and check every gallery name |
 | 2026-12-21 | 0.18.1: a video or sound keeps Start Automatically, Play Across Slides and Rewind after Playing when saved as PPTX (#74): a Play effect that opens the slide, `numSld` and the media node's `fill`. A Play effect that waits for a click, a delay or another effect stays in the Animation Pane. Evidence: `media_timing` tests, saved and opened twice; `lamina-pptx` and `lamina-engine` suites on Linux. Not opened in PowerPoint; scores unchanged |
 | 2026-12-19 | 0.17.0: Preferences › General offers System, Light and Dark for the interface theme (shared `office_prefs::theme_row`); a first run follows the desktop (portal read on Linux), saved Light/Dark choices are kept. Scores unchanged. Checked with light and dark screenshots on Linux only |

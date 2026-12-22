@@ -5,9 +5,9 @@
 use serde::{Deserialize, Serialize};
 use std::{collections::HashMap, sync::OnceLock};
 
-mod es;
 #[cfg(test)]
 mod catalog_tests;
+mod es;
 
 /// The interface languages. Saved in the preferences by their code (`en`, `pt-br`, `zh-hans`…).
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
@@ -47,7 +47,38 @@ pub enum Language {
 
 impl Language {
     /// Every interface language, English first.
-    pub const ALL: [Self; 30] = [Self::En, Self::Es, Self::Ar, Self::Bg, Self::Bs, Self::Cs, Self::Da, Self::De, Self::Fi, Self::Fr, Self::He, Self::Hu, Self::Id, Self::It, Self::Ja, Self::Ka, Self::Ko, Self::Nb, Self::Nl, Self::Pl, Self::PtBr, Self::Ro, Self::Ru, Self::Sr, Self::Sv, Self::Tr, Self::Uk, Self::Vi, Self::ZhHans, Self::ZhHant];
+    pub const ALL: [Self; 30] = [
+        Self::En,
+        Self::Es,
+        Self::Ar,
+        Self::Bg,
+        Self::Bs,
+        Self::Cs,
+        Self::Da,
+        Self::De,
+        Self::Fi,
+        Self::Fr,
+        Self::He,
+        Self::Hu,
+        Self::Id,
+        Self::It,
+        Self::Ja,
+        Self::Ka,
+        Self::Ko,
+        Self::Nb,
+        Self::Nl,
+        Self::Pl,
+        Self::PtBr,
+        Self::Ro,
+        Self::Ru,
+        Self::Sr,
+        Self::Sv,
+        Self::Tr,
+        Self::Uk,
+        Self::Vi,
+        Self::ZhHans,
+        Self::ZhHant,
+    ];
 
     /// The language's code, as saved in the preferences.
     pub const fn code(self) -> &'static str {
