@@ -154,7 +154,8 @@ app's JSON control channel (`lamina --control PORT`).
 
 | Date | What landed |
 |---|---|
-| 2026-12-21 | 0.19.0: Preferences gain View and Slide Show panes, the shape of new slides and the length of the recent list. Scores unchanged |
+| 2026-12-22 | 0.20.0: Preferences gain View and Slide Show panes, the shape of new slides and the length of the recent list. Scores unchanged |
+| 2026-12-21 | 0.19.0: ribbon icons redrawn in colour and shared by command across Letra, Celdas and Lámina (`commands_shared_by_the_office_apps_use_the_suite_icons`); pens drawn in their colour; borderless active buttons; the shared zoom slider. Scores unchanged. Checked with light and dark screenshots on Linux only |
 | 2026-12-21 | 0.18.1: a video or sound keeps Start Automatically, Play Across Slides and Rewind after Playing when saved as PPTX (#74): a Play effect that opens the slide, `numSld` and the media node's `fill`. A Play effect that waits for a click, a delay or another effect stays in the Animation Pane. Evidence: `media_timing` tests, saved and opened twice; `lamina-pptx` and `lamina-engine` suites on Linux. Not opened in PowerPoint; scores unchanged |
 | 2026-12-19 | 0.17.0: Preferences › General offers System, Light and Dark for the interface theme (shared `office_prefs::theme_row`); a first run follows the desktop (portal read on Linux), saved Light/Dark choices are kept. Scores unchanged. Checked with light and dark screenshots on Linux only |
 | 2026-12-17 | 0.16.0: File screen redesign shared with Celdas and Letra (`nodalia_theme::office_file`): Home shows one row of themes and leaves templates to New; Info, Save As and Export open with a summary of the presentation; filled primary and quiet buttons replace the outlined squares; Check for Issues and Revert are action cards; the print preview stands on a sunken stage. Scores unchanged. Checked with light and dark screenshots on Linux only |
