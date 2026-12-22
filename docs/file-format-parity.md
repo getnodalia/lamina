@@ -92,7 +92,7 @@ the round trip even though Lámina doesn't model it.
 | Charts (`cx:` chartex: waterfall, funnel, treemap, sunburst, histogram, Pareto, box) | yes | yes | Unchanged parts kept, with their embedded workbook (#335); edited and new ones written from the model with a plain-chart fallback. Treemap and sunburst hierarchy levels kept; region maps kept, drawn as tiles (no map geometry) |
 | SmartArt (`dgm`) | the drawing part as a group (text laid out on its `dsp:txXfrm` rectangle), and the outline from the data model (Text Pane) | as a diagram: data model from the outline; layout, quick style and colour parts (the file's own kept until the layout is switched); the group as the cached drawing | Lámina's layout definitions are simple; a diagram without a cached drawing isn't drawn. SmartArt kept only as XML, without its relationship parts, still loses the drawing and data parts (#203) |
 | Equations (OMML, `a14:m`) | yes | yes | Laid out from the OMML (shared math layout, STIX Two Math); the OMML is written back unchanged in shapes and table cells with a plain-text fallback (PowerPoint writes a picture there). An inline equation does not break across lines |
-| Audio / video (`p14:media`, trim, fades, bookmarks) | yes | partly | Playback options lost on save (#74) |
+| Audio / video (`p14:media`, trim, fades, bookmarks, playback options) | yes | yes | Volume, mute, loop, hide, full screen, start automatically, play across slides and rewind round-trip (`media_timing` tests). A clip limited to a few slides (`numSld` 2–998) is saved as playing across all of them. Not opened in PowerPoint yet |
 | Ink (`contentPart`) | yes | as a group of freeform lines | PowerPoint sees shapes, not ink |
 | Transitions incl. p14/p15 (Vortex, Morph…) | all 48 | all 48 | `every_transition_kind_round_trips` |
 | Animations: timing tree, build paragraphs, triggers, motion paths | yes (flattened to the Animation Pane list) | yes (rebuilt) | `every_animation_effect_survives`; repeat, triggers, bounce end and rewind kept |
@@ -112,13 +112,14 @@ the round trip even though Lámina doesn't model it.
    `corpus_kinds.rs` already check open → save → reopen (parts and text) for decks we author:
    tables, charts, animations, media, sections and masters/layouts among them. Still needed:
    render checks and a PowerPoint reference render for each (owner runs PowerPoint).
-2. The round-trip losses above (#70, #74).
+2. The round-trip losses above (#70).
 3. EMF+ records inside EMF/WMF are still not drawn.
 
 ## Revision history
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-21 | minor | Media: Start Automatically, Play Across Slides and Rewind are read and written (0.18.1). Dimension score unchanged until files are opened in PowerPoint |
 | 2026-12-16 | minor | Equations (OMML) are read, drawn and written back, in shapes and table cells |
 | 2026-11-25 | minor | SVG pictures draw and insert; Print goes straight to the printer (0.4.0) |
 | 2026-11-07 | trivial | A slide-list entry whose relationship is missing is reported in `lostSlides` like an unreadable slide part, so the deck opens as a repaired copy; slide lists over 10,000 entries are refused with an import-limit error rather than silently truncated (#1910) |
