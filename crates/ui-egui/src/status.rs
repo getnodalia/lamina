@@ -70,7 +70,7 @@ pub fn status_bar(app: &mut SlideApp, ui: &mut Ui) {
         // Slider 10%–400% (log scale).
         let mut z = app.ui.zoom.unwrap_or(app.canvas_scale).clamp(0.1, 4.0);
         let mut zp = z * 100.0;
-        let s = right.add(nodalia_theme::slider::Slider::new(&mut zp, 10.0..=400.0).logarithmic(true).show_value(false).height(20.0));
+        let s = right.add(nodalia_theme::slider::Slider::new(&mut zp, 10.0..=400.0).logarithmic(true).show_value(false).width(110.0).height(18.0));
         // The status bar has no room for a visible "Zoom" label; name the slider for assistive
         // technology only, leaving its geometry unchanged. Its value is the percentage shown.
         let shown = format!("{}%", zp.round());

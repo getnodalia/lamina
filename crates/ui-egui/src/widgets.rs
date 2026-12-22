@@ -45,10 +45,28 @@ fn big_button_width(text_w: f32, split: bool) -> f32 {
     (text_w + 10.0 + if split { SPLIT_ARROW_W } else { 0.0 }).max(40.0)
 }
 
+/// Large button for a pen: the drawing shows the colour `ink` it writes in, so a red pen and a blue
+/// one are told apart before their labels are read.
+pub fn big_pen_button(ui: &mut Ui, icon: Icon, label: &str, ink: Color32, selected: bool) -> Response {
+    big_button_painted(ui, label, true, false, selected, |p, rect, t| icons::paint_pen(p, rect, icon, t.text, ink)).0
+}
+
 /// Large button; with `split`, the label row ends in a separate dropdown target (returns its
 /// response). Like Office's split buttons, the icon and the label text run the main command; only
 /// the chevron at the end of the label row opens the menu.
 pub fn big_button_ex(ui: &mut Ui, icon: Icon, label: &str, enabled: bool, split: bool, selected: bool) -> (Response, Option<Response>) {
+    big_button_painted(ui, label, enabled, split, selected, |p, rect, t| icons::paint(p, rect, icon, t.text, !enabled))
+}
+
+/// The large button around whatever `paint_icon` draws in its icon square.
+fn big_button_painted(
+    ui: &mut Ui,
+    label: &str,
+    enabled: bool,
+    split: bool,
+    selected: bool,
+    paint_icon: impl FnOnce(&egui::Painter, Rect, &Tokens),
+) -> (Response, Option<Response>) {
     let label = crate::i18n::t(label);
     let t = Tokens::get(ui.ctx());
     let font = theme::font(11.0);
@@ -77,7 +95,7 @@ pub fn big_button_ex(ui: &mut Ui, icon: Icon, label: &str, enabled: bool, split:
         painter.rect_filled(ar, CornerRadius::same(4), c);
     }
     let icon_rect = Rect::from_center_size(pos2(rect.center().x, rect.min.y + 19.0), vec2(30.0, 30.0));
-    icons::paint(&painter, icon_rect, icon, t.text, !enabled);
+    paint_icon(&painter, icon_rect, &t);
     let col = if enabled { t.text } else { t.text_faint };
     let label_rect = if split { Rect::from_min_max(rect.min, pos2(rect.max.x - SPLIT_ARROW_W, rect.max.y)) } else { rect };
     let mut y = rect.min.y + 39.0;
@@ -119,6 +137,20 @@ fn wrap_label(label: &str) -> Vec<&str> {
         }
     }
     vec![label]
+}
+
+/// The caption of a gallery tile, centred on `y`. A name wider than the tile ("Random Bars",
+/// "Aumentar y hundir") is set smaller instead of losing its first and last letters, down to a size
+/// that still reads; past that it ends in "…".
+pub fn tile_caption(p: &egui::Painter, tile: Rect, y: f32, text: &str, color: Color32) {
+    // The gap between two tiles is the caption's too, as far as the painter lets it show.
+    let room = tile.expand2(vec2(5.0, 0.0)).intersect(p.clip_rect()).width() - 1.0;
+    let natural = p.layout_no_wrap(text.to_string(), theme::font(10.0), color).size().x;
+    let size = (10.0 * room / natural.max(1.0)).clamp(8.0, 10.0);
+    let mut job = egui::text::LayoutJob::simple_singleline(text.to_string(), theme::font(size), color);
+    job.wrap = egui::text::TextWrapping::truncate_at_width(room.max(1.0));
+    let galley = p.layout_job(job);
+    p.galley(pos2(tile.center().x - galley.size().x / 2.0, y - galley.size().y / 2.0), galley, color);
 }
 
 pub fn chevron(p: &egui::Painter, c: egui::Pos2, s: f32, col: Color32) {
@@ -360,13 +392,11 @@ pub fn dropdown(ui: &mut Ui, label: &str, current: &str, width: f32, enabled: bo
     let t = Tokens::get(ui.ctx());
     let (rect, resp) = ui.allocate_exact_size(vec2(width, 22.0), if enabled { Sense::click() } else { Sense::hover() });
     let painter = ui.painter_at(rect);
-    painter.rect(
-        rect,
-        CornerRadius::same(4),
-        t.field_bg,
-        Stroke::new(1.0, if resp.hovered() { t.text_faint } else { t.border }),
-        egui::StrokeKind::Inside,
-    );
+    // Filled like the text fields beside it, a shade apart from the ribbon and with no outline.
+    painter.rect_filled(rect, CornerRadius::same(6), ui.visuals().text_edit_bg_color());
+    if resp.hovered() && enabled {
+        painter.rect_filled(rect, CornerRadius::same(6), t.hover);
+    }
     let clip = rect.shrink2(vec2(6.0, 0.0));
     painter.with_clip_rect(Rect::from_min_max(clip.min, pos2(clip.max.x - 12.0, clip.max.y))).text(
         pos2(rect.min.x + 6.0, rect.center().y),
