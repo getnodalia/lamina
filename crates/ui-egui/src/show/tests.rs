@@ -664,6 +664,57 @@ fn the_laser_and_the_pen_are_not_on_together() {
     assert!(!show.laser);
 }
 
+/// The pen of a tablet, through whole headless frames: every point it reports, with its pressure;
+/// a tap leaves a dot; its eraser end takes away the strokes it touches.
+#[test]
+fn the_shows_pen_follows_a_tablet_pen_and_its_eraser_end() {
+    use egui::{Event, Modifiers, Pen, PenTool, PointerButton};
+    let app = crate::SlideApp::new(lamina_engine::Session::with_new(), crate::Services::default());
+    let mut h = egui_kittest::Harness::builder().with_size(egui::vec2(1280.0, 800.0)).build_ui_state(
+        |ui, app: &mut crate::SlideApp| {
+            app.logic(ui.ctx());
+            app.ui(ui);
+        },
+        app,
+    );
+    h.run_steps(2);
+    h.state_mut().run("show.start", json!({})).unwrap();
+    h.run_steps(3);
+    h.state_mut().show.as_mut().unwrap().set_pen(true);
+    h.run_steps(2);
+    let pen = |tool, pressure: f32| Event::Pen(Some(Pen { tool, in_contact: pressure > 0.0, pressure: Some(pressure), ..Default::default() }));
+    let button = |pos, pressed| Event::PointerButton { pos, button: PointerButton::Primary, pressed, modifiers: Modifiers::NONE };
+    let stroke = |h: &mut egui_kittest::Harness<'static, crate::SlideApp>, tool, from: Pos2, to: Pos2, points: usize| {
+        for e in [pen(tool, 0.0), Event::PointerMoved(from)] {
+            h.event(e);
+        }
+        h.run_steps(1);
+        for e in [pen(tool, 0.5), button(from, true)] {
+            h.event(e);
+        }
+        h.run_steps(1);
+        for k in 1..=points {
+            let t = k as f32 / points as f32;
+            h.event(pen(tool, 0.5 + t / 2.0));
+            h.event(Event::PointerMoved(from.lerp(to, t)));
+        }
+        h.run_steps(1);
+        for e in [pen(tool, 0.0), button(to, false)] {
+            h.event(e);
+        }
+        h.run_steps(1);
+    };
+    stroke(&mut h, PenTool::Tip, pos2(400.0, 300.0), pos2(800.0, 300.0), 20);
+    stroke(&mut h, PenTool::Tip, pos2(400.0, 500.0), pos2(400.0, 500.0), 0);
+    let strokes = h.state().show.as_ref().unwrap().strokes.clone();
+    assert_eq!(strokes.iter().map(Vec::len).collect::<Vec<_>>(), [21, 1], "every point of the drag, and the dot of the tap");
+    assert!(strokes[0].windows(2).all(|p| p[0].1 < p[1].1 && p[0].0.x < p[1].0.x), "each with its pressure: {strokes:?}");
+    // Down through the line in one frame, clear of the dot.
+    stroke(&mut h, PenTool::Eraser, pos2(600.0, 200.0), pos2(600.0, 400.0), 40);
+    let left = &h.state().show.as_ref().unwrap().strokes;
+    assert_eq!(left.iter().map(Vec::len).collect::<Vec<_>>(), [1], "the line is gone, the dot stays");
+}
+
 fn deck_with_first_animation(start: lamina_model::anim::AnimStart) -> Presentation {
     let mut s = lamina_engine::Session::with_new();
     s.execute("slide.new", &json!({})).unwrap();

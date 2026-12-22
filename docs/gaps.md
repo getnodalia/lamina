@@ -317,7 +317,8 @@ Detail in [hardware-parity.md](hardware-parity.md).
 - **Software-only video decode**; PowerPoint uses VideoToolbox/Media Foundation. 8–14 h (copy
   Toma's hardware decode).
 - **No pen tilt and no pinch-zoom** (it does not keep the point under the pointer). Pen pressure
-  scales ink width when the pointer reports it (a mouse or a missing reading stays at the pen
+  scales ink width on Windows, macOS, Linux and the web, at every point the pen reports, and its eraser
+  end erases (through Nodalia UI 0.3.0; tested with simulated pens only; a mouse stays at the pen
   width; a stroke saved as a flat `0.5` still draws at the pen width). A two-finger twist rotates
   the selected shapes, and a trackpad swipe turns the page when the slide fits the window and
   during the show. 2–4 h.
@@ -362,6 +363,7 @@ Detail in [localization-parity.md](localization-parity.md).
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-22 | minor | Pens: pressure on macOS and Linux, every point of a stroke, the eraser end, the dot of a tap, pressure in the slide show's pen |
 | 2026-12-21 | minor | Closed: media playback options lost on a PPTX save (#74). Start Automatically, Play Across Slides and Rewind now round-trip like the others (0.18.1) |
 | 2026-12-16 | minor | Equations: drawn as mathematics, kept on save, inserted from linear text; the entry now lists what is left (in-place editing, line breaks, web font) |
 | 2026-11-25 | minor | SVG pictures (draw, insert, PowerPoint icons) and charts from a spreadsheet land and Print goes straight to the printer (0.4.0); the SVG gap is closed, the print gap narrowed |

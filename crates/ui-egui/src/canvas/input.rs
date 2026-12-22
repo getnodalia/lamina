@@ -107,7 +107,7 @@ pub(super) fn pointer(app: &mut SlideApp, ui: &Ui, resp: &egui::Response, xf: Xf
         return;
     }
     let p = xf.to_slide(pos);
-    let pressure = reported_pressure(ui);
+    let pressure = ui.input(|i| i.pointer_path().last().and_then(egui::PointerPathPoint::pressure));
     let ev = |kind| PointerEvent { kind, x: p.x, y: p.y, mods: m, tol, pressure };
     let primary = ui.input(|i| i.pointer.primary_pressed());
     if resp.hovered() && !app.session.tool.dragging() {
@@ -117,6 +117,10 @@ pub(super) fn pointer(app: &mut SlideApp, ui: &Ui, resp: &egui::Response, xf: Xf
     let r = if secondary && !app.session.tool.dragging() {
         // Select what's under the pointer before the context menu opens (on release).
         app.session.pointer(ev(PointerKind::ContextClick))
+    } else if matches!(app.session.tool.kind, ToolKind::Ink { .. })
+        && (primary || !app.session.tool.dragging() || ui.input(|i| i.pointer.primary_down() || i.pointer.primary_released()))
+    {
+        ink(app, ui, resp, xf, (tol, m))
     } else if resp.triple_clicked() {
         app.session.pointer(ev(PointerKind::TripleClick))
     } else if resp.double_clicked() {
@@ -171,18 +175,28 @@ pub(super) fn pointer(app: &mut SlideApp, ui: &Ui, resp: &egui::Response, xf: Xf
     }
 }
 
-/// Pressure from a touch or pen this frame (`0..=1`). A mouse reports none.
-fn reported_pressure(ui: &Ui) -> Option<f32> {
-    ui.input(|i| {
-        i.events.iter().rev().find_map(|e| match e {
-            egui::Event::Touch { force: Some(f), phase, .. }
-                if matches!(phase, egui::TouchPhase::Start | egui::TouchPhase::Move) && f.is_finite() =>
-            {
-                Some(f.clamp(0.0, 1.0))
-            }
-            _ => None,
-        })
-    })
+/// A pen, the highlighter or the ink eraser in hand: every point the pointer goes through, each
+/// with the pressure of its moment. One point per frame would put corners in the stroke.
+fn ink(app: &mut SlideApp, ui: &Ui, resp: &egui::Response, xf: Xf, (tol, mods): (f64, Mods)) -> lamina_engine::Result<serde_json::Value> {
+    use egui::{
+        PointerButton::Primary,
+        PointerPathKind::{Moved, Pressed, Released},
+    };
+    let mut done = serde_json::Value::Null;
+    for q in ui.input(egui::InputState::pointer_path) {
+        let kind = match q.kind {
+            Pressed(Primary) if resp.hovered() && !app.session.tool.dragging() => PointerKind::Down,
+            Moved if app.session.tool.dragging() => PointerKind::Drag,
+            Released(Primary) if app.session.tool.dragging() => PointerKind::Up,
+            _ => continue,
+        };
+        if kind == PointerKind::Down {
+            app.session.tool.eraser_end = q.is_eraser();
+        }
+        let p = xf.to_slide(q.pos);
+        done = app.session.pointer(PointerEvent { kind, x: p.x, y: p.y, mods, tol, pressure: q.pressure() })?;
+    }
+    Ok(done)
 }
 
 /// The resize cursor for `handle` of shape `id`: the handle's resize axis is computed in the

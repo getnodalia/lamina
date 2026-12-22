@@ -254,7 +254,8 @@ impl Session {
                 return Ok(Value::Null);
             }
             ToolKind::Ink { mode, .. } => {
-                if mode == "eraser" {
+                if mode == "eraser" || self.tool.eraser_end {
+                    self.tool.drag = Some(Drag::Erase { erased: false });
                     return self.erase_at(p, tol);
                 }
                 let sample = self.ink_sample(p);
@@ -560,8 +561,12 @@ impl Session {
                 self.tool.drag = Some(Drag::Freeform { mode, points, pressed: false });
                 return Ok(Value::Null);
             }
-            Some(Drag::Ink { points }) => {
+            Some(Drag::Ink { mut points }) => {
                 self.tool.ink_preview.clear();
+                // A tap leaves a dot: the one on an i.
+                if let [dot] = points[..] {
+                    points.push(dot);
+                }
                 if points.len() > 1 {
                     self.begin("Ink");
                     out = self.add_ink(points)?;

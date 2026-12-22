@@ -193,6 +193,8 @@ pub fn ui(app: &mut SlideApp, ui: &mut Ui) {
     finish(app, show, &f, out.keep);
 }
 
+/// How wide the slide show's pen draws, in screen points.
+const PEN_WIDTH: f32 = 3.0;
 /// Longest side of an All slides thumbnail sent to the web presenter window (#1866).
 const REMOTE_THUMB: f64 = 96.0;
 
@@ -702,16 +704,11 @@ fn draw_pen_and_hints(ui: &mut Ui, show: &mut Show, f: &Fr, painter: &egui::Pain
         resp.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, true, crate::i18n::t("Pen")));
     }
     if show.pen {
-        if resp.drag_started() {
-            show.strokes.push(vec![]);
-        }
         let uv = show.zoom_uv();
-        if resp.dragged()
-            && let Some(p) = resp.interact_pointer_pos()
-            && let Some((nx, ny)) = norm_on_slide(srect, uv, p)
-            && let Some(s) = show.strokes.last_mut()
-        {
-            s.push(pos2(nx, ny));
+        if resp.drag_started() || resp.dragged() || resp.drag_stopped() {
+            for q in ctx.input(egui::InputState::pointer_path) {
+                show.draw(q, norm_on_slide(srect, uv, q.pos).map(|(x, y)| pos2(x, y)));
+            }
         }
         ctx.set_cursor_icon(egui::CursorIcon::Crosshair);
     } else if show.laser {
@@ -729,8 +726,20 @@ fn draw_pen_and_hints(ui: &mut Ui, show: &mut Show, f: &Fr, painter: &egui::Pain
     let pen_col = theme::to_color32(doc.show.pen_color);
     let uv = show.zoom_uv();
     for s in &show.strokes {
-        let pts: Vec<Pos2> = s.iter().map(|q| slide_to_screen(srect, uv, q.x, q.y)).collect();
-        painter.add(egui::Shape::line(pts, Stroke::new(3.0, pen_col)));
+        let at = |(q, pressure): &(Pos2, f32)| (slide_to_screen(srect, uv, q.x, q.y), PEN_WIDTH * pressure.max(0.15));
+        if s.iter().all(|(_, pressure)| *pressure == 1.0) {
+            painter.add(egui::Shape::line(s.iter().map(|q| at(q).0).collect(), Stroke::new(PEN_WIDTH, pen_col)));
+        } else {
+            for pair in s.windows(2) {
+                let [a, b] = pair else { continue };
+                let ((a, wa), (b, wb)) = (at(a), at(b));
+                painter.line_segment([a, b], Stroke::new((wa + wb) / 2.0, pen_col));
+            }
+        }
+        // Round ends, and the dot of a tap.
+        for (p, w) in s.first().into_iter().chain(s.last()).map(at) {
+            painter.circle_filled(p, w / 2.0, pen_col);
+        }
     }
     if show.laser
         && !show.ended
