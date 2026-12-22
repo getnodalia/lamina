@@ -74,6 +74,7 @@ pub fn show(app: &mut SlideApp, ui: &mut Ui) {
                 });
             });
             ui.add_space(6.0);
+            fill_buttons(ui, t.text_field);
             egui::ScrollArea::vertical().auto_shrink([false, false]).show(ui, |ui| match pane.as_str() {
                 "format" => format_shape(app, ui),
                 "background" => background(app, ui),
@@ -87,6 +88,13 @@ pub fn show(app: &mut SlideApp, ui: &mut Ui) {
                 _ => {}
             });
         });
+}
+
+/// Buttons drawn in `ui` stand on a fill of their own. The ribbon's are bare until the pointer is on
+/// them, but in a pane a bare button reads as a line of text.
+fn fill_buttons(ui: &mut Ui, fill: Color32) {
+    ui.visuals_mut().widgets.inactive.weak_bg_fill = fill;
+    ui.spacing_mut().button_padding = vec2(10.0, 4.0);
 }
 
 fn run(app: &mut SlideApp, id: &str, p: Value) {
@@ -146,6 +154,37 @@ mod tests {
     use lamina_engine::Session;
     use lamina_model::{ColorRef, Fill, ShapeId};
     use serde_json::json;
+
+    /// Every button of a pane has a fill and no outline (Nodalia Design: a thin outline is never a
+    /// button's edge).
+    #[test]
+    fn pane_buttons_have_a_fill_and_no_outline() {
+        for (pane, label) in [("selection", "Show All"), ("selection", "Hide All"), ("background", "Reset Background"), ("comments", "+ New Comment")]
+        {
+            let mut app = SlideApp::new(Session::with_new(), Services::default());
+            app.ui.pane = Some(pane.into());
+            let mut h = Harness::builder().with_size(egui::vec2(1400.0, 900.0)).build_ui_state(
+                |ui, app: &mut SlideApp| {
+                    app.logic(ui.ctx());
+                    app.ui(ui);
+                },
+                app,
+            );
+            h.run_steps(3);
+            let button = h.get_by_label(label).rect();
+            let mut filled = false;
+            for s in &h.output().shapes {
+                if let egui::Shape::Rect(r) = &s.shape
+                    && r.rect.expand(1.0).contains_rect(button)
+                    && button.expand(1.0).contains_rect(r.rect)
+                {
+                    assert!(r.stroke.is_empty(), "{label} is outlined");
+                    filled |= r.fill.a() == 255;
+                }
+            }
+            assert!(filled, "{label} has no fill");
+        }
+    }
 
     use super::{fill_transparency_to_apply, solid_fill_transparency_percent};
     use crate::{Services, SlideApp};
