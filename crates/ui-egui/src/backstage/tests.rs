@@ -559,6 +559,32 @@ fn the_start_screen_is_file_home() {
     assert!(h.state().backstage.is_none());
 }
 
+/// A recent presentation shows its first slide, also when another one in the list is gone.
+#[test]
+fn a_missing_recent_file_does_not_hide_the_thumbnails_of_the_others() {
+    let dir = temp_dir("thumbs");
+    let deck = dir.join("deck.pptx");
+    let mut session = Session::new();
+    lamina_engine::sample::open_sample(&mut session).unwrap();
+    session.execute("file.saveAs", &json!({ "path": deck })).unwrap();
+    let mut app = SlideApp::new(Session::new(), Services::default());
+    app.ui.recent = vec![deck.to_string_lossy().into(), dir.join("gone.pptx").to_string_lossy().into()];
+    let mut h = harness(app);
+    assert_eq!(page(&h), Some(Page::Home));
+    for _ in 0..500 {
+        if crate::recent_thumbs::textures() > 0 {
+            break;
+        }
+        std::thread::sleep(std::time::Duration::from_millis(20));
+        h.run_steps(1);
+    }
+    assert_eq!(crate::recent_thumbs::textures(), 1);
+    // And it stays on the next frames.
+    h.run_steps(3);
+    assert_eq!(crate::recent_thumbs::textures(), 1);
+    let _ = std::fs::remove_dir_all(&dir);
+}
+
 /// The start screen is not a hidden slide: typing, pasting and IME events must not create or
 /// edit a presentation while the File-tab navigation keys still work.
 #[test]
