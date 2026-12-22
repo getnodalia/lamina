@@ -98,6 +98,12 @@ pub struct UiState {
     /// Set Up Slide Show ▸ Keep mouse cursor visible: full-screen shows never hide a still pointer,
     /// for decks with clickable choices (#1445).
     pub show_keep_cursor: bool,
+    /// Preferences › Slide Show: end on a black slide; off, the show closes after the last slide.
+    pub show_end_screen: bool,
+    /// Preferences › View: the wheel turns slides when the whole slide fits in the window.
+    pub wheel_turns_slides: bool,
+    /// How many presentations the recent list remembers.
+    pub recent_limit: usize,
     pub ui_scale: f32,
     /// Format Shape pane: tab (`fill`, `effects`, `size`, `picture`, `text`).
     pub format_tab: String,
@@ -145,6 +151,9 @@ impl Default for UiState {
             recent: vec![],
             presenter_view: true,
             show_keep_cursor: false,
+            show_end_screen: true,
+            wheel_turns_slides: true,
+            recent_limit: RECENT_MAX,
             ui_scale: 1.0,
             format_tab: "fill".into(),
             smartart_row: 0,
@@ -186,13 +195,17 @@ impl UiState {
         self.pane = self.pane.filter(short);
         self.recent.retain(|p| !p.is_empty() && p.len() <= 4096 && !p.contains('\0'));
         self.recent.dedup();
-        self.recent.truncate(RECENT_MAX);
+        self.recent_limit = self.recent_limit.clamp(*RECENT_RANGE.start(), *RECENT_RANGE.end());
+        self.recent.truncate(self.recent_limit);
         self
     }
 }
 
-/// How many recent files File › Open and Home list.
+/// How many recent files File › Open and Home list, unless Preferences says otherwise.
 pub const RECENT_MAX: usize = 12;
+
+/// The lengths of the recent list Preferences offers.
+pub const RECENT_RANGE: std::ops::RangeInclusive<usize> = 4..=50;
 
 /// The live target/selection stamp used to detect a new application interruption without
 /// discarding the retired composition's origin. Owner is optional because an interruption can

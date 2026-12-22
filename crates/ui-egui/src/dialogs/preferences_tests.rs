@@ -177,3 +177,65 @@ fn an_older_settings_file_keeps_its_explicit_theme() {
     let old: crate::UiState = serde_json::from_value(state).unwrap();
     assert!(!old.system_theme);
 }
+
+/// The View and Slide Show switches, the shape of new slides and the recent list change what the
+/// app does, and Cancel puts every one back.
+#[test]
+fn the_view_show_and_recent_settings_work_and_cancel_restores_them() {
+    let mut h = harness();
+    h.state_mut().ui.recent = vec!["/tmp/a.pptx".into()];
+    let before = h.state().ui.clone();
+    open_options(&mut h);
+    for (section, labels) in [
+        ("View", &["Show the rulers", "Show the notes below the slide", "Turn slides with the mouse wheel when the slide fits"][..]),
+        ("Slide Show", &["Use Presenter View with a second screen", "Keep mouse cursor visible", "End with a black slide"][..]),
+        ("Save", &["Clear the recent list"][..]),
+    ] {
+        pane(&mut h, section);
+        for label in labels {
+            h.query_by_label(label).unwrap_or_else(|| panic!("{label} is there")).click();
+            h.run_steps(1);
+        }
+    }
+    h.state_mut().ui.recent_limit = 5;
+    h.state_mut().session.prefs.new_standard = true;
+    let ui = h.state().ui.clone();
+    assert_eq!((ui.ruler, ui.notes, ui.wheel_turns_slides), (!before.ruler, !before.notes, false));
+    assert_eq!((ui.presenter_view, ui.show_keep_cursor, ui.show_end_screen), (false, true, false));
+    assert!(ui.recent.is_empty());
+
+    h.query_by_label("Cancel").expect("the Cancel button is there").click();
+    h.run_steps(2);
+    let ui = &h.state().ui;
+    assert_eq!((ui.ruler, ui.notes, ui.wheel_turns_slides), (before.ruler, before.notes, true));
+    assert_eq!((ui.presenter_view, ui.show_keep_cursor, ui.show_end_screen), (true, false, true));
+    assert_eq!((ui.recent_limit, ui.recent.len()), (before.recent_limit, 1));
+    assert!(!h.state().session.prefs.new_standard);
+}
+
+/// New presentations take the shape chosen in Preferences unless the command names a size.
+#[test]
+fn new_presentations_take_the_shape_in_preferences() {
+    let mut app = SlideApp::new(Session::with_new(), Services::default());
+    app.session.prefs.new_standard = true;
+    app.run("file.new", json!({})).unwrap();
+    assert_eq!(app.session.active().unwrap().doc.slide_size, lamina_model::defaults::STANDARD);
+    app.run("file.new", json!({"size": [960, 540]})).unwrap();
+    assert_eq!(app.session.active().unwrap().doc.slide_size, lamina_model::defaults::WIDE);
+}
+
+/// Without the end screen, going past the last slide closes the show.
+#[test]
+fn a_show_without_the_end_screen_closes_after_the_last_slide() {
+    for (end_screen, open) in [(true, true), (false, false)] {
+        let mut h = harness();
+        h.state_mut().ui.show_end_screen = end_screen;
+        h.state_mut().start_show(0, false);
+        h.run_steps(2);
+        for _ in 0..h.state().session.active().unwrap().doc.slides.len() {
+            h.key_press(egui::Key::ArrowRight);
+            h.run_steps(2);
+        }
+        assert_eq!(h.state().show.is_some(), open, "end screen {end_screen}");
+    }
+}
