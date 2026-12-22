@@ -126,10 +126,14 @@ fn recent_list(app: &mut SlideApp, ui: &mut Ui, query: &str, limit: usize) {
         return;
     }
     let width = ui.available_width().min(CONTENT_W);
+    let thumbnails = app.ui.recent_thumbnails && !cfg!(target_arch = "wasm32");
+    // With thumbnails the rows are taller and their text starts after a slide's width, for the
+    // files that have none too, so the names stay in one column.
+    let (row_h, text_x) = if thumbnails { (54.0, 88.0) } else { (44.0, 44.0) };
     for path in list {
         let missing = !app.recent_exists(&path);
         let (name, folder) = split_path(&path);
-        let (rect, resp) = ui.allocate_exact_size(vec2(width, 44.0), Sense::click());
+        let (rect, resp) = ui.allocate_exact_size(vec2(width, row_h), Sense::click());
         resp.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, true, &name));
         let p = ui.painter();
         if resp.hovered() {
@@ -141,9 +145,17 @@ fn recent_list(app: &mut SlideApp, ui: &mut Ui, query: &str, limit: usize) {
         let visible_right = rect.right().min(ui.clip_rect().right() - 6.0);
         {
             let p = ui.painter();
-            icons::paint(p, Rect::from_center_size(pos2(rect.left() + 20.0, rect.center().y), vec2(22.0, 22.0)), Icon::Slide, ink, false);
-            p.text(pos2(rect.left() + 44.0, rect.center().y - 8.0), Align2::LEFT_CENTER, &name, theme::font(13.0), ink);
-            p.text(pos2(rect.left() + 44.0, rect.center().y + 9.0), Align2::LEFT_CENTER, &folder, theme::font(11.0), t.text_dim);
+            let mark = pos2(rect.left() + text_x / 2.0 - 2.0, rect.center().y);
+            match crate::recent_thumbs::get(ui.ctx(), &path, thumbnails && !missing) {
+                Some((id, size)) if size.x > 0.0 && size.y > 0.0 => {
+                    let at = Rect::from_center_size(mark, size * (72.0 / size.x).min(42.0 / size.y));
+                    p.image(id, at, Rect::from_min_max(pos2(0.0, 0.0), pos2(1.0, 1.0)), egui::Color32::WHITE);
+                    p.rect_stroke(at, 2.0, egui::Stroke::new(1.0, t.separator), egui::StrokeKind::Outside);
+                }
+                _ => icons::paint(p, Rect::from_center_size(mark, vec2(22.0, 22.0)), Icon::Slide, ink, false),
+            }
+            p.text(pos2(rect.left() + text_x, rect.center().y - 8.0), Align2::LEFT_CENTER, &name, theme::font(13.0), ink);
+            p.text(pos2(rect.left() + text_x, rect.center().y + 9.0), Align2::LEFT_CENTER, &folder, theme::font(11.0), t.text_dim);
             // A missing file says so before it is clicked (#172).
             if missing {
                 p.text(pos2(visible_right - 82.0, rect.center().y), Align2::RIGHT_CENTER, "(missing)", theme::font(11.0), t.text_dim);

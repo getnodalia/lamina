@@ -362,7 +362,7 @@ Detail in [localization-parity.md](localization-parity.md).
 
 | Date | Change | Summary |
 |---|---|---|
-| 2026-12-21 | minor | Closed: media playback options lost on a PPTX save (#74). Start Automatically, Play Across Slides and Rewind now round-trip like the others (0.17.1) |
+| 2026-12-21 | minor | Closed: media playback options lost on a PPTX save (#74). Start Automatically, Play Across Slides and Rewind now round-trip like the others (0.18.1) |
 | 2026-12-16 | minor | Equations: drawn as mathematics, kept on save, inserted from linear text; the entry now lists what is left (in-place editing, line breaks, web font) |
 | 2026-11-25 | minor | SVG pictures (draw, insert, PowerPoint icons) and charts from a spreadsheet land and Print goes straight to the printer (0.4.0); the SVG gap is closed, the print gap narrowed |
 | 2026-11-02 | trivial | Run alternate-language metadata now survives native and PPTX saves; UI and proofing gaps remain; scores unchanged |

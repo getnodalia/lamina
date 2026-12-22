@@ -119,7 +119,7 @@ the round trip even though Lámina doesn't model it.
 
 | Date | Change | Summary |
 |---|---|---|
-| 2026-12-21 | minor | Media: Start Automatically, Play Across Slides and Rewind are read and written (0.17.1). Dimension score unchanged until files are opened in PowerPoint |
+| 2026-12-21 | minor | Media: Start Automatically, Play Across Slides and Rewind are read and written (0.18.1). Dimension score unchanged until files are opened in PowerPoint |
 | 2026-12-16 | minor | Equations (OMML) are read, drawn and written back, in shapes and table cells |
 | 2026-11-25 | minor | SVG pictures draw and insert; Print goes straight to the printer (0.4.0) |
 | 2026-11-07 | trivial | A slide-list entry whose relationship is missing is reported in `lostSlides` like an unreadable slide part, so the deck opens as a repaired copy; slide lists over 10,000 entries are refused with an import-limit error rather than silently truncated (#1910) |
