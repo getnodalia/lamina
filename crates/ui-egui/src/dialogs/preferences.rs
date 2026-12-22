@@ -135,6 +135,16 @@ fn general_pane(app: &mut SlideApp, ui: &mut egui::Ui, d: &mut Dialog, lang: cra
     });
     ui.add_space(10.0);
     office_prefs::toggle(ui, look, lang.tr("Show the Start screen when Lámina starts"), None, &mut app.ui.start_screen);
+    office_prefs::toggle(ui, look, lang.tr("Show thumbnails of recent files"), None, &mut app.ui.recent_thumbnails);
+    // The browser build has no files, so no cache either.
+    if !cfg!(target_arch = "wasm32") {
+        ui.horizontal(|ui| {
+            if ui.button(lang.tr("Clear thumbnail cache")).clicked() {
+                crate::recent_thumbs::clear();
+            }
+            ui.label(egui::RichText::new(crate::recent_thumbs::cache_size()).weak());
+        });
+    }
 }
 
 /// The unit the rulers and size fields show, snapping and guides, the grid, and the undo depth.

@@ -2,9 +2,9 @@
 //! looked at in light and dark without a display.
 //!
 //! `cargo run -p lamina-ui-egui --example snapshot -- [--sample] [--dark] [--spanish] [--tab View] [--file-page info] [--dialog id] [--size 1440x900]
-//!  [--scale 1] [--app 'id={json}']… [--cmd 'id={json}']… [--click 'label']… out.png`
+//!  [--scale 1] [--app 'id={json}']… [--cmd 'id={json}']… [--click 'label']… [--recent file]… out.png`
 //! (each `--app` runs an app command, e.g. `app.preferences={"pane":"editing"}`; each `--cmd` runs an engine command first; each
-//! `--click` clicks the widget with that accessible label once the window is drawn)
+//! `--click` clicks the widget with that accessible label once the window is drawn; each `--recent` lists a recent file)
 
 use lamina_engine::Session;
 use lamina_ui_egui::{Services, SlideApp};
@@ -23,6 +23,7 @@ fn main() {
     let mut cmds: Vec<String> = Vec::new();
     let mut clicks: Vec<String> = Vec::new();
     let mut app_cmds: Vec<String> = Vec::new();
+    let mut recent: Vec<String> = Vec::new();
     let mut i = 0;
     while i < args.len() {
         match args[i].as_str() {
@@ -54,6 +55,10 @@ fn main() {
             "--click" => {
                 i += 1;
                 clicks.extend(args.get(i).cloned());
+            }
+            "--recent" => {
+                i += 1;
+                recent.extend(args.get(i).cloned());
             }
             "--app" => {
                 i += 1;
@@ -94,6 +99,7 @@ fn main() {
                     app.ui.brightness = lamina_ui_egui::theme::Brightness::Dark;
                     app.ui.system_theme = false;
                 }
+                app.ui.recent = recent.clone();
                 if let Some(tab) = tab {
                     app.ui.tab = tab;
                 }
@@ -119,6 +125,11 @@ fn main() {
             },
         );
     harness.run_steps(8);
+    // The thumbnails of the recent files are drawn on another thread.
+    for _ in &recent {
+        std::thread::sleep(std::time::Duration::from_millis(700));
+        harness.run_steps(2);
+    }
     for label in &clicks {
         use egui_kittest::kittest::Queryable as _;
         match harness.query_by_label(label) {
