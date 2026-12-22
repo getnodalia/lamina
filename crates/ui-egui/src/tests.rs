@@ -1737,11 +1737,9 @@ fn status_zoom_slider_is_named_without_growing_the_status_bar() {
         let mut zoom = harness.query_all_by_role_and_label(egui::accesskit::Role::Slider, "Zoom");
         let rect = zoom.next().unwrap_or_else(|| panic!("a named Zoom slider at {size:?}")).rect();
         assert!(zoom.next().is_none(), "exactly one Zoom slider");
-        // egui 0.37's slider uses its own `slider_width` and the theme's control height
-        // (22 px), not the old hard-coded 110x18. Assert that real, shared geometry so the
-        // status row stays consistent with every other control instead of loosening a bound.
-        let style = harness.ctx.global_style();
-        let (expected_w, expected_h) = (style.spacing.slider_width, style.spacing.interact_size.y);
+        // The shared `slider_width`, and the 20-point capsule: the height of the view buttons
+        // beside it, which leaves the row some air.
+        let (expected_w, expected_h) = (harness.ctx.global_style().spacing.slider_width, 20.0);
         assert!(
             (rect.width() - expected_w).abs() <= 0.5 && (rect.height() - expected_h).abs() <= 0.5,
             "the status-bar slider uses the shared {expected_w}x{expected_h} control size at {size:?}: {rect:?}"
