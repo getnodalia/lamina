@@ -152,6 +152,7 @@ icons! {
     HighlighterPen => "highlighter-pen",
     Eraser => "eraser",
     LassoSelect => "lasso-select",
+    SelectTool => "select-tool",
     InkToShape => "ink-to-shape",
     InkToText => "ink-to-text",
     InkToMath => "ink-to-math",
@@ -191,6 +192,7 @@ icons! {
     Coach => "coach",
     // Review
     Spelling => "spelling",
+    Replace => "replace",
     Thesaurus => "thesaurus",
     Accessibility => "accessibility",
     Translate => "translate",
@@ -366,6 +368,15 @@ pub fn paint(painter: &egui::Painter, rect: egui::Rect, icon: Icon, ink: egui::C
     draw(&pen, icon);
 }
 
+/// Paints the drawing tool `icon` in the colour it writes with.
+pub fn paint_pen(painter: &egui::Painter, rect: egui::Rect, icon: Icon, ink: egui::Color32, color: egui::Color32) {
+    let size = rect.width().min(rect.height());
+    let square = egui::Rect::from_center_size(rect.center(), vec2(size, size));
+    if !nodalia_theme::icons::composed::paint_tinted(painter, square, icon.ndl_name(), color, ink) {
+        paint(painter, rect, icon, ink, false);
+    }
+}
+
 /// A status-bar icon: the NDL glyph in one ink, regular weight, so a row of small icons reads as a
 /// set (the composed colour drawings are for the ribbon). Falls back to the in-code drawing.
 pub fn paint_plain(painter: &egui::Painter, rect: egui::Rect, icon: Icon, ink: egui::Color32) {
@@ -420,13 +431,12 @@ impl Icon {
             "date-time" => "calendar",
             "decrease-indent" => "outdent",
             "delete-comment" => "comment-delete",
-            "design-ideas" => "sparkle",
+            "design-ideas" => "bulb",
             "distribute-h" => "distribute",
             "distribute-v" => "distribute-vertical",
             "duration" => "clock",
             "edit-data" => "table",
             "edit-shape" => "anchor-point",
-            "effect-options" => "properties",
             "expand" => "chevron-down",
             "eye" => "view",
             "fit-small" => "fit",
@@ -437,8 +447,7 @@ impl Icon {
             "font-grow" => "grow-font",
             "font-shrink" => "shrink-font",
             "fonts" => "text",
-            "format-background" => "page-color",
-            "header-footer" => "header",
+            "format-background" => "fill",
             "highlighter-pen" => "highlight",
             "icons" => "insert-icon",
             "increase-indent" => "indent",
@@ -453,7 +462,7 @@ impl Icon {
             "language" => "globe",
             "lasso-select" => "lasso",
             "loop" => "repeat",
-            "macros" => "code",
+            "macros" => "macro",
             "merge-shapes" => "pathfinder-unite",
             "models-3d" => "cube",
             "more" => "more-horizontal",
@@ -467,6 +476,7 @@ impl Icon {
             "open-folder" => "open",
             "picture" => "image",
             "presenter-view" => "monitor",
+            "preview" => "play",
             "prev-comment" => "comment-previous",
             "quick-styles" => "styles",
             "read-only" => "lock",
@@ -478,10 +488,11 @@ impl Icon {
             "screen-recording" => "record",
             "screenshot" => "camera",
             "selection-pane" => "layers",
+            "select-tool" => "select",
             "send-to-back" => "move-bottom",
             "set-up-show" => "settings",
             "shading" => "fill",
-            "shape-effects" => "appearance",
+            "shape-effects" => "sparkle",
             "shape-fill" => "fill",
             "shape-outline" => "stroke-weight",
             "show-comments" => "comments",
@@ -502,7 +513,7 @@ impl Icon {
             "view-reading-small" => "view-reading",
             "view-show-small" => "present",
             "view-sorter-small" => "view-sorter",
-            "zoom-glass" => "search",
+            "zoom-glass" => "zoom",
             "zoom-in" => "zoom",
             _ => name,
         }
@@ -547,5 +558,31 @@ mod tests {
     fn triangulates_concave_polygon() {
         let pts: Vec<Pos2> = star_pts((0.0, 0.0), 10.0, 4.0, 5, 0.0).into_iter().map(|(x, y)| pos2(x, y)).collect();
         assert_eq!(triangulate(&pts).len(), pts.len() - 2);
+    }
+
+    /// Letra, Celdas and Lámina draw the same command with the same icon. This table is the same in
+    /// the three apps: change it in all of them or in none.
+    #[test]
+    fn commands_shared_by_the_office_apps_use_the_suite_icons() {
+        for (ndl, icon) in [
+            ("comment-add", Icon::NewComment),
+            ("comment-delete", Icon::DeleteComment),
+            ("comment-previous", Icon::PrevComment),
+            ("comment-next", Icon::NextComment),
+            ("comments", Icon::ShowComments),
+            ("accessibility", Icon::Accessibility),
+            ("window", Icon::NewWindow),
+            ("replace", Icon::Replace),
+            ("word-art", Icon::WordArt),
+            ("special-character", Icon::Symbol),
+            ("zoom", Icon::ZoomGlass),
+            ("eraser", Icon::Eraser),
+            ("macro", Icon::Macros),
+            ("insert-icon", Icon::Icons),
+            ("text-box", Icon::TextBox),
+            ("spellcheck", Icon::Spelling),
+        ] {
+            assert_eq!(icon.ndl_name(), ndl, "{icon:?}");
+        }
     }
 }

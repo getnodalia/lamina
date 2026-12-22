@@ -58,7 +58,7 @@ pub(super) fn design(app: &mut SlideApp, ui: &mut Ui) {
         if let Some(n) = pick.and_then(|i| names.get(i)) {
             run(app, "design.theme", json!({"name": n}));
         }
-        if small_button(ui, Icon::Themes, "Browse for Themes…", enabled(app, "design.browseTheme"), false).clicked() {
+        if small_button(ui, Icon::OpenFolder, "Browse for Themes…", enabled(app, "design.browseTheme"), false).clicked() {
             run(app, "app.browseThemeDialog", json!({}));
         }
     });
