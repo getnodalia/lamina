@@ -1,0 +1,2634 @@
+# Georgian (ka) interface catalog. Format: english<TAB>translation, \n \t \\ are escapes.
+# Written from the meaning of the English source; product and technology names stay as they are.
+#
+   Height	სიმაღლე
+   Width	სიგანე
+  Fixed date (empty = update automatically):	ფიქსირებული თარიღი (ცარიელი = ავტომატური განახლება):
+  Footer text:	ქვედა კოლონტიტულის ტექსტი:
+  Format:	ფორმატი:
+ (Repaired)	(შეკეთებული)
+ (centre)	(ცენტრი)
+ (not checked)	(არ არის მონიშნული)
+ (notes)	(შენიშვნები)
+ above centre	ცენტრის ზემოთ
+ below centre	ცენტრის ქვემოთ
+ left of centre	ცენტრის მარცხნივ
+ right of centre	ცენტრის მარჯვნივ
+ — Edited	— რედაქტირებული
+"Not Allowed" Symbol	„არ შეიძლება“ სიმბოლო
+(missing)	(აკლია)
+(no spelling suggestions)	(მართლწერის შემოთავაზებების გარეშე)
+(no title)	(სათაურის გარეშე)
+(none)	(არცერთი)
++ Add	+ დამატება
++ New Comment	+ ახალი კომენტარი
++ New Slide	+ ახალი სლაიდი
++ Row	+ სტრიქონი
++ Series	+ სერია
+1 Spoke	1 სხივი
+1 picture or media file in this presentation couldn't be read and is empty.	ამ პრეზენტაციაში 1 სურათი ან მედიაფაილი ვერ წაიკითხა და ცარიელია.
+1 slide in this file couldn't be read and was left out.	ამ ფაილში 1 სლაიდის წაკითხვა ვერ მოხერხდა და გამოტოვებულია.
+100% Stacked Bar	100%-იანი დაწყობილი ზოლები
+100% Stacked Column	100%-იანი დაწყობილი სვეტები
+2 Spokes	2 სხივი
+3 Spokes	3 სხივი
+3-D Format	3-D ფორმატი
+3-D Rotation	3-D ბრუნვა
+35mm Slides	35მმ სლაიდები
+4 Point Star	ოთხკუთხა ვარსკვლავი
+4 Spokes	4 სხივი
+5 Point Star	ხუთკუთხა ვარსკვლავი
+6 Point Star	ექვსკუთხა ვარსკვლავი
+8 Point Star	რვაკუთხა ვარსკვლავი
+8 Spokes	8 სხივი
+A fixed copy that keeps its layout on any device	ფიქსირებული ასლი, რომელიც ნებისმიერ მოწყობილობაზე ინარჩუნებს განლაგებას
+A photo album holds at most 48 pictures or text boxes	ფოტოალბომში შეიძლება მაქსიმუმ 48 სურათი ან ტექსტური ველი
+A3 Paper (297x420 mm)	A3 ფურცელი (297x420 მმ)
+A4 Paper (210x297 mm)	A4 ფურცელი (210x297 მმ)
+AI assistant	AI ასისტენტი
+ALL pictures black and white	ყველა სურათი შავ-თეთრად
+About	პროგრამის შესახებ
+About this copy	ამ ასლის შესახებ
+Accent 1	აქცენტი 1
+Accent 2	აქცენტი 2
+Accent 3	აქცენტი 3
+Accent 4	აქცენტი 4
+Accent 5	აქცენტი 5
+Accent 6	აქცენტი 6
+Accent Process	აქცენტის პროცესი
+Accent color 1	აქცენტის ფერი 1
+Accent color 1 Dark	აქცენტის ფერი 1 მუქი
+Accent color 1 Light	აქცენტის ფერი 1 ღია
+Accent color 2	აქცენტის ფერი 2
+Accent color 2 Dark	აქცენტის ფერი 2 მუქი
+Accent color 2 Light	აქცენტის ფერი 2 ღია
+Accent color 3	აქცენტის ფერი 3
+Accent color 3 Dark	აქცენტის ფერი 3 მუქი
+Accent color 3 Light	აქცენტის ფერი 3 ღია
+Accent color 4	აქცენტის ფერი 4
+Accent color 4 Dark	აქცენტის ფერი 4 მუქი
+Accent color 4 Light	აქცენტის ფერი 4 ღია
+Accent color 5	აქცენტის ფერი 5
+Accent color 5 Dark	აქცენტის ფერი 5 მუქი
+Accent color 5 Light	აქცენტის ფერი 5 ღია
+Accent color 6	აქცენტის ფერი 6
+Accent color 6 Dark	აქცენტის ფერი 6 მუქი
+Accent color 6 Light	აქცენტის ფერი 6 ღია
+Accept	მიღება
+Accept\nAll	მიღება\nყველა
+Accept All ({n})	ყველას მიღება ({n})
+Accept Revision	ცვლილების მიღება
+Accessibility Checker	ხელმისაწვდომობის შემოწმება
+Account	ანგარიში
+Across	განივად
+Action	მოქმედება
+Action Button: Custom	მოქმედების ღილაკი: მორგებული
+Action Button: Document	მოქმედების ღილაკი: დოკუმენტი
+Action Button: Get Information	მოქმედების ღილაკი: ინფორმაციის მიღება
+Action Button: Go Back	მოქმედების ღილაკი: უკან დაბრუნება
+Action Button: Go Back or Previous	მოქმედების ღილაკი: უკან ან წინა
+Action Button: Go Forward or Next	მოქმედების ღილაკი: წინ ან შემდეგი
+Action Button: Go Home	მოქმედების ღილაკი: მთავარზე გადასვლა
+Action Button: Go to Beginning	მოქმედების ღილაკი: დასაწყისში გადასვლა
+Action Button: Go to End	მოქმედების ღილაკი: დასასრულში გადასვლა
+Action Button: Help	მოქმედების ღილაკი: დახმარება
+Action Button: Sound	მოქმედების ღილაკი: ხმა
+Action Button: Video	მოქმედების ღილაკი: ვიდეო
+Action Button: {kind}	მოქმედების ღილაკი: {kind}
+Action Buttons	მოქმედების ღილაკები
+Action Settings	მოქმედების პარამეტრები
+Action Settings…	მოქმედების პარამეტრები…
+Action on click	მოქმედება დაწკაპუნებისას
+Action on mouse over	მოქმედება თაგუნას მიტანისას
+Add	დამატება
+Add\nAnimation	ანიმაციის\nდამატება
+Add Animation	ანიმაციის დამატება
+Add Assistant	ასისტენტის დამატება
+Add Font	შრიფტის დამატება
+Add Guide	დამხმარე ხაზის დამატება
+Add Horizontal Guide	ჰორიზონტალური მიმართველის დამატება
+Add Pictures…	სურათების დამატება…
+Add Point	წერტილის დამატება
+Add Section	განყოფილების დამატება
+Add Shape	ფიგურის დამატება
+Add Shape Above	ფიგურის დამატება ზემოთ
+Add Shape After	ფიგურის დამატება შემდეგ
+Add Shape Before	ფიგურის დამატება წინ
+Add Shape Below	ფიგურის დამატება ქვემოთ
+Add Vertical Guide	ვერტიკალური მიმართველის დამატება
+Add a category	კატეგორიის დამატება
+Add a picture or a text box first	ჯერ დაამატეთ სურათი ან ტექსტური ველი
+Add a tag	ტეგის დამატება
+Add a title	სათაურის დამატება
+Add a title with a picture or some text to get layout ideas.	დაამატეთ სათაური სურათით ან ტექსტით განლაგების იდეებისთვის.
+Add an author	ავტორის დამატება
+Add comments	კომენტარების დამატება
+Add to Dictionary	ლექსიკონში დამატება
+Add to Quick Access Toolbar	სწრაფი წვდომის პანელზე დამატება
+Address:	მისამართი:
+Adjust Shape	ფიგურის მორგება
+Advanced	დამატებითი
+After	შემდეგ
+After Previous	წინას შემდეგ
+After text	ტექსტის შემდეგ
+After:	შემდეგ:
+Airplane	თვითმფრინავი
+Album theme	ალბომის თემა
+Alert	გაფრთხილება
+Align	სწორება
+Align Bottom	ქვემოთ სწორება
+Align Cell Text	უჯრედის ტექსტის სწორება
+Align Center	ცენტრში სწორება
+Align Left	მარცხნივ სწორება
+Align Middle	შუაზე სწორება
+Align Right	მარჯვნივ სწორება
+Align Selected Objects	მონიშნული ობიექტების სწორება
+Align Text	ტექსტის სწორება
+Align Top	ზემოთ სწორება
+Align text to the bottom of the cell	ტექსტის სწორება უჯრედის ქვედა ნაწილში
+Align text to the center of the cell	ტექსტის სწორება უჯრედის ცენტრში
+Align text to the top of the cell	ტექსტის სწორება უჯრედის ზედა ნაწილში
+Align to Slide	სლაიდზე სწორება
+Alignment	სწორება
+Alignment:	სწორება:
+All	ყველა
+All Borders	ყველა ჩარჩო
+All caps	მთავრული
+All slides	ყველა სლაიდი
+All slides on	ყველა სლაიდი ჩართული
+All themes	ყველა თემა
+Alt\nText	ალტერნატიული\nტექსტი
+Alt Text	ალტერნატიული ტექსტი
+Alt text	ალტერნატიული ტექსტი
+Angle	კუთხე
+Animated GIF (.gif)	ანიმირებული GIF (.gif)
+Animation\nPainter	ანიმაციის\nფუნჯი
+Animation\nPane	ანიმაციის\nპანელი
+Animation Gallery	ანიმაციების გალერეა
+Animation Painter	ანიმაციის ფუნჯი
+Animation Painter (double-click to keep it on)	ანიმაციის ფუნჯი (ორმაგი დაწკაპუნებით ჩართული დატოვება)
+Animation Pane	ანიმაციის პანელი
+Animation Styles	ანიმაციის სტილები
+Animations	ანიმაციები
+Animations on Slide	ანიმაციები სლაიდზე
+Appear	გამოჩენა
+Applies to this presentation's theme colours.	ვრცელდება ამ პრეზენტაციის თემის ფერებზე.
+Apply	გამოყენება
+Apply\nTo All	გამოყენება\nყველასთვის
+Apply Animation	ანიმაციის გამოყენება
+Apply Design Idea	დიზაინის იდეის გამოყენება
+Apply To All	ყველასთვის გამოყენება
+Apply only to this picture	გამოყენება მხოლოდ ამ სურათზე
+Apply to All	ყველაზე გამოყენება
+Apply to:	გამოყენება:
+Arc	რკალი
+Arch Down	თაღი ქვემოთ
+Arch Down Pour	თაღი ქვემოთ, დაღვრა
+Arch Up	თაღი ზემოთ
+Arch Up Pour	თაღი ზემოთ, დაღვრა
+Arcs	რკალები
+Area	ფართობი
+Arrange	დალაგება
+Arrow	ისარი
+Arrow at end	ისარი ბოლოში
+Arrow at start	ისარი დასაწყისში
+Arrow down	ისარი ქვემოთ
+Arrow left	ისარი მარცხნივ
+Arrow right	ისარი მარჯვნივ
+Arrow up	ისარი ზემოთ
+Arrow: Bent	ისარი: მოხრილი
+Arrow: Bent-Up	ისარი: მოხრილი ზემოთ
+Arrow: Chevron	ისარი: შევრონი
+Arrow: Circular	ისარი: წრიული
+Arrow: Circular Counter-clockwise	ისარი: წრიული საათის ისრის საწინააღმდეგოდ
+Arrow: Circular Two-headed	ისარი: წრიული ორთავიანი
+Arrow: Curved Down	ისარი: მრუდი ქვემოთ
+Arrow: Curved Left	ისარი: მრუდი მარცხნივ
+Arrow: Curved Right	ისარი: მრუდი მარჯვნივ
+Arrow: Curved Up	ისარი: მრუდი ზემოთ
+Arrow: Down	ისარი: ქვემოთ
+Arrow: Left	ისარი: მარცხნივ
+Arrow: Left-Right	ისარი: მარცხნივ-მარჯვნივ
+Arrow: Left-Right-Up	ისარი: მარცხნივ-მარჯვნივ-ზემოთ
+Arrow: Left-Up	ისარი: მარცხნივ-ზემოთ
+Arrow: Notched Right	ისარი: კბილებიანი მარჯვნივ
+Arrow: Pentagon	ისარი: ხუთკუთხედი
+Arrow: Quad	ისარი: ოთხმხრივი
+Arrow: Right	ისარი: მარჯვნივ
+Arrow: Striped Right	ისარი: ზოლიანი მარჯვნივ
+Arrow: Swoosh	ისარი: სვუში
+Arrow: U-Turn	ისარი: შებრუნება
+Arrow: Up	ისარი: ზემოთ
+Arrow: Up-Down	ისარი: ზემოთ-ქვემოთ
+ArrowLeft	ისარი მარცხნივ
+ArrowRight	ისარი მარჯვნივ
+Arrows	ისრები
+Arrows at both ends	ისრები ორივე ბოლოზე
+Art deco	არტ დეკო
+Artistic\nEffects	სამხატვრო\nეფექტები
+Artistic Effects	მხატვრული ეფექტები
+As One Object	ერთ ობიექტად
+As:	როგორც:
+Assistant	ასისტენტი
+At	მდებარეობა
+Attachment	დანართი
+Audio from File…	აუდიო ფაილიდან…
+Author	ავტორი
+AutoCorrect	ავტოშესწორება
+AutoCorrect Options	ავტოშესწორების პარამეტრები
+AutoCorrect Options…	ავტოშესწორების პარამეტრები…
+AutoCorrect as you type	ავტოშესწორება წერისას
+Autofit	ავტომორგება
+Automatic	ავტომატური
+Automatic bulleted and numbered lists	ავტომატური მარკირებული და ნუმერებული სიები
+Available formats:	ხელმისაწვდომი ფორმატები:
+Award	ჯილდო
+B4 (ISO) Paper (250x353 mm)	B4 (ISO) ფურცელი (250x353 მმ)
+B5 (ISO) Paper (176x250 mm)	B5 (ISO) ფურცელი (176x250 მმ)
+Back	უკან
+Back 0.25 seconds	უკან 0.25 წმ
+Background	ფონი
+Background\nStyles	ფონის\nსტილები
+Backspace	Backspace
+Balanced	დაბალანსებული
+Banded Columns	ზოლიანი სვეტები
+Banded Rows	ზოლიანი სტრიქონები
+Banner	ბანერი
+Bar chart	ზოლოვანი დიაგრამა
+Baseline	საბაზისო ხაზი
+Basic Bending Process	მარტივი მოხრილი პროცესი
+Basic Block List	მარტივი ბლოკური სია
+Basic Chevron Process	მარტივი შევრონის პროცესი
+Basic Cycle	მარტივი ციკლი
+Basic List	მარტივი სია
+Basic Matrix	მარტივი მატრიცა
+Basic Pie	მარტივი წრიული
+Basic Process	მარტივი პროცესი
+Basic Pyramid	მარტივი პირამიდა
+Basic Radial	მარტივი რადიალური
+Basic Shapes	ძირითადი ფიგურები
+Basic Target	მარტივი სამიზნე
+Basic Timeline	მარტივი ქრონოლოგია
+Basic Venn	მარტივი ვენის დიაგრამა
+Bean	ლობიო
+Before text	ტექსტამდე
+Begin arrow	დასაწყისის ისარი
+Begin size	დასაწყისის ზომა
+Bell	ზარი
+Berry	კენკრა
+Bevel	წაკვეთილი
+Bevel Perspective	ფაზური პერსპექტივა
+Bevel Rectangle	ფაზური მართკუთხედი
+Beveled Matte, White	ფაზური მატი, თეთრი
+Beveled Oval, Black	ფაზური ოვალი, შავი
+Black	შავი
+Black Pen	შავი კალამი
+Black and White	შავ-თეთრი
+Black and White: 25%	შავ-თეთრი: 25%
+Black and White: 50%	შავ-თეთრი: 50%
+Black and White: 75%	შავ-თეთრი: 75%
+Black on	შავი ჩართული
+Blank	ცარიელი
+Blank Presentation	ცარიელი პრეზენტაცია
+Blinds	ჟალუზები
+Block Arc	ბლოკური რკალი
+Block Arrows	ბლოკური ისრები
+Block Cycle	ბლოკური ციკლი
+Blue	ლურჯი
+Blue Pen	ლურჯი კალამი
+Blueprint	ნახაზი
+Blur	გაბუნდოვნება
+Body	ძირითადი
+Body font	ძირითადი შრიფტი
+Body sample  {font}	ძირითადი ტექსტის ნიმუში  {font}
+Body:	ძირითადი:
+Bold	მუქი
+Bold Flash	მუქი ციმციმი
+Bolt	ელვა
+Bookmark	სანიშნე
+Borders	ჩარჩოები
+Botanica	ბოტანიკა
+Both	ორივე
+Bottom	ქვემოთ
+Bottom Border	ქვედა ჩარჩო
+Bottom Left	ქვედა მარცხენა
+Bottom Right	ქვედა მარჯვენა
+Bottom bevel	ქვედა ფაზა
+Bottom left	ქვედა მარცხენა
+Bottom right	ქვედა მარჯვენა
+Bottom shadow	ქვედა ჩრდილი
+Bounce	ხტუნვა
+Bounce Left	ხტუნვა მარცხნივ
+Bounce Right	ხტუნვა მარჯვნივ
+Box	ყუთი
+Box In	ყუთში
+Box Out	ყუთიდან
+Box and Whisker	ყუთი და ულვაშები
+Brick Scene	აგურის სცენა
+Briefcase	პორტფელი
+Bright room	ნათელი ოთახი
+Brightness	სიკაშკაშე
+Brightness {n}%	სიკაშკაშე {n}%
+Bring\nForward	წინ\nგადატანა
+Bring Forward	წინ გადმოტანა
+Bring to Front	წინა პლანზე გადმოტანა
+Browse	დათვალიერება
+Browse for Themes needs the desktop app for now	თემების დასათვალიერებლად ჯერჯერობით საჭიროა სამუშაო მაგიდის აპლიკაცია
+Browse for Themes…	თემების დათვალიერება…
+Browsed at a kiosk (full screen)	დათვალიერდა კიოსკზე (მთელ ეკრანზე)
+Browsed by an individual (window)	დათვალიერდა ინდივიდუალურად (ფანჯარაში)
+Bubble	ბუშტი
+Building	შენობა
+Bullet	ბურთულა
+Bulleted	მარკირებული
+Bullets	ბურთულები
+Bullets and Numbering	ბურთულები და დანომვრა
+Bullets and Numbering…	მარკერები და ნუმერაცია…
+Button	ღილაკი
+Button Pour	ღილაკის დაღვრა
+By	მიხედვით
+By Paragraph	აბზაცის მიხედვით
+Calendar	კალენდარი
+Callout: Bent Line	გამოძახილი: მოხრილი ხაზი
+Callout: Bent Line with Accent Bar	გამოძახილი: მოხრილი ხაზი აქცენტის ზოლით
+Callout: Bent Line with Border and Accent Bar	გამოძახილი: მოხრილი ხაზი ჩარჩოთი და აქცენტის ზოლით
+Callout: Bent Line with No Border	გამოძახილი: მოხრილი ხაზი ჩარჩოს გარეშე
+Callout: Double Bent Line	გამოძახილი: ორმაგი მოხრილი ხაზი
+Callout: Double Bent Line with Accent Bar	გამოძახილი: ორმაგი მოხრილი ხაზი აქცენტის ზოლით
+Callout: Double Bent Line with Border and Accent Bar	გამოძახილი: ორმაგი მოხრილი ხაზი ჩარჩოთი და აქცენტის ზოლით
+Callout: Double Bent Line with No Border	გამოძახილი: ორმაგი მოხრილი ხაზი ჩარჩოს გარეშე
+Callout: Down Arrow	გამოძახილი: ისარი ქვემოთ
+Callout: Left Arrow	გამოძახილი: ისარი მარცხნივ
+Callout: Left-Right Arrow	გამოძახილი: ისარი მარცხნივ-მარჯვნივ
+Callout: Line	გამოძახილი: ხაზი
+Callout: Line with Accent Bar	გამოძახილი: ხაზი აქცენტის ზოლით
+Callout: Line with Border and Accent Bar	გამოძახილი: ხაზი ჩარჩოთი და აქცენტის ზოლით
+Callout: Line with No Border	გამოძახილი: ხაზი ჩარჩოს გარეშე
+Callout: Quad Arrow	გამოძახილი: ოთხმხრივი ისარი
+Callout: Right Arrow	გამოძახილი: ისარი მარჯვნივ
+Callout: Up Arrow	გამოძახილი: ისარი ზემოთ
+Callout: Up-Down Arrow	გამოძახილი: ისარი ზემოთ-ქვემოთ
+Callouts	გამოძახილები
+Cameo	კამეო
+Camera	კამერა
+Camera capture is not available yet	კამერით გადაღება ჯერ მიუწვდომელია
+Can Down	ცილინდრი ქვემოთ
+Can Up	ცილინდრი ზემოთ
+Cancel	გაუქმება
+Cap type	ბოლოს ტიპი
+Capitalize Each Word	ყოველი სიტყვა მთავრულით
+Capitalize first letter of sentences	წინადადების დაწყება დიდი ასოთი
+Capitalize names of days	კვირის დღეების დიდი ასოთი დაწერა
+Caps	ბოლოები
+Captions under pictures	წარწერები სურათების ქვეშ
+Cartoon	კომიქსი
+Cascade Down	კასკადი ქვემოთ
+Cascade Up	კასკადი ზემოთ
+Categories	კატეგორიები
+Cell Margins	უჯრის ველები
+Center	ცენტრი
+Center Shadow Rectangle	ცენტრალური ჩრდილის მართკუთხედი
+Center Tab	ცენტრალური ტაბულაცია
+Centered	ცენტრში
+Centered shadow	ცენტრირებული ჩრდილი
+Centimeters	სანტიმეტრები
+Centred title over the text	ცენტრირებული სათაური ტექსტის ზემოთ
+Change\nChart Type	დიაგრამის ტიპის\nშეცვლა
+Change Case	რეგისტრის შეცვლა
+Change Chart Type	დიაგრამის ტიპის შეცვლა
+Change Colors	ფერების შეცვლა
+Change File Type	ფაილის ტიპის შეცვლა
+Change Layout	განლაგების შეცვლა
+Change Picture	სურათის შეცვლა
+Change Picture…	სურათის შეცვლა…
+Change Shape	ფიგურის შეცვლა
+Change Spelling	მართლწერის შეცვლა
+Change to:	ჩანაცვლება:
+Character Spacing	სიმბოლოთა ინტერვალი
+Character spacing must be a number	სიმბოლოების დაშორება უნდა იყოს რიცხვი
+Characters	სიმბოლოები
+Chart	დიაგრამა
+Chart Data	გრაფიკის მონაცემები
+Chart Design	დიაგრამის დიზაინი
+Chart Elements	გრაფიკის ელემენტები
+Chart Marker: Cross Lines	გრაფიკის მარკერი: ჯვრის ხაზები
+Chart Marker: Plus Lines	გრაფიკის მარკერი: პლიუსის ხაზები
+Chart Marker: Star Lines	გრაფიკის მარკერი: ვარსკვლავის ხაზები
+Chart cell	გრაფიკის უჯრედი
+Chart from Spreadsheet	გრაფიკი ცხრილიდან
+Chart from Spreadsheet…	გრაფიკი ცხრილიდან…
+Chart type:	გრაფიკის ტიპი:
+Charts	გრაფიკები
+Chart…	გრაფიკი…
+Check	მონიშვნა
+Check\nAccessibility	ხელმისაწვდომობის\nშემოწმება
+Check Accessibility	ხელმისაწვდომობის შემოწმება
+Check Design	დიზაინის შემოწმება
+Check circle	მონიშვნის წრე
+Check for Issues	პრობლემების შემოწმება
+Check for Updates…	განახლებების შემოწმება…
+Check for updates…	განახლებების შემოწმება…
+Checkerboard	ჭადრაკის დაფა
+Chevron	შევრონი
+Chilly	გრილი
+Choose a Diagram Graphic	აირჩიეთ დიაგრამის გრაფიკა
+Choose a body font.	აირჩიეთ ძირითადი შრიფტი.
+Choose a font	აირჩიეთ შრიფტი
+Choose a heading font.	აირჩიეთ სათაურის შრიფტი.
+Choose a slide to show it, or press G to return.	აირჩიეთ სლაიდი მის სანახავად ან დააჭირეთ G-ს დასაბრუნებლად.
+Choose a spreadsheet file first.	ჯერ აირჩიეთ ცხრილის ფაილი.
+Choose where to save	აირჩიეთ, სად შეინახოთ
+Choose…	არჩევა…
+Choosing a presentation to reuse needs the desktop app	პრეზენტაციის ხელახლა გამოსაყენებლად დესკტოპ აპლიკაცია გჭირდებათ
+Choosing a sound file needs the desktop app	ხმოვანი ფაილის ასარჩევად დესკტოპ აპლიკაცია გჭირდებათ
+Chord	კორდა
+Circle	წრე
+Circle In	წრეში შემოსვლა
+Circle Out	წრედან გასვლა
+Circle Pour	წრიული დაღვრა
+Clapperboard	კლაპერბორდი
+Classic	კლასიკური
+Clear	გასუფთავება
+Clear All	ყველას გასუფთავება
+Clear All Formatting	ფორმატირების გასუფთავება
+Clear material	მასალის წაშლა
+Clear the tab at {pos}"	გააუქმეთ ჩანართი პოზიციაზე {pos}"
+Clear thumbnail cache	ესკიზების ქეშის გასუფთავება
+Click a colour in the picture to make it transparent	დააწკაპუნეთ სურათში ფერზე, რომ გახდეს გამჭვირვალე
+Click a symbol to insert it at the insertion point.	დააწკაპუნეთ სიმბოლოზე, რომ ჩაისვას ჩასმის ადგილას.
+Click icon to add chart	დააწკაპუნეთ ხატულაზე გრაფიკის დასამატებლად
+Click icon to add diagram	დააწკაპუნეთ ხატულაზე დიაგრამის დასამატებლად
+Click icon to add media	დააწკაპუნეთ ხატულაზე მედიის დასამატებლად
+Click icon to add picture	დააწკაპუნეთ ხატულაზე სურათის დასამატებლად
+Click icon to add table	დააწკაპუნეთ ხატულაზე ცხრილის დასამატებლად
+Click the preview to zoom.	დააწკაპუნეთ გადახედვაზე გასადიდებლად.
+Click the slide to take the colour under the pointer	დააწკაპუნეთ სლაიდზე, რომ აიღოთ მაჩვენებლის ქვეშ მყოფი ფერი
+Click the slide to zoom in. Esc cancels.	დააწკაპუნეთ სლაიდზე გასადიდებლად. Esc აუქმებს.
+Click to add first slide	დააწკაპუნეთ პირველი სლაიდის დასამატებლად
+Click to add notes	დააწკაპუნეთ შენიშვნების დასამატებლად
+Click to add subtitle	დააწკაპუნეთ ქვესათაურის დასამატებლად
+Click to add text	დაწკაპეთ ტექსტის დასამატებლად
+Click to add title	დააწკაპუნეთ სათაურის დასამატებლად
+Click to change this one; Shift-click to change all	დააწკაპუნეთ ამის შესაცვლელად; Shift-ით დააწკაპუნეთ ყველას შესაცვლელად
+Clipboard	გაცვლის ბუფერი
+Clock	საათი
+Clockwise	საათის ისრის მიმართულებით
+Close	დახურვა
+Close\nMaster View	მთავარი ხედვის\nდახურვა
+Close Master View	მთავარი ხედვის დახურვა
+Close Path	ტრაექტორიის შეკვრა
+Close window	ფანჯრის დახურვა
+Cloud	ღრუბელი
+Clustered Bar	დაჯგუფებული ზოლოვანი
+Clustered Column	დაჯგუფებული სვეტოვანი
+Collapse	ჩაკეცვა
+Collapse the Ribbon	ლენტის ჩაკეცვა
+Collated	დალაგებული ასლები
+Color At	ფერი წერტილში
+Color Pulse	ფერის პულსი
+Colorful	ფერადი
+Colorful Range - Accent Colors 2 to 3	ფერთა დიაპაზონი - აქცენტის ფერები 2-დან 3-მდე
+Colorful Range - Accent Colors 3 to 4	ფერთა დიაპაზონი - აქცენტის ფერები 3-დან 4-მდე
+Colorful Range - Accent Colors 4 to 5	ფერთა დიაპაზონი - აქცენტის ფერები 4-დან 5-მდე
+Colorful Range - Accent Colors 5 to 6	ფერთა დიაპაზონი - აქცენტის ფერები 5-დან 6-მდე
+Colors	ფერები
+Column chart	სვეტოვანი გრაფიკი
+Columns	სვეტები
+Columns…	სვეტები…
+Comb	სავარცხელი
+Combo	კომბინირებული
+Command Palette	ბრძანებების პალიტრა
+Comment	კომენტარი
+Comments	კომენტარები
+Commit Composition	კომპოზიციის დადასტურება
+Communication	კომუნიკაცია
+Community Links	საზოგადოების ბმულები
+Company	კომპანია
+Compare	შედარება
+Compare needs the desktop app for now	შედარებას ამ ეტაპზე დესკტოპ აპლიკაცია სჭირდება
+Compare this presentation with a revised copy from Review › Compare.	შეადარეთ ეს პრეზენტაცია გადასინჯულ ასლს მიმოხილვა › შედარება მენიუდან.
+Compared with {name}	შედარებულია {name}-თან
+Compare…	შედარება…
+Comparison	შედარება
+Compass	კომპასი
+Complementary Color	დამატებითი ფერი
+Compose Text	ტექსტის შედგენა
+Compound Frame, Black	შედგენილი ჩარჩო, შავი
+Compound type	შედგენილი ტიპი
+Compress	შეკუმშვა
+Compress Pictures	სურათების შეკუმშვა
+Compressed {n} picture(s): {before} KB → {after} KB	შეკუმშულია {n} სურათი: {before} KB → {after} KB
+Compression options	შეკუმშვის პარამეტრები
+Connect Shapes	ფიგურების დაკავშირება
+Connection Sites	შეერთების წერტილები
+Connector: Curved	კავშირი: მრუდი
+Connector: Elbow	კავშირი: მუხლი
+Connector: Elbow (one bend)	კავშირი: მუხლი (ერთი მოხრით)
+Content	შიგთავსი
+Content with Caption	შინაარსი წარწერით
+Continuous Block Process	უწყვეტი ბლოკური პროცესი
+Continuous Cycle	უწყვეტი ციკლი
+Contour	კონტური
+Contract	შევიწროება
+Contrast	კონტრასტი
+Contrast {n}%	კონტრასტი {n}%
+Contrasting	კონტრასტული
+Convert	გარდაქმნა
+Convert to Diagram	დიაგრამად გარდაქმნა
+Convert to Shapes	ფიგურებად გარდაქმნა
+Convert to Text	ტექსტად გარდაქმნა
+Convex	ამობზარი
+Conveyor	კონვეიერი
+Cool slant	გრილი დახრა
+Copied the path	ბილიკი დაკოპირდა
+Copies:	ასლები:
+Copy	კოპირება
+Copy path	ბილიკის კოპირება
+Coral Reef	მარჯნის რიფი
+Corner Point	კუთხის წერტილი
+Corner Tabs: Quarter Circles	კუთხის ჩანართები: მეოთხედი წრეები
+Corner Tabs: Squares	კუთხის ჩანართები: კვადრატები
+Corner Tabs: Triangles	კუთხის ჩანართები: სამკუთხედები
+Correct TWo INitial CApitals	ორი დიდი ასოს შესწორება სიტყვის დასაწყისში
+Correct accidental use of cAPS LOCK key	CAPS LOCK კლავიშის შემთხვევითი გამოყენების გასწორება
+Corrections	შესწორებები
+Couldn't create a private print preview: {e}	კერძო ბეჭდვის გადახედვის შექმნა ვერ მოხერხდა: {e}
+Couldn't save AutoRecover information: {e}	ავტომატური აღდგენის ინფორმაციის შენახვა ვერ მოხერხდა: {e}
+Couldn't save {name}: {e}	{name}-ის შენახვა ვერ მოხერხდა: {e}
+Counterclockwise	საათის ისრის საწინააღმდეგოდ
+Cover	ყდა
+Create	შექმნა
+Create Handouts	მასალების შექმნა დასაშვებად
+Create New Theme Colors	ახალი თემის ფერების შექმნა
+Create New Theme Fonts	ახალი თემის შრიფტების შექმნა
+Create PDF	PDF-ის შექმნა
+Create PDF Document	PDF დოკუმენტის შექმნა
+Create a PDF Document	PDF დოკუმენტის შექმნა
+Crescent Moon	ნახევარმთვარე
+Crisp	მკაფიო
+Crop	ჩამოჭრა
+Crop 10% each side	ამოჭრა 10% თითო მხრიდან
+Crop 20% each side	ამოჭრა 20% თითო მხრიდან
+Crop to Shape	ფორმად ამოჭრა
+Cross	ჯვარი
+Crush	დაჭყლეტა
+Cube	კუბი
+Currency	ვალუტა
+Curtains	ფარდები
+Curve	მრუდი
+Curve Down	მრუდი ქვევით
+Curve Up	მრუდი ზევით
+Curved Segment	მრუდი მონაკვეთი
+Curved Square	მრუდი კვადრატი
+Custom	მორგებული
+Custom\nShow	მორგებული\nჩვენება
+Custom Path	მორგებული ბილიკი
+Custom Range	მორგებული დიაპაზონი
+Custom Show	მორგებული ჩვენება
+Custom Show 1	მორგებული ჩვენება 1
+Custom Shows	მორგებული ჩვენებები
+Custom Show…	მორგებული ჩვენება…
+Custom Slide Show	მორგებული სლაიდ-შოუ
+Custom character:	მორგებული სიმბოლო:
+Custom width	მორგებული სიგანე
+Customize Colors…	ფერების მორგება…
+Customize Fonts…	შრიფტების მორგება…
+Customize Quick Access Toolbar	სწრაფი წვდომის პანელის მორგება
+Cut	ამოჭრა
+Cutout	აპლიკაცია
+Cycle	ციკლი
+Cycle Matrix	ციკლური მატრიცა
+Cylinder	ცილინდრი
+Dark	ბნელი
+Dark\nMode	მუქი\nრეჟიმი
+Dark Blue	მუქი ლურჯი
+Dark Mode	ბნელი რეჟიმი
+Dark Red	მუქი წითელი
+Dark Style 1	მუქი სტილი 1
+Dark downward diagonal	მუქი დიაგონალი ქვემოთ
+Dark horizontal	მუქი ჰორიზონტალური
+Dark upward diagonal	მუქი დიაგონალი ზემოთ
+Dark vertical	მუქი ვერტიკალური
+Darken	ჩამუქება
+Darker 10%	10%-ით მუქი
+Darker 15%	15%-ით მუქი
+Darker 25%	25%-ით მუქი
+Darker 35%	35%-ით მუქი
+Darker 5%	5%-ით მუქი
+Darker 50%	50%-ით მუქი
+Darker 75%	75%-ით მუქი
+Darker 90%	90%-ით მუქი
+Dash	ტირე
+Dash Dot	წერტილ-ტირე
+Dashed downward diagonal	წყვეტილი დიაგონალი ქვემოთ
+Dashed horizontal	წყვეტილი ჰორიზონტალური
+Dashed upward diagonal	წყვეტილი დიაგონალი ზემოთ
+Dashed vertical	წყვეტილი ვერტიკალური
+Dashes	წყვეტილები
+Date	თარიღი
+Date &\nTime	თარიღი და\nდრო
+Date & Time	თარიღი და დრო
+Date and Time	თარიღი და დრო
+Date and time	თარიღი და დრო
+Decagon	ათკუთხედი
+Decaying Wave	მქრალი ტალღა
+Decimal Tab	ათობითი ჩანართი
+Decorative Text	დეკორატიული ტექსტი
+Decorative Text style {n}	დეკორატიული ტექსტის სტილი {n}
+Decrease Font Size	შრიფტის შემცირება
+Decrease List Level	სიის დონის შემცირება
+Decrease {label}	შემცირება {label}
+Default Printer	ნაგულისხმევი პრინტერი
+Default tab stops (in):	ნაგულისხმევი ტაბულაციის გაჩერებები (ინჩი):
+Deflate	შეკუმშვა
+Deflate Bottom	ქვედა დაშვება
+Deflate Inflate	დაშვება ამოფრქვევა
+Deflate Inflate Deflate	დაშვება ამოფრქვევა დაშვება
+Deflate Top	ზედა დაშვება
+Delay	დაყოვნება
+Delay:	დაგვიანება:
+Delete	წაშლა
+Delete Columns	სვეტების წაშლა
+Delete Comment	კომენტარის წაშლა
+Delete Guide	დამხმარე ხაზის წაშლა
+Delete Layout	განლაგების წაშლა
+Delete Point	წერტილის წაშლა
+Delete Repeated Word	განმეორებადი სიტყვის წაშლა
+Delete Rows	სტრიქონების წაშლა
+Delete Segment	მონაკვეთის წაშლა
+Delete Slide	სლაიდის წაშლა
+Delete Surrounding Text	მიმდებარე ტექსტის წაშლა
+Delete Table	ცხრილის წაშლა
+Delete Text	ტექსტის წაშლა
+Delete cropped areas of pictures	სურათების ამოჭრილი ნაწილების წაშლა
+Demote	დონით დაწევა
+Depth	სიღრმე
+Desaturate	გაუფერულება
+Deselect	მონიშვნის მოხსნა
+Design	დიზაინი
+Design\nIdeas	დიზაინის\nიდეები
+Design Ideas	დიზაინის იდეები
+Diagonal Down Border	დიაგონალური ქვედა საზღვარი
+Diagonal Down Right	დიაგონალი ქვემოთ მარჯვნივ
+Diagonal Stripe	დიაგონალური ზოლი
+Diagonal Up Border	დიაგონალური ზედა საზღვარი
+Diagonal Up Right	დიაგონალი ზემოთ მარჯვნივ
+Diagonal brick	დიაგონალური აგური
+Diagonal cross	დიაგონალური ჯვარი
+Diagram	დიაგრამა
+Diagram Design	დიაგრამის დიზაინი
+Diagram Styles	დიაგრამის სტილები
+Diagram items	დიაგრამის ელემენტები
+Diagram text	დიაგრამის ტექსტი
+Diamond	ბრილიანტი
+Diamond In	ალმასი შემოსვლა
+Diamond Out	ალმასი გასვლა
+Diamonds From Bottom	ალმასები ქვედან
+Diamonds From Left	ალმასები მარცხნიდან
+Diamonds From Right	ალმასები მარჯვნიდან
+Diamonds From Top	ალმასები ზედიდან
+Dictionary: {name}	ლექსიკონი: {name}
+Direction	მიმართულება
+Disappear	გაქრობა
+Discard Recovered Presentations	აღდგენილი პრეზენტაციების უარყოფა
+Display	ეკრანი
+Display drawing guides on screen	სახაზავი ხაზების ჩვენება ეკრანზე
+Display grid on screen	ბადის ჩვენება ეკრანზე
+Display theme	ინტერფეისის თემა
+Display theme:	თემის ჩვენება:
+Dissolve	გაქრობა
+Dissolve In	გაქრობით შემოსვლა
+Dissolve Out	გაქრობით გასვლა
+Distance	მანძილი
+Distance from ground	დისტანცია მიწიდან
+Distribute	განაწილება
+Distribute Columns	სვეტების თანაბრად განაწილება
+Distribute Horizontally	ჰორიზონტალურად განაწილება
+Distribute Rows	სტრიქონების თანაბრად განაწილება
+Distribute Vertically	ვერტიკალურად განაწილება
+Distributed	თანაბრად განაწილებული
+Division Sign	გაყოფის ნიშანი
+Divot	ლაქა
+Dk edge	მუქი კიდე
+Do not Autofit	ავტომატური მორგების გარეშე
+Do not check spelling or grammar	მართლწერისა და გრამატიკის შემოწმების გარეშე
+Do you want to save the changes you made to {what}?	გსურთ შეინახოთ ცვლილებები {what}-ში?
+Do you want to save the changes you made to “{name}”?	შევინახო „{name}“-ში შეტანილი ცვლილებები?
+Document	დოკუმენტი
+Dodecagon	თორმეტკუთხედი
+Don't Save	არ შეინახო
+Don't show on title slide	არ აჩვენოთ სათაურის სლაიდზე
+Done	მზადაა
+Donut	რგოლი
+Doors	კარები
+Dot	წერტილი
+Dotted	პუნქტირი
+Dotted diamond	წერტილოვანი რომბი
+Dotted grid	წერტილოვანი ბადე
+Double	ორმაგი
+Double Brace	ორმაგი ფრჩხილი
+Double Bracket	ორმაგი ფრჩხილი
+Double Frame, Black	ორმაგი ჩარჩო, შავი
+Double Left	ორმაგი მარცხნივ
+Double Right	ორმაგი მარჯვნივ
+Double Wave	ორმაგი ტალღა
+Double Wave 1	ორმაგი ტალღა 1
+Doughnut	რგოლოვანი
+Down	ქვემოთ
+Download	ჩამოტვირთვა
+Download the file	ფაილის ჩამოტვირთვა
+Downward diagonal	დიაგონალი ქვემოთ
+Drape	დრაპირება
+Draw	ხატვა
+Draw Table	ცხრილის დახატვა
+Drop Shadow Rectangle	ჩრდილიანი მართკუთხედი
+Duplicate	დუბლირება
+Duplicate Selected Slides	მონიშნული სლაიდების დუბლირება
+Duplicate Slide	სლაიდის დუბლირება
+Duration	ხანგრძლივობა
+Duration handle {n}	ხანგრძლივობის სახელური {n}
+Duration:	ხანგრძლივობა:
+Dusk	სადუსკი
+Dynamic Content	დინამიური შინაარსი
+E-mail (96 ppi): minimise document size for sharing	ელფოსტა (96 ppi): დოკუმენტის ზომის შემცირება გასაზიარებლად
+Each row is a series	ყოველი მწკრივი არის სერია
+Edit	რედაქტირება
+Edit\nData	მონაცემების\nრედაქტირება
+Edit\nShape	ფორმის\nრედაქტირება
+Edit Alt Text…	ალტერნატიული ტექსტის რედაქტირება…
+Edit Data	მონაცემების რედაქტირება
+Edit Diagram Text	დიაგრამის ტექსტის რედაქტირება
+Edit Header & Footer	სათაურის და ქვედა კოლონტიტულის რედაქტირება
+Edit Photo Album…	ფოტოალბომის რედაქტირება…
+Edit Points	წერტილების რედაქტირება
+Edit Text	ტექსტის რედაქტირება
+Edit the data: first row = series names, first column = categories.	მონაცემების რედაქტირება: პირველი მწკრივი = სერიების სახელები, პირველი სვეტი = კატეგორიები.
+Editing	რედაქტირება
+Effect\nOptions	ეფექტის\nპარამეტრები
+Effect Options	ეფექტის პარამეტრები
+Effects	ეფექტები
+Email Address	ელფოსტის მისამართი
+Email address:	ელფოსტის მისამართი:
+Ember	ემბერი
+Emphasis	აქცენტირება
+End	დასასრული
+End\nReview	მიმოხილვის\nდასრულება
+End Review	მიმოხილვის დასრულება
+End Show	ჩვენების დასრულება
+End arrow	დასასრულის ისარი
+End of slide show	სლაიდ-შოუს დასასრული
+End of slide show, click to exit.	სლაიდ-შოუს დასასრული, დააწკაპუნეთ გასასვლელად.
+End size	დასასრულის ზომა
+End trim (s):	დასასრულის ჭრა (წმ):
+English	English
+English (Australia)	ინგლისური (ავსტრალია)
+English (Canada)	ინგლისური (კანადა)
+English (United Kingdom)	ინგლისური (გაერთიანებული სამეფო)
+English (United States)	ინგლისური (აშშ)
+Enter	Enter
+Enter a scheme name.	შეიყვანეთ სქემის სახელი.
+Enter a zoom percent	შეიყვანეთ გაზრდის პროცენტი
+Entrance	შემოსვლა
+Equals	ტოლობის ნიშანი
+Equation	განტოლება
+Equation Shapes	განტოლების ფიგურები
+Erase	წაშლა
+Eraser	საშლელი
+Escape	Escape
+Exactly	ზუსტად
+Exciting	საინტერესო
+Exit	გასვლა
+Exit Edit Points	წერტილების რედაქტირებიდან გასვლა
+Expand	გაშლა
+Explosion: 14 Points	აფეთქება: 14 წერტილი
+Explosion: 8 Points	აფეთქება: 8 წერტილი
+Export	ექსპორტი
+Export the presentation as:	პრეზენტაციის ექსპორტი როგორც:
+Exported {path}	ექსპორტირებულია: {path}
+Export…	ექსპორტი…
+Extra Large (1920 px wide)	ძალიან დიდი (1920 px სიგანე)
+Eyedropper	პიპეტი
+Eyedropper: click the slide (Esc cancels)	წვეთმზომი: დააწკაპუნეთ სლაიდზე (Esc აუქმებს)
+Facet	წახნაგი
+Fade	გაქრობა
+Fade Down	გაქრობა ქვემოთ
+Fade Left	გაქრობა მარცხნივ
+Fade Right	გაქრობა მარჯვნივ
+Fade Up	გაქრობა ზემოთ
+Fade in (s):	შემოსვლის გაქრობა (წმ):
+Fade out (s):	გასვლის გაქრობა (წმ):
+Fall Over	დაცემა
+Ferris Wheel	ფერის ბორბალი
+File	ფაილი
+File (Alt+F)	ფაილი (Alt+F)
+File › {page} needs an open presentation	ფაილი › {page} მოითხოვს ღია პრეზენტაციას
+Files	ფაილები
+Fill	შევსება
+Fill & Line	შევსება და ხაზი
+Fill Color	შევსების ფერი
+Filled Radar	შევსებული რადარი
+Film Grain	ფირის მარცვლოვნება
+Find	ძებნა
+Find Next	შემდეგის ძებნა
+Find and Replace	ძებნა და ჩანაცვლება
+Find what could be hard to read before you share it.	იპოვეთ ის, რაც შეიძლება ძნელად იკითხებოდეს, სანამ გააზიარებთ.
+Find what:	რა მოიძებნოს:
+Find whole words only	მხოლოდ მთლიანი სიტყვების ძიება
+Find…	ძებნა…
+First	პირველი
+First Column	პირველი სვეტი
+First Slide	პირველი სლაიდი
+First line	პირველი სტრიქონი
+First {n} slides	პირველი {n} სლაიდი
+Fit	მორგება
+Fit slide to current window	სლაიდის მორგება მიმდინარე ფანჯარაზე
+Fit to\nWindow	ფანჯარაზე\nმორგება
+Fit to Window	ფანჯარაში ჩატევა
+Fit to slide	სლაიდზე მორგება
+Flag	დროშა
+Flash	ციმციმი
+Flat	ბრტყელი
+Flip	არეკვლა
+Flip Horizontal	ჰორიზონტალურად არეკვლა
+Flip Vertical	ვერტიკალურად არეკვლა
+Float In	ზემოდან შემოსვლა
+Float Out	ზემოდან გასვლა
+Flood	წყალდიდობა
+Flowchart	ნაკადის სქემა
+Flowchart: Alternate Process	ნაკადის სქემა: ალტერნატიული პროცესი
+Flowchart: Card	ნაკადის სქემა: ფიშა
+Flowchart: Collate	ნაკადის სქემა: შეკრება
+Flowchart: Connector	ნაკადის სქემა: შემაერთებელი
+Flowchart: Data	ნაკადის სქემა: მონაცემები
+Flowchart: Decision	ნაკადის სქემა: გადაწყვეტილება
+Flowchart: Delay	ნაკადის სქემა: დაგვიანება
+Flowchart: Direct Access Storage	ნაკადის სქემა: პირდაპირი წვდომის მეხსიერება
+Flowchart: Display	ნაკადის სქემა: ჩვენება
+Flowchart: Document	ნაკადის სქემა: დოკუმენტი
+Flowchart: Extract	ნაკადის სქემა: ამოღება
+Flowchart: Internal Storage	ნაკადის სქემა: შიდა მეხსიერება
+Flowchart: Magnetic Disk	ნაკადის სქემა: მაგნიტური დისკი
+Flowchart: Manual Input	ნაკადის სქემა: ხელით შეყვანა
+Flowchart: Manual Operation	ნაკადის სქემა: ხელით ოპერაცია
+Flowchart: Merge	ნაკადის სქემა: შერწყმა
+Flowchart: Multidocument	ნაკადის სქემა: მრავალდოკუმენტი
+Flowchart: Off-page Connector	ნაკადის სქემა: გვერდსგარე შემაერთებელი
+Flowchart: Offline Storage	ნაკადის სქემა: ოფლაინ მეხსიერება
+Flowchart: Or	ნაკადის სქემა: ან
+Flowchart: Predefined Process	ნაკადის სქემა: წინასწარ განსაზღვრული პროცესი
+Flowchart: Preparation	ნაკადის სქემა: მომზადება
+Flowchart: Process	ნაკადის სქემა: პროცესი
+Flowchart: Punched Tape	ნაკადის სქემა: პერფორირებული ლენტი
+Flowchart: Sequential Access Storage	ნაკადის სქემა: მიმდევრობითი წვდომის მეხსიერება
+Flowchart: Sort	ნაკადის სქემა: დალაგება
+Flowchart: Stored Data	ნაკადის სქემა: შენახული მონაცემები
+Flowchart: Summing Junction	ნაკადის სქემა: შეკრების წერტილი
+Flowchart: Terminator	ნაკადის სქემა: დასასრული
+Fly In	შემოფრენა
+Fly Out	გაფრენა
+Fly Through	გაფრენა გავლით
+Folded Corner	გადაკეცილი კუთხე
+Folder	საქაღალდე
+Follow Path	ბილიკის მიყოლა
+Follow the layout	განლაგების მიყოლა
+Followed Hyperlink	გახსნილი ჰიპერბმული
+Font	შრიფტი
+Font Color	შრიფტის ფერი
+Font Size	შრიფტის ზომა
+Font name	შრიფტის სახელი
+Font size	შრიფტის ზომა
+Font size must be a number	შრიფტის ზომა უნდა იყოს რიცხვი
+Fonts	შრიფტები
+Fonts in Presentation	შრიფტები პრეზენტაციაში
+Font…	შრიფტი…
+Football	ფეხბურთი
+Footer	ქვედა კოლონტიტული
+Footers	ქვედა კოლონტიტულები
+For rectangles and rounded rectangles	მართკუთხედებისა და მომრგვალებული მართკუთხედებისთვის
+Foreground	წინა პლანი
+Forest	ტყე
+Format	ფორმატი
+Format\nBackground	ფონის\nფორმატირება
+Format\nPane	პანელის\nფორმატირება
+Format Background	ფონის ფორმატირება
+Format Background…	ფონის ფორმატირება…
+Format Painter	ფორმატის ფუნჯი
+Format Painter (double-click to keep it on)	ფორმატის ფუნჯი (ორჯერ დააწკაპუნეთ, რომ ჩართული დარჩეს)
+Format Shape	ფიგურის ფორმატირება
+Format Shape…	ფიგურის ფორმატირება…
+Formatting State	ფორმატირების მდგომარეობა
+Forward 0.25 seconds	წინ 0.25 წამი
+Fracture	მოტეხილობა
+Frame	ჩარჩო
+Frame Slides	სლაიდების ჩარჩოებში ჩასმა
+Frame shape	ჩარჩოს ფორმა
+Framed picture beside the title	ჩარჩოში ჩასმული სურათი სათაურის გვერდით
+Freeform	თავისუფალი ფორმა
+Freeform: Scribble	თავისუფალი ფორმა: ხაზგადასმული
+Freeform: Shape	თავისუფალი ფორმა: ფიგურა
+Freezing	გაყინვა
+French (France)	ფრანგული (საფრანგეთი)
+Friendly	მეგობრული
+From	-დან
+From\nBeginning	დასაწყისიდან
+From\nCurrent Slide	მიმდინარე სლაიდიდან
+From 	-დან
+From Bottom	ქვემოდან
+From Bottom-Left	ქვემოდან-მარცხნიდან
+From Bottom-Right	ქვემოდან-მარჯვნიდან
+From Left	მარცხნიდან
+From Right	მარჯვნიდან
+From Spreadsheet…	ცხრილიდან…
+From Top	ზემოდან
+From Top-Left	ზემოდან-მარცხნიდან
+From Top-Right	ზემოდან-მარჯვნიდან
+From bottom left	ქვემოდან მარცხნიდან
+From bottom right	ქვემოდან მარჯვნიდან
+From center	ცენტრიდან
+From slide:	სლაიდიდან:
+From the top-left corner of the slide	სლაიდის ზედა მარცხენა კუთხიდან
+From top left	ზემოდან მარცხნიდან
+From top right	ზემოდან მარჯვნიდან
+Full	სრული
+Full Page Slides	მთელი გვერდის სლაიდები
+Full-bleed picture, title on a band	მთლიანი სურათი სრულ სიგანეზე, სათაური ზოლზე
+Funnel	ძაბრი
+GIF encoding failed: {e}	GIF-ის კოდირება ვერ მოხერხდა: {e}
+Gallery	გალერეა
+Gazette	გაზეთი
+Gear	მექანიზმი
+Gear: 6 Teeth	მექანიზმი: 6 კბილი
+Gear: 9 Teeth	მექანიზმი: 9 კბილი
+Geometric	გეომეტრიული
+German (Germany)	გერმანული (გერმანია)
+Get Text	ტექსტის მიღება
+Glitter	ბრჭყვიალა
+Globe	გლობუსი
+Glow	ნათება
+Glow Edges	კიდეების გამოკვეთა
+Go to	გადასვლა
+Go to Slide	სლაიდზე გადასვლა
+Go to slide {n}	სლაიდზე {n} გადასვლა
+Gradient Range - Accent 1	გრადიენტის დიაპაზონი - აქცენტი 1
+Gradient Range - Accent 2	გრადიენტის დიაპაზონი - აქცენტი 2
+Gradient Range - Accent 3	გრადიენტის დიაპაზონი - აქცენტი 3
+Gradient Range - Accent 4	გრადიენტის დიაპაზონი - აქცენტი 4
+Gradient Range - Accent 5	გრადიენტის დიაპაზონი - აქცენტი 5
+Gradient Range - Accent 6	გრადიენტის დიაპაზონი - აქცენტი 6
+Gradient bar	გრადიენტის ზოლი
+Gradient fill	გრადიენტული შევსება
+Gradient stop {n}	გრადიენტის წერტილი {n}
+Gradient stops	გრადიენტის გადასვლის წერტილები
+Gradient…	გრადიენტი…
+Grayscale	ნაცრისფერი ტონები
+Greek	ბერძნული
+Green	მწვანე
+Grid\nOptions	ბადის\nპარამეტრები
+Grid Matrix	ბადის მატრიცა
+Grid Options	ბადის პარამეტრები
+Grid Options…	ბადის პარამეტრები…
+Grid and Guides	ბადე და სახაზავი ხაზები
+Grid spacing	ბადის ბიჯი
+Gridlines	ბადე
+Group	დაჯგუფება
+Group Objects	ობიექტების დაჯგუფება
+Grow & Turn	გაზრდა და შემობრუნება
+Grow/Shrink	გაზრდა/შემცირება
+Guides	დამხმარე ხაზები
+HD (330 ppi): good quality for high-definition displays	HD (330 ppi): კარგი ხარისხი მაღალი გარჩევადობის ეკრანებისთვის
+Half	ნახევარი
+Half Circle Organization Chart	ნახევარწრიული ორგანიზაციული სქემა
+Half Frame	ნახევარჩარჩო
+Hand	ხელი
+Handout\nMaster	მასალების\nმთავარი
+Handout Master	მასალების მთავარი
+Handout Placeholders	მასალების ადგილდამჭერები
+Handouts (1 slide per page)	მასალები (1 სლაიდი გვერდზე)
+Handouts (2 slides per page)	მასალები (2 სლაიდი გვერდზე)
+Handouts (3 slides per page)	მასალები (3 სლაიდი გვერდზე)
+Handouts (4 slides per page)	მასალები (4 სლაიდი გვერდზე)
+Handouts (6 slides per page)	მასალები (6 სლაიდი გვერდზე)
+Handouts (9 slides per page)	მასალები (9 სლაიდი გვერდზე)
+Hanging	ჩამოკიდებული
+Harbor	ნავსადგური
+Hard edge	მკვეთრი კიდე
+Hard-to-read text contrast (	ძნელად წასაკითხი ტექსტის კონტრასტი (
+Hard-to-read text contrast ({ratio}:1)	ძნელად წასაკითხი ტექსტის კონტრასტი ({ratio}:1)
+Harsh	მკაცრი
+Header	ზედა კოლონტიტული
+Header &\nFooter	სათაურის და\nქვედა კოლონტიტულის
+Header Row	სათაურის სტრიქონი
+Header and Footer	სათაური და ქვედა კოლონტიტული
+Header and Footer…	სათაური და ქვედა კოლონტიტული…
+Heading and body fonts for this presentation.	ამ პრეზენტაციის სათაურისა და ძირითადი ტექსტის შრიფტები.
+Heading font	სათაურის შრიფტი
+Heading sample  {font}	სათაურის ნიმუში  {font}
+Heading:	სათაური:
+Heart	გული
+Heartbeat	გულისცემა
+Heavy	მძიმე
+Height	სიმაღლე
+Height (in):	სიმაღლე (ინჩი):
+Height ({abbr}):	სიმაღლე ({abbr}):
+Height:	სიმაღლე:
+Help	დახმარება
+Heptagon	შვიდკუთხედი
+Hexagon	ექვსკუთხედი
+Hexagons From Bottom	ექვსკუთხედები ქვემოდან
+Hexagons From Left	ექვსკუთხედები მარცხნიდან
+Hexagons From Right	ექვსკუთხედები მარჯვნიდან
+Hexagons From Top	ექვსკუთხედები ზემოდან
+Hidden	დამალული
+Hidden slides	დამალული სლაიდები
+Hide	დამალვა
+Hide\nSlide	სლაიდის\nდამალვა
+Hide All	ყველას დამალვა
+Hide Background Graphics	ფონის გრაფიკის დამალვა
+Hide During Show	დამალვა ჩვენების დროს
+Hide Slide	სლაიდის დამალვა
+Hide background graphics	ფონის გრაფიკის დამალვა
+Hierarchy	იერარქია
+High	მაღალი
+Highlight click	გამოკვეთილი დაწკაპუნება
+Highlighter	მარკერი
+Histogram	ჰისტოგრამა
+Home	Home
+Honeycomb	სანთლის სკანა
+Horizontal (in):	ჰორიზონტალური (ინჩი):
+Horizontal Bullet List	ჰორიზონტალური მარკირებული სია
+Horizontal Figure 8	ჰორიზონტალური რვიანი
+Horizontal Hierarchy	ჰორიზონტალური იერარქია
+Horizontal In	ჰორიზონტალური შემოსვლა
+Horizontal Out	ჰორიზონტალური გასვლა
+Horizontal Picture List	ჰორიზონტალური სურათების სია
+Horizontal brick	ჰორიზონტალური აგური
+Hourglass	ქვიშის საათი
+How would you describe this object and its context to someone who is blind or has low vision?	როგორ აღწერდით ამ ობიექტს და მის კონტექსტს ადამიანს, რომელიც ბრმაა ან ცუდად ხედავს?
+Humanist	ჰუმანისტური
+Hyperlink	ბმული
+Hyperlink to:	ჰიპერბმული:
+Icon Gallery	ხატულების გალერეა
+Icons	ხატულები
+Idea	იდეა
+Ignore All	ყველას გამოტოვება
+In	შიგნით
+In with Bounce	შემოსვლა ნახტომით
+Inches	ინჩები
+Include hidden slides	დამალული სლაიდების ჩართვა
+Includes work by other open-source authors (see NOTICE).	მოიცავს სხვა ღია კოდის ავტორების ნამუშევრებს (იხილეთ NOTICE).
+Increase Font Size	შრიფტის გაზრდა
+Increase List Level	სიის დონის გაზრდა
+Increase {label}	გაზრდა {label}
+Indent after text must be a number of inches	ტექსტის შემდეგ აბზაცის სიღრმე უნდა იყოს ინჩებში მითითებული რიცხვი
+Indent before text must be a number of inches	ტექსტის წინ აბზაცის სიღრმე უნდა იყოს ინჩებში მითითებული რიცხვი
+Indentation	შეწევა
+Inflate	გაბერვა
+Inflate Bottom	ქვედა ამოფრქვევა
+Inflate Top	ზედა ამოფრქვევა
+Info	ინფორმაცია
+Ink to\nMath	მელნიდან\nფორმულა
+Ink to\nShape	მელნიდან\nფიგურა
+Ink to\nText	მელნის\nტექსტად
+Ink to Math (coming soon)	მელნიდან მათემატიკამდე (მალე)
+Ink to Shape	მელნიდან ფიგურა
+Ink to Shape: turn drawn lines, rectangles, ovals and triangles into shapes	მელნიდან ფიგურამდე: დახატული ხაზები, მართკუთხედები, ოვალები და სამკუთხედები ფიგურებად გადაიქცევა
+Ink to Text (coming soon)	მელნიდან ტექსტამდე (მალე)
+Inner	შიდა
+Inner shadow	შიდა ჩრდილი
+Insert	ჩასმა
+Insert\nAbove	ზემოთ\nჩასმა
+Insert\nBelow	ჩასმა\nქვემოთ
+Insert\nLayout	ჩასმა\nგანლაგება
+Insert\nLeft	ჩასმა\nმარცხნივ
+Insert\nPlaceholder	ადგილდამჭერის\nჩასმა
+Insert\nRight	ჩასმა\nმარჯვნივ
+Insert Above	ზემოთ ჩასმა
+Insert Below	ქვემოთ ჩასმა
+Insert Hyperlink	ბმულის ჩასმა
+Insert Layout	განლაგების ჩასმა
+Insert Left	მარცხნივ ჩასმა
+Insert Picture	სურათის ჩასმა
+Insert Picture in Diagram	სურათის ჩასმა დიაგრამაში
+Insert Picture in Diagram…	სურათის ჩასმა დიაგრამაში…
+Insert Placeholder	ადგილდამჭერის ჩასმა
+Insert Right	მარჯვნივ ჩასმა
+Insert Synonym	სინონიმის ჩასმა
+Insert Table	ცხრილის ჩასმა
+Insert Table…	ცხრილის ჩასმა…
+Insert picture from file…	სურათის ჩასმა ფაილიდან…
+Insert slides from {name} after the current slide:	სლაიდების ჩასმა {name}-დან მიმდინარე სლაიდის შემდეგ:
+Inserted {n} slides	ჩასმულია {n} სლაიდი
+Insert…	ჩასმა…
+Inset	ჩანართი
+Inside Borders	შიდა ჩარჩოები
+Inside Horizontal Border	შიდა ჰორიზონტალური ჩარჩო
+Inside Vertical Border	შიდა ვერტიკალური ჩარჩო
+Inspect Shape	ფიგურის შემოწმება
+Inspect Slide	სლაიდის შემოწმება
+Inspect Slide Actions	სლაიდის მოქმედებების შემოწმება
+Intense Effect	ინტენსიური ეფექტი
+Interface language	ინტერფეისის ენა
+Interface language:	ინტერფეისის ენა:
+Interface size	ინტერფეისის ზომა
+Interface size:	ინტერფეისის ზომა:
+Inverted Chevron	ინვერსიული შევრონი
+Inverted Pyramid	ინვერსიული პირამიდა
+Inverted Triangle	ინვერსიული სამკუთხედი
+Isometric bottom down	იზომეტრიული ქვედა ქვემოთ
+Isometric bottom up	იზომეტრიული ქვედა ზემოთ
+Isometric left down	იზომეტრიული მარცხენა ქვემოთ
+Isometric left up	იზომეტრიული მარცხენა ზემოთ
+Isometric right down	იზომეტრიული მარჯვენა ქვემოთ
+Isometric right up	იზომეტრიული მარჯვენა ზემოთ
+Isometric top down	იზომეტრიული ზედა ქვემოთ
+Isometric top up	იზომეტრიული ზედა ზემოთ
+Isosceles Triangle	ტოლფერდა სამკუთხედი
+It was opened as a repaired copy; save it under a new name to keep the original file.	ის გაიხსნა შეკეთებული ასლის სახით; შეინახეთ ახალი სახელით, რომ ორიგინალი ფაილი შენარჩუნდეს.
+Italian (Italy)	იტალიური (იტალია)
+Italic	დახრილი
+JPEG image (current slide)	JPEG სურათი (მიმდინარე სლაიდი)
+Japanese	იაპონური
+Join type	შეერთების ტიპი
+Justify	ორმხრივი სწორება
+Justify low	დაბალი გასწორება
+Keep Mouse Cursor Visible	მაუსის კურსორის ხილვადობის შენარჩუნება
+Keep Source Formatting	წყაროს ფორმატირების შენარჩუნება
+Keep Text Only	მხოლოდ ტექსტის დატოვება
+Keep mouse cursor visible	მაუსის კურსორის ხილვადობის შენარჩუნება
+Keep source formatting	წყაროს ფორმატირების შენარჩუნება
+Keeps the layout, fonts and pictures	ინარჩუნებს განლაგებას, შრიფტებსა და სურათებს
+Key	გასაღები
+Keyboard Shortcuts	კლავიატურის მალსახმობები
+Keyboard shortcuts	კლავიატურის მალსახმობები
+L-Shape	L-ფორმა
+Landscape	ჰორიზონტალური
+Landscape Orientation	ალბომური ორიენტაცია
+Language	ენა
+Language for All Text	ენა ყველა ტექსტისთვის
+Language:	ენა:
+Large	დიდი
+Large (1280 px wide)	დიდი (1280 px სიგანე)
+Large checkerboard	დიდი დაფა
+Large confetti	დიდი კონფეტი
+Large grid	დიდი ბადე
+Last	ბოლო
+Last Column	ბოლო სვეტი
+Last Slide	ბოლო სლაიდი
+Last Slide Viewed	ბოლო ნანახი სლაიდი
+Layout	განლაგება
+Layout Placeholders	განლაგების ადგილდამჭერები
+Layouts	განლაგებები
+Learn\nMore	მეტის\nგაგება
+Leave the slide background out: only what is on the slide is drawn	სლაიდის ფონი არ შედის: იხატება მხოლოდ სლაიდზე არსებული
+Ledger Paper (11x17 in)	ლეჯერის ქაღალდი (11x17 ინჩი)
+Left	მარცხნივ
+Left Border	მარცხენა ჩარჩო
+Left Brace	მარცხენა ფიგურული ფრჩხილი
+Left Bracket	მარცხენა კვადრატული ფრჩხილი
+Left Down	მარცხნივ ქვემოთ
+Left Tab	მარცხენა ჩანართი
+Left Up	მარცხნივ ზემოთ
+Legacy wireframe	ძველი კარკასი
+Less Brightness	ნაკლები სიკაშკაშე
+Less Contrast	ნაკლები კონტრასტი
+Letter	წერილი
+Letter (8.5 × 11 in)	წერილი (8.5 × 11 ინჩი)
+Letter Paper (8.5x11 in)	წერილის ქაღალდი (8.5x11 ინჩი)
+Licence: MIT OR Apache-2.0	ლიცენზია: MIT OR Apache-2.0
+Lift	აწევა
+Light	ღია
+Light Blue	ღია ლურჯი
+Light Green	ღია მწვანე
+Light Style 1	ღია სტილი 1
+Light Style 2	ღია სტილი 2
+Light downward diagonal	ღია დიაგონალი ქვემოთ
+Light horizontal	ღია ჰორიზონტალური
+Light upward diagonal	ღია დიაგონალი ზემოთ
+Light vertical	ღია ვერტიკალური
+Lighten	გაღიავება
+Lighter 10%	10%-ით ღია
+Lighter 15%	15%-ით ღია
+Lighter 25%	25%-ით ღია
+Lighter 35%	35%-ით ღია
+Lighter 40%	40%-ით ღია
+Lighter 5%	5%-ით ღია
+Lighter 50%	50%-ით ღია
+Lighter 60%	60%-ით ღია
+Lighter 75%	75%-ით ღია
+Lighter 80%	80%-ით ღია
+Lighter 90%	90%-ით ღია
+Lighting	განათება
+Lightning Bolt	ელვის ჭექა
+Line	ხაზი
+Line Color	ხაზის ფერი
+Line Drawing	ხაზოვანი ნახაზი
+Line Spacing	სტრიქონთა დაშორება
+Line Spacing Options…	სტრიქონთა დაშორების პარამეტრები…
+Line spacing	სტრიქონთა დაშორება
+Line spacing must be a number	ხაზთაშორისი უნდა იყოს რიცხვი
+Line with Markers	ხაზი მარკერებით
+Line: Rising	ხაზი: აღმავალი
+Linear	წრფივი
+Linear Venn	ხაზოვანი ვენი
+Lines	ხაზები
+Link	ბმული
+Link…	ბმული…
+List	სია
+List Commands	სიის ბრძანებები
+List Printers	პრინტერების ჩამონათვალი
+List Slides to Reuse	ხელახლა გამოსაყენებელი სლაიდების ჩამონათვალი
+Location	მდებარეობა
+Lock	ჩაკეტვა
+Lock aspect ratio	თანაფარდობის ჩაკეტვა
+Long Dash	გრძელი ტირე
+Long Dash Dot	გრძელი ტირე-წერტილი
+Look up	ძიება
+Looking for printers…	პრინტერების ძებნა…
+Loop Until Next Sound	ციკლი შემდეგ ხმამდე
+Loop continuously until 'Esc'	უწყვეტი ციკლი სანამ „Esc“
+Loop de Loop	ციკლი ციკლში
+Loop forever	ციკლი უსასრულოდ
+Loop until Stopped	ციკლი გაჩერებამდე
+Loops	ციკლები
+Loose	თავისუფალი
+Low	დაბალი
+Lámina can't export “{format}”	Lámina ვერ ახერხებს „{format}“-ის ექსპორტს
+Lámina can't find “{text}”.	Lámina ვერ პოულობს „{text}“-ს.
+Lámina prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	Lámina ბეჭდავს PDF-ის მეშვეობით: ის იწერება, რომ ბრაუზერიდან ან PDF მაყურებლიდან დაბეჭდოთ.
+Lámina prints through a PDF: it opens in your PDF viewer, where you choose the printer.	Lámina ბეჭდავს PDF-ის მეშვეობით: ის იხსნება თქვენს PDF მაყურებელში, სადაც ირჩევთ პრინტერს.
+Mail	ფოსტა
+Main menu	მთავარი მენიუ
+Map	რუკა
+Margins (pt)	ველები (pt)
+Mark all text in the presentation as:	პრეზენტაციის მთელი ტექსტის მონიშვნა როგორც:
+Mark as decorative	დეკორატიულად მარკირება
+Mark selected text as:	მონიშნული ტექსტის ენა:
+Marks	ნიშნები
+Match case	რეგისტრის გათვალისწინება
+Match {n} of {total} on slide {slide}{where_}.	დამთხვევა {n} / {total} სლაიდზე {slide}{where_}.
+Math	მათემატიკა
+Matrix	მატრიცა
+Matte	მატი
+Maximize	გაშლა
+Maximize content (else ensure fit)	შიგთავსის მაქსიმიზაცია (წინააღმდეგ შემთხვევაში მორგება)
+Meadow	მდელო
+Measurement units	გაზომვის ერთეულები
+Measurement units:	საზომი ერთეულები:
+Media	მედია
+Media Info	მედიის ინფორმაცია
+Media control	მედიის მართვა
+Media position	მედიის პოზიცია
+Medium	საშუალო
+Medium (960 px wide)	საშუალო (960 px სიგანე)
+Medium Style 2	საშუალო სტილი 2
+Medium Style 4	საშუალო სტილი 4
+Megaphone	megaphone
+Mention	მოხსენიება
+Merge\nCells	უჯრედების\nშერწყმა
+Merge\nShapes	ფიგურების\nშერწყმა
+Merge Cells	უჯრების შერწყმა
+Merge Shapes	ფიგურების შერწყმა
+Message	შეტყობინება
+Metal Frame	ლითონის ჩარჩო
+Metal Oval	ლითონის ოვალი
+Metal Rounded Rectangle	ლითონის მომრგვალებული მართკუთხედი
+Middle	შუა
+Minimize	ჩაკეცვა
+Minus	მინუსი
+Minus Sign	მინუსის ნიშანი
+Mirror	სარკისებური ასახვა
+Mirror type	სარკისებური ასახვის ტიპი
+Missing alternative text	ალტერნატიული ტექსტი აკლია
+Missing slide title	სლაიდის სათაური აკლია
+Miter	მახვილი
+Moderate Frame, Black	ზომიერი ჩარჩო, შავი
+Moderate Frame, White	ზომიერი ჩარჩო, თეთრი
+Month names are listed for English, Spanish, French, German, Italian and Portuguese. Other languages list the numeric date and 24-hour time.	თვეების სახელები მოცემულია ინგლისურ, ესპანურ, ფრანგულ, გერმანულ, იტალიურ და პორტუგალიურ ენებზე. სხვა ენებზე ნაჩვენებია რიცხვითი თარიღი და 24-საათიანი დრო.
+Moon	მთვარე
+More Brightness	მეტი სიკაშკაშე
+More Colors… #	მეტი ფერი… #
+More Columns…	სხვა სვეტები…
+More Contrast	მეტი კონტრასტი
+More Picture Styles	სურათის მეტი სტილი
+More presentations	მეტი პრეზენტაცია
+More themes and templates	მეტი თემა და შაბლონი
+Morning	დილა
+Morph	Morph
+Mosaic	მოზაიკა
+Motion	მოძრაობა
+Motion Paths	მოძრაობის ბილიკები
+Mouse Click	მაუსის დაწკაპუნება
+Mouse Over	მაუსის მიტანა
+Move	გადატანა
+Move Down	ჩამოწევა
+Move Guide	დამხმარე ხაზის გადაადგილება
+Move Handle	გადატანის სახელური
+Move Insertion Point	ჩასმის ადგილის გადატანა
+Move Point	წერტილის გადატანა
+Move Section	განყოფილების გადატანა
+Move Section Down	განყოფილების ქვემოთ გადატანა
+Move Section Up	განყოფილების ზემოთ გადატანა
+Move Slide	სლაიდის გადატანა
+Move Up	აწევა
+Multidirectional Cycle	მრავალმიმართულებიანი ციკლი
+Multiple	რამდენიმე
+Multiplication Sign	გამრავლების ნიშანი
+Music	მუსიკა
+Mute	დადუმება
+Name	სახელი
+Name and Title Organization Chart	სახელისა და თანამდებობის ორგანიზაციული სქემა
+Name:	სახელი:
+Narrow	ვიწრო
+Narrow horizontal	ვიწრო ჰორიზონტალური
+Narrow vertical	ვიწრო ვერტიკალური
+Nested Target	ჩადგმული სამიზნე
+Neutral	ნეიტრალური
+Neutron	ნეიტრონი
+New	ახალი
+New\nComment	ახალი\nკომენტარი
+New\nSlide	ახალი\nსლაიდი
+New\nWindow	ახალი\nფანჯარა
+New Comment	ახალი კომენტარი
+New Photo Album…	ახალი ფოტოალბომი…
+New Presentation	ახალი პრეზენტაცია
+New Slide	ახალი სლაიდი
+New Slide (⇧⌘N)	ახალი სლაიდი (⇧⌘N)
+New Text Box	ახალი ტექსტური ველი
+New Window	ახალი ფანჯარა
+New Window needs a slide	ახალი ფანჯრისთვის სლაიდი აუცილებელია
+New Window needs an open presentation	ახალი ფანჯრისთვის ღია პრეზენტაცია აუცილებელია
+New show name:	ახალი ჩვენების სახელი:
+Next	შემდეგი
+Next Comment	შემდეგი კომენტარი
+Next Page	შემდეგი გვერდი
+Next Slide	შემდეგი სლაიდი
+Next Window	შემდეგი ფანჯარა
+Next ▶	შემდეგი ▶
+No Border	ჩარჩოს გარეშე
+No Color	ფერის გარეშე
+No Fill	შევსების გარეშე
+No Glow	ნათების გარეშე
+No Outline	კონტურის გარეშე
+No Recolor	ფერის ხელახლა შეცვლის გარეშე
+No Reflection	არეკვლის გარეშე
+No Shadow	ჩრდილის გარეშე
+No Soft Edges	რბილი კიდეების გარეშე
+No Style, No Grid	სტილის გარეშე, ბადის გარეშე
+No Style, Table Grid	სტილის გარეშე, ცხრილის ბადე
+No Transform	გარდაქმნის გარეშე
+No accessibility issues found. People with disabilities should not have difficulty reading this document.	მისაწვდომობის პრობლემები არ არის ნაპოვნი. შეზღუდული შესაძლებლობის მქონე პირებს ამ დოკუმენტის წაკითხვაში სირთულე არ უნდა შეექმნათ.
+No comments.	კომენტარები არ არის.
+No differences left.	განსხვავებები აღარ არის.
+No fill	შევსების გარეშე
+No glow	ბზინვარების გარეშე
+No icons match.	შესაბამისი ხატულები არ არის.
+No line	ხაზის გარეშე
+No notes.	შენიშვნები არ არის.
+No pictures yet	სურათები ჯერ არ არის
+No presentation is open.	პრეზენტაცია ღია არ არის.
+No printer found: Lámina prints through a PDF, which opens in your PDF viewer.	პრინტერი ვერ მოიძებნა: Lámina ბეჭდავს PDF-ის მეშვეობით, რომელიც იხსნება თქვენს PDF მაყურებელში.
+No recent presentations match “{query}”.	ვერცერთი ბოლოდროინდელი პრეზენტაცია ვერ ემთხვევა “{query}”-ს.
+No shadow	ჩრდილის გარეშე
+No slides.	სლაიდები არ არის.
+No soft edges	რბილი კიდეების გარეშე
+No sound: {err}	ხმა არ არის: {err}
+No synonyms for "{word}".	სინონიმები არ არის "{word}"-სთვის.
+No themes or templates match “{query}”.	ვერცერთი თემა ან შაბლონი ვერ ემთხვევა “{query}”-ს.
+No {lang} dictionary is installed, so only common misspellings are found. Put a Hunspell .aff/.dic pair in {folder}.	{lang} ლექსიკონი დაინსტალირებული არ არის, ამიტომ მხოლოდ გავრცელებული მართლწერის შეცდომები მოიძებნება. ჩადეთ Hunspell .aff/.dic წყვილი საქაღალდეში {folder}.
+Nocturne	ნოქტიურნი
+None	არცერთი
+Not Equal	არ არის ტოლი
+Not a copy of this presentation: slides are matched by position.	ეს არ არის ამ პრეზენტაციის ასლი: სლაიდები პოზიციით ემთხვევა.
+Not saved yet	ჯერ არ არის შენახული
+Notes	შენიშვნები
+Notes\nMaster	შენიშვნების\nმთავარი
+Notes\nPage	შენიშვნების\nგვერდი
+Notes Master	შენიშვნების მთავარი
+Notes Page	შენიშვნების გვერდი
+Notes Pages	შენიშვნების გვერდები
+Notes Placeholders	შენიშვნების ადგილდამჭერები
+Nothing to print: every slide in the range is hidden.	ასაბეჭდი არაფერია: არჩეულ დიაპაზონში ყველა სლაიდი დამალულია.
+Nudge	მცირედ გადაწევა
+Number must be a whole number from 1 to 16	ნომერი უნდა იყოს მთელი რიცხვი 1-დან 16-მდე
+Number of columns:	სვეტების რაოდენობა:
+Number of rows:	სტრიქონების რაოდენობა:
+Number:	ნომერი:
+Numbered	დანომრილი
+Numbering	დანომვრა
+OK	OK
+Object Color	ობიექტის ფერი
+Objects	ობიექტები
+Oblique bottom left	ირიბი ქვედა მარცხნივ
+Oblique bottom right	ირიბი ქვედა მარჯვნივ
+Oblique top left	ირიბი ზედა მარცხნივ
+Oblique top right	ირიბი ზედა მარჯვნივ
+Ocean	ოკეანე
+Octagon	რვაკუთხედი
+Office Compatible	Office-თან თავსებადი
+Offset X	X-წანაცვლება
+Offset Y	Y წანაცვლება
+Offset bottom	ქვედა წანაცვლება
+Offset left	მარცხენა წანაცვლება
+Offset of duplicates and pasted objects	ასლებისა და ჩასმული ობიექტების წანაცვლება
+Offset right	მარჯვენა წანაცვლება
+Offset top	ზედა წანაცვლება
+On Click	დაწკაპუნებისას
+On Click of {name}	{name}-ის დაწკაპუნებისას
+On Click of… (none)	დაწკაპუნებისას… (არცერთი)
+On Mouse Click	მაუსის დაწკაპუნებისას
+On-screen Show (16:10)	ეკრანული ჩვენება (16:10)
+Open	გახსნა
+Open Arrow	ღია ისარი
+Open Data	ღია მონაცემები
+Open Dialog	ღია დიალოგი
+Open Path	ღია ბილიკი
+Open Recovered Presentations	აღდგენილი პრეზენტაციების გახსნა
+Open a presentation from a folder (Ctrl+O)	პრეზენტაციის გახსნა საქაღალდიდან (Ctrl+O)
+Open another window on this presentation	ამ პრეზენტაციის სხვა ფანჯრის გახსნა
+Open as PDF Instead	ამის ნაცვლად PDF-ის გახსნა
+Open file location	ფაილის მდებარეობის გახსნა
+Opened the presentation as a PDF to print	პრეზენტაცია PDF-ად გაიხსნა დასაბეჭდად
+Opening {name}…	იხსნება {name}…
+Opens in PowerPoint and other presentation apps	იხსნება PowerPoint-ში და სხვა პრეზენტაციის აპლიკაციებში
+Opens on any device with a PDF viewer	იხსნება ნებისმიერ მოწყობილობაზე, რომელსაც PDF მაყურებელი აქვს
+Open…	გახსნა…
+Options	პარამეტრები
+Orange	ნარინჯისფერი
+Orbit	ორბიტა
+Order Objects	ობიექტების თანმიმდევრობა
+Ordinals (1st) with superscript	რიგობითი რიცხვები (1-ლი) ზედა ინდექსით
+Organization Chart	ორგანიზაციული სქემა
+Orientation	ორიენტაცია
+Orientation:	ორიენტაცია:
+Origami	ორიგამი
+Orthographic front	ორთოგრაფიული წინა
+Other Sound…	სხვა ხმა…
+Out	გასვლა
+Out with Bounce	გასვლა ნახტომით
+Outer	გარე
+Outer shadow	გარე ჩრდილი
+Outline	სტრუქტურა
+Outline\nView	სტრუქტურის\nხედი
+Outline (*.txt)	სტრუქტურა (*.txt)
+Outline (.txt)	სტრუქტურა (.txt)
+Outline View	სტრუქტურის ხედი
+Outline/RTF (*.rtf)	სტრუქტურა/RTF (*.rtf)
+Outline/RTF (.rtf)	სტრუქტურა/RTF (.rtf)
+Outlined diamond	კონტურული რომბი
+Outside Borders	გარე ჩარჩოები
+Oval	ოვალი
+Oval ends	ოვალური ბოლოები
+Overhead	პროექტორი
+PDF document (.pdf)	PDF დოკუმენტი (.pdf)
+PNG images (all slides)	PNG სურათები (ყველა სლაიდი)
+PNG images (current slide)	PNG სურათები (მიმდინარე სლაიდი)
+Page Curl	ფურცლის მოხვევა
+Page Number	გვერდის ნომერი
+Page Setup…	გვერდის პარამეტრები…
+PageDown	Page Down
+PageUp	Page Up
+Pan	პანორამა
+Pane	პანელი
+Paper	ქაღალდი
+Paper size	ქაღალდის ზომა
+Paragraph	აბზაცი
+Paragraph…	აბზაცი…
+Parallelogram	პარალელოგრამი
+Part of Nodalia	Nodalia-ს ნაწილი
+Part of Nodalia. Open source under MIT OR Apache-2.0.	Nodalia-ს ნაწილი. ღია კოდი MIT OR Apache-2.0 ლიცენზიით.
+Partial Circle	ნაწილობრივი წრე
+Particles In	ნაწილაკები შემოსვლისას
+Particles Out	ნაწილაკები გასვლისას
+Pass pictures to insert.photoAlbum	გადასცით სურათები insert.photoAlbum-ს
+Paste	ჩასმა
+Paste (⌘V)	ჩასმა (⌘V)
+Paste Formatting	ფორმატის ჩასმა
+Paste Special	სპეციალური ჩასმა
+Paste Special…	სპეციალური ჩასმა…
+Paste and Match Formatting	ჩასმა და ფორმატის შესაბამისად
+Paste or type an outline. Unindented lines become slide titles; tab-indented lines become bullets.	ჩასვით ან აკრიფეთ სტრუქტურა. შეუწევი ხაზები გახდება სლაიდების სათაურები; ტაბულაციით შეწეული ხაზები — ჩამონათვალის პუნქტები.
+Path	ტრაექტორია
+Pattern	პატერნი
+Pattern fill	ნიმუშით შევსება
+Pause	პაუზა
+Pause animated GIF	ანიმირებული GIF-ის პაუზა
+Peanut	არაჩიტა
+Peek In	შეხედვა შიგნით
+Peek Out	შეხედვა გარეთ
+Peel Off	მოცილება
+Pen	კალამი
+Pen Color	კალმის ფერი
+Pen Style	კალმის სტილი
+Pen Weight	კალმის სისქე
+Pencil	ფანქარი
+Pencil Grayscale	ფანქარი ნაცრისფრად
+Pentagon	ხუთკუთხედი
+People	ადამიანები
+Percent:	პროცენტი:
+Perspective	პერსპექტივა
+Perspective Shadow, White	პერსპექტივის ჩრდილი, თეთრი
+Perspective above	პერსპექტივა ზემოდან
+Perspective above left facing	პერსპექტივა ზემოდან, მარცხნივ მობრუნებული
+Perspective above right facing	პერსპექტივა ზემოდან, მარჯვნივ მობრუნებული
+Perspective below	პერსპექტივა ქვემოდან
+Perspective contrasting left facing	კონტრასტული პერსპექტივა, მარცხნივ მობრუნებული
+Perspective contrasting right facing	კონტრასტული პერსპექტივა, მარჯვნივ მობრუნებული
+Perspective front	პერსპექტივა წინიდან
+Perspective heroic extreme left facing	გმირული პერსპექტივა, უკიდურესად მარცხნივ მობრუნებული
+Perspective heroic extreme right facing	გმირული პერსპექტივა, უკიდურესად მარჯვნივ მობრუნებული
+Perspective heroic left facing	გმირული პერსპექტივა, მარცხნივ მობრუნებული
+Perspective heroic right facing	გმირული პერსპექტივა, მარჯვნივ მობრუნებული
+Perspective left	პერსპექტივა მარცხნიდან
+Perspective relaxed	მშვიდი პერსპექტივა
+Perspective relaxed moderately	ზომიერად მშვიდი პერსპექტივა
+Perspective right	პერსპექტივა მარჯვნიდან
+Perspective shadow	პერსპექტივის ჩრდილი
+Phone	ტელეფონი
+Photo\nAlbum	ფოტო\nალბომი
+Photo Album	ფოტოალბომი
+Photo Album options	ფოტოალბომის პარამეტრები
+Photo Album…	ფოტოალბომი…
+Photocopy	ფოტოასლი
+Pick a design for this slide. Ideas are generated on your device.	აირჩიეთ დიზაინი ამ სლაიდისთვის. იდეები მოწყობილობაზე იქმნება.
+Pick a graphic; type one item per line.	აირჩიეთ გრაფიკა; ჩაწერეთ თითო ელემენტი თითო ხაზზე.
+Picture	სურათი
+Picture (PNG)	სურათი (PNG)
+Picture Accent Process	სურათის აქცენტის პროცესი
+Picture Border	სურათის ჩარჩო
+Picture Caption List	სურათების წარწერების სია
+Picture Format	სურათის ფორმატი
+Picture Style Gallery	სურათის სტილების გალერეა
+Picture Styles	სურათის სტილები
+Picture from File…	სურათი ფაილიდან…
+Picture layout	სურათის განლაგება
+Picture left, text right	სურათი მარცხნივ, ტექსტი მარჯვნივ
+Picture or texture fill	სურათით ან ტექსტურით შევსება
+Picture right, text left	სურათი მარჯვნივ, ტექსტი მარცხნივ
+Picture source	სურათის წყარო
+Picture with Caption	სურათი წარწერით
+Pictures	სურათები
+Pictures are already at or below that resolution	სურათები უკვე ამ გარჩევადობაზე ან მის ქვემოთაა
+Pictures in album	სურათები ალბომში
+Pie	წრიული
+Pie chart	წრიული დიაგრამა
+Pin	დამაგრება
+Pixels	პიქსელები
+Placeholder colour	ადგილდამჭერის ფერი
+Places	ადგილები
+Plaid	კარო
+Plain	უბრალო
+Plan\nBuild\nLaunch	დაგეგმე\nააშენე\nგაუშვი
+Plaque	ფირფიტა
+Plastic	პლასტმასი
+Play	დაკვრა
+Play Across Slides	დაკვრა სლაიდებზე
+Play Full Screen	დაკვრა მთელ ეკრანზე
+Play Narrations	თხრობის დაკვრა
+Play animated GIF	ანიმირებული GIF-ის დაკვრა
+Play from\nCurrent Slide	დაკვრა\nმიმდინარე სლაიდიდან
+Play from\nStart	დაკვრა\nდასაწყისიდან
+Play from Current Slide	დაკვრა მიმდინარე სლაიდიდან
+Play from Start	დაკვრა დასაწყისიდან
+Play or pause media	მედიის დაკვრა ან პაუზა
+Play the shape's media	ფიგურის მედიის დაკვრა
+Play this slide's animations on the canvas	ამ სლაიდის ანიმაციების დაკვრა ტილოზე
+Play this slide's transition	ამ სლაიდის გადასვლის დაკვრა
+Play/Pause	დაკვრა/პაუზა
+Play/Pause GIF	GIF-ის დაკვრა/პაუზა
+Playback	დაკვრა
+Plus	პლუსი
+Plus In	პლიუსის შემოსვლა
+Plus Out	პლიუსის გასვლა
+Plus Sign	პლიუსის ნიშანი
+Point Type	წერტილის ტიპი
+Points	წერტილები
+Polished	გაპრიალებული
+Portrait	ვერტიკალური
+Portrait (9:16)	პორტრეტი (9:16)
+Portrait Orientation	პორტრეტული ორიენტაცია
+Portuguese (Brazil)	პორტუგალიური (ბრაზილია)
+Position	პოზიცია
+Position Objects	ობიექტების განლაგება
+Position and Size	პოზიცია და ზომა
+Post	პოსტი
+Poster Frame	პოსტერის კადრი
+Powder	ფხვნილი
+PowerPoint Presentation (*.pptx)	PowerPoint პრეზენტაცია (*.pptx)
+PowerPoint Presentation (.pptx)	PowerPoint პრეზენტაცია (.pptx)
+Preferences	პარამეტრები
+Preferences…	პარამეტრები…
+Present	წარდგენა
+Presentation	პრეზენტაცია
+Presentations	პრეზენტაციები
+Presentations and slide shows, in pure Rust.	პრეზენტაციები და სლაიდ-შოუები, სუფთა Rust-ში.
+Presentations you open show up here. Use Open to browse for one.	აქ გამოჩნდება თქვენს მიერ გახსნილი პრეზენტაციები. ამისთვის გამოიყენეთ „გახსნა“ მოსაძებნად.
+Presented by a speaker (full screen)	წარმდგენის მიერ ნაჩვენები (მთელ ეკრანზე)
+Presenter	წარმდგენელი
+Presenter\nView	წარმდგენელის\nხედი
+Presenter View	წარმდგენელის ხედი
+Preserve	შენარჩუნება
+Preset gradients	გრადიენტების პრესეტები
+Presets	პრესეტები
+Prestige	პრესტიჟი
+Preview	წინასწარი ნახვა
+Preview Animations	ანიმაციების გადახედვა
+Previewing animations	ანიმაციების გადახედვა მიმდინარეობს
+Previous	წინა
+Previous Comment	წინა კომენტარი
+Previous Page	წინა გვერდი
+Previous Slide	წინა სლაიდი
+Print	ბეჭდვა
+Print (220 ppi): excellent quality on most printers and screens	ბეჭდვა (220 ppi): შესანიშნავი ხარისხი უმეტეს პრინტერსა და ეკრანზე
+Print All Slides	ყველა სლაიდის ბეჭდვა
+Print Current Slide	მიმდინარე სლაიდის ბეჭდვა
+Print Hidden Slides	დამალული სლაიდების ბეჭდვა
+Print layout	ბეჭდვის განლაგება
+Print layout:	ბეჭდვის განლაგება:
+Print on Both Sides (long edge)	ორივე მხარეს ბეჭდვა (გრძელი კიდე)
+Print on Both Sides (short edge)	ორივე მხარეს ბეჭდვა (მოკლე კიდე)
+Print on One Side	ერთ მხარეს ბეჭდვა
+Print range	ბეჭდვის დიაპაზონი
+Print them for your audience	დაბეჭდეთ თქვენი აუდიტორიისთვის
+Print to Printer	პრინტერზე ბეჭდვა
+Printer	პრინტერი
+Printer's Own Setting	პრინტერის საკუთარი პარამეტრი
+Print…	დაბეჭდვა…
+Process	პროცესი
+Product Information	პროდუქტის ინფორმაცია
+Program:	პროგრამა:
+Promote	დაწინაურება
+Proofing	კორექტურა
+Properties	თვისებები
+Pulse	პულსი
+Punctuation	პუნქტუაცია
+Purple	იისფერი
+Push	ბიძგი
+Put a picture in the selected node's picture placeholder	ჩასვით სურათი არჩეული კვანძის სურათის ადგილდამჭერში
+Pyramid	პირამიდა
+Quarter Wedge	მეოთხედი სექტორი
+Quick\nStyles	სწრაფი\nსტილები
+Quick Access Toolbar	სწრაფი წვდომის პანელი
+Quick Styles	სწრაფი სტილები
+Quit	გასვლა
+Radar	რადარი
+Random	შემთხვევითი
+Random Bars	შემთხვევითი ზოლები
+Range, such as A1:D9 (optional):	დიაპაზონი, მაგალითად A1:D9 (არასავალდებულო):
+Reading\nView	კითხვის\nხედი
+Reading View	კითხვის ხედი
+Reading the file: {n} s	ფაილის წაკითხვა: {n} წმ
+Recent	ბოლოდროინდელი
+Recolor	ხელახლა შეფერადება
+Recolor Gallery	ფერების ხელახალი გალერეა
+Record	ჩაწერა
+Recording narration needs audio capture (coming soon)	თხრობის ჩაწერას აუდიო ჩაწერა სჭირდება (მალე)
+Recover Unsaved Presentations	შეუნახავი პრეზენტაციების აღდგენა
+Recovered Presentations	აღდგენილი პრეზენტაციები
+Rectangle	მართკუთხედი
+Rectangle: Diagonal Corners Rounded	მართკუთხედი: დიაგონალურად მომრგვალებული კუთხეები
+Rectangle: Diagonal Corners Snipped	მართკუთხედი: დიაგონალურად მოკვეთილი კუთხეები
+Rectangle: Rounded Corners	მართკუთხედი: მომრგვალებული კუთხეები
+Rectangle: Single Corner Rounded	მართკუთხედი: ერთი მომრგვალებული კუთხე
+Rectangle: Single Corner Snipped	მართკუთხედი: ერთი მოკვეთილი კუთხე
+Rectangle: Top Corners One Rounded and One Snipped	მართკუთხედი: ზედა კუთხეები — ერთი მომრგვალებული, ერთი მოკვეთილი
+Rectangle: Top Corners Rounded	მართკუთხედი: ზედა მომრგვალებული კუთხეები
+Rectangle: Top Corners Snipped	მართკუთხედი: ზედა მოკვეთილი კუთხეები
+Rectangles	მართკუთხედები
+Red	წითელი
+Red Pen	წითელი კალამი
+Redo	ხელახლა შესრულება
+Reflected Bevel, White	არეკლილი ფაზა, თეთრი
+Reflected Rounded Rectangle	არეკლილი მომრგვალებული მართკუთხედი
+Reflection	არეკვლა
+Refresh	განახლება
+Regroup	თავიდან დაჯგუფება
+Regular	ჩვეულებრივი
+Regular Pentagon	წესიერი ხუთკუთხედი
+Rehearse\nTimings	დროის\nრეპეტიცია
+Reject	უარყოფა
+Reject All ({n})	ყველას უარყოფა ({n})
+Reject Revision	ცვლილების უარყოფა
+Relationship	კავშირი
+Relaxed inset	მოდუნებული შეწევა
+Remove	ამოშლა
+Remove\nBackground	ფონის\nამოშლა
+Remove All Animations	ყველა ანიმაციის წაშლა
+Remove All Sections	ყველა განყოფილების წაშლა
+Remove Animation	ანიმაციის წაშლა
+Remove Background	ფონის მოშორება
+Remove Less (tighter)	ნაკლების წაშლა (მჭიდროდ)
+Remove More (looser)	მეტის წაშლა (ფართოდ)
+Remove Section	განყოფილების წაშლა
+Remove Section & Slides	განყოფილებისა და სლაიდების წაშლა
+Remove Shape	ფიგურის წაშლა
+Remove bullets and numbering	მარკერებისა და ნუმერაციის წაშლა
+Remove from Quick Access Toolbar	სწრაფი წვდომის პანელიდან წაშლა
+Remove from Recent	ბოლოდროინდელებიდან წაშლა
+Remove stop	გადასვლის წერტილის წაშლა
+Remove the picture style	სურათის სტილის წაშლა
+Rename	სახელის შეცვლა
+Rename Layout	განლაგების სახელის შეცვლა
+Rename Section	განყოფილების გადარქმევა
+Rename Section…	განყოფილების გადარქმევა…
+Rename Slide	სლაიდის გადარქმევა
+Render Slide	სლაიდის გამოსახვა
+Reopen	ხელახლა გახსნა
+Reorder Animation	ანიმაციების თანმიმდევრობის შეცვლა
+Reorder Objects	ობიექტების რიგის შეცვლა
+Repeated word	განმეორებადი სიტყვა
+Replace	ჩანაცვლება
+Replace All	ყველას ჩანაცვლება
+Replace Font	შრიფტის ჩანაცვლება
+Replace Fonts	შრიფტების შეცვლა
+Replace Fonts…	შრიფტების შეცვლა…
+Replace fractions (1/2) with fraction characters (½)	წილადების (1/2) შეცვლა წილადის სიმბოლოებით (½)
+Replace straight quotes with smart quotes	სწორი ბრჭყალების შეცვლა ჭკვიანი ბრჭყალებით
+Replace text as you type	ტექსტის ჩანაცვლება აკრეფისას
+Replace with:	ჩანაცვლება:
+Replace:	ჩანაცვლება:
+Replaced {n} occurrence(s).	შეიცვალა {n} შემთხვევა.
+Replaced “{from}” with “{to}”.	“{from}” შეიცვალა “{to}”-ით.
+Replace…	ჩანაცვლება…
+Reply	პასუხი
+Reply…	პასუხი…
+Report a problem or suggest an idea	პრობლემის შეტყობინება ან იდეის შემოთავაზება
+Rescan Installed Fonts	დაინსტალირებული შრიფტების ხელახლა სკანირება
+Reset	ჩამოყრა
+Reset 3-D	3-D-ს გადაყენება
+Reset Background	ფონის გადაყენება
+Reset Crop	ჩამოჭრის გაუქმება
+Reset Effects	ეფექტების გადაყენება
+Reset Picture	სურათის ჩამოყრა
+Reset Slide	სლაიდის გადაყენება
+Reset Slide Background	სლაიდის ფონის გადაყენება
+Reset Style	სტილის გადაყენება
+Reset to Defaults	ნაგულისხმევზე დაბრუნება
+Resize shape to fit text	ფიგურის ზომის მორგება ტექსტზე
+Resolution	გარჩევადობა
+Resolve	გადაწყვეტა
+Resolve Thread	თემის გადაჭრა
+Restore	აღდგენა
+Resume	გაგრძელება
+Reuse Slides	სლაიდების ხელახლა გამოყენება
+Reuse Slides (Keep Source Formatting)…	სლაიდების ხელახლა გამოყენება (წყაროს ფორმატირების შენარჩუნებით)…
+Reuse Slides needs the desktop app	სლაიდების ხელახლა გამოყენებას დესკტოპ აპლიკაცია სჭირდება
+Reuse Slides…	სლაიდების ხელახლა გამოყენება…
+Reveal	გამოჩენა
+Revert	წინა ვერსიაზე დაბრუნება
+Review	განხილვა
+Revisions	ცვლილებები
+Rewind after Playing	დაკვრის შემდეგ უკან დაბრუნება
+Ribbon Tab	ლენტის ჩანართი
+Ribbon: Curved and Tilted Down	ლენტა: მრუდი და ქვევით დახრილი
+Ribbon: Curved and Tilted Up	ლენტა: მრუდი და ზევით დახრილი
+Ribbon: Left-Right Fold	ლენტა: მარცხენა-მარჯვენა დაკეცვა
+Ribbon: Tilted Down	ლენტა: ქვევით დახრილი
+Ribbon: Tilted Up	ლენტა: ზევით დახრილი
+Riblet	რიბლეტი
+Right	მარჯვნივ
+Right Border	მარჯვენა ჩარჩო
+Right Brace	მარჯვენა ფიგურული ფრჩხილი
+Right Bracket	მარჯვენა კვადრატული ფრჩხილი
+Right Down	მარჯვნივ ქვემოთ
+Right Tab	მარჯვენა ჩანართი
+Right Triangle	მართკუთხა სამკუთხედი
+Right Up	მარჯვნივ ზემოთ
+Right-click any ribbon button to add it.	ლენტის ნებისმიერ ღილაკზე მარჯვენა დაწკაპუნებით დაამატებთ მას.
+Right-to-Left Text Direction	ტექსტის მიმართულება მარჯვნიდან მარცხნივ
+Ring Inside	რგოლი შიგნით
+Ring Outside	რგოლი გარეთ
+Ripple	ტალღა
+Rise Up	ამაღლება
+Rotate	შემობრუნება
+Rotate Left	მარცხნივ შემობრუნება
+Rotate Left 90°	90°-ით მარცხნივ შემობრუნება
+Rotate Right	მარჯვნივ შემობრუნება
+Rotate Right 90°	90°-ით მარჯვნივ შემობრუნება
+Rotate all text 270°	მთელი ტექსტის 270°-ით შემობრუნება
+Rotate all text 90°	მთელი ტექსტის 90°-ით შემობრუნება
+Rotate with shape	ფიგურასთან ერთად შემობრუნება
+Rotated, White	შემობრუნებული, თეთრი
+Rotation	შემობრუნება
+Rotation (°):	შემობრუნება (°):
+Rotation {rot}°, brightness {brightness}, contrast {contrast}	შემობრუნება {rot}°, სიკაშკაშე {brightness}, კონტრასტი {contrast}
+Round	მომრგვალებული
+Round Dot	მომრგვალებული წერტილი
+Rounded	მომრგვალებული
+Rounded Diagonal Corner, White	მომრგვალებული დიაგონალური კუთხე, თეთრი
+Ruler	სახაზავი
+Run program:	პროგრამის გაშვება:
+S Curve 1	S-მრუდი 1
+S Curve 2	S-მრუდი 2
+Sample deck: Northern Lights	ნიმუშის პრეზენტაცია: ჩრდილოეთის სინათლეები
+Sandstone	ქვიშაქვა
+Saturation	გაჯერება
+Saturation {n}%	ნაჯერობა {n}%
+Save	შენახვა
+Save As	შენახვა როგორც
+Save As…	შენახვა როგორც…
+Save AutoRecover Information	ავტომატური აღდგენის ინფორმაციის შენახვა
+Save AutoRecover information every	ავტომატური აღდგენის ინფორმაციის შენახვა ყოველ
+Save as Template…	შაბლონად შენახვა…
+Save as type	შენახვის ტიპი
+Save to Data	მონაცემებში შენახვა
+Save to the page	გვერდზე შენახვა
+Saved	შენახულია
+Saved {name}	შენახულია {name}
+Saved {path}	შენახულია: {path}
+Saving a copy needs a file picker, which this window doesn't have.	ასლის შენახვისთვის ფაილის ამრჩევი სჭირდება, რომელიც ამ ფანჯარაში არ არის.
+Scale Height	მასშტაბის სიმაღლე
+Scale Width	მასშტაბის სიგანე
+Scale X	X მასშტაბი
+Scale Y	Y მასშტაბი
+Scale height	სიმაღლის მასშტაბი
+Scale height (%):	სიმაღლის მასშტაბი (%):
+Scale width	სიგანის მასშტაბი
+Scale width (%):	სიგანის მასშტაბი (%):
+Scatter	გაბნევა
+Scheme name	სქემის სახელი
+ScreenTip:	ეკრანის რჩევა:
+Screenshot	ეკრანის ანაბეჭდი
+Screenshot (not available yet)	ეკრანის ანაბეჭდი (ჯერ მიუწვდომელია)
+Scribble	ხაზგადასმა
+Scroll ribbon left	ლენტის მარცხნივ გადახვევა
+Scroll ribbon right	ლენტის მარჯვნივ გადახვევა
+Scroll: Horizontal	გადახვევა: ჰორიზონტალური
+Scroll: Vertical	გადახვევა: ვერტიკალური
+Search	ძიება
+Search commands	ბრძანებების ძიება
+Search commands  Ctrl+Shift+P	ბრძანებების ძიება  Ctrl+Shift+P
+Search commands  ⇧⌘P	ბრძანებების ძიება  ⇧⌘P
+Search commands…	ბრძანებების ძიება…
+Search for a file	ფაილის ძიება
+Search for a word	სიტყვის ძიება
+Search for themes and templates	თემებისა და შაბლონების ძიება
+Search icons	ხატულების ძიება
+Search shortcuts	მალსახმობების ძიება
+Seconds per slide:	წამი სლაიდზე:
+Seconds per slide: enter {min} to {max}	წამი სლაიდზე: შეიყვანეთ {min}-დან {max}-მდე
+Section	სექცია
+Section Header	განყოფილების სათაური
+Section Zoom	განყოფილების გადიდება
+Seek	ძებნა
+Segment Type	მონაკვეთის ტიპი
+Segmented Cycle	დაყოფილი ციკლი
+Segmented Pyramid	დაყოფილი პირამიდა
+Select	მონიშვნა
+Select All	ყველაფრის მონიშვნა
+Select All Text	მთელი ტექსტის მონიშვნა
+Select Cells	უჯრედების მონიშვნა
+Select None	არცერთის მონიშვნა
+Select Objects	ობიექტების მონიშვნა
+Select Paragraph	აბზაცის მონიშვნა
+Select Slide Range	სლაიდების დიაპაზონის მონიშვნა
+Select Slides	სლაიდების მონიშვნა
+Select Text	ტექსტის მონიშვნა
+Select Word	სიტყვის მონიშვნა
+Select a Diagram graphic to edit its text.	აირჩიეთ დიაგრამის გრაფიკა მისი ტექსტის რედაქტირებისთვის.
+Select a chart first.	ჯერ აირჩიეთ გრაფიკი.
+Select a picture to rotate it or change brightness and contrast	აირჩიეთ სურათი მისი შემობრუნებისთვის ან სიკაშკაშისა და კონტრასტის შესაცვლელად
+Select a shape to format it.	აირჩიეთ ფიგურა მისი ფორმატირებისთვის.
+Select a word on the slide, or type one above.	აირჩიეთ სიტყვა სლაიდზე ან ზემოთ ჩაწერეთ ერთი.
+Select an object on the slide and add an animation from the Animations tab.	აირჩიეთ ობიექტი სლაიდზე და დაამატეთ ანიმაცია ანიმაციების ჩანართიდან.
+Selected text	მონიშნული ტექსტი
+Selection	მონიშნული
+Selection\nPane	მონიშვნის\nპანელი
+Selection Pane…	მონიშვნის პანელი…
+Send\nBackward	უკან\nგადატანა
+Send Backward	უკან გადატანა
+Send to Back	უკანა პლანზე გადატანა
+Sent to the default printer	გაიგზავნა ნაგულისხმევ პრინტერზე
+Sent to {printer}	გაიგზავნა {printer}-ზე
+Sentence case.	წინადადების რეგისტრი.
+Sepia	სეპია
+Set	დაყენება
+Set Text	ტექსტის დაყენება
+Set Transparent Color	გამჭვირვალე ფერის დაყენება
+Set Transparent Color: click the colour in the picture (Esc cancels)	გამჭვირვალე ფერის დაყენება: დააწკაპუნეთ სურათში ფერზე (Esc აუქმებს)
+Set Up\nSlide Show	ჩვენების\nდაყენება
+Set Up Show…	ჩვენების დაყენება…
+Set Up Slide Show	სლაიდ-შოუს დაყენება
+Set Up Slide Show…	სლაიდ-შოუს დაყენება…
+Set Zoom	მასშტაბის დაყენება
+Set as Default Shape	ნაგულისხმევ ფიგურად დაყენება
+Settings	პარამეტრები
+Several slides on each page of a PDF	PDF-ის თითო გვერდზე რამდენიმე სლაიდი
+Shading	ჩრდილიანი შევსება
+Shadow	ჩრდილი
+Shape	ფიგურა
+Shape\nStyles	ფიგურის\nსტილები
+Shape Effects	ფიგურის ეფექტები
+Shape Fill	ფიგურის შევსება
+Shape Format	ფიგურის ფორმატი
+Shape Gallery	ფიგურების გალერეა
+Shape Outline	ფიგურის კონტური
+Shape {n}	ფიგურა {n}
+Shapes	ფიგურები
+Share	გაზიარება
+Sheet (optional):	ფურცელი (არასავალდებულო):
+Shingle	შინგლი
+Show	ჩვენება
+Show\nComments	კომენტარების\nჩვენება
+Show All	ყველას ჩვენება
+Show Media Controls	მედიის მართვის ჩვენება
+Show Slide	სლაიდის ჩვენება
+Show smart guides	ჭკვიანი მიმართველების ჩვენება
+Show the Start screen when Lámina starts	დაწყების ეკრანის ჩვენება Lámina-ს გაშვებისას
+Show thumbnails of recent files	ბოლოდროინდელი ფაილების ესკიზების ჩვენება
+Show type	ტიპის ჩვენება
+Show without animation	ჩვენება ანიმაციის გარეშე
+Show without narration	ჩვენება თხრობის გარეშე
+Show/Hide	ჩვენება/დამალვა
+Shred	დაფქვა
+Shrink & Turn	შემცირება და შემობრუნება
+Shrink text on overflow	ტექსტის შემცირება გადაცილებისას
+Sides	გვერდები
+Simple Fill	მარტივი შევსება
+Simple Frame, Black	მარტივი ჩარჩო, შავი
+Simple Frame, White	მარტივი ჩარჩო, თეთრი
+Simple, white	მარტივი, თეთრი
+Sine Wave	სინუსოიდური ტალღა
+Single	ერთმაგი
+Single Left	ერთი მარცხნივ
+Single Right	ერთი მარჯვნივ
+Sink Down	ჩაძირვა ქვემოთ
+Size	ზომა
+Size & Properties	ზომა და თვისებები
+Size (% of text):	ზომა (ტექსტის %):
+Size and Position	ზომა და პოზიცია
+Size and Position…	ზომა და პოზიცია…
+Size:	ზომა:
+Slant Down	დახრა ქვემოთ
+Slant Up	დახრა ზემოთ
+Slate	ფიქალი
+Slide	სლაიდი
+Slide\nMaster	სლაიდის\nმთავარი
+Slide\nNumber	სლაიდის\nნომერი
+Slide\nSize	სლაიდის\nზომა
+Slide\nSorter	სლაიდების\nსორტირება
+Slide Image	სლაიდის გამოსახულება
+Slide Master	სლაიდის მთავარი
+Slide Number	სლაიდის ნომერი
+Slide Show	სლაიდ-შოუ
+Slide Size	სლაიდის ზომა
+Slide Sorter	სლაიდების სორტირება
+Slide Zoom	სლაიდის გადიდება
+Slide background fill	სლაიდის ფონის შევსება
+Slide inserted after {slide}	სლაიდი დამატებულია {slide}-ის შემდეგ
+Slide number	სლაიდის ნომერი
+Slide text	სლაიდის ტექსტი
+Slide timings recorded.	სლაიდების დროები ჩაწერილია.
+Slide title	სლაიდის სათაური
+Slide {n}	სლაიდი {n}
+Slide {n} changed	სლაიდი {n} შეიცვალა
+Slide {n} deleted	სლაიდი {n} წაიშალა
+Slide {n} of {total}	სლაიდი {n} {total}-დან
+Slide {n}: {issue}{name}	სლაიდი {n}: {issue}{name}
+Slide {n}: “{word}”	სლაიდი {n}: “{word}”
+Slide {slide}   Total {total}	სლაიდი {slide}   სულ {total}
+Slides	სლაიდები
+Slides (e.g. 1,3,5):	სლაიდები (მაგ. 1,3,5):
+Slides Per\nPage: {n}	სლაიდები გვერდზე\nრაოდენობა: {n}
+Slides from Outline	სლაიდები სტრუქტურიდან
+Slides from Outline…	სლაიდები სტრუქტურიდან…
+Slides per page	სლაიდები გვერდზე
+Slides sized for:	სლაიდების ზომა მორგებულია:
+Slides:	სლაიდები:
+Slides: choose a range from 1 to {n}	სლაიდები: აირჩიეთ დიაპაზონი 1-დან {n}-მდე
+Slide…	სლაიდი…
+Slope	დახრილობა
+Small	პატარა
+Small (640 px wide)	პატარა (640 px სიგანე)
+Small caps	პატარა მთავრული
+Small checkerboard	პატარა დაფა
+Small confetti	პატარა კონფეტი
+Small grid	პატარა ბადე
+SmartArt Design	SmartArt დიზაინი
+Smiley Face	ღიმილის სახე
+Smooth Corners	გლუვი კუთხეები
+Smooth Point	გლუვი წერტილი
+Smoothly	გლუვად
+Smoothly From Left	გლუვად მარცხნიდან
+Smoothly From Right	გლუვად მარჯვნიდან
+Snap	მიბმა
+Snap objects to grid	ობიექტების ბადეზე მიბმა
+Snap objects to other objects	ობიექტების სხვა ობიექტებზე მიბმა
+Snip Diagonal Corner, White	დიაგონალური კუთხის მოკვეთა, თეთრი
+Soft	რბილი
+Soft Edge Oval	ოვალი რბილი კიდით
+Soft Edge Rectangle	მართკუთხედი რბილი კიდით
+Soft Edges	რბილი კიდეები
+Soft edge	რბილი კიდე
+Soft round	რბილი მომრგვალებული
+Softmetal	რბილი ლითონი
+Solid	მყარი
+Solid diamond	მყარი რომბი
+Solid fill	ერთფეროვანი შევსება
+Solid line	მყარი ხაზი
+Sound	ხმა
+Sound:	ხმა:
+Source code	საწყისი კოდი
+Source on GitHub	წყარო GitHub-ზე
+Space	Space
+Spacing	ინტერვალი
+Spacing (in):	ინტერვალი (ინჩი):
+Spacing (pt):	ინტერვალი (პტ):
+Spacing after	ინტერვალი შემდეგ
+Spacing after must be a number	ინტერვალი შემდეგ უნდა იყოს რიცხვი
+Spacing before	ინტერვალი წინ
+Spacing before must be a number	ინტერვალი წინ უნდა იყოს რიცხვი
+Spacing must be from 0 to 22 inches	ინტერვალი უნდა იყოს 0-დან 22 ინჩამდე
+Spanish (Mexico)	ესპანური (მექსიკა)
+Spanish (Spain)	ესპანური (ესპანეთი)
+Special	სპეციალური
+Special indent must be a number of inches	განსაკუთრებული აბზაცის სიღრმე უნდა იყოს ინჩებში მითითებული რიცხვი
+Specify the company	მიუთითეთ კომპანია
+Specify the subject	მიუთითეთ თემა
+Speech Bubble: Oval	სამეტყველო ბუშტი: ოვალი
+Speech Bubble: Rectangle	სამეტყველო ბუშტი: მართკუთხედი
+Speech Bubble: Rectangle with Corners Rounded	სამეტყველო ბუშტი: მომრგვალებული კუთხეებით მართკუთხედი
+Spelling	მართლწერა
+Spelling Dictionary	მართლწერის ლექსიკონი
+Spelling is checked for languages marked (dictionary).	მართლწერა მოწმდება ენებისთვის, რომლებიც მონიშნულია (ლექსიკონი).
+Sphere	სფერო
+Spin	ბრუნვა
+Spinner	სპინერი
+Spiral Left	სპირალი მარცხნივ
+Spiral Right	სპირალი მარჯვნივ
+Split	გაყოფა
+Split\nCells	უჯრედების\nგაყოფა
+Split Cells	უჯრების დაყოფა
+Spreadsheet file:	ცხრილის ფაილი:
+Spring	ზამბარა
+Square	კვადრატი
+Square (1:1)	კვადრატი (1:1)
+Square Dot	კვადრატული წერტილი
+Stacked	დასტად
+Stacked Area	დაწყობილი არე
+Stacked Bar	დასტად ზოლოვანი
+Stacked Column	დასტად სვეტოვანი
+Stacked Line	დაწყობილი ხაზი
+Stacked Venn	დაწყობილი ვენი
+Stairs Down	კიბეები ქვემოთ
+Standard (4:3)	სტანდარტული (4:3)
+Standard Colors	სტანდარტული ფერები
+Star	ვარსკვლავი
+Star: 10 Points	ვარსკვლავი: 10 წვერო
+Star: 12 Points	ვარსკვლავი: 12 წვერო
+Star: 16 Points	ვარსკვლავი: 16 წვერო
+Star: 24 Points	ვარსკვლავი: 24 წვერო
+Star: 32 Points	ვარსკვლავი: 32 წვერო
+Star: 4 Points	ვარსკვლავი: 4 წვერო
+Star: 5 Points	ვარსკვლავი: 5 წვერო
+Star: 6 Points	ვარსკვლავი: 6 წვერო
+Star: 7 Points	ვარსკვლავი: 7 წვერო
+Star: 8 Points	ვარსკვლავი: 8 წვერო
+Stars and Banners	ვარსკვლავები და ბანერები
+Start	დასაწყისი
+Start After Previous	დაწყება წინას შემდეგ
+Start Automatically	ავტომატურად დაწყება
+Start On Click	დაწყება დაწკაპუნებისას
+Start With Previous	დაწყება წინასთან ერთად
+Start at:	დაწყება:
+Start from Beginning	დაწყება დასაწყისიდან
+Start time (s):	დაწყების დრო (წმ):
+Start:	დასაწყისი:
+Start: {start}s, End: {end}s	დაწყება: {start}წმ, დასასრული: {end}წმ
+Starter Templates	საწყისი შაბლონები
+Stealth	სტელსი
+Stealth end	სტელსის დასასრული
+Step Up Process	საფეხურის ზრდის პროცესი
+Still opening {name}	{name} ისევ იხსნება
+Stock	ფონდი
+Stop	შეწყვეტა
+Stop Editing Text	ტექსტის რედაქტირების შეწყვეტა
+Stop color	შემაჩერებელი ფერი
+Stopped opening {name}	{name}-ის გახსნა შეწყდა
+Straight Point	სწორი წერტილი
+Straight Segment	სწორი მონაკვეთი
+Strikethrough	გადახაზული
+Strips	ზოლები
+Strips In	ზოლები შემოსვლისას
+Strips Out	ზოლები გასვლისას
+Style {n}	სტილი {n}
+Subject	თემა
+Subscript	ქვედა ინდექსი
+Subtle	ნაზი
+Subtle Effect	ნაზი ეფექტი
+Summary Zoom	შემაჯამებელი გადიდება
+Sun	მზე
+Sunburst	მზის სხივები
+Sunrise	მზის ამოსვლა
+Sunset	მზის ჩასვლა
+Superscript	ზედა ინდექსი
+Surface	ზედაპირი
+Swedish	შვედური
+Switch	გადამრთველი
+Swivel	ტრიალი
+Swoosh	სვუში
+Symbol	სიმბოლო
+System	სისტემა
+Tab	ტაბულაცია
+Tab stop position (in):	ტაბულაციის გაჩერების პოზიცია (ინჩი):
+Tab stops:	ტაბულაციის გაჩერებები:
+Table	ცხრილი
+Table Design	ცხრილის დიზაინი
+Table Eraser	ცხრილის საშლელი
+Table List	ცხრილის სია
+Table Style Options	ცხრილის სტილის პარამეტრები
+Table Styles	ცხრილის სტილები
+Table…	ცხრილი…
+Tabs	ტაბულაცია
+Tabs…	ტაბულაცია…
+Tags	ტეგები
+Target	სამიზნე
+Task Pane	სამუშაო პანელი
+Teardrop	წვეთი
+Teeter	ქანაობა
+Templates	შაბლონები
+Terrazzo	ტერაცო
+Text	ტექსტი
+Text\nBox	ტექსტური\nბლოკი
+Text\nPane	ტექსტის\nპანელი
+Text Box	ტექსტური ბლოკი
+Text Box Margins	ტექსტური ველის ველები
+Text Cycle	ტექსტის ციკლი
+Text Direction	ტექსტის მიმართულება
+Text Effects	ტექსტის ეფექტები
+Text Fill	ტექსტის შევსება
+Text Highlight Color	მარკერის ფერი
+Text Options	ტექსტის პარამეტრები
+Text Outline	ტექსტის კონტური
+Text Pane	ტექსტის პანელი
+Text Shadow	ტექსტის ჩრდილი
+Text Transform	ტექსტის გარდაქმნა
+Text Transparency	ტექსტის გამჭვირვალობა
+Text above, title at the foot	ტექსტი ზემოთ, სათაური ქვემოთ
+Text box:	ტექსტური ველი:
+Text boxes have no picture options	ტექსტურ ველებს სურათის პარამეტრები არ აქვთ
+Text color 2	ტექსტის ფერი 2
+Text color 2 Dark	ტექსტის ფერი 2 მუქი
+Text color 2 Light	ტექსტის ფერი 2 ღია
+Text is longer than 400 characters	ტექსტი 400 სიმბოლოზე გრძელია
+Text ruler	ტექსტის სახაზავი
+Text/Background - Dark 1	ტექსტი/ფონი — მუქი 1
+Text/Background - Dark 2	ტექსტი/ფონი — მუქი 2
+Text/Background - Light 1	ტექსტი/ფონი — ღია 1
+Text/Background - Light 2	ტექსტი/ფონი — ღია 2
+Text: {text}	ტექსტი: {text}
+That file is empty	ეს ფაილი ცარიელია
+That picture is larger than 32 MB	ეს სურათი 32 MB-ზე დიდია
+The Eyedropper takes colours from a slide	წვეთმზომი იღებს ფერებს სლაიდიდან
+The current slide as a compressed picture	მიმდინარე სლაიდი როგორც შეკუმშული სურათი
+The current slide as a picture	მიმდინარე სლაიდი როგორც სურათი
+The picture list is invalid	სურათების სია არასწორია
+The presentation has no sections. Add one with Home › Section.	პრეზენტაციას განყოფილებები არ აქვს. დაამატეთ მთავარი › განყოფილება მენიუდან.
+The presentation keeps its own file	პრეზენტაცია ინახავს თავის საკუთარ ფაილს
+The slide titles and bullet text as plain text	სლაიდების სათაურები და ჩამონათვალის ტექსტი უბრალო ტექსტად
+The slide titles and bullet text for word processors	სლაიდების სათაურები და ჩამონათვალის ტექსტი ტექსტის რედაქტორებისთვის
+The spelling check is complete. No issues found.	მართლწერის შემოწმება დასრულებულია. პრობლემები არ არის ნაპოვნი.
+The web build inserts album pictures from data passed to insert.photoAlbum	ვებ-ვერსია ფოტოალბომის სურათებს ამატებს insert.photoAlbum-ისთვის გადაცემული მონაცემებიდან
+Theme Colors	თემის ფერები
+Theme Gallery	თემების გალერეა
+Themes	თემები
+Themes (whole presentation)	თემები (მთელი პრეზენტაცია)
+There are no unsaved changes.	შეუნახავი ცვლილებები არ არის.
+There are no unsaved presentations to recover	შესაბამისად აღსადგენი შეუნახავი პრეზენტაციები არ არის
+Thesaurus	თეზაურუსი
+Thick Matte, Black	სქელი მატი, შავი
+Thick Thin	სქელი თხელი
+Thin Thick	თხელი სქელი
+This Document	ეს დოკუმენტი
+This presentation has never been saved.	ეს პრეზენტაცია არასდროს შენახულა.
+This presentation has no custom shows (Slide Show ▸ Custom Slide Show).	ამ პრეზენტაციაში მორგებული ჩვენებები არ არის (სლაიდ-შოუ ▸ მორგებული სლაიდ-შოუ).
+This presentation has unsaved changes. Revert goes back to the saved file.	ამ პრეზენტაციაში შეუნახავი ცვლილებებია. დაბრუნება შენახულ ფაილს აბრუნებს.
+This slide has no animations	ამ სლაიდს ანიმაციები არ აქვს
+Thought Bubble: Cloud	აზრის ბუშტი: ღრუბელი
+Three a page leaves lines for notes	თითო გვერდზე სამი — შენიშვნებისთვის ხაზებს ტოვებს
+Three pt	სამი pt
+Through Black	შავში გადასვლა
+Through Black From Left	შავში გადასვლა მარცხნიდან
+Through Black From Right	შავში გადასვლა მარჯვნიდან
+Thumbs up	დადებითი
+Tick at least one slide to insert	ჩასმისთვის მინიმუმ ერთი სლაიდი მონიშნეთ
+Tight	მჭიდრო
+Tile picture as texture	სურათის ფონად ფილა
+Time	დრო
+Timer	ტაიმერი
+Timing	დროის აღრიცხვა
+Timing bar {n}	დროის ზოლი {n}
+Title	სათაური
+Title Only	მხოლოდ სათაური
+Title Slide	სათაურის სლაიდი
+Title and Content	სათაური და შიგთავსი
+Title and Vertical Text	სათაური და ვერტიკალური ტექსტი
+Title column beside the text	სათაურის სვეტი ტექსტის გვერდით
+Titled Matrix	სათაურიანი მატრიცა
+To	-მდე
+To Bottom	ქვემოთ
+To Bottom-Left	ქვემოთ-მარცხნივ
+To Bottom-Right	ქვემოთ-მარჯვნივ
+To Left	მარცხნივ
+To Right	მარჯვნივ
+To Top	ზემოთ
+To Top-Left	ზემოთ-მარცხნივ
+To Top-Right	ზემოთ-მარჯვნივ
+To slide:	სლაიდამდე:
+Top	ზემოთ
+Top Border	ზედა ჩარჩო
+Top Left	ზედა მარცხენა
+Top Left Corner	ზედა მარცხენა კუთხე
+Top Right	ზედა მარჯვენა
+Top bevel	ზედა დაფარვა
+Top left	ზედა მარცხენა
+Top right	ზედა მარჯვენა
+Total Row	ჯამის სტრიქონი
+Transform	გარდაქმნა
+Transition	გადასვლა
+Transition Gallery	გადასვლების გალერეა
+Transitions	გადასვლები
+Translate	თარგმნა
+Translation needs a language model (not bundled)	თარგმანს ენობრივი მოდელი სჭირდება (არ არის ჩართული)
+Translucent powder	გამჭვირვალე ფხვნილი
+Transparency	გამჭვირვალობა
+Transparent background	გამჭვირვალე ფონი
+Trapezoid	ტრაპეცია
+Trapezoid List	ტრაპეციების სია
+Trapezoid: Uneven Sides	ტრაპეცია: არათანაბარი გვერდები
+Treemap	ხის რუკა
+Trellis	გისოსი
+Trend	ტენდენცია
+Triangle	სამკუთხედი
+Trigger	ამგზნები
+Trim	შეჭრა
+Trim Media	მედიის შეჭრა
+Triple	სამმაგი
+Turns	შემობრუნებები
+Two Content	ორი შიგთავსი
+Two pt	ორი pt
+Type	ტიპი
+Type Text	ტექსტის აკრეფა
+Type an equation in linear form (e.g. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).	ჩაწერეთ განტოლება წრფივი ფორმით (მაგ. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).
+Type and organise the diagram's text	აკრიფეთ და დაალაგეთ დიაგრამის ტექსტი
+Type the text for the new text box	აკრიფეთ ახალი ტექსტური ველის ტექსტი
+Type your text here	აკრიფეთ აქ თქვენი ტექსტი
+UPPERCASE	მთავრული
+Uncover	გამოჩენა
+Underline	ხაზგასმული
+Undo	დაბრუნება
+Undo levels	გაუქმების დონეები
+Ungroup	დაჯგუფების მოხსნა
+Unlock	განბლოკვა
+Unsaved presentations are kept so they can be recovered after a crash.	შეუნახავი პრეზენტაციები შენარჩუნებულია, რომ კრახის შემდეგ აღდგენა შეიძლებოდეს.
+Up	ზემოთ
+Update	განახლება
+Update automatically	ავტომატურად განახლება
+Update from\nSource	განახლება\nწყაროდან
+Update from Source	განახლება წყაროდან
+Upward diagonal	დიაგონალი ზემოთ
+Use Destination Theme	დანიშნულების თემის გამოყენება
+Use Timings	დროების გამოყენება
+Use the desktop's	გამოიყენეთ სამუშაო მაგიდის
+Use timings, if present	დროების გამოყენება, თუ არის
+User	მომხმარებელი
+Users	მომხმარებლები
+Variant Gallery	ვარიანტების გალერეა
+Variants	ვარიანტები
+Version {version}	ვერსია {version}
+Version, links and licence.	ვერსია, ბმულები და ლიცენზია.
+Vertical (in):	ვერტიკალური (ინჩი):
+Vertical Box List	ვერტიკალური ყუთების სია
+Vertical Bullet List	ვერტიკალური მარკირებული სია
+Vertical Figure 8	ვერტიკალური რვიანი
+Vertical In	ვერტიკალური შემოსვლა
+Vertical Out	ვერტიკალური გასვლა
+Vertical Picture List	ვერტიკალური სურათების სია
+Vertical Process	ვერტიკალური პროცესი
+Vertical Title and Text	ვერტიკალური სათაური და ტექსტი
+Vertical alignment	ვერტიკალური გასწორება
+Very Loose	ძალიან თავისუფალი
+Very Tight	ძალიან მჭიდრო
+Very loose	ძალიან თავისუფალი
+Very tight	ძალიან მჭიდრო
+Video	ვიდეო
+Video from File…	ვიდეო ფაილიდან…
+View	ხედი
+Volume	ხმა
+Vortex	ვორტექსი
+Warm matte	თბილი მატი
+Warning	გაფრთხილება
+Warp	დეფორმაცია
+Washout	გაუფერულება
+Waterfall	ჩანჩქერი
+Wave	ტალღა
+Wave 1	ტალღა 1
+Wave 2	ტალღა 2
+Wave 4	ტალღა 4
+Wavy	ტალღოვანი
+Weave	ქსოვა
+Web (150 ppi): good for web pages and projectors	ვებ (150 ppi): კარგია ვებგვერდებისა და პროექტორებისთვის
+Web Page or File	ვებგვერდი ან ფაილი
+Wedge	სოლი
+Weight	სისქე
+Wheel	ბორბალი
+White	თეთრი
+White Outline	თეთრი კონტური
+White on	თეთრი ფონზე
+Whole presentation	მთელი პრეზენტაცია
+Wide	ფართო
+Wide downward diagonal	ფართო დიაგონალი ქვემოთ
+Wide upward diagonal	ფართო დიაგონალი ზემოთ
+Widescreen (13.333x7.5 in)	ფართო ეკრანი (13.333x7.5 ინჩი)
+Widescreen (16:9)	ფართო ეკრანი (16:9)
+Width	სიგანე
+Width (in):	სიგანე (ინჩი):
+Width (pixels):	სიგანე (პიქსელები):
+Width ({abbr}):	სიგანე ({abbr}):
+Width:	სიგანე:
+Width: 	სიგანე:
+Width: enter {min} to {max} pixels	სიგანე: შეიყვანეთ {min}-დან {max} პიქსელამდე
+Wind	ქარი
+Window	ფანჯარა
+Window controls	ფანჯრის მართვის ღილაკები
+Window controls:	ფანჯრის მართვის ღილაკები:
+Window title bar	ფანჯრის სათაურის ზოლი
+Wipe	გაწმენდა
+With	მასთან ერთად
+With Previous	წინასთან ერთად
+With:	ამით:
+Words	სიტყვები
+Wrap Text in Shape	ტექსტის გადატანა ფიგურაში
+Wrap text in shape	ტექსტის გადატანა ფიგურაში
+X Rotation	X ბრუნვა
+Y Rotation	Y ბრუნვა
+Yellow	ყვითელი
+Your changes will be lost if you don't save them.	თუ ცვლილებებს არ შეინახავთ, ისინი დაიკარგება.
+Your name (comments)	თქვენი სახელი (კომენტარები)
+Your name (comments):	თქვენი სახელი (კომენტარები):
+Z Rotation	Z ბრუნვა
+Zenith	ზენიტი
+Zig zag	ზიგზაგი
+Zoom	მასშტაბი
+Zoom In	გადიდება
+Zoom Out	დაპატარავება
+Zoom and Rotate	გადიდება და ბრუნვა
+Zoom level	გადიდების დონე
+Zoom on	გადიდება ჩართულია
+Zoom to	გადიდება სანამდე
+Zoom…	გადიდება…
+[No Sound]	[ხმის გარეშე]
+[Stop Previous Sound]	[წინა ხმის შეჩერება]
+a GIF can have at most {n} slides	GIF-ს მაქსიმუმ {n} სლაიდი შეიძლება ჰქონდეს
+a GIF can have at most {n} slides; choose a range	GIF-ს მაქსიმუმ {n} სლაიდი შეიძლება ჰქონდეს; აირჩიეთ დიაპაზონი
+a dictionaries folder	ლექსიკონების საქაღალდე
+a master needs at least one layout	შაბლონს მინიმუმ ერთი განლაგება სჭირდება
+a photo album holds at most 48 pictures or text boxes	ფოტოალბომში მაქსიმუმ 48 სურათი ან ტექსტური ველი შეიძლება იყოს
+a shape in a group can't be merged; ungroup it first	ჯგუფში შემავალი ფიგურის გაერთიანება შეუძლებელია; ჯერ დაშალეთ ჯგუფი
+a shape in a group can't have its points edited; ungroup it first	ჯგუფში შემავალი ფიგურის წერტილების რედაქტირება შეუძლებელია; ჯერ დაშალეთ ჯგუფი
+a template is not a blank presentation	შაბლონი ცარიელი პრეზენტაცია არ არის
+a text box needs some text	ტექსტურ ველს რაღაც ტექსტი სჭირდება
+add at least one picture or text box	დაამატეთ მინიმუმ ერთი სურათი ან ტექსტური ველი
+already at the top level	უკვე უმაღლეს დონეზეა
+an outline keeps at least two points	სტრუქტურას მინიმუმ ორი წერტილი უნდა ჰქონდეს
+animation preview plays the current slide	ანიმაციის გადახედვა უკრავს მიმდინარე სლაიდს
+both shapes need connection sites (lines and groups have none)	ორივე ფიგურას კავშირის წერტილები სჭირდება (ხაზებსა და ჯგუფებს ისინი არ აქვთ)
+can't be placed: the slide has no size	ვერ განთავსდება: სლაიდს ზომა არ აქვს
+can't delete the last column	ბოლო სვეტის წაშლა შეუძლებელია
+can't delete the last row	ბოლო მწკრივის წაშლა შეუძლებელია
+can't merge those cells	ამ უჯრედების შერწყმა შეუძლებელია
+choose the slides (or sections) to zoom to	აირჩიეთ სლაიდები (ან განყოფილებები) გადიდებისთვის
+command `{id}` is not available right now: {reason}	ბრძანება `{id}` ახლა მიუწვდომელია: {reason}
+copy applies to slides	ასლი სლაიდებს ეხება
+copy shapes first to paste them as a picture	ჯერ დააკოპირეთ ფიგურები, რომ სურათად ჩასვათ
+e.g. 1-3, 5	მაგ. 1-3, 5
+groups can be nested at most {n} deep	ჯგუფები მაქსიმუმ {n} დონით შეიძლება იყოს ჩადგმული
+insert failed	ჩასმა ვერ შესრულდა
+invalid parameters for `{id}`: {reason}	არასწორი პარამეტრები `{id}`-სთვის: {reason}
+key:Backspace	Backspace
+key:Delete	Delete
+key:End	End
+key:Enter	Enter
+key:Escape	Escape
+key:Home	Home
+key:PageDown	Page Down
+key:PageUp	Page Up
+key:Space	Space
+lowercase	პატარა ასოები
+name is empty	სახელი ცარიელია
+need at least two points	მინიმუმ ორი წერტილია საჭირო
+no active presentation	აქტიური პრეზენტაცია არ არის
+no animated GIF on this slide	ამ სლაიდზე ანიმირებული GIF არ არის
+no audio or video on this slide	ამ სლაიდზე ხმა ან ვიდეო არ არის
+no background found: select a picture whose edges show its background	ფონი ვერ მოიძებნა: აირჩიეთ სურათი, რომლის კიდეებიც აჩვენებს მის ფონს
+no border to erase there	იქ წასაშლელი საზღვარი არ არის
+no comments	კომენტარები არ არის
+no frame could be decoded there	იქ კადრი ვერ გაიშიფრა
+no handout master	მასალების მთავარი არ არის
+no master	მთავარი არ არის
+no matches	დამთხვევები არ არის
+no media	მედია არ არის
+no more comments	კომენტარები აღარ არის
+no notes master	შენიშვნების მთავარი არ არის
+no poster frame: {e}	ფოსტერის კადრი არ არის: {e}
+no presentation	პრეზენტაცია არ არის
+no presentation is open	პრეზენტაცია ღია არ არის
+no presentation open	პრეზენტაცია ღია არ არის
+no recovery folder is set	აღდგენის საქაღალდე დაყენებული არ არის
+no section	განყოფილება არ არის
+no segment ends at that point	არცერთი მონაკვეთი ამ წერტილში არ მთავრდება
+no shape	ფიგურა არ არის
+no shapes selected	ფიგურები არ არის მონიშნული
+no slide	სლაიდი არ არის
+no slide to mark	მოსანიშნი სლაიდი არ არის
+no slide to preview	გადასახედი სლაიდი არ არის
+no slides	სლაიდები არ არის
+no slides to export (they are all hidden, or the presentation is empty)	ექსპორტისთვის სლაიდები არ არის (ყველა დამალულია, ან პრეზენტაცია ცარიელია)
+no such animation	ასეთი ანიმაცია არ არის
+no such cell	ასეთი უჯრედი არ არის
+no such comment	ასეთი კომენტარი არ არის
+no such guide	ასეთი მითითებული ხაზი არ არის
+no such layout	ასეთი განლაგება არ არის
+no such line	ასეთი ხაზი არ არის
+no such master	ასეთი მთავარი არ არის
+no such node	ასეთი კვანძი არ არის
+no such path	ასეთი ბილიკი არ არის
+no such point	ასეთი წერტილი არ არის
+no such revision	ასეთი რევიზია არ არის
+no such section	ასეთი განყოფილება არ არის
+no such segment	ასეთი მონაკვეთი არ არის
+no such shape	ასეთი ფიგურა არ არის
+no such slide	ასეთი სლაიდი არ არის
+no table there	იქ ცხრილი არ არის
+no target shapes selected	სამიზნე ფიგურები არ არის მონიშნული
+no text box	ტექსტური ველი არ არის
+no text insertion point	ტექსტის ჩასმის წერტილი არ არის
+not a Diagram graphic	არ არის დიაგრამის გრაფიკა
+not a chart	არ არის გრაფიკი
+not a font Lámina can read (or already added)	ეს არ არის Lámina-სთვის წასაკითხი შრიფტი (ან უკვე დამატებულია)
+not a freeform	თავისუფალი ფორმა არ არის
+not a media shape	მედიის ფიგურა არ არის
+not a table	ცხრილი არ არის
+not a theme or PowerPoint file	თემა ან PowerPoint ფაილი არ არის
+not an animated GIF	ანიმირებული GIF არ არის
+not comparing	არ ედარება
+not editing text	ტექსტს არ არედაქტირებთ
+not ink	მელანი არ არის
+nothing above to demote under	ზემოთ ქვევით დასაწევი არაფერია
+nothing selected	არაფერი არ არის მონიშნული
+nothing to draw	გამოსახვა არაფერია
+nothing to group	დასაჯგუფებელი არაფერია
+nothing to print: no presentation is open	ასაბეჭდი არაფერია: პრეზენტაცია ღია არ არის
+nothing to redo	ხელახლა შესასრულებელი არაფერია
+nothing to regroup	თავიდან დასაჯგუფებელი არაფერია
+nothing to undo	დასაბრუნებელი არაფერია
+only a segment of a closed outline can be deleted	წასაშლელად მხოლოდ დახურული სტრუქტურის მონაკვეთი შეიძლება
+only a shape with an outline has points to edit	წერტილების რედაქტირება მხოლოდ კონტურიან ფიგურას შეუძლია
+only videos have poster frames	ფოსტერის კადრები მხოლოდ ვიდეოებს აქვთ
+open Slide Master view	ჯერ გახსენით სლაიდის მთავარი ხედვა
+open View ▸ Handout Master first	ჯერ გახსენით ხედი › მასალების მთავარი
+open View ▸ Notes Master first	ჯერ გახსენით ხედი › შენიშვნების მთავარი
+open a presentation first	ჯერ გახსენით პრეზენტაცია
+open the presentation to compare first	შედარებამდე ჯერ გახსენით პრეზენტაცია
+pick animations with the Animation Painter first	ჯერ აირჩიეთ ანიმაციები ანიმაციის ფუნჯით
+pick formatting with the Format Painter first	ჯერ აირჩიეთ ფორმატირება ფორმატის ფუნჯით
+picking a Diagram picture needs the desktop app	დიაგრამის სურათის ასარჩევად დესკტოპ აპლიკაცია გჭირდებათ
+picture options need a picture background	სურათის პარამეტრებს სურათის ფონი სჭირდება
+place the insertion point in text first	ჯერ მოათავსეთ ჩასმის წერტილი ტექსტში
+printing isn't available on the web: export a PDF with file.export and print it	ბეჭდვა ვებში არ არის: ექსპორტირება PDF-ად file.export-ით და დაბეჭდვა
+select a Diagram graphic	აირჩიეთ დიაგრამის გრაფიკა
+select a layout in Slide Master view	აირჩიეთ განლაგება სლაიდის მთავარ ხედვაში
+select a picture	აირჩიეთ სურათი
+select a picture, or pass all: true	აირჩიეთ სურათი, ან გადაეცით all: true
+select a shape	აირჩიეთ ფიგურა
+select a shape with text	აირჩიეთ ტექსტიანი ფიგურა
+select a table	აირჩიეთ ცხრილი
+select a text box	აირჩიეთ ტექსტური ველი
+select a text box on the slide	აირჩიეთ ტექსტური ველი სლაიდზე
+select an animated shape first	ჯერ აირჩიეთ ანიმირებული ფიგურა
+select one shape	აირჩიეთ ერთი ფიგურა
+select text or a shape	აირჩიეთ ტექსტი ან ფიგურა
+select two or more objects	აირჩიეთ ორი ან მეტი ობიექტი
+select two or more objects on the slide	აირჩიეთ ორი ან მეტი ობიექტი სლაიდზე
+select two or more shapes (not lines, groups, tables or charts)	აირჩიეთ ორი ან მეტი ფიგურა (არა ხაზები, ჯგუფები, ცხრილები ან გრაფიკები)
+shape {id} has no animations to copy	ფიგურა {id}-ს კოპირებისთვის ანიმაციები არ აქვს
+size (pt)	ზომა (pt)
+slide background fill applies to shapes and text boxes	სლაიდის ფონის შევსება ეხება ფიგურებსა და ტექსტურ ველებს
+slides use this layout	სლაიდები ამ განლაგებას იყენებს
+tOGGLE cASE	რეგისტრის შებრუნება
+text is longer than 400 characters	ტექსტი 400 სიმბოლოზე გრძელია
+that cell isn't merged	ეს უჯრედი შერწყმული არ არის
+that photo album is no longer in this presentation	ეს ფოტოალბომი აღარ არის ამ პრეზენტაციაში
+that range holds no numbers to chart	ამ დიაპაზონში გრაფიკისთვის რიცხვები არ არის
+that side of the point has no handle	წერტილის ამ მხარეს სახელური არ არის
+that spot of the picture is already transparent	სურათის ეს ადგილი უკვე გამჭვირვალეა
+the album is larger than 64 MB	ალბომი 64 MB-ზე დიდია
+the equation is longer than 2000 characters	განტოლება 2000 სიმბოლოზე გრძელია
+the graphic isn't at the top of the slide	გრაფიკი სლაიდის ზედა ნაწილში არ არის
+the layout it was chosen for was deleted	განლაგება, რომელიც არჩეული იყო, წაიშალა
+the line doesn't divide any cell	ხაზი არცერთ უჯრედს არ ყოფს
+the list is full	სია სავსეა
+the media data is missing	მედიის მონაცემები აკლია
+the object is locked	ობიექტი ჩაკეტილია
+the outline is closed already	კონტური უკვე დახურულია
+the outline is open already	კონტური უკვე ღიაა
+the pasted image is empty	ჩასმული სურათი ცარიელია
+the pasted image is too large	ჩასმული სურათი ძალიან დიდია
+the pasted image is {w}×{h} pixels; the limit is 16 megapixels	ჩასმული სურათი {w}×{h} პიქსელია; ზღვარი არის 16 მეგაპიქსელი
+the picture can't be read	სურათი ვერ იკითხება
+the picture was not inserted	სურათი არ ჩასმულა
+the picture's data is missing	სურათის მონაცემები აკლია
+the point is not on a selected picture	წერტილი არჩეულ სურათზე არ არის
+the point is outside the slide	წერტილი სლაიდის გარეთაა
+the presentation has unsaved changes: save it first, or pass {"discard": true} to close it without saving	პრეზენტაციაში შეუნახავი ცვლილებებია: ჯერ შეინახეთ, ან გადაეცით {"discard": true}, რომ დახუროთ შენახვის გარეშე
+the presentation has used every object id and can hold no more	პრეზენტაციამ ყველა ობიექტის ID გამოიყენა და მეტს ვერ ინახავს
+the presentation has {count} slides; “{part}” is outside them	პრეზენტაციაში {count} სლაიდია; “{part}” მათ გარეთაა
+the processed picture couldn't be stored	დამუშავებული სურათის შენახვა ვერ მოხერხდა
+the selection is not in the text	მონიშვნა ტექსტში არ არის
+the shape has no position	ფიგურას პოზიცია არ აქვს
+the shape has no size of its own	ფიგურას საკუთარი ზომა არ აქვს
+the shape has no text	ფიგურას ტექსტი არ აქვს
+the shape is locked	ფიგურა ჩაკეტილია
+the shapes could not be drawn	ფიგურები ვერ დაიხაზა
+the slide it was chosen for was deleted	სლაიდი, რომელიც არჩეული იყო, წაიშალა
+the slide list is not shown while editing a master	სლაიდების სია რედაქტირებისას არ ჩანს
+the slide master it was chosen for was deleted	სლაიდის მთავარი, რომელიც არჩეული იყო, წაიშალა
+the table is at its {n}-cell limit	ცხრილი თავის {n}-უჯრედიან ზღვარს მიაღწია
+the table is larger than {n} cells; edit refused	ცხრილი {n} უჯრედზე დიდია; რედაქტირება უარყოფილია
+the text being edited is gone	რედაქტირებადი ტექსტი აღარ არის
+the word isn't there	სიტყვა აქ არ არის
+the workbook can't be read: {e}	სამუშაო წიგნის წაკითხვა ვერ მოხერხდა: {e}
+the workbook has no worksheet	სამუშაო წიგნში სამუშაო ფურცელი არ არის
+there are no slides to print: every slide in the range is hidden or the range is empty	ასაბეჭდად სლაიდები არ არის: დიაპაზონში ყველა სლაიდი დამალულია ან დიაპაზონი ცარიელია
+there are no values in that range	ამ დიაპაზონში მნიშვნელობები არ არის
+there was no slide to put it on	იმ სლაიდზე დასადებად სლაიდი არ იყო
+this album holds more than the editor can carry; editing it would delete the rest	ეს ალბომი რედაქტორისთვის ძალიან დიდია; რედაქტირება დანარჩენს წაშლის
+this format isn't available in that language	ეს ფორმატი ამ ენაზე მიუწვდომელია
+this object doesn't hold text	ეს ობიექტი ტექსტს არ შეიცავს
+this picture's format can't be processed	ამ სურათის ფორმატი ვერ დამუშავდება
+this slide is not part of a photo album	ეს სლაიდი ფოტოალბომის ნაწილი არ არის
+too long	ზედმეტად გრძელი
+too many guides	ზედმეტად ბევრი მიმართველი
+transparency needs a solid or picture background	გამჭვირვალობას მყარი ან სურათის ფონი სჭირდება
+unknown effect	უცნობი ეფექტი
+unknown layout	უცნობი განლაგება
+unknown style	უცნობი სტილი
+updates are handled by the browser: reload the page	განახლებებს ბრაუზერი ამუშავებს: გადატვირთეთ გვერდი
+{a} and {b}	{a} და {b}
+{a}, {b} and {c}	{a}, {b} და {c}
+{a}, {b}, {c} and {n} more	{a}, {b}, {c} და კიდევ {n}
+{cols}x{rows} Table	{cols}x{rows} ცხრილი
+{count} presentations	{count} პრეზენტაცია
+{iw}×{ih} pixels is too large; compress the picture first	{iw}×{ih} პიქსელი ზედმეტად დიდია; ჯერ შეკუმშეთ სურათი
+{label} hex	{label} თექვსმეტობითი
+{label} must be a number	{label} უნდა იყოს რიცხვი
+{label} value	{label} მნიშვნელობა
+{names} aren't installed on this computer. Text that uses them is shown in a similar font.	{names} ამ კომპიუტერზე დაინსტალირებული არ არის. მათი გამოყენებული ტექსტი მსგავს შრიფტით იჩვენება.
+{names} isn't installed on this computer. Text that uses it is shown in a similar font.	{names} ამ კომპიუტერზე დაინსტალირებული არ არის. მისი გამოყენებული ტექსტი მსგავს შრიფტით იჩვენება.
+{name}  (dictionary)	{name}  (ლექსიკონი)
+{name} (Body)	{name} (ძირითადი)
+{name} (Headings)	{name} (სათაურები)
+{name} ({n} slides)	{name} ({n} სლაიდი)
+{name} Slide Master	{name} სლაიდის მთავარი
+{name} color	{name} ფერი
+{name} has no audio	{name}-ს ხმა არ აქვს
+{name} has no slides to reuse	{name}-ში ხელახლა გამოსაყენებელი სლაიდები არ არის
+{name} has no video	{name}-ს ვიდეო არ აქვს
+{name} is in a group; ungroup it first to merge it	{name} ჯგუფშია; ჯერ დაშალეთ ჯგუფი, რომ გააერთიანოთ
+{name} is larger than 32 MB	{name} 32 MB-ზე დიდია
+{name} is not a picture	{name} სურათი არ არის
+{name} is not a sound file ({ct})	{name} ხმოვანი ფაილი არ არის ({ct})
+{name} is not a supported audio file ({ct})	{name} მხარდაჭერილი ხმოვანი ფაილი არ არის ({ct})
+{name} is not a supported video ({ct})	{name} მხარდაჭერილი ვიდეო ფაილი არ არის ({ct})
+{name} is password-protected. Lámina can't open password-protected presentations yet.	{name} პაროლით არის დაცული. Lámina ჯერ ვერ ხსნის პაროლით დაცულ პრეზენტაციებს.
+{name} needs a colour like #RRGGBB.	{name}-ს სჭირდება ფერი, მაგალითად #RRGGBB.
+{name} options	{name}: პარამეტრები
+{name} was inserted, but it can't be played ({codec} isn't supported yet)	{name} ჩაისვა, მაგრამ ვერ უკრავს ({codec} ჯერ არ არის მხარდაჭერილი)
+{name} was inserted, but it can't be played ({e})	{name} ჩაისვა, მაგრამ ვერ უკრავს ({e})
+{name} was inserted, but its video can't be played ({codec} isn't supported yet); only the audio plays	{name} ჩაისვა, მაგრამ მისი ვიდეო ვერ უკრავს ({codec} ჯერ არ არის მხარდაჭერილი); უკრავს მხოლოდ ხმა
+{name} was not applied: the presentation it was chosen for is closed	{name} არ გამოყენებულა: პრეზენტაცია, რომლისთვისაც იყო არჩეული, დახურულია
+{name} was not applied: {e}	{name} არ გამოყენებულა: {e}
+{name}: Lámina can't open this kind of file	{name}: Lámina ამ ტიპის ფაილს ვერ ხსნის
+{name}: not a presentation Lámina can read	{name}: არ არის პრეზენტაცია, რომელსაც Lámina კითხულობს
+{name}: reading the file stopped unexpectedly	{name}: ფაილის კითხვა მოულოდნელად შეწყდა
+{name}: the picture can't be read	{name}: სურათი ვერ იკითხება
+{n} Column	{n} სვეტი
+{n} Columns	{n} სვეტი
+{n} of {total}	{n} / {total}
+{n} pictures or media files in this presentation couldn't be read and are empty.	ამ პრეზენტაციაში {n} სურათი ან მედიაფაილი ვერ წაიკითხა და ცარიელია.
+{n} slides at {w}×{h} is too large for a GIF; choose a smaller size or fewer slides	{n} სლაიდი {w}×{h} ზომით GIF-ისთვის ზედმეტად დიდია; აირჩიეთ უფრო მცირე ზომა ან ნაკლები სლაიდი
+{n} slides in this file couldn't be read and were left out.	ამ ფაილში {n} სლაიდის წაკითხვა ვერ მოხერხდა და ისინი გამოტოვებულია.
+{n} slides per page	{n} სლაიდი გვერდზე
+{path} was not loaded	{path} არ ჩაიტვირთა
+{path} — this file can't be found	{path} — ეს ფაილი ვერ მოიძებნა
+{path}: not a regular file	{path}: ჩვეულებრივი ფაილი არ არის
+{r} pt glow	{r} pt ბზინვარება
+{r} pt soft edges	{r} pt რბილი კიდეები
+{style} - Accent {n}	{style} - აქცენტი {n}
+{tab} (click to change)	{tab} (დააწკაპუნეთ შესაცვლელად)
+{when} · Resolved	{when} · მოგვარებულია
+“{from}” isn't used explicitly.	“{from}” ცალსახად არ გამოიყენება.
+“{name}” is not available yet.	“{name}” ჯერ მიუწვდომელია.
+“{text}” isn't a valid slide range: use numbers and ranges such as 1-3, 5	“{text}” სლაიდების არასწორი დიაპაზონია: გამოიყენეთ რიცხვები და დიაპაზონები, მაგალითად 1-3, 5
+■ Stop	■ გაჩერება
+▶ Play All	▶ ყველას დაკვრა
+▶ Play From	▶ დაკვრა დაწყებიდან

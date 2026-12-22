@@ -1,0 +1,2634 @@
+# Swedish (sv) interface catalog. Format: english<TAB>translation, \n \t \\ are escapes.
+# Written from the meaning of the English source; product and technology names stay as they are.
+#
+   Height	Höjd
+   Width	Bredd
+  Fixed date (empty = update automatically):	Fast datum (tomt = uppdatera automatiskt):
+  Footer text:	Sidfottext:
+  Format:	Format:
+ (Repaired)	(Reparerad)
+ (centre)	(mitten)
+ (not checked)	(inte markerad)
+ (notes)	(anteckningar)
+ above centre	ovanför mitten
+ below centre	under mitten
+ left of centre	till vänster om mitten
+ right of centre	till höger om mitten
+ — Edited	— Redigerad
+"Not Allowed" Symbol	Symbolen ”Inte tillåtet”
+(missing)	(saknas)
+(no spelling suggestions)	(inga stavningsförslag)
+(no title)	(ingen titel)
+(none)	(ingen)
++ Add	+ Lägg till
++ New Comment	+ Ny kommentar
++ New Slide	+ Ny bild
++ Row	+ Rad
++ Series	+ Serie
+1 Spoke	1 eker
+1 picture or media file in this presentation couldn't be read and is empty.	En bild eller mediefil i den här presentationen kunde inte läsas och är tom.
+1 slide in this file couldn't be read and was left out.	En bild i den här filen kunde inte läsas och har utelämnats.
+100% Stacked Bar	100 % staplad stapel
+100% Stacked Column	100 % staplad kolumn
+2 Spokes	2 ekrar
+3 Spokes	3 ekrar
+3-D Format	3D-format
+3-D Rotation	3D-rotation
+35mm Slides	35 mm-bilder
+4 Point Star	4-taggig stjärna
+4 Spokes	4 ekrar
+5 Point Star	5-taggig stjärna
+6 Point Star	6-taggig stjärna
+8 Point Star	8-taggig stjärna
+8 Spokes	8 ekrar
+A fixed copy that keeps its layout on any device	En fast kopia som behåller sin layout på alla enheter
+A photo album holds at most 48 pictures or text boxes	Ett fotoalbum innehåller högst 48 bilder eller textrutor
+A3 Paper (297x420 mm)	A3-papper (297x420 mm)
+A4 Paper (210x297 mm)	A4-papper (210x297 mm)
+AI assistant	AI-assistent
+ALL pictures black and white	ALLA bilder svartvita
+About	Om
+About this copy	Om den här kopian
+Accent 1	Dekorfärg 1
+Accent 2	Dekorfärg 2
+Accent 3	Dekorfärg 3
+Accent 4	Dekorfärg 4
+Accent 5	Dekorfärg 5
+Accent 6	Dekorfärg 6
+Accent Process	Dekorfärgsprocess
+Accent color 1	Dekorfärg 1
+Accent color 1 Dark	Mörk dekorfärg 1
+Accent color 1 Light	Ljus dekorfärg 1
+Accent color 2	Dekorfärg 2
+Accent color 2 Dark	Mörk dekorfärg 2
+Accent color 2 Light	Ljus dekorfärg 2
+Accent color 3	Dekorfärg 3
+Accent color 3 Dark	Mörk dekorfärg 3
+Accent color 3 Light	Ljus dekorfärg 3
+Accent color 4	Dekorfärg 4
+Accent color 4 Dark	Mörk dekorfärg 4
+Accent color 4 Light	Ljus dekorfärg 4
+Accent color 5	Dekorfärg 5
+Accent color 5 Dark	Mörk dekorfärg 5
+Accent color 5 Light	Ljus dekorfärg 5
+Accent color 6	Dekorfärg 6
+Accent color 6 Dark	Mörk dekorfärg 6
+Accent color 6 Light	Ljus dekorfärg 6
+Accept	Acceptera
+Accept\nAll	Godkänn\nalla
+Accept All ({n})	Godkänn alla ({n})
+Accept Revision	Godkänn ändring
+Accessibility Checker	Tillgänglighetskontroll
+Account	Konto
+Across	Tvärs
+Action	Åtgärd
+Action Button: Custom	Åtgärdsknapp: anpassad
+Action Button: Document	Åtgärdsknapp: dokument
+Action Button: Get Information	Åtgärdsknapp: hämta information
+Action Button: Go Back	Åtgärdsknapp: gå tillbaka
+Action Button: Go Back or Previous	Åtgärdsknapp: gå tillbaka eller föregående
+Action Button: Go Forward or Next	Åtgärdsknapp: gå framåt eller nästa
+Action Button: Go Home	Åtgärdsknapp: gå till start
+Action Button: Go to Beginning	Åtgärdsknapp: gå till början
+Action Button: Go to End	Åtgärdsknapp: gå till slutet
+Action Button: Help	Åtgärdsknapp: hjälp
+Action Button: Sound	Åtgärdsknapp: ljud
+Action Button: Video	Åtgärdsknapp: video
+Action Button: {kind}	Åtgärdsknapp: {kind}
+Action Buttons	Åtgärdsknappar
+Action Settings	Åtgärdsinställningar
+Action Settings…	Åtgärdsinställningar…
+Action on click	Åtgärd vid klick
+Action on mouse over	Åtgärd vid musöver
+Add	Lägg till
+Add\nAnimation	Lägg till\nanimering
+Add Animation	Lägg till animering
+Add Assistant	Lägg till assistent
+Add Font	Lägg till typsnitt
+Add Guide	Lägg till stödlinje
+Add Horizontal Guide	Lägg till vågrät hjälplinje
+Add Pictures…	Lägg till bilder…
+Add Point	Lägg till punkt
+Add Section	Lägg till avsnitt
+Add Shape	Lägg till figur
+Add Shape Above	Lägg till form ovanför
+Add Shape After	Lägg till form efter
+Add Shape Before	Lägg till form före
+Add Shape Below	Lägg till form nedanför
+Add Vertical Guide	Lägg till lodrät hjälplinje
+Add a category	Lägg till en kategori
+Add a picture or a text box first	Lägg först till en bild eller en textruta
+Add a tag	Lägg till en tagg
+Add a title	Lägg till en titel
+Add a title with a picture or some text to get layout ideas.	Lägg till en titel med en bild eller lite text för att få layoutidéer.
+Add an author	Lägg till en författare
+Add comments	Lägg till kommentarer
+Add to Dictionary	Lägg till i ordlistan
+Add to Quick Access Toolbar	Lägg till i snabbverktygsfältet
+Address:	Adress:
+Adjust Shape	Justera form
+Advanced	Avancerat
+After	Efter
+After Previous	Efter föregående
+After text	Efter text
+After:	Efter:
+Airplane	Flygplan
+Album theme	Albumtema
+Alert	Varning
+Align	Justera
+Align Bottom	Justera nederkant
+Align Cell Text	Justera celltext
+Align Center	Centrera
+Align Left	Vänsterjustera
+Align Middle	Centrera vertikalt
+Align Right	Högerjustera
+Align Selected Objects	Justera markerade objekt
+Align Text	Justera text
+Align Top	Justera överkant
+Align text to the bottom of the cell	Justera texten längst ner i cellen
+Align text to the center of the cell	Justera texten till mitten av cellen
+Align text to the top of the cell	Justera texten längst upp i cellen
+Align to Slide	Justera mot bilden
+Alignment	Justering
+Alignment:	Justering:
+All	Alla
+All Borders	Alla kantlinjer
+All caps	Versaler
+All slides	Alla bilder
+All slides on	Alla bilder på
+All themes	Alla teman
+Alt\nText	Alternativ-\ntext
+Alt Text	Alternativtext
+Alt text	Alternativtext
+Angle	Vinkel
+Animated GIF (.gif)	Animerad GIF (.gif)
+Animation\nPainter	Animerings-\nkopiering
+Animation\nPane	Animerings-\nruta
+Animation Gallery	Animeringsgalleri
+Animation Painter	Animeringskopiering
+Animation Painter (double-click to keep it on)	Animeringskopiering (dubbelklicka för att behålla den)
+Animation Pane	Animeringsruta
+Animation Styles	Animeringsformat
+Animations	Animeringar
+Animations on Slide	Animeringar på bilden
+Appear	Visas
+Applies to this presentation's theme colours.	Gäller för den här presentationens temafärger.
+Apply	Använd
+Apply\nTo All	Använd på\nalla
+Apply Animation	Använd animering
+Apply Design Idea	Använd designidé
+Apply To All	Använd på alla
+Apply only to this picture	Använd endast på den här bilden
+Apply to All	Använd på alla
+Apply to:	Använd på:
+Arc	Båge
+Arch Down	Båge nedåt
+Arch Down Pour	Båge nedåt, hälla
+Arch Up	Båge uppåt
+Arch Up Pour	Båge uppåt, hälla
+Arcs	Bågar
+Area	Yta
+Arrange	Ordna
+Arrow	Pil
+Arrow at end	Pil i slutet
+Arrow at start	Pil i början
+Arrow down	Pil nedåt
+Arrow left	Pil åt vänster
+Arrow right	Pil åt höger
+Arrow up	Pil uppåt
+Arrow: Bent	Pil: böjd
+Arrow: Bent-Up	Pil: böjd uppåt
+Arrow: Chevron	Pil: chevron
+Arrow: Circular	Pil: cirkulär
+Arrow: Circular Counter-clockwise	Pil: cirkulär moturs
+Arrow: Circular Two-headed	Pil: cirkulär dubbelriktad
+Arrow: Curved Down	Pil: böjd nedåt
+Arrow: Curved Left	Pil: böjd åt vänster
+Arrow: Curved Right	Pil: böjd åt höger
+Arrow: Curved Up	Pil: böjd uppåt
+Arrow: Down	Pil: nedåt
+Arrow: Left	Pil: vänster
+Arrow: Left-Right	Pil: vänster-höger
+Arrow: Left-Right-Up	Pil: vänster-höger-upp
+Arrow: Left-Up	Pil: vänster-upp
+Arrow: Notched Right	Pil: räfflad höger
+Arrow: Pentagon	Pil: femhörning
+Arrow: Quad	Pil: fyrvägs
+Arrow: Right	Pil: höger
+Arrow: Striped Right	Pil: randig höger
+Arrow: Swoosh	Pil: Swoosh
+Arrow: U-Turn	Pil: U-sväng
+Arrow: Up	Pil: upp
+Arrow: Up-Down	Pil: upp-ner
+ArrowLeft	Vänsterpil
+ArrowRight	Högerpil
+Arrows	Pilar
+Arrows at both ends	Pilar i båda ändarna
+Art deco	Art deco
+Artistic\nEffects	Konstnärliga\neffekter
+Artistic Effects	Konstnärliga effekter
+As One Object	Som ett objekt
+As:	Som:
+Assistant	Assistent
+At	Vid
+Attachment	Bilaga
+Audio from File…	Ljud från fil…
+Author	Författare
+AutoCorrect	Autokorrigering
+AutoCorrect Options	Alternativ för autokorrigering
+AutoCorrect Options…	Alternativ för autokorrigering…
+AutoCorrect as you type	Autokorrigera när du skriver
+Autofit	Anpassa automatiskt
+Automatic	Automatisk
+Automatic bulleted and numbered lists	Automatiska punkt- och numrerade listor
+Available formats:	Tillgängliga format:
+Award	Pris
+B4 (ISO) Paper (250x353 mm)	B4-papper (ISO) (250x353 mm)
+B5 (ISO) Paper (176x250 mm)	B5-papper (ISO) (176x250 mm)
+Back	Tillbaka
+Back 0.25 seconds	Bakåt 0,25 sekunder
+Background	Bakgrund
+Background\nStyles	Bakgrunds-\nformat
+Backspace	Backspace
+Balanced	Balanserad
+Banded Columns	Randade kolumner
+Banded Rows	Randade rader
+Banner	Banner
+Bar chart	Stapeldiagram
+Baseline	Baslinje
+Basic Bending Process	Grundläggande böjningsprocess
+Basic Block List	Grundläggande blocklista
+Basic Chevron Process	Grundläggande chevronprocess
+Basic Cycle	Enkel cykel
+Basic List	Enkel lista
+Basic Matrix	Enkel matris
+Basic Pie	Grundläggande cirkeldiagram
+Basic Process	Enkel process
+Basic Pyramid	Enkel pyramid
+Basic Radial	Enkel radiell
+Basic Shapes	Grundläggande former
+Basic Target	Grundläggande mål
+Basic Timeline	Grundläggande tidslinje
+Basic Venn	Enkelt venndiagram
+Bean	Böna
+Before text	Före text
+Begin arrow	Startpil
+Begin size	Startstorlek
+Bell	Klocka
+Berry	Berry
+Bevel	Fasad
+Bevel Perspective	Fasadperspektiv
+Bevel Rectangle	Fasadrektangel
+Beveled Matte, White	Fasad matt, vit
+Beveled Oval, Black	Fasad oval, svart
+Black	Svart
+Black Pen	Svart penna
+Black and White	Svartvitt
+Black and White: 25%	Svartvit: 25 %
+Black and White: 50%	Svartvit: 50 %
+Black and White: 75%	Svartvit: 75 %
+Black on	Svart på
+Blank	Tom
+Blank Presentation	Tom presentation
+Blinds	Persienner
+Block Arc	Blockbåge
+Block Arrows	Blockpilar
+Block Cycle	Blockcykel
+Blue	Blå
+Blue Pen	Blå penna
+Blueprint	Ritning
+Blur	Oskärpa
+Body	Brödtext
+Body font	Typsnitt för brödtext
+Body sample  {font}	Exempel på brödtext  {font}
+Body:	Brödtext:
+Bold	Fet
+Bold Flash	Fet blixt
+Bolt	Blixt
+Bookmark	Bokmärke
+Borders	Kantlinjer
+Botanica	Botanica
+Both	Båda
+Bottom	Nederkant
+Bottom Border	Nedre kantlinje
+Bottom Left	Nere till vänster
+Bottom Right	Nere till höger
+Bottom bevel	Nedre fasad
+Bottom left	Nere till vänster
+Bottom right	Nere till höger
+Bottom shadow	Skugga nedtill
+Bounce	Studsa
+Bounce Left	Studsa åt vänster
+Bounce Right	Studsa åt höger
+Box	Låda
+Box In	Låda inåt
+Box Out	Låda utåt
+Box and Whisker	Låda och morrhår
+Brick Scene	Tegelscen
+Briefcase	Portfölj
+Bright room	Ljust rum
+Brightness	Ljusstyrka
+Brightness {n}%	Ljusstyrka {n} %
+Bring\nForward	Flytta\nframåt
+Bring Forward	Flytta framåt
+Bring to Front	Flytta längst fram
+Browse	Bläddra
+Browse for Themes needs the desktop app for now	Att bläddra bland teman kräver just nu skrivbordsappen
+Browse for Themes…	Bläddra bland teman…
+Browsed at a kiosk (full screen)	Visad i kiosk (helskärm)
+Browsed by an individual (window)	Visad av en person (fönster)
+Bubble	Bubbla
+Building	Byggnad
+Bullet	Punkt
+Bulleted	Punktlista
+Bullets	Punktlista
+Bullets and Numbering	Punkter och numrering
+Bullets and Numbering…	Punkter och numrering…
+Button	Knapp
+Button Pour	Knapp, hälla
+By	Efter
+By Paragraph	Efter stycke
+Calendar	Kalender
+Callout: Bent Line	Förklaring: böjd linje
+Callout: Bent Line with Accent Bar	Förklaring: böjd linje med dekorfält
+Callout: Bent Line with Border and Accent Bar	Förklaring: böjd linje med kantlinje och dekorfält
+Callout: Bent Line with No Border	Förklaring: böjd linje utan kantlinje
+Callout: Double Bent Line	Förklaring: dubbelt böjd linje
+Callout: Double Bent Line with Accent Bar	Förklaring: dubbelt böjd linje med dekorfält
+Callout: Double Bent Line with Border and Accent Bar	Förklaring: dubbelt böjd linje med kantlinje och dekorfält
+Callout: Double Bent Line with No Border	Förklaring: dubbelt böjd linje utan kantlinje
+Callout: Down Arrow	Förklaring: pil nedåt
+Callout: Left Arrow	Förklaring: pil åt vänster
+Callout: Left-Right Arrow	Förklaring: pil åt vänster och höger
+Callout: Line	Förklaring: linje
+Callout: Line with Accent Bar	Förklaring: linje med dekorfält
+Callout: Line with Border and Accent Bar	Förklaring: linje med kantlinje och dekorfält
+Callout: Line with No Border	Förklaring: linje utan kantlinje
+Callout: Quad Arrow	Förklaring: fyrvägspil
+Callout: Right Arrow	Förklaring: pil åt höger
+Callout: Up Arrow	Förklaring: pil uppåt
+Callout: Up-Down Arrow	Förklaring: pil uppåt och nedåt
+Callouts	Förklaringar
+Cameo	Kamé
+Camera	Kamera
+Camera capture is not available yet	Kamerainspelning är inte tillgänglig ännu
+Can Down	Burk nedåt
+Can Up	Burk uppåt
+Cancel	Avbryt
+Cap type	Linjeände
+Capitalize Each Word	Stor Bokstav I Varje Ord
+Capitalize first letter of sentences	Versal i början av meningar
+Capitalize names of days	Inled veckodagar med versal
+Caps	Ändar
+Captions under pictures	Bildtexter under bilder
+Cartoon	Tecknad
+Cascade Down	Kaskad nedåt
+Cascade Up	Kaskad uppåt
+Categories	Kategorier
+Cell Margins	Cellmarginaler
+Center	Mitten
+Center Shadow Rectangle	Rektangel med skugga i mitten
+Center Tab	Centrerad tabb
+Centered	Centrerad
+Centered shadow	Centrerad skugga
+Centimeters	Centimeter
+Centred title over the text	Centrerad titel över texten
+Change\nChart Type	Ändra\ndiagramtyp
+Change Case	Ändra skiftläge
+Change Chart Type	Ändra diagramtyp
+Change Colors	Ändra färger
+Change File Type	Ändra filtyp
+Change Layout	Ändra layout
+Change Picture	Byt bild
+Change Picture…	Byt bild…
+Change Shape	Byt figur
+Change Spelling	Ändra stavning
+Change to:	Ändra till:
+Character Spacing	Teckenavstånd
+Character spacing must be a number	Teckenavståndet måste vara ett tal
+Characters	Tecken
+Chart	Diagram
+Chart Data	Diagramdata
+Chart Design	Diagramdesign
+Chart Elements	Diagramelement
+Chart Marker: Cross Lines	Diagrammarkör: korslinjer
+Chart Marker: Plus Lines	Diagrammarkör: plusslinjer
+Chart Marker: Star Lines	Diagrammarkör: stjärnlinjer
+Chart cell	Diagramcell
+Chart from Spreadsheet	Diagram från kalkylblad
+Chart from Spreadsheet…	Diagram från kalkylblad…
+Chart type:	Diagramtyp:
+Charts	Diagram
+Chart…	Diagram…
+Check	Kontrollera
+Check\nAccessibility	Kontrollera\ntillgänglighet
+Check Accessibility	Kontrollera tillgänglighet
+Check Design	Kontrollera design
+Check circle	Bockcirkel
+Check for Issues	Sök efter problem
+Check for Updates…	Sök efter uppdateringar…
+Check for updates…	Sök efter uppdateringar…
+Checkerboard	Schackbräde
+Chevron	Chevron
+Chilly	Kylig
+Choose a Diagram Graphic	Välj en diagramgrafik
+Choose a body font.	Välj ett typsnitt för brödtext.
+Choose a font	Välj ett typsnitt
+Choose a heading font.	Välj ett typsnitt för rubriker.
+Choose a slide to show it, or press G to return.	Välj en bild för att visa den, eller tryck på G för att återgå.
+Choose a spreadsheet file first.	Välj först en kalkylbladsfil.
+Choose where to save	Välj var du vill spara
+Choose…	Välj…
+Choosing a presentation to reuse needs the desktop app	Att välja en presentation att återanvända kräver skrivbordsappen
+Choosing a sound file needs the desktop app	Att välja en ljudfil kräver skrivbordsappen
+Chord	Ackord
+Circle	Cirkel
+Circle In	Cirkel inåt
+Circle Out	Cirkel utåt
+Circle Pour	Cirkel, hälla
+Clapperboard	Filmklaps
+Classic	Klassisk
+Clear	Rensa
+Clear All	Rensa alla
+Clear All Formatting	Rensa all formatering
+Clear material	Klart material
+Clear the tab at {pos}"	Rensa tabben vid {pos}"
+Clear thumbnail cache	Rensa miniatyrcachen
+Click a colour in the picture to make it transparent	Klicka på en färg i bilden för att göra den transparent
+Click a symbol to insert it at the insertion point.	Klicka på en symbol för att infoga den vid infogningspunkten.
+Click icon to add chart	Klicka på ikonen för att lägga till ett diagram
+Click icon to add diagram	Klicka på ikonen för att lägga till ett diagram
+Click icon to add media	Klicka på ikonen för att lägga till media
+Click icon to add picture	Klicka på ikonen för att lägga till en bild
+Click icon to add table	Klicka på ikonen för att lägga till en tabell
+Click the preview to zoom.	Klicka på förhandsgranskningen för att zooma.
+Click the slide to take the colour under the pointer	Klicka på bilden för att ta färgen under pekaren
+Click the slide to zoom in. Esc cancels.	Klicka på bilden för att zooma in. Esc avbryter.
+Click to add first slide	Klicka för att lägga till första bilden
+Click to add notes	Klicka för att lägga till anteckningar
+Click to add subtitle	Klicka för att lägga till underrubrik
+Click to add text	Klicka för att lägga till text
+Click to add title	Klicka för att lägga till titel
+Click to change this one; Shift-click to change all	Klicka för att ändra den här; Skift+klicka för att ändra alla
+Clipboard	Urklipp
+Clock	Klocka
+Clockwise	Medurs
+Close	Stäng
+Close\nMaster View	Stäng\nmastervyn
+Close Master View	Stäng mastervyn
+Close Path	Stäng bana
+Close window	Stäng fönstret
+Cloud	Moln
+Clustered Bar	Grupperad liggande stapel
+Clustered Column	Grupperad stapel
+Collapse	Komprimera
+Collapse the Ribbon	Dölj menyfliksområdet
+Collated	Sorterad
+Color At	Färg vid
+Color Pulse	Färgpuls
+Colorful	Färgglad
+Colorful Range - Accent Colors 2 to 3	Färgintervall - dekorfärger 2 till 3
+Colorful Range - Accent Colors 3 to 4	Färgintervall - dekorfärger 3 till 4
+Colorful Range - Accent Colors 4 to 5	Färgintervall - dekorfärger 4 till 5
+Colorful Range - Accent Colors 5 to 6	Färgintervall - dekorfärger 5 till 6
+Colors	Färger
+Column chart	Kolumndiagram
+Columns	Kolumner
+Columns…	Kolumner…
+Comb	Kam
+Combo	Kombo
+Command Palette	Kommandopalett
+Comment	Kommentar
+Comments	Kommentarer
+Commit Composition	Bekräfta komposition
+Communication	Kommunikation
+Community Links	Gemenskapslänkar
+Company	Företag
+Compare	Jämför
+Compare needs the desktop app for now	Jämför kräver just nu skrivbordsappen
+Compare this presentation with a revised copy from Review › Compare.	Jämför den här presentationen med en reviderad kopia via Granska › Jämför.
+Compared with {name}	Jämfört med {name}
+Compare…	Jämför…
+Comparison	Jämförelse
+Compass	Kompass
+Complementary Color	Komplementfärg
+Compose Text	Skriv text
+Compound Frame, Black	Sammansatt ram, svart
+Compound type	Linjetyp (sammansatt)
+Compress	Komprimera
+Compress Pictures	Komprimera bilder
+Compressed {n} picture(s): {before} KB → {after} KB	{n} bild(er) komprimerade: {before} KB → {after} KB
+Compression options	Komprimeringsalternativ
+Connect Shapes	Koppla ihop figurer
+Connection Sites	Anslutningspunkter
+Connector: Curved	Anslutning: böjd
+Connector: Elbow	Anslutning: vinkel
+Connector: Elbow (one bend)	Anslutning: vinkel (en böj)
+Content	Innehåll
+Content with Caption	Innehåll med bildtext
+Continuous Block Process	Kontinuerlig blockprocess
+Continuous Cycle	Kontinuerlig cykel
+Contour	Kontur
+Contract	Dra ihop
+Contrast	Kontrast
+Contrast {n}%	Kontrast {n} %
+Contrasting	Kontrastfylld
+Convert	Konvertera
+Convert to Diagram	Konvertera till diagram
+Convert to Shapes	Konvertera till figurer
+Convert to Text	Konvertera till text
+Convex	Konvex
+Conveyor	Transportband
+Cool slant	Sval lutning
+Copied the path	Sökvägen kopierades
+Copies:	Kopior:
+Copy	Kopiera
+Copy path	Kopiera sökväg
+Coral Reef	Korallrev
+Corner Point	Hörnpunkt
+Corner Tabs: Quarter Circles	Hörnflikar: kvartscirklar
+Corner Tabs: Squares	Hörnflikar: kvadrater
+Corner Tabs: Triangles	Hörnflikar: trianglar
+Correct TWo INitial CApitals	Rätta TVå INledande VErsaler
+Correct accidental use of cAPS LOCK key	Rätta oavsiktlig användning av Caps Lock-tangenten
+Corrections	Korrigeringar
+Couldn't create a private print preview: {e}	Det gick inte att skapa en privat förhandsgranskning för utskrift: {e}
+Couldn't save AutoRecover information: {e}	Det gick inte att spara information för automatisk återställning: {e}
+Couldn't save {name}: {e}	Kunde inte spara {name}: {e}
+Counterclockwise	Moturs
+Cover	Omslag
+Create	Skapa
+Create Handouts	Skapa handouts
+Create New Theme Colors	Skapa nya temafärger
+Create New Theme Fonts	Skapa nya temateckensnitt
+Create PDF	Skapa PDF
+Create PDF Document	Skapa PDF-dokument
+Create a PDF Document	Skapa ett PDF-dokument
+Crescent Moon	Halvmåne
+Crisp	Skarp
+Crop	Beskär
+Crop 10% each side	Beskär 10 % på varje sida
+Crop 20% each side	Beskär 20 % på varje sida
+Crop to Shape	Beskär till form
+Cross	Kors
+Crush	Krossa
+Cube	Kub
+Currency	Valuta
+Curtains	Gardiner
+Curve	Kurva
+Curve Down	Kurva nedåt
+Curve Up	Kurva uppåt
+Curved Segment	Böjt segment
+Curved Square	Böjd kvadrat
+Custom	Anpassad
+Custom\nShow	Anpassat\nbildspel
+Custom Path	Anpassad bana
+Custom Range	Anpassat intervall
+Custom Show	Anpassat bildspel
+Custom Show 1	Anpassat bildspel 1
+Custom Shows	Anpassade bildspel
+Custom Show…	Anpassat bildspel…
+Custom Slide Show	Anpassat bildspel
+Custom character:	Anpassat tecken:
+Custom width	Anpassad bredd
+Customize Colors…	Anpassa färger…
+Customize Fonts…	Anpassa typsnitt…
+Customize Quick Access Toolbar	Anpassa snabbverktygsfältet
+Cut	Klipp ut
+Cutout	Urklipp
+Cycle	Cykel
+Cycle Matrix	Cykelmatris
+Cylinder	Cylinder
+Dark	Mörk
+Dark\nMode	Mörkt\nläge
+Dark Blue	Mörkblå
+Dark Mode	Mörkt läge
+Dark Red	Mörkröd
+Dark Style 1	Mörk stil 1
+Dark downward diagonal	Mörk diagonal nedåt
+Dark horizontal	Mörk vågrät
+Dark upward diagonal	Mörk diagonal uppåt
+Dark vertical	Mörk lodrät
+Darken	Mörkare
+Darker 10%	Mörkare 10 %
+Darker 15%	Mörkare 15 %
+Darker 25%	Mörkare 25 %
+Darker 35%	Mörkare 35 %
+Darker 5%	Mörkare 5 %
+Darker 50%	Mörkare 50 %
+Darker 75%	Mörkare 75 %
+Darker 90%	Mörkare 90 %
+Dash	Streck
+Dash Dot	Streck-punkt
+Dashed downward diagonal	Streckad diagonal nedåt
+Dashed horizontal	Streckad vågrät
+Dashed upward diagonal	Streckad diagonal uppåt
+Dashed vertical	Streckad lodrät
+Dashes	Streck
+Date	Datum
+Date &\nTime	Datum &\ntid
+Date & Time	Datum och tid
+Date and Time	Datum och tid
+Date and time	Datum och tid
+Decagon	Tiohörning
+Decaying Wave	Avtagande våg
+Decimal Tab	Decimaltabb
+Decorative Text	Dekorativ text
+Decorative Text style {n}	Dekorativ textstil {n}
+Decrease Font Size	Minska teckenstorleken
+Decrease List Level	Minska listnivå
+Decrease {label}	Minska {label}
+Default Printer	Standardskrivare
+Default tab stops (in):	Standardtabbstopp (tum):
+Deflate	Ihopsjunken
+Deflate Bottom	Tömning nedtill
+Deflate Inflate	Tömning och fyllning
+Deflate Inflate Deflate	Tömning, fyllning, tömning
+Deflate Top	Tömning upptill
+Delay	Fördröjning
+Delay:	Fördröjning:
+Delete	Ta bort
+Delete Columns	Ta bort kolumner
+Delete Comment	Ta bort kommentar
+Delete Guide	Radera stödlinje
+Delete Layout	Ta bort layout
+Delete Point	Radera punkt
+Delete Repeated Word	Ta bort upprepat ord
+Delete Rows	Ta bort rader
+Delete Segment	Ta bort segment
+Delete Slide	Ta bort bild
+Delete Surrounding Text	Radera omgivande text
+Delete Table	Ta bort tabell
+Delete Text	Ta bort text
+Delete cropped areas of pictures	Ta bort beskurna områden i bilder
+Demote	Sänk nivå
+Depth	Djup
+Desaturate	Avmätta
+Deselect	Avmarkera
+Design	Design
+Design\nIdeas	Designidéer
+Design Ideas	Designidéer
+Diagonal Down Border	Diagonal kantlinje nedåt
+Diagonal Down Right	Diagonal nedåt åt höger
+Diagonal Stripe	Diagonal randning
+Diagonal Up Border	Diagonal kantlinje uppåt
+Diagonal Up Right	Diagonal uppåt åt höger
+Diagonal brick	Diagonalt tegel
+Diagonal cross	Diagonalt kors
+Diagram	Diagram
+Diagram Design	Diagramdesign
+Diagram Styles	Diagramformat
+Diagram items	Diagramobjekt
+Diagram text	Diagramtext
+Diamond	Romb
+Diamond In	Romb inåt
+Diamond Out	Romb utåt
+Diamonds From Bottom	Romber nedifrån
+Diamonds From Left	Romber från vänster
+Diamonds From Right	Romber från höger
+Diamonds From Top	Romber uppifrån
+Dictionary: {name}	Ordbok: {name}
+Direction	Riktning
+Disappear	Försvinna
+Discard Recovered Presentations	Kasta återställda presentationer
+Display	Visning
+Display drawing guides on screen	Visa ritningshjälplinjer på skärmen
+Display grid on screen	Visa rutnät på skärmen
+Display theme	Visningstema
+Display theme:	Visningstema:
+Dissolve	Upplösning
+Dissolve In	Upplösning in
+Dissolve Out	Upplösning ut
+Distance	Avstånd
+Distance from ground	Avstånd från marken
+Distribute	Fördela
+Distribute Columns	Fördela kolumner
+Distribute Horizontally	Fördela horisontellt
+Distribute Rows	Fördela rader
+Distribute Vertically	Fördela vertikalt
+Distributed	Fördelad
+Division Sign	Divisionstecken
+Divot	Grästuva
+Dk edge	Mörk kant
+Do not Autofit	Anpassa inte automatiskt
+Do not check spelling or grammar	Kontrollera inte stavning eller grammatik
+Do you want to save the changes you made to {what}?	Vill du spara ändringarna i {what}?
+Do you want to save the changes you made to “{name}”?	Vill du spara ändringarna du gjorde i ”{name}”?
+Document	Dokument
+Dodecagon	Tolvhörning
+Don't Save	Spara inte
+Don't show on title slide	Visa inte på titelbilden
+Done	Klart
+Donut	Ring
+Doors	Dörrar
+Dot	Punkt
+Dotted	Prickad
+Dotted diamond	Prickad romb
+Dotted grid	Prickigt rutnät
+Double	Dubbel
+Double Brace	Dubbel klammer
+Double Bracket	Dubbel hakparentes
+Double Frame, Black	Dubbel ram, svart
+Double Left	Dubbel vänster
+Double Right	Dubbel höger
+Double Wave	Dubbel våg
+Double Wave 1	Dubbel våg 1
+Doughnut	Ringdiagram
+Down	Nedåt
+Download	Hämta
+Download the file	Ladda ner filen
+Downward diagonal	Diagonal nedåt
+Drape	Dra
+Draw	Rita
+Draw Table	Rita tabell
+Drop Shadow Rectangle	Rektangel med skugga
+Duplicate	Duplicera
+Duplicate Selected Slides	Duplicera markerade bilder
+Duplicate Slide	Duplicera bild
+Duration	Varaktighet
+Duration handle {n}	Handtag för varaktighet {n}
+Duration:	Varaktighet:
+Dusk	Skymning
+Dynamic Content	Dynamiskt innehåll
+E-mail (96 ppi): minimise document size for sharing	E-post (96 ppi): minimera dokumentstorleken för delning
+Each row is a series	Varje rad är en serie
+Edit	Redigera
+Edit\nData	Redigera\ndata
+Edit\nShape	Redigera\nform
+Edit Alt Text…	Redigera alternativ text…
+Edit Data	Redigera data
+Edit Diagram Text	Redigera diagramtext
+Edit Header & Footer	Redigera sidhuvud och sidfot
+Edit Photo Album…	Redigera fotoalbum…
+Edit Points	Redigera punkter
+Edit Text	Redigera text
+Edit the data: first row = series names, first column = categories.	Redigera data: första raden = seriernamn, första kolumnen = kategorier.
+Editing	Redigering
+Effect\nOptions	Effekt-\nalternativ
+Effect Options	Effektalternativ
+Effects	Effekter
+Email Address	E-postadress
+Email address:	E-postadress:
+Ember	Ember
+Emphasis	Betoning
+End	Slut
+End\nReview	Avsluta\ngranskning
+End Review	Avsluta granskning
+End Show	Avsluta bildspel
+End arrow	Pil i slutet
+End of slide show	Slut på bildspelet
+End of slide show, click to exit.	Slut på bildspelet, klicka för att avsluta.
+End size	Slutstorlek
+End trim (s):	Slutklippning (s):
+English	Engelska
+English (Australia)	Engelska (Australien)
+English (Canada)	Engelska (Kanada)
+English (United Kingdom)	Engelska (Storbritannien)
+English (United States)	Engelska (USA)
+Enter	Enter
+Enter a scheme name.	Ange ett schemanamn.
+Enter a zoom percent	Ange en zoomprocent
+Entrance	Ingång
+Equals	Lika med
+Equation	Ekvation
+Equation Shapes	Ekvationsformer
+Erase	Radera
+Eraser	Suddgummi
+Escape	Esc
+Exactly	Exakt
+Exciting	Spännande
+Exit	Avsluta
+Exit Edit Points	Avsluta redigering av punkter
+Expand	Expandera
+Explosion: 14 Points	Explosion: 14 punkter
+Explosion: 8 Points	Explosion: 8 punkter
+Export	Exportera
+Export the presentation as:	Exportera presentationen som:
+Exported {path}	Exporterade {path}
+Export…	Exportera…
+Extra Large (1920 px wide)	Extra stor (1920 px bred)
+Eyedropper	Pipett
+Eyedropper: click the slide (Esc cancels)	Pipett: klicka på bilden (Esc avbryter)
+Facet	Fasett
+Fade	Tona
+Fade Down	Tona nedåt
+Fade Left	Tona åt vänster
+Fade Right	Tona åt höger
+Fade Up	Tona uppåt
+Fade in (s):	Tona in (s):
+Fade out (s):	Tona ut (s):
+Fall Over	Falla över
+Ferris Wheel	Pariserhjul
+File	Arkiv
+File (Alt+F)	Arkiv (Alt+F)
+File › {page} needs an open presentation	Arkiv › {page} kräver en öppen presentation
+Files	Filer
+Fill	Fyllning
+Fill & Line	Fyllning och linje
+Fill Color	Fyllningsfärg
+Filled Radar	Fylld radar
+Film Grain	Filmkorn
+Find	Sök
+Find Next	Sök nästa
+Find and Replace	Sök och ersätt
+Find what could be hard to read before you share it.	Hitta vad som kan vara svårt att läsa innan du delar den.
+Find what:	Sök efter:
+Find whole words only	Endast hela ord
+Find…	Sök…
+First	Första
+First Column	Första kolumnen
+First Slide	Första bilden
+First line	Första raden
+First {n} slides	Första {n} bilderna
+Fit	Anpassa
+Fit slide to current window	Anpassa bilden till det aktuella fönstret
+Fit to\nWindow	Anpassa till\nfönstret
+Fit to Window	Anpassa till fönstret
+Fit to slide	Anpassa till bild
+Flag	Flagga
+Flash	Blixt
+Flat	Platt
+Flip	Vänd
+Flip Horizontal	Vänd vågrätt
+Flip Vertical	Vänd lodrätt
+Float In	Sväva in
+Float Out	Sväva ut
+Flood	Översvämning
+Flowchart	Flödesschema
+Flowchart: Alternate Process	Flödesschema: alternativ process
+Flowchart: Card	Flödesschema: kort
+Flowchart: Collate	Flödesschema: sortera
+Flowchart: Connector	Flödesschema: anslutning
+Flowchart: Data	Flödesschema: data
+Flowchart: Decision	Flödesschema: beslut
+Flowchart: Delay	Flödesschema: fördröjning
+Flowchart: Direct Access Storage	Flödesschema: lagring med direkt åtkomst
+Flowchart: Display	Flödesschema: visning
+Flowchart: Document	Flödesschema: dokument
+Flowchart: Extract	Flödesschema: extrahera
+Flowchart: Internal Storage	Flödesschema: internt lager
+Flowchart: Magnetic Disk	Flödesschema: magnetisk skiva
+Flowchart: Manual Input	Flödesschema: manuell inmatning
+Flowchart: Manual Operation	Flödesschema: manuell åtgärd
+Flowchart: Merge	Flödesschema: sammanfoga
+Flowchart: Multidocument	Flödesschema: flera dokument
+Flowchart: Off-page Connector	Flödesschema: anslutning till annan sida
+Flowchart: Offline Storage	Flödesschema: offlinelagring
+Flowchart: Or	Flödesschema: eller
+Flowchart: Predefined Process	Flödesschema: fördefinierad process
+Flowchart: Preparation	Flödesschema: förberedelse
+Flowchart: Process	Flödesschema: process
+Flowchart: Punched Tape	Flödesschema: hålband
+Flowchart: Sequential Access Storage	Flödesschema: lagring med sekventiell åtkomst
+Flowchart: Sort	Flödesschema: sortera
+Flowchart: Stored Data	Flödesschema: lagrade data
+Flowchart: Summing Junction	Flödesschema: summeringspunkt
+Flowchart: Terminator	Flödesschema: terminator
+Fly In	Flyg in
+Fly Out	Flyg ut
+Fly Through	Flyg igenom
+Folded Corner	Vikt hörn
+Folder	Mapp
+Follow Path	Följ bana
+Follow the layout	Följ layouten
+Followed Hyperlink	Besökt hyperlänk
+Font	Typsnitt
+Font Color	Teckenfärg
+Font Size	Teckenstorlek
+Font name	Typsnittsnamn
+Font size	Teckenstorlek
+Font size must be a number	Teckenstorleken måste vara ett tal
+Fonts	Typsnitt
+Fonts in Presentation	Typsnitt i presentationen
+Font…	Typsnitt…
+Football	Amerikansk fotboll
+Footer	Sidfot
+Footers	Sidfötter
+For rectangles and rounded rectangles	För rektanglar och rektanglar med rundade hörn
+Foreground	Förgrund
+Forest	Skog
+Format	Format
+Format\nBackground	Formatera\nbakgrund
+Format\nPane	Format-\nruta
+Format Background	Formatera bakgrund
+Format Background…	Formatera bakgrund…
+Format Painter	Formatpensel
+Format Painter (double-click to keep it on)	Formatpenseln (dubbelklicka för att behålla den)
+Format Shape	Formatera form
+Format Shape…	Formatera form…
+Formatting State	Formateringstillstånd
+Forward 0.25 seconds	Framåt 0,25 sekunder
+Fracture	Brott
+Frame	Ram
+Frame Slides	Ramlägg bilder
+Frame shape	Ramform
+Framed picture beside the title	Inramad bild bredvid titeln
+Freeform	Fri
+Freeform: Scribble	Frihandsform: klotter
+Freeform: Shape	Frihandsform: form
+Freezing	Frysning
+French (France)	Franska (Frankrike)
+Friendly	Vänlig
+From	Från
+From\nBeginning	Från\nbörjan
+From\nCurrent Slide	Från\naktuell bild
+From 	Från
+From Bottom	Nedifrån
+From Bottom-Left	Nedifrån vänster
+From Bottom-Right	Nedifrån höger
+From Left	Från vänster
+From Right	Från höger
+From Spreadsheet…	Från kalkylblad…
+From Top	Uppifrån
+From Top-Left	Uppifrån vänster
+From Top-Right	Uppifrån höger
+From bottom left	Nedifrån vänster
+From bottom right	Nedifrån höger
+From center	Från mitten
+From slide:	Från bild:
+From the top-left corner of the slide	Från det övre vänstra hörnet av bilden
+From top left	Uppifrån vänster
+From top right	Uppifrån höger
+Full	Full
+Full Page Slides	Bilder på hel sida
+Full-bleed picture, title on a band	Helsidesbild, titel på ett band
+Funnel	Tratt
+GIF encoding failed: {e}	GIF-kodningen misslyckades: {e}
+Gallery	Galleri
+Gazette	Gazette
+Gear	Kugghjul
+Gear: 6 Teeth	Kugghjul: 6 tänder
+Gear: 9 Teeth	Kugghjul: 9 tänder
+Geometric	Geometrisk
+German (Germany)	Tyska (Tyskland)
+Get Text	Hämta text
+Glitter	Glitter
+Globe	Glob
+Glow	Glöd
+Glow Edges	Gloskanter
+Go to	Gå till
+Go to Slide	Gå till bild
+Go to slide {n}	Gå till bild {n}
+Gradient Range - Accent 1	Gradientintervall - dekorfärg 1
+Gradient Range - Accent 2	Gradientintervall - dekorfärg 2
+Gradient Range - Accent 3	Gradientintervall - dekorfärg 3
+Gradient Range - Accent 4	Gradientintervall - dekorfärg 4
+Gradient Range - Accent 5	Gradientintervall - dekorfärg 5
+Gradient Range - Accent 6	Gradientintervall - dekorfärg 6
+Gradient bar	Gradientfält
+Gradient fill	Gradientfyllning
+Gradient stop {n}	Gradientstopp {n}
+Gradient stops	Gradientstopp
+Gradient…	Gradient…
+Grayscale	Gråskala
+Greek	Grekiska
+Green	Grön
+Grid\nOptions	Rutnäts-\nalternativ
+Grid Matrix	Rutnätsmatris
+Grid Options	Rutnätsalternativ
+Grid Options…	Rutnätsalternativ…
+Grid and Guides	Rutnät och hjälplinjer
+Grid spacing	Rutnätsavstånd
+Gridlines	Stödlinjer
+Group	Gruppera
+Group Objects	Gruppera objekt
+Grow & Turn	Växa och vrida
+Grow/Shrink	Växa/krympa
+Guides	Stödlinjer
+HD (330 ppi): good quality for high-definition displays	HD (330 ppi): bra kvalitet för HD-skärmar
+Half	Halv
+Half Circle Organization Chart	Halvcirkelorganisationsschema
+Half Frame	Halv ram
+Hand	Hand
+Handout\nMaster	Handout-\nmaster
+Handout Master	Handoutmaster
+Handout Placeholders	Platshållare för handout
+Handouts (1 slide per page)	Handouts (1 bild per sida)
+Handouts (2 slides per page)	Handouts (2 bilder per sida)
+Handouts (3 slides per page)	Handouts (3 bilder per sida)
+Handouts (4 slides per page)	Handouts (4 bilder per sida)
+Handouts (6 slides per page)	Handouts (6 bilder per sida)
+Handouts (9 slides per page)	Handouts (9 bilder per sida)
+Hanging	Hängande
+Harbor	Harbor
+Hard edge	Hård kant
+Hard-to-read text contrast (	Textkontrast som är svår att läsa (
+Hard-to-read text contrast ({ratio}:1)	Textkontrast som är svår att läsa ({ratio}:1)
+Harsh	Skarp
+Header	Sidhuvud
+Header &\nFooter	Sidhuvud &\nsidfot
+Header Row	Rubrikrad
+Header and Footer	Sidhuvud och sidfot
+Header and Footer…	Sidhuvud och sidfot…
+Heading and body fonts for this presentation.	Rubrik- och brödtextstilar för den här presentationen.
+Heading font	Typsnitt för rubriker
+Heading sample  {font}	Exempel på rubrik  {font}
+Heading:	Rubrik:
+Heart	Hjärta
+Heartbeat	Hjärtslag
+Heavy	Tung
+Height	Höjd
+Height (in):	Höjd (tum):
+Height ({abbr}):	Höjd ({abbr}):
+Height:	Höjd:
+Help	Hjälp
+Heptagon	Heptagon
+Hexagon	Hexagon
+Hexagons From Bottom	Hexagoner nedifrån
+Hexagons From Left	Hexagoner från vänster
+Hexagons From Right	Hexagoner från höger
+Hexagons From Top	Hexagoner uppifrån
+Hidden	Dold
+Hidden slides	Dolda bilder
+Hide	Dölj
+Hide\nSlide	Dölj\nbild
+Hide All	Dölj alla
+Hide Background Graphics	Dölj bakgrundsgrafik
+Hide During Show	Dölj under bildspelet
+Hide Slide	Dölj bild
+Hide background graphics	Dölj bakgrundsgrafik
+Hierarchy	Hierarki
+High	Hög
+Highlight click	Markera klick
+Highlighter	Överstrykningspenna
+Histogram	Histogram
+Home	Start
+Honeycomb	Honungskaka
+Horizontal (in):	Vågrät (tum):
+Horizontal Bullet List	Vågrät punktlista
+Horizontal Figure 8	Vågrät åttasiffra
+Horizontal Hierarchy	Vågrät hierarki
+Horizontal In	Vågrät in
+Horizontal Out	Vågrät ut
+Horizontal Picture List	Vågrät bildlista
+Horizontal brick	Vågrät tegel
+Hourglass	Timglas
+How would you describe this object and its context to someone who is blind or has low vision?	Hur skulle du beskriva det här objektet och dess sammanhang för någon som är blind eller har nedsatt syn?
+Humanist	Humanistisk
+Hyperlink	Hyperlänk
+Hyperlink to:	Hyperlänk till:
+Icon Gallery	Ikongalleri
+Icons	Ikoner
+Idea	Idé
+Ignore All	Ignorera alla
+In	In
+In with Bounce	In med studs
+Inches	Tum
+Include hidden slides	Ta med dolda bilder
+Includes work by other open-source authors (see NOTICE).	Innehåller arbete av andra öppen källkod-upphovsmän (se NOTICE).
+Increase Font Size	Öka teckenstorleken
+Increase List Level	Öka listnivå
+Increase {label}	Öka {label}
+Indent after text must be a number of inches	Indrag efter text måste vara ett antal tum
+Indent before text must be a number of inches	Indrag före text måste vara ett antal tum
+Indentation	Indrag
+Inflate	Blåsa upp
+Inflate Bottom	Blåsa upp nedtill
+Inflate Top	Blåsa upp upptill
+Info	Info
+Ink to\nMath	Bläck till\nmatematik
+Ink to\nShape	Bläck till\nfigur
+Ink to\nText	Bläck till\ntext
+Ink to Math (coming soon)	Bläck till matematik (kommer snart)
+Ink to Shape	Bläck till figur
+Ink to Shape: turn drawn lines, rectangles, ovals and triangles into shapes	Bläck till form: gör ritade linjer, rektanglar, ovaler och trianglar till former
+Ink to Text (coming soon)	Bläck till text (kommer snart)
+Inner	Inre
+Inner shadow	Inre skugga
+Insert	Infoga
+Insert\nAbove	Infoga\novanför
+Insert\nBelow	Infoga\nnedanför
+Insert\nLayout	Infoga\nlayout
+Insert\nLeft	Infoga\nvänster
+Insert\nPlaceholder	Infoga\nplatshållare
+Insert\nRight	Infoga\nhöger
+Insert Above	Infoga ovanför
+Insert Below	Infoga nedanför
+Insert Hyperlink	Infoga hyperlänk
+Insert Layout	Infoga layout
+Insert Left	Infoga till vänster
+Insert Picture	Infoga bild
+Insert Picture in Diagram	Infoga bild i diagram
+Insert Picture in Diagram…	Infoga bild i diagram…
+Insert Placeholder	Infoga platshållare
+Insert Right	Infoga till höger
+Insert Synonym	Infoga synonym
+Insert Table	Infoga tabell
+Insert Table…	Infoga tabell…
+Insert picture from file…	Infoga bild från fil…
+Insert slides from {name} after the current slide:	Infoga bilder från {name} efter den aktuella bilden:
+Inserted {n} slides	{n} bilder infogade
+Insert…	Infoga…
+Inset	Infällning
+Inside Borders	Inre kantlinjer
+Inside Horizontal Border	Inre vågrät kantlinje
+Inside Vertical Border	Inre lodrät kantlinje
+Inspect Shape	Granska form
+Inspect Slide	Granska bild
+Inspect Slide Actions	Granska bildåtgärder
+Intense Effect	Intensiv effekt
+Interface language	Gränssnittsspråk
+Interface language:	Gränssnittsspråk:
+Interface size	Gränssnittsstorlek
+Interface size:	Gränssnittets storlek:
+Inverted Chevron	Inverterad chevron
+Inverted Pyramid	Omvänd pyramid
+Inverted Triangle	Omvänd triangel
+Isometric bottom down	Isometrisk nedtill nedåt
+Isometric bottom up	Isometrisk nedtill uppåt
+Isometric left down	Isometrisk vänster nedåt
+Isometric left up	Isometrisk vänster uppåt
+Isometric right down	Isometrisk höger nedåt
+Isometric right up	Isometrisk höger uppåt
+Isometric top down	Isometrisk upptill nedåt
+Isometric top up	Isometrisk upptill uppåt
+Isosceles Triangle	Likbent triangel
+It was opened as a repaired copy; save it under a new name to keep the original file.	Den öppnades som en reparerad kopia; spara den under ett nytt namn för att behålla originalfilen.
+Italian (Italy)	Italienska (Italien)
+Italic	Kursiv
+JPEG image (current slide)	JPEG-bild (aktuell bild)
+Japanese	Japanska
+Join type	Hörntyp
+Justify	Marginaljustera
+Justify low	Justera lågt
+Keep Mouse Cursor Visible	Behåll muspekaren synlig
+Keep Source Formatting	Behåll källformatering
+Keep Text Only	Behåll bara texten
+Keep mouse cursor visible	Behåll muspekaren synlig
+Keep source formatting	Behåll källformatering
+Keeps the layout, fonts and pictures	Behåller layouten, typsnitten och bilderna
+Key	Nyckel
+Keyboard Shortcuts	Kortkommandon
+Keyboard shortcuts	Kortkommandon
+L-Shape	L-form
+Landscape	Liggande
+Landscape Orientation	Liggande orientering
+Language	Språk
+Language for All Text	Språk för all text
+Language:	Språk:
+Large	Stor
+Large (1280 px wide)	Stor (1280 px bred)
+Large checkerboard	Stort schackbräde
+Large confetti	Stor konfetti
+Large grid	Stort rutnät
+Last	Senaste
+Last Column	Sista kolumnen
+Last Slide	Sista bilden
+Last Slide Viewed	Senast visade bild
+Layout	Layout
+Layout Placeholders	Layoutplatshållare
+Layouts	Layouter
+Learn\nMore	Läs\nmer
+Leave the slide background out: only what is on the slide is drawn	Utelämna bildbakgrunden: endast det som finns på bilden ritas
+Ledger Paper (11x17 in)	Liggande papper (11x17 tum)
+Left	Vänster
+Left Border	Vänster kantlinje
+Left Brace	Vänster klammer
+Left Bracket	Vänster hakparentes
+Left Down	Vänster nedåt
+Left Tab	Vänstertabb
+Left Up	Vänster uppåt
+Legacy wireframe	Äldre trådmodell
+Less Brightness	Mindre ljusstyrka
+Less Contrast	Mindre kontrast
+Letter	Letter
+Letter (8.5 × 11 in)	Letter (8,5 × 11 tum)
+Letter Paper (8.5x11 in)	Letterpapper (8,5x11 tum)
+Licence: MIT OR Apache-2.0	Licens: MIT OR Apache-2.0
+Lift	Lyft
+Light	Ljus
+Light Blue	Ljusblå
+Light Green	Ljusgrön
+Light Style 1	Ljus stil 1
+Light Style 2	Ljus stil 2
+Light downward diagonal	Ljus diagonal nedåt
+Light horizontal	Ljus vågrät
+Light upward diagonal	Ljus diagonal uppåt
+Light vertical	Ljus lodrät
+Lighten	Ljusare
+Lighter 10%	Ljusare 10 %
+Lighter 15%	Ljusare 15 %
+Lighter 25%	Ljusare 25 %
+Lighter 35%	Ljusare 35 %
+Lighter 40%	Ljusare 40 %
+Lighter 5%	Ljusare 5 %
+Lighter 50%	Ljusare 50 %
+Lighter 60%	Ljusare 60 %
+Lighter 75%	Ljusare 75 %
+Lighter 80%	Ljusare 80 %
+Lighter 90%	Ljusare 90 %
+Lighting	Belysning
+Lightning Bolt	Blixt
+Line	Linje
+Line Color	Linjefärg
+Line Drawing	Linjeritning
+Line Spacing	Radavstånd
+Line Spacing Options…	Alternativ för radavstånd…
+Line spacing	Radavstånd
+Line spacing must be a number	Radavståndet måste vara ett tal
+Line with Markers	Linje med markörer
+Line: Rising	Linje: stigande
+Linear	Linjär
+Linear Venn	Linjärt Venn
+Lines	Linjer
+Link	Länk
+Link…	Länk…
+List	Lista
+List Commands	Listkommandon
+List Printers	Lista skrivare
+List Slides to Reuse	Lista bilder att återanvända
+Location	Plats
+Lock	Lås
+Lock aspect ratio	Lås proportioner
+Long Dash	Långt streck
+Long Dash Dot	Långt streck-punkt
+Look up	Slå upp
+Looking for printers…	Söker efter skrivare…
+Loop Until Next Sound	Upprepa till nästa ljud
+Loop continuously until 'Esc'	Upprepa kontinuerligt tills ’Esc’
+Loop de Loop	Loop de loop
+Loop forever	Upprepa för evigt
+Loop until Stopped	Upprepa tills det stoppas
+Loops	Slingor
+Loose	Löst
+Low	Låg
+Lámina can't export “{format}”	Lámina kan inte exportera ”{format}”
+Lámina can't find “{text}”.	Lámina kan inte hitta ”{text}”.
+Lámina prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	Lámina skriver ut via en PDF: den laddas ner och är klar att skriva ut från webbläsaren eller PDF-läsaren.
+Lámina prints through a PDF: it opens in your PDF viewer, where you choose the printer.	Lámina skriver ut via en PDF: den öppnas i PDF-läsaren, där du väljer skrivare.
+Mail	E-post
+Main menu	Huvudmeny
+Map	Karta
+Margins (pt)	Marginaler (pt)
+Mark all text in the presentation as:	Markera all text i presentationen som:
+Mark as decorative	Märk som dekorativ
+Mark selected text as:	Ange språket för den markerade texten:
+Marks	Märken
+Match case	Matcha versal/gemen
+Match {n} of {total} on slide {slide}{where_}.	Träff {n} av {total} på bild {slide}{where_}.
+Math	Matematik
+Matrix	Matris
+Matte	Matt
+Maximize	Maximera
+Maximize content (else ensure fit)	Maximera innehållet (annars anpassa)
+Meadow	Äng
+Measurement units	Måttenheter
+Measurement units:	Måttenheter:
+Media	Media
+Media Info	Mediainformation
+Media control	Mediareglage
+Media position	Mediaposition
+Medium	Medel
+Medium (960 px wide)	Mellan (960 px bred)
+Medium Style 2	Mellanstil 2
+Medium Style 4	Mellanstil 4
+Megaphone	Megafon
+Mention	Omnämnande
+Merge\nCells	Sammanfoga\nceller
+Merge\nShapes	Sammanfoga\nformer
+Merge Cells	Sammanfoga celler
+Merge Shapes	Sammanfoga former
+Message	Meddelande
+Metal Frame	Metallram
+Metal Oval	Metalloval
+Metal Rounded Rectangle	Metallrektangel med rundade hörn
+Middle	Mitten
+Minimize	Minimera
+Minus	Minus
+Minus Sign	Minustecken
+Mirror	Spegel
+Mirror type	Spegeltyp
+Missing alternative text	Alternativ text saknas
+Missing slide title	Bildtitel saknas
+Miter	Geringssnitt
+Moderate Frame, Black	Måttlig ram, svart
+Moderate Frame, White	Måttlig ram, vit
+Month names are listed for English, Spanish, French, German, Italian and Portuguese. Other languages list the numeric date and 24-hour time.	Månadsnamn visas för engelska, spanska, franska, tyska, italienska och portugisiska. Andra språk visar det numeriska datumet och 24-timmarstiden.
+Moon	Måne
+More Brightness	Mer ljusstyrka
+More Colors… #	Fler färger… #
+More Columns…	Fler kolumner…
+More Contrast	Mer kontrast
+More Picture Styles	Fler bildformat
+More presentations	Fler presentationer
+More themes and templates	Fler teman och mallar
+Morning	Morgon
+Morph	Morph
+Mosaic	Mosaik
+Motion	Rörelse
+Motion Paths	Rörelsebanor
+Mouse Click	Musklick
+Mouse Over	Musöver
+Move	Flytta
+Move Down	Flytta nedåt
+Move Guide	Flytta stödlinje
+Move Handle	Flytthandtag
+Move Insertion Point	Flytta infogningspunkt
+Move Point	Flytta punkt
+Move Section	Flytta avsnitt
+Move Section Down	Flytta avsnitt nedåt
+Move Section Up	Flytta avsnitt uppåt
+Move Slide	Flytta bild
+Move Up	Flytta uppåt
+Multidirectional Cycle	Flerriktad cykel
+Multiple	Flera
+Multiplication Sign	Multiplikationstecken
+Music	Musik
+Mute	Tysta
+Name	Namn
+Name and Title Organization Chart	Namn- och titelorganisationsschema
+Name:	Namn:
+Narrow	Smal
+Narrow horizontal	Smal vågrät
+Narrow vertical	Smal lodrät
+Nested Target	Kapslat mål
+Neutral	Neutral
+Neutron	Neutron
+New	Ny
+New\nComment	Ny\nkommentar
+New\nSlide	Ny\nbild
+New\nWindow	Nytt\nfönster
+New Comment	Ny kommentar
+New Photo Album…	Nytt fotoalbum…
+New Presentation	Ny presentation
+New Slide	Ny bild
+New Slide (⇧⌘N)	Ny bild (⇧⌘N)
+New Text Box	Ny textruta
+New Window	Nytt fönster
+New Window needs a slide	Nytt fönster kräver en bild
+New Window needs an open presentation	Nytt fönster kräver en öppen presentation
+New show name:	Nytt bildspelsnamn:
+Next	Nästa
+Next Comment	Nästa kommentar
+Next Page	Nästa sida
+Next Slide	Nästa bild
+Next Window	Nästa fönster
+Next ▶	Nästa ▶
+No Border	Ingen kantlinje
+No Color	Ingen färg
+No Fill	Ingen fyllning
+No Glow	Ingen glöd
+No Outline	Ingen kontur
+No Recolor	Ingen omfärgning
+No Reflection	Ingen spegling
+No Shadow	Ingen skugga
+No Soft Edges	Inga mjuka kanter
+No Style, No Grid	Ingen stil, inget rutnät
+No Style, Table Grid	Ingen stil, tabellrutnät
+No Transform	Ingen omformning
+No accessibility issues found. People with disabilities should not have difficulty reading this document.	Inga tillgänglighetsproblem hittades. Personer med funktionsnedsättning bör inte ha svårt att läsa dokumentet.
+No comments.	Inga kommentarer.
+No differences left.	Inga skillnader kvar.
+No fill	Ingen fyllning
+No glow	Ingen glöd
+No icons match.	Inga ikoner matchar.
+No line	Ingen linje
+No notes.	Inga anteckningar.
+No pictures yet	Inga bilder ännu
+No presentation is open.	Ingen presentation är öppen.
+No printer found: Lámina prints through a PDF, which opens in your PDF viewer.	Ingen skrivare hittades: Lámina skriver ut via en PDF, som öppnas i PDF-läsaren.
+No recent presentations match “{query}”.	Inga senaste presentationer matchar ”{query}”.
+No shadow	Ingen skugga
+No slides.	Inga bilder.
+No soft edges	Inga mjuka kanter
+No sound: {err}	Inget ljud: {err}
+No synonyms for "{word}".	Inga synonymer för "{word}".
+No themes or templates match “{query}”.	Inga teman eller mallar matchar ”{query}”.
+No {lang} dictionary is installed, so only common misspellings are found. Put a Hunspell .aff/.dic pair in {folder}.	Ingen {lang}-ordbok är installerad, så endast vanliga stavfel hittas. Lägg ett Hunspell-par .aff/.dic i {folder}.
+Nocturne	Nocturne
+None	Ingen
+Not Equal	Inte lika med
+Not a copy of this presentation: slides are matched by position.	Inte en kopia av den här presentationen: bilder matchas efter position.
+Not saved yet	Inte sparat än
+Notes	Anteckningar
+Notes\nMaster	Anteckningar-\nmaster
+Notes\nPage	Anteckningar-\nsida
+Notes Master	Anteckningsmaster
+Notes Page	Anteckningssida
+Notes Pages	Anteckningssidor
+Notes Placeholders	Platshållare för anteckningar
+Nothing to print: every slide in the range is hidden.	Inget att skriva ut: alla bilder i intervallet är dolda.
+Nudge	Flytta stegvis
+Number must be a whole number from 1 to 16	Antalet måste vara ett heltal från 1 till 16
+Number of columns:	Antal kolumner:
+Number of rows:	Antal rader:
+Number:	Antal:
+Numbered	Numrerad
+Numbering	Numrering
+OK	OK
+Object Color	Objektfärg
+Objects	Objekt
+Oblique bottom left	Snett nedåt vänster
+Oblique bottom right	Snett nedåt höger
+Oblique top left	Snett uppåt vänster
+Oblique top right	Snett uppåt höger
+Ocean	Ocean
+Octagon	Oktagon
+Office Compatible	Office-kompatibel
+Offset X	Förskjutning X
+Offset Y	Förskjutning Y
+Offset bottom	Förskjutning nedåt
+Offset left	Förskjutning vänster
+Offset of duplicates and pasted objects	Förskjutning för dubbletter och inklistrade objekt
+Offset right	Förskjutning höger
+Offset top	Förskjutning uppåt
+On Click	Vid klick
+On Click of {name}	Vid klick på {name}
+On Click of… (none)	Vid klick på… (ingen)
+On Mouse Click	Vid musklick
+On-screen Show (16:10)	Bildspel på skärm (16:10)
+Open	Öppna
+Open Arrow	Öppen pil
+Open Data	Öppna data
+Open Dialog	Öppna dialogruta
+Open Path	Öppna bana
+Open Recovered Presentations	Öppna återställda presentationer
+Open a presentation from a folder (Ctrl+O)	Öppna en presentation från en mapp (Ctrl+O)
+Open another window on this presentation	Öppna ett nytt fönster för den här presentationen
+Open as PDF Instead	Öppna som PDF i stället
+Open file location	Öppna filplats
+Opened the presentation as a PDF to print	Öppnade presentationen som PDF för utskrift
+Opening {name}…	Öppnar {name}…
+Opens in PowerPoint and other presentation apps	Öppnas i PowerPoint och andra presentationsprogram
+Opens on any device with a PDF viewer	Öppnas på alla enheter med en PDF-läsare
+Open…	Öppna…
+Options	Alternativ
+Orange	Orange
+Orbit	Kretsa
+Order Objects	Ordna objekt
+Ordinals (1st) with superscript	Ordningstal (1:a) med upphöjt
+Organization Chart	Organisationsschema
+Orientation	Orientering
+Orientation:	Orientering:
+Origami	Origami
+Orthographic front	Ortografisk framsida
+Other Sound…	Annat ljud…
+Out	Ut
+Out with Bounce	Ut med studs
+Outer	Yttre
+Outer shadow	Yttre skugga
+Outline	Disposition
+Outline\nView	Dispositions-\nvy
+Outline (*.txt)	Disposition (*.txt)
+Outline (.txt)	Disposition (.txt)
+Outline View	Dispositionsvy
+Outline/RTF (*.rtf)	Disposition/RTF (*.rtf)
+Outline/RTF (.rtf)	Disposition/RTF (.rtf)
+Outlined diamond	Konturerad romb
+Outside Borders	Yttre kantlinjer
+Oval	Oval
+Oval ends	Ovala ändar
+Overhead	Ovanför
+PDF document (.pdf)	PDF-dokument (.pdf)
+PNG images (all slides)	PNG-bilder (alla bilder)
+PNG images (current slide)	PNG-bilder (aktuell bild)
+Page Curl	Sidvik
+Page Number	Sidnummer
+Page Setup…	Utskriftsformat…
+PageDown	Page Down
+PageUp	Page Up
+Pan	Panorera
+Pane	Ruta
+Paper	Papper
+Paper size	Pappersstorlek
+Paragraph	Stycke
+Paragraph…	Stycke…
+Parallelogram	Parallellogram
+Part of Nodalia	Del av Nodalia
+Part of Nodalia. Open source under MIT OR Apache-2.0.	Del av Nodalia. Öppen källkod under MIT OR Apache-2.0.
+Partial Circle	Delvis cirkel
+Particles In	Partiklar in
+Particles Out	Partiklar ut
+Pass pictures to insert.photoAlbum	Skicka bilder till insert.photoAlbum
+Paste	Klistra in
+Paste (⌘V)	Klistra in (⌘V)
+Paste Formatting	Klistra in formatering
+Paste Special	Klistra in special
+Paste Special…	Klistra in special…
+Paste and Match Formatting	Klistra in och använd målformatering
+Paste or type an outline. Unindented lines become slide titles; tab-indented lines become bullets.	Klistra in eller skriv en disposition. Rader utan indrag blir bildtitlar; rader med tabbindrag blir punkter.
+Path	Bana
+Pattern	Mönster
+Pattern fill	Mönsterfyllning
+Pause	Pausa
+Pause animated GIF	Pausa animerad GIF
+Peanut	Jordnöt
+Peek In	Titta in
+Peek Out	Titta ut
+Peel Off	Dra av
+Pen	Penna
+Pen Color	Pennfärg
+Pen Style	Pennstil
+Pen Weight	Pennbredd
+Pencil	Blyertspenna
+Pencil Grayscale	Blyerts, gråskala
+Pentagon	Pentagon
+People	Människor
+Percent:	Procent:
+Perspective	Perspektiv
+Perspective Shadow, White	Perspektivskugga, vit
+Perspective above	Perspektiv ovanifrån
+Perspective above left facing	Perspektiv ovanifrån, vänd åt vänster
+Perspective above right facing	Perspektiv ovanifrån, vänd åt höger
+Perspective below	Perspektiv underifrån
+Perspective contrasting left facing	Kontrasterande perspektiv, vänd åt vänster
+Perspective contrasting right facing	Kontrasterande perspektiv, vänd åt höger
+Perspective front	Perspektiv framifrån
+Perspective heroic extreme left facing	Heroiskt perspektiv, extremt vänd åt vänster
+Perspective heroic extreme right facing	Heroiskt perspektiv, extremt vänd åt höger
+Perspective heroic left facing	Heroiskt perspektiv, vänd åt vänster
+Perspective heroic right facing	Heroiskt perspektiv, vänd åt höger
+Perspective left	Perspektiv vänster
+Perspective relaxed	Avslappnat perspektiv
+Perspective relaxed moderately	Avslappnat perspektiv, måttligt
+Perspective right	Perspektiv höger
+Perspective shadow	Perspektivskugga
+Phone	Telefon
+Photo\nAlbum	Foto-\nalbum
+Photo Album	Fotoalbum
+Photo Album options	Fotoalbumalternativ
+Photo Album…	Fotoalbum…
+Photocopy	Fotokopia
+Pick a design for this slide. Ideas are generated on your device.	Välj en design för den här bilden. Idéer genereras på din enhet.
+Pick a graphic; type one item per line.	Välj en grafik; skriv ett objekt per rad.
+Picture	Bild
+Picture (PNG)	Bild (PNG)
+Picture Accent Process	Bildprocess med dekorfärg
+Picture Border	Bildkantlinje
+Picture Caption List	Lista med bildtexter
+Picture Format	Formatera bild
+Picture Style Gallery	Galleri med bildformat
+Picture Styles	Bildstilar
+Picture from File…	Bild från fil…
+Picture layout	Bildlayout
+Picture left, text right	Bild till vänster, text till höger
+Picture or texture fill	Bild- eller strukturfyllning
+Picture right, text left	Bild till höger, text till vänster
+Picture source	Bildkälla
+Picture with Caption	Bild med bildtext
+Pictures	Bilder
+Pictures are already at or below that resolution	Bilderna har redan den upplösningen eller lägre
+Pictures in album	Bilder i album
+Pie	Cirkeldiagram
+Pie chart	Cirkeldiagram
+Pin	Nål
+Pixels	Pixlar
+Placeholder colour	Platshållarfärg
+Places	Platser
+Plaid	Rutig
+Plain	Enkel
+Plan\nBuild\nLaunch	Planera\nBygg\nLansera
+Plaque	Plakett
+Plastic	Plast
+Play	Spela upp
+Play Across Slides	Spela över bilder
+Play Full Screen	Spela i helskärm
+Play Narrations	Spela upp berättarröster
+Play animated GIF	Spela animerad GIF
+Play from\nCurrent Slide	Spela från\naktuell bild
+Play from\nStart	Spela från\nbörjan
+Play from Current Slide	Spela från aktuell bild
+Play from Start	Spela från början
+Play or pause media	Spela upp eller pausa media
+Play the shape's media	Spela formens media
+Play this slide's animations on the canvas	Spela den här bildens animeringar på arbetsytan
+Play this slide's transition	Spela den här bildens övergång
+Play/Pause	Spela upp/pausa
+Play/Pause GIF	Spela/pausa GIF
+Playback	Uppspelning
+Plus	Plus
+Plus In	Plus in
+Plus Out	Plus ut
+Plus Sign	Plustecken
+Point Type	Punkttyp
+Points	Punkter
+Polished	Polerad
+Portrait	Stående
+Portrait (9:16)	Porträtt (9:16)
+Portrait Orientation	Porträttorientering
+Portuguese (Brazil)	Portugisiska (Brasilien)
+Position	Position
+Position Objects	Placera objekt
+Position and Size	Position och storlek
+Post	Publicera
+Poster Frame	Affischram
+Powder	Pulver
+PowerPoint Presentation (*.pptx)	PowerPoint-presentation (*.pptx)
+PowerPoint Presentation (.pptx)	PowerPoint-presentation (.pptx)
+Preferences	Inställningar
+Preferences…	Inställningar…
+Present	Presentera
+Presentation	Presentation
+Presentations	Presentationer
+Presentations and slide shows, in pure Rust.	Presentationer och bildspel, i ren Rust.
+Presentations you open show up here. Use Open to browse for one.	Presentationer du öppnar visas här. Använd Öppna för att bläddra efter en.
+Presented by a speaker (full screen)	Presenterad av en talare (helskärm)
+Presenter	Presentatör
+Presenter\nView	Presentatörs-\nvy
+Presenter View	Presentatörsvy
+Preserve	Bevara
+Preset gradients	Förinställda gradienter
+Presets	Förinställningar
+Prestige	Prestige
+Preview	Förhandsgranskning
+Preview Animations	Förhandsgranska animeringar
+Previewing animations	Förhandsgranskar animeringar
+Previous	Föregående
+Previous Comment	Föregående kommentar
+Previous Page	Föregående sida
+Previous Slide	Föregående bild
+Print	Skriv ut
+Print (220 ppi): excellent quality on most printers and screens	Utskrift (220 ppi): utmärkt kvalitet på de flesta skrivare och skärmar
+Print All Slides	Skriv ut alla bilder
+Print Current Slide	Skriv ut aktuell bild
+Print Hidden Slides	Skriv ut dolda bilder
+Print layout	Utskriftslayout
+Print layout:	Utskriftslayout:
+Print on Both Sides (long edge)	Dubbelsidig utskrift (långa kanten)
+Print on Both Sides (short edge)	Dubbelsidig utskrift (korta kanten)
+Print on One Side	Enkelsidig utskrift
+Print range	Utskriftsintervall
+Print them for your audience	Skriv ut dem för din publik
+Print to Printer	Skriv ut till skrivare
+Printer	Skrivare
+Printer's Own Setting	Skrivarens egen inställning
+Print…	Skriv ut…
+Process	Process
+Product Information	Produktinformation
+Program:	Program:
+Promote	Höj nivå
+Proofing	Korrektur
+Properties	Egenskaper
+Pulse	Puls
+Punctuation	Skiljetecken
+Purple	Lila
+Push	Skjut
+Put a picture in the selected node's picture placeholder	Lägg en bild i den valda nodens bildplatshållare
+Pyramid	Pyramid
+Quarter Wedge	Kvartskil
+Quick\nStyles	Snabbformat
+Quick Access Toolbar	Snabbverktygsfält
+Quick Styles	Snabbformat
+Quit	Avsluta
+Radar	Radar
+Random	Slumpmässig
+Random Bars	Slumpmässiga staplar
+Range, such as A1:D9 (optional):	Intervall, till exempel A1:D9 (valfritt):
+Reading\nView	Läsvy
+Reading View	Läsvy
+Reading the file: {n} s	Läser filen: {n} s
+Recent	Senaste
+Recolor	Färga om
+Recolor Gallery	Galleri för omfärgning
+Record	Spela in
+Recording narration needs audio capture (coming soon)	Inspelning av berättarröst kräver ljudinspelning (kommer snart)
+Recover Unsaved Presentations	Återställ osparade presentationer
+Recovered Presentations	Återställda presentationer
+Rectangle	Rektangel
+Rectangle: Diagonal Corners Rounded	Rektangel: diagonala hörn rundade
+Rectangle: Diagonal Corners Snipped	Rektangel: diagonala hörn avklippta
+Rectangle: Rounded Corners	Rektangel: rundade hörn
+Rectangle: Single Corner Rounded	Rektangel: ett rundat hörn
+Rectangle: Single Corner Snipped	Rektangel: ett avklippt hörn
+Rectangle: Top Corners One Rounded and One Snipped	Rektangel: övre hörnen, ett rundat och ett avklippt
+Rectangle: Top Corners Rounded	Rektangel: övre hörnen rundade
+Rectangle: Top Corners Snipped	Rektangel: övre hörnen avklippta
+Rectangles	Rektanglar
+Red	Röd
+Red Pen	Röd penna
+Redo	Gör om
+Reflected Bevel, White	Reflekterad fasad, vit
+Reflected Rounded Rectangle	Reflekterad rektangel med rundade hörn
+Reflection	Spegling
+Refresh	Uppdatera
+Regroup	Gruppera om
+Regular	Normal
+Regular Pentagon	Regelbunden femhörning
+Rehearse\nTimings	Repetera\nntider
+Reject	Avvisa
+Reject All ({n})	Avvisa alla ({n})
+Reject Revision	Avvisa ändring
+Relationship	Relation
+Relaxed inset	Avslappnad infällning
+Remove	Ta bort
+Remove\nBackground	Ta bort\nbakgrund
+Remove All Animations	Ta bort alla animeringar
+Remove All Sections	Ta bort alla avsnitt
+Remove Animation	Ta bort animering
+Remove Background	Ta bort bakgrund
+Remove Less (tighter)	Ta bort mindre (tätare)
+Remove More (looser)	Ta bort mer (luftigare)
+Remove Section	Ta bort avsnitt
+Remove Section & Slides	Ta bort avsnitt och bilder
+Remove Shape	Ta bort form
+Remove bullets and numbering	Ta bort punkter och numrering
+Remove from Quick Access Toolbar	Ta bort från snabbverktygsfältet
+Remove from Recent	Ta bort från senaste
+Remove stop	Ta bort stopp
+Remove the picture style	Ta bort bildformatet
+Rename	Byt namn
+Rename Layout	Byt namn på layout
+Rename Section	Byt namn på avsnitt
+Rename Section…	Byt namn på avsnitt…
+Rename Slide	Byt namn på bild
+Render Slide	Rendera bild
+Reopen	Öppna igen
+Reorder Animation	Ordna om animering
+Reorder Objects	Ändra ordning på objekt
+Repeated word	Upprepat ord
+Replace	Ersätt
+Replace All	Ersätt alla
+Replace Font	Ersätt typsnitt
+Replace Fonts	Ersätt typsnitt
+Replace Fonts…	Ersätt typsnitt…
+Replace fractions (1/2) with fraction characters (½)	Ersätt bråk (1/2) med bråktecken (½)
+Replace straight quotes with smart quotes	Ersätt raka citattecken med typografiska citattecken
+Replace text as you type	Ersätt text medan du skriver
+Replace with:	Ersätt med:
+Replace:	Ersätt:
+Replaced {n} occurrence(s).	Ersatte {n} förekomst(er).
+Replaced “{from}” with “{to}”.	Ersatte ”{from}” med ”{to}”.
+Replace…	Ersätt…
+Reply	Svara
+Reply…	Svara…
+Report a problem or suggest an idea	Rapportera ett problem eller föreslå en idé
+Rescan Installed Fonts	Sök igenom installerade typsnitt igen
+Reset	Återställ
+Reset 3-D	Återställ 3D
+Reset Background	Återställ bakgrund
+Reset Crop	Återställ beskärning
+Reset Effects	Återställ effekter
+Reset Picture	Återställ bild
+Reset Slide	Återställ bild
+Reset Slide Background	Återställ bildbakgrund
+Reset Style	Återställ format
+Reset to Defaults	Återställ standardvärden
+Resize shape to fit text	Anpassa form till text
+Resolution	Upplösning
+Resolve	Lös
+Resolve Thread	Markera tråden som löst
+Restore	Återställ
+Resume	Återuppta
+Reuse Slides	Återanvänd bilder
+Reuse Slides (Keep Source Formatting)…	Återanvänd bilder (behåll källformatering)…
+Reuse Slides needs the desktop app	Återanvänd bilder kräver skrivbordsappen
+Reuse Slides…	Återanvänd bilder…
+Reveal	Avslöja
+Revert	Återgå
+Review	Granska
+Revisions	Ändringar
+Rewind after Playing	Spola tillbaka efter uppspelning
+Ribbon Tab	Menyflik
+Ribbon: Curved and Tilted Down	Band: böjd och lutad nedåt
+Ribbon: Curved and Tilted Up	Band: böjd och lutad uppåt
+Ribbon: Left-Right Fold	Band: vikt vänster-höger
+Ribbon: Tilted Down	Band: lutad nedåt
+Ribbon: Tilted Up	Band: lutad uppåt
+Riblet	Riblet
+Right	Höger
+Right Border	Höger kantlinje
+Right Brace	Högervänster klammerparentes
+Right Bracket	Högerhakparentes
+Right Down	Höger ner
+Right Tab	Högertabb
+Right Triangle	Rätvinklig triangel
+Right Up	Höger upp
+Right-click any ribbon button to add it.	Högerklicka på en knapp i menyfliken för att lägga till den.
+Right-to-Left Text Direction	Textriktning höger till vänster
+Ring Inside	Ring inuti
+Ring Outside	Ring utanför
+Ripple	Krusning
+Rise Up	Stiga upp
+Rotate	Rotera
+Rotate Left	Rotera vänster
+Rotate Left 90°	Rotera 90° åt vänster
+Rotate Right	Rotera höger
+Rotate Right 90°	Rotera 90° åt höger
+Rotate all text 270°	Rotera all text 270°
+Rotate all text 90°	Rotera all text 90°
+Rotate with shape	Rotera med form
+Rotated, White	Roterad, vit
+Rotation	Rotation
+Rotation (°):	Rotation (°):
+Rotation {rot}°, brightness {brightness}, contrast {contrast}	Rotation {rot}°, ljusstyrka {brightness}, kontrast {contrast}
+Round	Rund
+Round Dot	Rund punkt
+Rounded	Rundad
+Rounded Diagonal Corner, White	Rundad diagonal hörn, vit
+Ruler	Linjal
+Run program:	Kör program:
+S Curve 1	S-kurva 1
+S Curve 2	S-kurva 2
+Sample deck: Northern Lights	Exempelpresentation: Norrsken
+Sandstone	Sandsten
+Saturation	Mättnad
+Saturation {n}%	Mättnad {n} %
+Save	Spara
+Save As	Spara som
+Save As…	Spara som…
+Save AutoRecover Information	Spara information för automatisk återställning
+Save AutoRecover information every	Spara information för automatisk återställning var
+Save as Template…	Spara som mall…
+Save as type	Spara som typ
+Save to Data	Spara i data
+Save to the page	Spara på sidan
+Saved	Sparat
+Saved {name}	Sparade {name}
+Saved {path}	Sparade {path}
+Saving a copy needs a file picker, which this window doesn't have.	Att spara en kopia kräver en filväljare, som det här fönstret saknar.
+Scale Height	Skala höjd
+Scale Width	Skala bredd
+Scale X	Skala X
+Scale Y	Skala Y
+Scale height	Skala höjd
+Scale height (%):	Skala höjd (%):
+Scale width	Skala bredd
+Scale width (%):	Skala bredd (%):
+Scatter	Punktdiagram
+Scheme name	Färgschemats namn
+ScreenTip:	Skärmtips:
+Screenshot	Skärmbild
+Screenshot (not available yet)	Skärmbild (inte tillgänglig ännu)
+Scribble	Klotter
+Scroll ribbon left	Rulla verktygspanelen åt vänster
+Scroll ribbon right	Rulla verktygspanelen åt höger
+Scroll: Horizontal	Rulla: horisontellt
+Scroll: Vertical	Rulla: vertikalt
+Search	Sök
+Search commands	Sök kommandon
+Search commands  Ctrl+Shift+P	Sök kommandon  Ctrl+Shift+P
+Search commands  ⇧⌘P	Sök kommandon  ⇧⌘P
+Search commands…	Sök kommandon…
+Search for a file	Sök efter en fil
+Search for a word	Sök efter ett ord
+Search for themes and templates	Sök efter teman och mallar
+Search icons	Sök ikoner
+Search shortcuts	Sök kortkommandon
+Seconds per slide:	Sekunder per bild:
+Seconds per slide: enter {min} to {max}	Sekunder per bild: ange {min} till {max}
+Section	Avsnitt
+Section Header	Avsnittsrubrik
+Section Zoom	Avsnittszoom
+Seek	Sök
+Segment Type	Segmenttyp
+Segmented Cycle	Segmenterad cykel
+Segmented Pyramid	Segmenterad pyramid
+Select	Markera
+Select All	Markera allt
+Select All Text	Markera all text
+Select Cells	Markera celler
+Select None	Avmarkera allt
+Select Objects	Markera objekt
+Select Paragraph	Markera stycke
+Select Slide Range	Markera bildintervall
+Select Slides	Markera bilder
+Select Text	Markera text
+Select Word	Markera ord
+Select a Diagram graphic to edit its text.	Markera ett diagramobjekt för att redigera dess text.
+Select a chart first.	Markera ett diagram först.
+Select a picture to rotate it or change brightness and contrast	Markera en bild för att rotera den eller ändra ljusstyrka och kontrast
+Select a shape to format it.	Markera en form för att formatera den.
+Select a word on the slide, or type one above.	Markera ett ord på bilden, eller skriv ett ovan.
+Select an object on the slide and add an animation from the Animations tab.	Markera ett objekt på bilden och lägg till en animering från fliken Animeringar.
+Selected text	Markerad text
+Selection	Markering
+Selection\nPane	Markeringsruta
+Selection Pane…	Markeringsruta…
+Send\nBackward	Skicka\nbakåt
+Send Backward	Flytta bakåt
+Send to Back	Flytta längst bak
+Sent to the default printer	Skickades till standardskrivaren
+Sent to {printer}	Skickades till {printer}
+Sentence case.	Som i en mening.
+Sepia	Sepia
+Set	Ange
+Set Text	Ange text
+Set Transparent Color	Ange transparent färg
+Set Transparent Color: click the colour in the picture (Esc cancels)	Ange transparent färg: klicka på färgen i bilden (Esc avbryter)
+Set Up\nSlide Show	Konfigurera\nbildspel
+Set Up Show…	Konfigurera bildspel…
+Set Up Slide Show	Konfigurera bildspel
+Set Up Slide Show…	Konfigurera bildspel…
+Set Zoom	Ange zoom
+Set as Default Shape	Ange som standardform
+Settings	Inställningar
+Several slides on each page of a PDF	Flera bilder på varje sida i en PDF
+Shading	Skuggning
+Shadow	Skugga
+Shape	Form
+Shape\nStyles	Formformat
+Shape Effects	Figureffekter
+Shape Fill	Figurfyllning
+Shape Format	Formatera figur
+Shape Gallery	Formgalleri
+Shape Outline	Figurkontur
+Shape {n}	Form {n}
+Shapes	Former
+Share	Dela
+Sheet (optional):	Blad (valfritt):
+Shingle	Takpannor
+Show	Visa
+Show\nComments	Visa\nkommentarer
+Show All	Visa alla
+Show Media Controls	Visa mediekontroller
+Show Slide	Visa bild
+Show smart guides	Visa smarta hjälplinjer
+Show the Start screen when Lámina starts	Visa startskärmen när Lámina startar
+Show thumbnails of recent files	Visa miniatyrer av de senaste filerna
+Show type	Visa typ
+Show without animation	Visa utan animering
+Show without narration	Visa utan berättarröst
+Show/Hide	Visa/dölj
+Shred	Strimla
+Shrink & Turn	Krymp och vrid
+Shrink text on overflow	Krymp text vid överflöd
+Sides	Sidor
+Simple Fill	Enkel fyllning
+Simple Frame, Black	Enkel ram, svart
+Simple Frame, White	Enkel ram, vit
+Simple, white	Enkel, vit
+Sine Wave	Sinusvåg
+Single	Enkel
+Single Left	Enkel vänster
+Single Right	Enkel höger
+Sink Down	Sjunk ner
+Size	Storlek
+Size & Properties	Storlek och egenskaper
+Size (% of text):	Storlek (% av text):
+Size and Position	Storlek och position
+Size and Position…	Storlek och position…
+Size:	Storlek:
+Slant Down	Lutning nedåt
+Slant Up	Lutning uppåt
+Slate	Skiffer
+Slide	Bild
+Slide\nMaster	Bildmaster
+Slide\nNumber	Bildnummer
+Slide\nSize	Bildstorlek
+Slide\nSorter	Bildsortering
+Slide Image	Bildavbildning
+Slide Master	Bildmaster
+Slide Number	Bildnummer
+Slide Show	Bildspel
+Slide Size	Bildstorlek
+Slide Sorter	Bildsortering
+Slide Zoom	Bildzoom
+Slide background fill	Fyllning för bildbakgrund
+Slide inserted after {slide}	Bild infogad efter {slide}
+Slide number	Bildnummer
+Slide text	Bildtext
+Slide timings recorded.	Bildtider inspelade.
+Slide title	Bildtitel
+Slide {n}	Bild {n}
+Slide {n} changed	Bild {n} ändrad
+Slide {n} deleted	Bild {n} borttagen
+Slide {n} of {total}	Bild {n} av {total}
+Slide {n}: {issue}{name}	Bild {n}: {issue}{name}
+Slide {n}: “{word}”	Bild {n}: ”{word}”
+Slide {slide}   Total {total}	Bild {slide}   Totalt {total}
+Slides	Bilder
+Slides (e.g. 1,3,5):	Bilder (t.ex. 1,3,5):
+Slides Per\nPage: {n}	Bilder per\nsida: {n}
+Slides from Outline	Bilder från disposition
+Slides from Outline…	Bilder från disposition…
+Slides per page	Bilder per sida
+Slides sized for:	Bilder anpassade för:
+Slides:	Bilder:
+Slides: choose a range from 1 to {n}	Bilder: välj ett intervall från 1 till {n}
+Slide…	Bild…
+Slope	Lutning
+Small	Liten
+Small (640 px wide)	Liten (640 px bred)
+Small caps	Kapitäler
+Small checkerboard	Liten schackruta
+Small confetti	Liten konfetti
+Small grid	Litet rutnät
+SmartArt Design	SmartArt-design
+Smiley Face	Leende
+Smooth Corners	Mjuka hörn
+Smooth Point	Mjuk punkt
+Smoothly	Mjukt
+Smoothly From Left	Mjukt från vänster
+Smoothly From Right	Mjukt från höger
+Snap	Fäst
+Snap objects to grid	Fäst objekt vid rutnätet
+Snap objects to other objects	Fäst objekt vid andra objekt
+Snip Diagonal Corner, White	Avklippt diagonalt hörn, vit
+Soft	Mjuk
+Soft Edge Oval	Mjuk kant, oval
+Soft Edge Rectangle	Mjuk kant, rektangel
+Soft Edges	Mjuka kanter
+Soft edge	Mjuk kant
+Soft round	Mjuk rund
+Softmetal	Mjuk metall
+Solid	Fast
+Solid diamond	Fast romb
+Solid fill	Heldragen fyllning
+Solid line	Heldragen linje
+Sound	Ljud
+Sound:	Ljud:
+Source code	Källkod
+Source on GitHub	Källkod på GitHub
+Space	Blanksteg
+Spacing	Avstånd
+Spacing (in):	Radavstånd (tum):
+Spacing (pt):	Avstånd (pt):
+Spacing after	Avstånd efter
+Spacing after must be a number	Avstånd efter måste vara ett tal
+Spacing before	Avstånd före
+Spacing before must be a number	Avstånd före måste vara ett tal
+Spacing must be from 0 to 22 inches	Avstånd måste vara från 0 till 22 tum
+Spanish (Mexico)	Spanska (Mexiko)
+Spanish (Spain)	Spanska (Spanien)
+Special	Special
+Special indent must be a number of inches	Särskild indrag måste vara ett antal tum
+Specify the company	Ange företaget
+Specify the subject	Ange ämnet
+Speech Bubble: Oval	Pratbubbla: oval
+Speech Bubble: Rectangle	Pratbubbla: rektangel
+Speech Bubble: Rectangle with Corners Rounded	Pratbubbla: rektangel med rundade hörn
+Spelling	Stavning
+Spelling Dictionary	Stavningsordbok
+Spelling is checked for languages marked (dictionary).	Stavning kontrolleras för språk markerade (ordbok).
+Sphere	Sfär
+Spin	Snurra
+Spinner	Snurra
+Spiral Left	Spiral vänster
+Spiral Right	Spiral höger
+Split	Dela
+Split\nCells	Dela\nceller
+Split Cells	Dela celler
+Spreadsheet file:	Kalkylbladsfil:
+Spring	Fjäder
+Square	Kvadrat
+Square (1:1)	Kvadrat (1:1)
+Square Dot	Kvadratisk punkt
+Stacked	Staplad
+Stacked Area	Staplat område
+Stacked Bar	Staplad liggande stapel
+Stacked Column	Staplad stapel
+Stacked Line	Staplad linje
+Stacked Venn	Staplat Venn
+Stairs Down	Trappsteg ner
+Standard (4:3)	Standard (4:3)
+Standard Colors	Standardfärger
+Star	Stjärna
+Star: 10 Points	Stjärna: 10 spetsar
+Star: 12 Points	Stjärna: 12 spetsar
+Star: 16 Points	Stjärna: 16 spetsar
+Star: 24 Points	Stjärna: 24 spetsar
+Star: 32 Points	Stjärna: 32 spetsar
+Star: 4 Points	Stjärna: 4 spetsar
+Star: 5 Points	Stjärna: 5 spetsar
+Star: 6 Points	Stjärna: 6 spetsar
+Star: 7 Points	Stjärna: 7 spetsar
+Star: 8 Points	Stjärna: 8 spetsar
+Stars and Banners	Stjärnor och band
+Start	Start
+Start After Previous	Starta efter föregående
+Start Automatically	Starta automatiskt
+Start On Click	Starta vid klick
+Start With Previous	Starta med föregående
+Start at:	Börja på:
+Start from Beginning	Starta från början
+Start time (s):	Starttid (s):
+Start:	Start:
+Start: {start}s, End: {end}s	Start: {start} s, slut: {end} s
+Starter Templates	Startmallar
+Stealth	Stealth
+Stealth end	Stealth-slut
+Step Up Process	Stegvis uppåtprocess
+Still opening {name}	Öppnar fortfarande {name}
+Stock	Lager
+Stop	Stoppa
+Stop Editing Text	Avsluta textredigering
+Stop color	Stoppfärg
+Stopped opening {name}	Avbröt öppning av {name}
+Straight Point	Rak punkt
+Straight Segment	Rakt segment
+Strikethrough	Genomstruken
+Strips	Remsor
+Strips In	Remsor in
+Strips Out	Remsor ut
+Style {n}	Format {n}
+Subject	Ämne
+Subscript	Nedsänkt
+Subtle	Subtil
+Subtle Effect	Subtil effekt
+Summary Zoom	Sammanfattningszoom
+Sun	Sol
+Sunburst	Solsken
+Sunrise	Soluppgång
+Sunset	Solnedgång
+Superscript	Upphöjd
+Surface	Yta
+Swedish	Svenska
+Switch	Växla
+Swivel	Svängning
+Swoosh	Swoosh
+Symbol	Symbol
+System	System
+Tab	Tabb
+Tab stop position (in):	Tabbstoppets position (tum):
+Tab stops:	Tabbstopp:
+Table	Tabell
+Table Design	Tabelldesign
+Table Eraser	Tabellradera
+Table List	Tabellista
+Table Style Options	Alternativ för tabellstil
+Table Styles	Tabellstilar
+Table…	Tabell…
+Tabs	Tabbstopp
+Tabs…	Tabbstopp…
+Tags	Taggar
+Target	Mål
+Task Pane	Aktivitetsruta
+Teardrop	Droppe
+Teeter	Gunga
+Templates	Mallar
+Terrazzo	Terrazzo
+Text	Text
+Text\nBox	Text-\nruta
+Text\nPane	Text-\nruta
+Text Box	Textruta
+Text Box Margins	Textrutans marginaler
+Text Cycle	Textcykel
+Text Direction	Textriktning
+Text Effects	Texteffekter
+Text Fill	Textfyllning
+Text Highlight Color	Överstrykningsfärg
+Text Options	Textalternativ
+Text Outline	Textkontur
+Text Pane	Textpanel
+Text Shadow	Textskugga
+Text Transform	Texttransformation
+Text Transparency	Textgenomskinlighet
+Text above, title at the foot	Text ovanför, titel nederst
+Text box:	Textruta:
+Text boxes have no picture options	Textrutor har inga bildalternativ
+Text color 2	Textfärg 2
+Text color 2 Dark	Textfärg 2 mörk
+Text color 2 Light	Textfärg 2 ljus
+Text is longer than 400 characters	Texten är längre än 400 tecken
+Text ruler	Textlinjal
+Text/Background - Dark 1	Text/bakgrund - mörk 1
+Text/Background - Dark 2	Text/bakgrund - mörk 2
+Text/Background - Light 1	Text/bakgrund - ljus 1
+Text/Background - Light 2	Text/bakgrund - ljus 2
+Text: {text}	Text: {text}
+That file is empty	Filen är tom
+That picture is larger than 32 MB	Den bilden är större än 32 MB
+The Eyedropper takes colours from a slide	Pipetten tar färger från en bild
+The current slide as a compressed picture	Den aktuella bilden som komprimerad bild
+The current slide as a picture	Den aktuella bilden som bild
+The picture list is invalid	Bildlistan är ogiltig
+The presentation has no sections. Add one with Home › Section.	Presentationen har inga avsnitt. Lägg till ett med Start › Avsnitt.
+The presentation keeps its own file	Presentationen behåller sin egen fil
+The slide titles and bullet text as plain text	Bildernas titlar och punktlistetext som ren text
+The slide titles and bullet text for word processors	Bildernas titlar och punktlistetext för ordbehandlare
+The spelling check is complete. No issues found.	Stavningskontrollen är klar. Inga problem hittades.
+The web build inserts album pictures from data passed to insert.photoAlbum	Webbversionen infogar albumbilder från data som skickas till insert.photoAlbum
+Theme Colors	Temafärger
+Theme Gallery	Temagalleri
+Themes	Teman
+Themes (whole presentation)	Teman (hela presentationen)
+There are no unsaved changes.	Det finns inga osparade ändringar.
+There are no unsaved presentations to recover	Det finns inga osparade presentationer att återställa
+Thesaurus	Synonymordlista
+Thick Matte, Black	Tjock matt, svart
+Thick Thin	Tjock tunn
+Thin Thick	Tunn tjock
+This Document	Det här dokumentet
+This presentation has never been saved.	Den här presentationen har aldrig sparats.
+This presentation has no custom shows (Slide Show ▸ Custom Slide Show).	Den här presentationen har inga anpassade bildspel (Bildspel ▸ Anpassat bildspel).
+This presentation has unsaved changes. Revert goes back to the saved file.	Den här presentationen har osparade ändringar. Återgå går tillbaka till den sparade filen.
+This slide has no animations	Den här bilden har inga animeringar
+Thought Bubble: Cloud	Tankebubbla: moln
+Three a page leaves lines for notes	Tre per sida lämnar linjer för anteckningar
+Three pt	Tre pt
+Through Black	Genom svart
+Through Black From Left	Genom svart från vänster
+Through Black From Right	Genom svart från höger
+Thumbs up	Tumme upp
+Tick at least one slide to insert	Markera minst en bild att infoga
+Tight	Tät
+Tile picture as texture	Kakla bild som struktur
+Time	Tid
+Timer	Timer
+Timing	Tidsinställning
+Timing bar {n}	Tidslinje {n}
+Title	Titel
+Title Only	Endast rubrik
+Title Slide	Titelbild
+Title and Content	Rubrik och innehåll
+Title and Vertical Text	Rubrik och vertikal text
+Title column beside the text	Rubrikkolumn bredvid texten
+Titled Matrix	Titlad matris
+To	Till
+To Bottom	Nedåt
+To Bottom-Left	Nedåt vänster
+To Bottom-Right	Nedåt höger
+To Left	Åt vänster
+To Right	Åt höger
+To Top	Uppåt
+To Top-Left	Uppåt vänster
+To Top-Right	Uppåt höger
+To slide:	Till bild:
+Top	Överkant
+Top Border	Övre kantlinje
+Top Left	Uppe till vänster
+Top Left Corner	Övre vänstra hörnet
+Top Right	Uppe till höger
+Top bevel	Övre fasning
+Top left	Uppe till vänster
+Top right	Uppe till höger
+Total Row	Summarad
+Transform	Transformera
+Transition	Övergång
+Transition Gallery	Övergångsgalleri
+Transitions	Övergångar
+Translate	Översätt
+Translation needs a language model (not bundled)	Översättning kräver en språkmodell (ingår inte)
+Translucent powder	Genomskinligt pulver
+Transparency	Genomskinlighet
+Transparent background	Transparent bakgrund
+Trapezoid	Trapets
+Trapezoid List	Trapetslista
+Trapezoid: Uneven Sides	Trapets: ojämna sidor
+Treemap	Trädkarta
+Trellis	Spaljé
+Trend	Trend
+Triangle	Triangel
+Trigger	Utlösare
+Trim	Trimma
+Trim Media	Trimma media
+Triple	Trippel
+Turns	Varv
+Two Content	Två innehåll
+Two pt	Två pt
+Type	Typ
+Type Text	Skriv text
+Type an equation in linear form (e.g. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).	Skriv en ekvation i linjär form (t.ex. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).
+Type and organise the diagram's text	Skriv och ordna diagrammets text
+Type the text for the new text box	Skriv texten för den nya textrutan
+Type your text here	Skriv din text här
+UPPERCASE	VERSALER
+Uncover	Avslöja
+Underline	Understrykning
+Undo	Ångra
+Undo levels	Ångra-steg
+Ungroup	Dela upp grupp
+Unlock	Lås upp
+Unsaved presentations are kept so they can be recovered after a crash.	Osparade presentationer sparas så att de kan återställas efter en krasch.
+Up	Upp
+Update	Uppdatera
+Update automatically	Uppdatera automatiskt
+Update from\nSource	Uppdatera från\nkälla
+Update from Source	Uppdatera från källa
+Upward diagonal	Uppåt diagonalt
+Use Destination Theme	Använd målets tema
+Use Timings	Använd tider
+Use the desktop's	Använd skrivbordets
+Use timings, if present	Använd tider, om de finns
+User	Användare
+Users	Användare
+Variant Gallery	Variantgalleri
+Variants	Varianter
+Version {version}	Version {version}
+Version, links and licence.	Version, länkar och licens.
+Vertical (in):	Vertikal (tum):
+Vertical Box List	Vertikal rutlista
+Vertical Bullet List	Vertikal punktlista
+Vertical Figure 8	Vertikal åttan
+Vertical In	Vertikal in
+Vertical Out	Vertikal ut
+Vertical Picture List	Vertikal bildlista
+Vertical Process	Vertikal process
+Vertical Title and Text	Vertikal titel och text
+Vertical alignment	Vertikal justering
+Very Loose	Mycket lös
+Very Tight	Mycket tät
+Very loose	Mycket lös
+Very tight	Mycket tät
+Video	Video
+Video from File…	Video från fil…
+View	Visa
+Volume	Volym
+Vortex	Virvel
+Warm matte	Varm matt
+Warning	Varning
+Warp	Förvrängning
+Washout	Blekt
+Waterfall	Vattenfall
+Wave	Våg
+Wave 1	Våg 1
+Wave 2	Våg 2
+Wave 4	Våg 4
+Wavy	Vågig
+Weave	Väv
+Web (150 ppi): good for web pages and projectors	Webb (150 ppi): bra för webbsidor och projektorer
+Web Page or File	Webbsida eller fil
+Wedge	Kil
+Weight	Tjocklek
+Wheel	Hjul
+White	Vit
+White Outline	Vit kontur
+White on	Vit på
+Whole presentation	Hela presentationen
+Wide	Bred
+Wide downward diagonal	Bred nedåtgående diagonal
+Wide upward diagonal	Bred uppåtgående diagonal
+Widescreen (13.333x7.5 in)	Bredbild (13,333×7,5 tum)
+Widescreen (16:9)	Bredbild (16:9)
+Width	Bredd
+Width (in):	Bredd (tum):
+Width (pixels):	Bredd (pixlar):
+Width ({abbr}):	Bredd ({abbr}):
+Width:	Bredd:
+Width: 	Bredd:
+Width: enter {min} to {max} pixels	Bredd: ange {min} till {max} pixlar
+Wind	Vind
+Window	Fönster
+Window controls	Fönsterkontroller
+Window controls:	Fönsterkontroller:
+Window title bar	Fönstrets namnlist
+Wipe	Ridå
+With	Med
+With Previous	Med föregående
+With:	Med:
+Words	Ord
+Wrap Text in Shape	Radbryt text i form
+Wrap text in shape	Radbryt text i form
+X Rotation	X-rotation
+Y Rotation	Y-rotation
+Yellow	Gul
+Your changes will be lost if you don't save them.	Dina ändringar går förlorade om du inte sparar dem.
+Your name (comments)	Ditt namn (kommentarer)
+Your name (comments):	Ditt namn (kommentarer):
+Z Rotation	Z-rotation
+Zenith	Zenit
+Zig zag	Sicksack
+Zoom	Zoom
+Zoom In	Zooma in
+Zoom Out	Zooma ut
+Zoom and Rotate	Zooma och rotera
+Zoom level	Zoomnivå
+Zoom on	Zooma till
+Zoom to	Zooma till
+Zoom…	Zoom…
+[No Sound]	[Inget ljud]
+[Stop Previous Sound]	[Stoppa föregående ljud]
+a GIF can have at most {n} slides	en GIF kan ha högst {n} bilder
+a GIF can have at most {n} slides; choose a range	en GIF kan ha högst {n} bilder; välj ett intervall
+a dictionaries folder	en ordboksmapp
+a master needs at least one layout	en master behöver minst en layout
+a photo album holds at most 48 pictures or text boxes	ett fotoalbum rymmer högst 48 bilder eller textrutor
+a shape in a group can't be merged; ungroup it first	en form i en grupp kan inte slås samman; ta bort gruppen först
+a shape in a group can't have its points edited; ungroup it first	en form i en grupp kan inte redigera sina punkter; ta bort gruppen först
+a template is not a blank presentation	en mall är inte en tom presentation
+a text box needs some text	en textruta behöver någon text
+add at least one picture or text box	lägg till minst en bild eller textruta
+already at the top level	redan på översta nivån
+an outline keeps at least two points	en kontur behåller minst två punkter
+animation preview plays the current slide	förhandsvisningen av animeringar spelar upp den aktuella bilden
+both shapes need connection sites (lines and groups have none)	båda formerna behöver anslutningspunkter (linjer och grupper har inga)
+can't be placed: the slide has no size	kan inte placeras: bilden har ingen storlek
+can't delete the last column	kan inte ta bort den sista kolumnen
+can't delete the last row	kan inte ta bort den sista raden
+can't merge those cells	de cellerna kan inte slås samman
+choose the slides (or sections) to zoom to	välj bilderna (eller avsnitten) att zooma till
+command `{id}` is not available right now: {reason}	kommandot `{id}` är inte tillgängligt just nu: {reason}
+copy applies to slides	kopiera gäller bilder
+copy shapes first to paste them as a picture	kopiera former först för att klistra in dem som bild
+e.g. 1-3, 5	t.ex. 1-3, 5
+groups can be nested at most {n} deep	grupper kan vara kapslade högst {n} nivåer djupt
+insert failed	infogningen misslyckades
+invalid parameters for `{id}`: {reason}	ogiltiga parametrar för `{id}`: {reason}
+key:Backspace	Backsteg
+key:Delete	Delete
+key:End	End
+key:Enter	Enter
+key:Escape	Esc
+key:Home	Home
+key:PageDown	Page Down
+key:PageUp	Page Up
+key:Space	Blanksteg
+lowercase	gemener
+name is empty	namnet är tomt
+need at least two points	behöver minst två punkter
+no active presentation	ingen aktiv presentation
+no animated GIF on this slide	ingen animerad GIF på den här bilden
+no audio or video on this slide	inget ljud eller video på den här bilden
+no background found: select a picture whose edges show its background	ingen bakgrund hittades: markera en bild vars kanter visar bakgrunden
+no border to erase there	ingen kant att sudda ut där
+no comments	inga kommentarer
+no frame could be decoded there	ingen bildruta kunde avkodas där
+no handout master	ingen handout-master
+no master	ingen master
+no matches	inga träffar
+no media	inga media
+no more comments	inga fler kommentarer
+no notes master	ingen anteckningsmaster
+no poster frame: {e}	ingen affischram: {e}
+no presentation	ingen presentation
+no presentation is open	ingen presentation är öppen
+no presentation open	ingen presentation öppen
+no recovery folder is set	ingen återställningsmapp är angiven
+no section	inget avsnitt
+no segment ends at that point	inget segment slutar vid den punkten
+no shape	ingen form
+no shapes selected	inga former markerade
+no slide	ingen bild
+no slide to mark	ingen bild att markera
+no slide to preview	ingen bild att förhandsgranska
+no slides	inga bilder
+no slides to export (they are all hidden, or the presentation is empty)	inga bilder att exportera (de är alla dolda, eller presentationen är tom)
+no such animation	ingen sådan animering
+no such cell	ingen sådan cell
+no such comment	ingen sådan kommentar
+no such guide	ingen sådan hjälplinje
+no such layout	ingen sådan layout
+no such line	ingen sådan linje
+no such master	ingen sådan master
+no such node	ingen sådan nod
+no such path	ingen sådan bana
+no such point	ingen sådan punkt
+no such revision	ingen sådan ändring
+no such section	inget sådant avsnitt
+no such segment	inget sådant segment
+no such shape	ingen sådan form
+no such slide	ingen sådan bild
+no table there	ingen tabell där
+no target shapes selected	inga målformer markerade
+no text box	ingen textruta
+no text insertion point	ingen textmarkör
+not a Diagram graphic	inte en diagramgrafik
+not a chart	inte ett diagram
+not a font Lámina can read (or already added)	inte ett typsnitt Lámina kan läsa (eller det är redan tillagt)
+not a freeform	inte en frihandsform
+not a media shape	inte en mediaform
+not a table	inte en tabell
+not a theme or PowerPoint file	inte ett tema eller en PowerPoint-fil
+not an animated GIF	inte en animerad GIF
+not comparing	jämför inte
+not editing text	redigerar inte text
+not ink	inte bläck
+nothing above to demote under	inget att flytta ned under
+nothing selected	inget markerat
+nothing to draw	inget att rita
+nothing to group	inget att gruppera
+nothing to print: no presentation is open	inget att skriva ut: ingen presentation är öppen
+nothing to redo	inget att göra om
+nothing to regroup	inget att gruppera om
+nothing to undo	inget att ångra
+only a segment of a closed outline can be deleted	endast ett segment i en sluten kontur kan tas bort
+only a shape with an outline has points to edit	endast en form med kontur har punkter att redigera
+only videos have poster frames	endast videor har affischramar
+open Slide Master view	öppna mastervyn för bilder först
+open View ▸ Handout Master first	öppna Visa ▸ Handoutmaster först
+open View ▸ Notes Master first	öppna Visa ▸ Anteckningsmaster först
+open a presentation first	öppna en presentation först
+open the presentation to compare first	öppna presentationen att jämföra först
+pick animations with the Animation Painter first	välj animeringar med Animeringskopiering först
+pick formatting with the Format Painter first	Formatkopiering
+picking a Diagram picture needs the desktop app	att välja en diagrambild kräver skrivbordsappen
+picture options need a picture background	bildalternativ kräver en bildbakgrund
+place the insertion point in text first	placera textmarkören i texten först
+printing isn't available on the web: export a PDF with file.export and print it	utskrift finns inte på webben: exportera en PDF med file.export och skriv ut den
+select a Diagram graphic	markera en diagramgrafik
+select a layout in Slide Master view	markera en layout i mastervyn för bilder
+select a picture	markera en bild
+select a picture, or pass all: true	markera en bild, eller skicka all: true
+select a shape	markera en form
+select a shape with text	markera en form med text
+select a table	markera en tabell
+select a text box	markera en textruta
+select a text box on the slide	markera en textruta på bilden
+select an animated shape first	markera en animerad form först
+select one shape	markera en form
+select text or a shape	markera text eller en form
+select two or more objects	markera två eller fler objekt
+select two or more objects on the slide	markera två eller fler objekt på bilden
+select two or more shapes (not lines, groups, tables or charts)	markera två eller fler former (inte linjer, grupper, tabeller eller diagram)
+shape {id} has no animations to copy	form {id} har inga animeringar att kopiera
+size (pt)	storlek (pt)
+slide background fill applies to shapes and text boxes	bakgrundsfyllning för bilder gäller former och textrutor
+slides use this layout	bilder använder den här layouten
+tOGGLE cASE	vÄXLA sKIFTLÄGE
+text is longer than 400 characters	texten är längre än 400 tecken
+that cell isn't merged	den cellen är inte sammanslagen
+that photo album is no longer in this presentation	det fotoalbumet finns inte längre i den här presentationen
+that range holds no numbers to chart	det intervallet innehåller inga tal att diagrammera
+that side of the point has no handle	den sidan av punkten har inget handtag
+that spot of the picture is already transparent	den platsen i bilden är redan transparent
+the album is larger than 64 MB	albumet är större än 64 MB
+the equation is longer than 2000 characters	ekvationen är längre än 2000 tecken
+the graphic isn't at the top of the slide	grafiken är inte överst på bilden
+the layout it was chosen for was deleted	layouten den valdes för har tagits bort
+the line doesn't divide any cell	linjen delar inte någon cell
+the list is full	listan är full
+the media data is missing	mediadatan saknas
+the object is locked	objektet är låst
+the outline is closed already	konturen är redan sluten
+the outline is open already	konturen är redan öppen
+the pasted image is empty	den inklistrade bilden är tom
+the pasted image is too large	den inklistrade bilden är för stor
+the pasted image is {w}×{h} pixels; the limit is 16 megapixels	den inklistrade bilden är {w}×{h} pixlar; gränsen är 16 megapixlar
+the picture can't be read	bilden kan inte läsas
+the picture was not inserted	bilden infogades inte
+the picture's data is missing	bilddatan saknas
+the point is not on a selected picture	punkten ligger inte på en markerad bild
+the point is outside the slide	punkten ligger utanför bilden
+the presentation has unsaved changes: save it first, or pass {"discard": true} to close it without saving	presentationen har osparade ändringar: spara den först, eller skicka {"discard": true} för att stänga den utan att spara
+the presentation has used every object id and can hold no more	presentationen har använt alla objekt-id:n och kan inte rymma fler
+the presentation has {count} slides; “{part}” is outside them	presentationen har {count} bilder; ”{part}” ligger utanför dem
+the processed picture couldn't be stored	den bearbetade bilden kunde inte sparas
+the selection is not in the text	markeringen finns inte i texten
+the shape has no position	formen har ingen position
+the shape has no size of its own	formen har ingen egen storlek
+the shape has no text	formen har ingen text
+the shape is locked	formen är låst
+the shapes could not be drawn	formerna kunde inte ritas
+the slide it was chosen for was deleted	bilden den valdes för har tagits bort
+the slide list is not shown while editing a master	bildlistan visas inte när en master redigeras
+the slide master it was chosen for was deleted	bildmastern den valdes för har tagits bort
+the table is at its {n}-cell limit	tabellen har nått sin gräns på {n} celler
+the table is larger than {n} cells; edit refused	tabellen är större än {n} celler; redigeringen nekades
+the text being edited is gone	texten som redigerades finns inte längre
+the word isn't there	ordet finns inte
+the workbook can't be read: {e}	arbetsboken kan inte läsas: {e}
+the workbook has no worksheet	arbetsboken har inget kalkylblad
+there are no slides to print: every slide in the range is hidden or the range is empty	det finns inga bilder att skriva ut: alla bilder i intervallet är dolda eller intervallet är tomt
+there are no values in that range	det finns inga värden i det intervallet
+there was no slide to put it on	det fanns ingen bild att placera den på
+this album holds more than the editor can carry; editing it would delete the rest	albumet innehåller mer än redigeraren klarar av; redigering skulle ta bort resten
+this format isn't available in that language	det här formatet finns inte på det språket
+this object doesn't hold text	objektet innehåller ingen text
+this picture's format can't be processed	bildens format kan inte bearbetas
+this slide is not part of a photo album	den här bilden ingår inte i ett fotoalbum
+too long	för lång
+too many guides	för många hjälplinjer
+transparency needs a solid or picture background	transparens kräver en enfärgad eller bildbakgrund
+unknown effect	okänd effekt
+unknown layout	okänd layout
+unknown style	okänd stil
+updates are handled by the browser: reload the page	uppdateringar hanteras av webbläsaren: ladda om sidan
+{a} and {b}	{a} och {b}
+{a}, {b} and {c}	{a}, {b} och {c}
+{a}, {b}, {c} and {n} more	{a}, {b}, {c} och {n} till
+{cols}x{rows} Table	{cols}x{rows} tabell
+{count} presentations	{count} presentationer
+{iw}×{ih} pixels is too large; compress the picture first	{iw}×{ih} pixlar är för stort; komprimera bilden först
+{label} hex	{label} hex
+{label} must be a number	{label} måste vara ett tal
+{label} value	{label}-värde
+{names} aren't installed on this computer. Text that uses them is shown in a similar font.	{names} är inte installerade på den här datorn. Text som använder dem visas med ett liknande typsnitt.
+{names} isn't installed on this computer. Text that uses it is shown in a similar font.	{names} är inte installerat på den här datorn. Text som använder det visas med ett liknande typsnitt.
+{name}  (dictionary)	{name}  (ordbok)
+{name} (Body)	{name} (brödtext)
+{name} (Headings)	{name} (rubriker)
+{name} ({n} slides)	{name} ({n} bilder)
+{name} Slide Master	{name} bildmaster
+{name} color	{name}-färg
+{name} has no audio	{name} har inget ljud
+{name} has no slides to reuse	{name} har inga bilder att återanvända
+{name} has no video	{name} har ingen video
+{name} is in a group; ungroup it first to merge it	{name} ligger i en grupp; ta bort gruppen först för att slå samman den
+{name} is larger than 32 MB	{name} är större än 32 MB
+{name} is not a picture	{name} är inte en bild
+{name} is not a sound file ({ct})	{name} är inte en ljudfil ({ct})
+{name} is not a supported audio file ({ct})	{name} är inte en stödd ljudfil ({ct})
+{name} is not a supported video ({ct})	{name} är inte en stödd videofil ({ct})
+{name} is password-protected. Lámina can't open password-protected presentations yet.	{name} är lösenordsskyddad. Lámina kan ännu inte öppna lösenordsskyddade presentationer.
+{name} needs a colour like #RRGGBB.	{name} behöver en färg som #RRGGBB.
+{name} options	Alternativ för {name}
+{name} was inserted, but it can't be played ({codec} isn't supported yet)	{name} infogades, men den kan inte spelas upp ({codec} stöds inte ännu)
+{name} was inserted, but it can't be played ({e})	{name} infogades, men den kan inte spelas upp ({e})
+{name} was inserted, but its video can't be played ({codec} isn't supported yet); only the audio plays	{name} infogades, men videon kan inte spelas upp ({codec} stöds inte ännu); endast ljudet spelas upp
+{name} was not applied: the presentation it was chosen for is closed	{name} tillämpades inte: presentationen den valdes för är stängd
+{name} was not applied: {e}	{name} tillämpades inte: {e}
+{name}: Lámina can't open this kind of file	{name}: Lámina kan inte öppna den här filtypen
+{name}: not a presentation Lámina can read	{name}: inte en presentation Lámina kan läsa
+{name}: reading the file stopped unexpectedly	{name}: läsningen av filen avbröts oväntat
+{name}: the picture can't be read	{name}: bilden kan inte läsas
+{n} Column	{n} kolumn
+{n} Columns	{n} kolumner
+{n} of {total}	{n} av {total}
+{n} pictures or media files in this presentation couldn't be read and are empty.	{n} bilder eller mediafiler i den här presentationen kunde inte läsas och är tomma.
+{n} slides at {w}×{h} is too large for a GIF; choose a smaller size or fewer slides	{n} bilder på {w}×{h} är för stort för en GIF; välj en mindre storlek eller färre bilder
+{n} slides in this file couldn't be read and were left out.	{n} bilder i den här filen kunde inte läsas och utelämnades.
+{n} slides per page	{n} bilder per sida
+{path} was not loaded	{path} laddades inte
+{path} — this file can't be found	{path} — den här filen kan inte hittas
+{path}: not a regular file	{path}: inte en vanlig fil
+{r} pt glow	{r} pt glöd
+{r} pt soft edges	{r} pt mjuka kanter
+{style} - Accent {n}	{style} - dekorfärg {n}
+{tab} (click to change)	{tab} (klicka för att ändra)
+{when} · Resolved	{when} · Löst
+“{from}” isn't used explicitly.	”{from}” används inte uttryckligen.
+“{name}” is not available yet.	”{name}” är inte tillgänglig ännu.
+“{text}” isn't a valid slide range: use numbers and ranges such as 1-3, 5	”{text}” är inte ett giltigt bildintervall: använd tal och intervall som 1-3, 5
+■ Stop	■ Stopp
+▶ Play All	▶ Spela upp alla
+▶ Play From	▶ Spela från

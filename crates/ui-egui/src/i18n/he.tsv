@@ -1,0 +1,2634 @@
+# Hebrew (he) interface catalog. Format: english<TAB>translation, \n \t \\ are escapes.
+# Written from the meaning of the English source; product and technology names stay as they are.
+#
+   Height	גובה
+   Width	רוחב
+  Fixed date (empty = update automatically):	תאריך קבוע (ריק = עדכון אוטומטי):
+  Footer text:	טקסט כותרת תחתונה:
+  Format:	פורמט:
+ (Repaired)	(תוקן)
+ (centre)	(מרכז)
+ (not checked)	(לא נבדק)
+ (notes)	(הערות)
+ above centre	מעל המרכז
+ below centre	מתחת למרכז
+ left of centre	משמאל למרכז
+ right of centre	מימין למרכז
+ — Edited	— נערך
+"Not Allowed" Symbol	סמל "אסור"
+(missing)	(חסר)
+(no spelling suggestions)	(אין הצעות איות)
+(no title)	(ללא כותרת)
+(none)	(ללא)
++ Add	+ הוספה
++ New Comment	+ הערה חדשה
++ New Slide	+ שקופית חדשה
++ Row	+ שורה
++ Series	+ סדרה
+1 Spoke	ספוק אחד
+1 picture or media file in this presentation couldn't be read and is empty.	לא ניתן לקרוא תמונה או קובץ מדיה אחד במצגת זו, והוא ריק.
+1 slide in this file couldn't be read and was left out.	לא ניתן לקרוא שקופית אחת בקובץ זה, והיא הושמטה.
+100% Stacked Bar	פסים מוערמים 100%
+100% Stacked Column	עמודות מוערמות 100%
+2 Spokes	2 ספוקים
+3 Spokes	3 ספוקים
+3-D Format	עיצוב תלת-ממדי
+3-D Rotation	סיבוב תלת-ממדי
+35mm Slides	שקפים 35 מ"מ
+4 Point Star	כוכב 4 קודקודים
+4 Spokes	4 ספוקים
+5 Point Star	כוכב 5 קודקודים
+6 Point Star	כוכב 6 קודקודים
+8 Point Star	כוכב 8 קודקודים
+8 Spokes	8 ספוקים
+A fixed copy that keeps its layout on any device	עותק קבוע ששומר על הפריסה בכל מכשיר
+A photo album holds at most 48 pictures or text boxes	אלבום תמונות מכיל לכל היותר 48 תמונות או תיבות טקסט
+A3 Paper (297x420 mm)	נייר A3 (297x420 מ"מ)
+A4 Paper (210x297 mm)	נייר A4 (210x297 מ"מ)
+AI assistant	עוזר בינה מלאכותית
+ALL pictures black and white	כל התמונות בשחור-לבן
+About	אודות
+About this copy	אודות עותק זה
+Accent 1	הדגשה 1
+Accent 2	הדגשה 2
+Accent 3	הדגשה 3
+Accent 4	הדגשה 4
+Accent 5	הדגשה 5
+Accent 6	הדגשה 6
+Accent Process	תהליך הדגשה
+Accent color 1	צבע הדגשה 1
+Accent color 1 Dark	צבע הדגשה 1 כהה
+Accent color 1 Light	צבע הדגשה 1 בהיר
+Accent color 2	צבע הדגשה 2
+Accent color 2 Dark	צבע הדגשה 2 כהה
+Accent color 2 Light	צבע הדגשה 2 בהיר
+Accent color 3	צבע הדגשה 3
+Accent color 3 Dark	צבע הדגשה 3 כהה
+Accent color 3 Light	צבע הדגשה 3 בהיר
+Accent color 4	צבע הדגשה 4
+Accent color 4 Dark	צבע הדגשה 4 כהה
+Accent color 4 Light	צבע הדגשה 4 בהיר
+Accent color 5	צבע הדגשה 5
+Accent color 5 Dark	צבע הדגשה 5 כהה
+Accent color 5 Light	צבע הדגשה 5 בהיר
+Accent color 6	צבע הדגשה 6
+Accent color 6 Dark	צבע הדגשה 6 כהה
+Accent color 6 Light	צבע הדגשה 6 בהיר
+Accept	קבלה
+Accept\nAll	קבל\nהכול
+Accept All ({n})	קבל הכול ({n})
+Accept Revision	קבל שינוי
+Accessibility Checker	בודק נגישות
+Account	חשבון
+Across	לרוחב
+Action	פעולה
+Action Button: Custom	לחצן פעולה: מותאם אישית
+Action Button: Document	לחצן פעולה: מסמך
+Action Button: Get Information	לחצן פעולה: קבלת מידע
+Action Button: Go Back	לחצן פעולה: חזרה
+Action Button: Go Back or Previous	לחצן פעולה: חזרה או הקודם
+Action Button: Go Forward or Next	לחצן פעולה: קדימה או הבא
+Action Button: Go Home	לחצן פעולה: מעבר לדף הבית
+Action Button: Go to Beginning	לחצן פעולה: מעבר להתחלה
+Action Button: Go to End	לחצן פעולה: מעבר לסוף
+Action Button: Help	לחצן פעולה: עזרה
+Action Button: Sound	לחצן פעולה: צליל
+Action Button: Video	לחצן פעולה: וידאו
+Action Button: {kind}	לחצן פעולה: {kind}
+Action Buttons	לחצני פעולה
+Action Settings	הגדרות פעולה
+Action Settings…	הגדרות פעולה…
+Action on click	פעולה בלחיצה
+Action on mouse over	פעולה במעבר עכבר
+Add	הוספה
+Add\nAnimation	הוספת\nהנפשה
+Add Animation	הוספת הנפשה
+Add Assistant	הוספת עוזר
+Add Font	הוספת גופן
+Add Guide	הוספת קו עזר
+Add Horizontal Guide	הוספת קו עזר אופקי
+Add Pictures…	הוספת תמונות…
+Add Point	הוספת נקודה
+Add Section	הוספת קטע
+Add Shape	הוספת צורה
+Add Shape Above	הוספת צורה מעל
+Add Shape After	הוספת צורה אחרי
+Add Shape Before	הוספת צורה לפני
+Add Shape Below	הוספת צורה מתחת
+Add Vertical Guide	הוספת קו עזר אנכי
+Add a category	הוסף קטגוריה
+Add a picture or a text box first	הוסף תמונה או תיבת טקסט תחילה
+Add a tag	הוספת תג
+Add a title	הוספת כותרת
+Add a title with a picture or some text to get layout ideas.	הוסף כותרת עם תמונה או טקסט כלשהו כדי לקבל רעיונות לפריסה.
+Add an author	הוספת מחבר
+Add comments	הוספת הערות
+Add to Dictionary	הוספה למילון
+Add to Quick Access Toolbar	הוספה לסרגל הכלים לגישה מהירה
+Address:	כתובת:
+Adjust Shape	התאמת צורה
+Advanced	מתקדם
+After	אחרי
+After Previous	אחרי הקודם
+After text	אחרי הטקסט
+After:	אחרי:
+Airplane	מטוס
+Album theme	ערכת נושא לאלבום
+Alert	התראה
+Align	יישור
+Align Bottom	יישור לתחתית
+Align Cell Text	יישור טקסט תא
+Align Center	יישור למרכז
+Align Left	יישור לשמאל
+Align Middle	יישור לאמצע
+Align Right	יישור לימין
+Align Selected Objects	יישור אובייקטים שנבחרו
+Align Text	יישור טקסט
+Align Top	יישור לראש
+Align text to the bottom of the cell	יישור הטקסט לתחתית התא
+Align text to the center of the cell	יישור הטקסט למרכז התא
+Align text to the top of the cell	יישור הטקסט לחלק העליון של התא
+Align to Slide	יישור לשקופית
+Alignment	יישור
+Alignment:	יישור:
+All	הכול
+All Borders	כל הגבולות
+All caps	אותיות רישיות בלבד
+All slides	כל השקופיות
+All slides on	כל השקופיות בדף
+All themes	כל ערכות הנושא
+Alt\nText	טקסט\nחלופי
+Alt Text	טקסט חלופי
+Alt text	טקסט חלופי
+Angle	זווית
+Animated GIF (.gif)	GIF מונפש (.gif)
+Animation\nPainter	מברשת\nהנפשה
+Animation\nPane	חלונית\nהנפשה
+Animation Gallery	גלריית הנפשות
+Animation Painter	מברשת הנפשה
+Animation Painter (double-click to keep it on)	מברשת הנפשה (לחיצה כפולה כדי להשאיר אותה פעילה)
+Animation Pane	חלונית הנפשה
+Animation Styles	סגנונות הנפשה
+Animations	הנפשות
+Animations on Slide	הנפשות בשקופית
+Appear	הופעה
+Applies to this presentation's theme colours.	חל על צבעי ערכת הנושא של מצגת זו.
+Apply	החלה
+Apply\nTo All	החל על\nהכול
+Apply Animation	החלת הנפשה
+Apply Design Idea	החלת רעיון עיצוב
+Apply To All	החל על הכול
+Apply only to this picture	החל רק על תמונה זו
+Apply to All	החל על הכול
+Apply to:	החלה על:
+Arc	קשת
+Arch Down	קשת כלפי מטה
+Arch Down Pour	שפיכה מקשתית למטה
+Arch Up	קשת כלפי מעלה
+Arch Up Pour	שפיכה מקשתית למעלה
+Arcs	קשתות
+Area	שטח
+Arrange	סידור
+Arrow	חץ
+Arrow at end	חץ בסוף
+Arrow at start	חץ בהתחלה
+Arrow down	חץ למטה
+Arrow left	חץ שמאלה
+Arrow right	חץ ימינה
+Arrow up	חץ למעלה
+Arrow: Bent	חץ: כפוף
+Arrow: Bent-Up	חץ: כפוף למעלה
+Arrow: Chevron	חץ: שברון
+Arrow: Circular	חץ: מעגלי
+Arrow: Circular Counter-clockwise	חץ: מעגלי נגד כיוון השעון
+Arrow: Circular Two-headed	חץ: מעגלי דו-כיווני
+Arrow: Curved Down	חץ: מקושת למטה
+Arrow: Curved Left	חץ: מקושת שמאלה
+Arrow: Curved Right	חץ: מקושת ימינה
+Arrow: Curved Up	חץ: מקושת למעלה
+Arrow: Down	חץ: למטה
+Arrow: Left	חץ: שמאלה
+Arrow: Left-Right	חץ: שמאל-ימין
+Arrow: Left-Right-Up	חץ: שמאל-ימין-למעלה
+Arrow: Left-Up	חץ: שמאלה-למעלה
+Arrow: Notched Right	חץ: ימינה משונן
+Arrow: Pentagon	חץ: מחומש
+Arrow: Quad	חץ: ארבעה כיוונים
+Arrow: Right	חץ: ימינה
+Arrow: Striped Right	חץ: ימינה מפוספס
+Arrow: Swoosh	חץ: החלקה
+Arrow: U-Turn	חץ: פנייה לאחור
+Arrow: Up	חץ: למעלה
+Arrow: Up-Down	חץ: למעלה-למטה
+ArrowLeft	חץ שמאלה
+ArrowRight	חץ ימינה
+Arrows	חצים
+Arrows at both ends	חצים בשני הקצוות
+Art deco	ארט דקו
+Artistic\nEffects	אפקטים\nאמנותיים
+Artistic Effects	אפקטים אומנותיים
+As One Object	כאובייקט אחד
+As:	כ:
+Assistant	עוזר
+At	ב-
+Attachment	קובץ מצורף
+Audio from File…	שמע מקובץ…
+Author	מחבר
+AutoCorrect	תיקון אוטומטי
+AutoCorrect Options	אפשרויות תיקון אוטומטי
+AutoCorrect Options…	אפשרויות תיקון אוטומטי…
+AutoCorrect as you type	תיקון אוטומטי בזמן ההקלדה
+Autofit	התאמה אוטומטית
+Automatic	אוטומטי
+Automatic bulleted and numbered lists	רשימות עם תבליטים ומספור אוטומטיים
+Available formats:	פורמטים זמינים:
+Award	פרס
+B4 (ISO) Paper (250x353 mm)	נייר B4 (ISO) (250x353 מ"מ)
+B5 (ISO) Paper (176x250 mm)	נייר B5 (ISO) (176x250 מ"מ)
+Back	חזרה
+Back 0.25 seconds	אחורה ב-0.25 שניות
+Background	רקע
+Background\nStyles	סגנונות\nרקע
+Backspace	Backspace
+Balanced	מאוזן
+Banded Columns	עמודות מפוספסות
+Banded Rows	שורות מפוספסות
+Banner	באנר
+Bar chart	תרשים עמודות אופקיות
+Baseline	קו בסיס
+Basic Bending Process	תהליך כפיף בסיסי
+Basic Block List	רשימת בלוקים בסיסית
+Basic Chevron Process	תהליך שברון בסיסי
+Basic Cycle	מחזור בסיסי
+Basic List	רשימה בסיסית
+Basic Matrix	מטריצה בסיסית
+Basic Pie	עוגה בסיסית
+Basic Process	תהליך בסיסי
+Basic Pyramid	פירמידה בסיסית
+Basic Radial	רדיאלי בסיסי
+Basic Shapes	צורות בסיסיות
+Basic Target	מטרה בסיסית
+Basic Timeline	ציר זמן בסיסי
+Basic Venn	ון בסיסי
+Bean	שעועית
+Before text	לפני הטקסט
+Begin arrow	חץ התחלה
+Begin size	גודל התחלה
+Bell	פעמון
+Berry	פירות יער
+Bevel	שיפוע
+Bevel Perspective	פרספקטיבת שיפוע
+Bevel Rectangle	מלבן עם שיפוע
+Beveled Matte, White	שיפוע מט, לבן
+Beveled Oval, Black	אליפסה משופעת, שחור
+Black	שחור
+Black Pen	עט שחור
+Black and White	שחור-לבן
+Black and White: 25%	שחור ולבן: 25%
+Black and White: 50%	שחור ולבן: 50%
+Black and White: 75%	שחור ולבן: 75%
+Black on	שחור על
+Blank	ריק
+Blank Presentation	מצגת ריקה
+Blinds	תריסים
+Block Arc	קשת חסומה
+Block Arrows	חצים חסומים
+Block Cycle	מחזור בלוקים
+Blue	כחול
+Blue Pen	עט כחול
+Blueprint	תוכנית עבודה
+Blur	טשטוש
+Body	גוף
+Body font	גופן גוף
+Body sample  {font}	דוגמת גוף  {font}
+Body:	גוף:
+Bold	מודגש
+Bold Flash	הבזק מודגש
+Bolt	ברק
+Bookmark	סימנייה
+Borders	מסגרות
+Botanica	בוטניקה
+Both	שניהם
+Bottom	למטה
+Bottom Border	גבול תחתון
+Bottom Left	שמאל תחתון
+Bottom Right	ימין תחתון
+Bottom bevel	שיפוע תחתון
+Bottom left	שמאל למטה
+Bottom right	ימין למטה
+Bottom shadow	צל תחתון
+Bounce	קפיצה
+Bounce Left	קפיצה שמאלה
+Bounce Right	קפיצה ימינה
+Box	תיבה
+Box In	תיבה פנימה
+Box Out	תיבה החוצה
+Box and Whisker	תיבה ושפמים
+Brick Scene	סצנת לבנים
+Briefcase	תיק
+Bright room	חדר מואר
+Brightness	בהירות
+Brightness {n}%	בהירות {n}%
+Bring\nForward	העברה\nקדימה
+Bring Forward	העברה קדימה
+Bring to Front	הבא לחזית
+Browse	עיון
+Browse for Themes needs the desktop app for now	עיון בערכות נושא דורש כרגע את אפליקציית שולחן העבודה
+Browse for Themes…	עיון בערכות נושא…
+Browsed at a kiosk (full screen)	מוצג בתצוגת קיוסק (מסך מלא)
+Browsed by an individual (window)	מוצג על ידי אדם (חלון)
+Bubble	בועה
+Building	בניין
+Bullet	תבליט
+Bulleted	תבליטים
+Bullets	תבליטים
+Bullets and Numbering	תבליטים ומספור
+Bullets and Numbering…	תבליטים ומספור…
+Button	לחצן
+Button Pour	שפיכה מלחצן
+By	לפי
+By Paragraph	לפי פסקה
+Calendar	לוח שנה
+Callout: Bent Line	ביאור: קו כפוף
+Callout: Bent Line with Accent Bar	ביאור: קו כפוף עם פס הדגשה
+Callout: Bent Line with Border and Accent Bar	ביאור: קו כפוף עם מסגרת ופס הדגשה
+Callout: Bent Line with No Border	ביאור: קו כפוף ללא מסגרת
+Callout: Double Bent Line	ביאור: קו כפוף כפול
+Callout: Double Bent Line with Accent Bar	ביאור: קו כפוף כפול עם פס הדגשה
+Callout: Double Bent Line with Border and Accent Bar	ביאור: קו כפוף כפול עם מסגרת ופס הדגשה
+Callout: Double Bent Line with No Border	ביאור: קו כפוף כפול ללא מסגרת
+Callout: Down Arrow	ביאור: חץ למטה
+Callout: Left Arrow	ביאור: חץ שמאלה
+Callout: Left-Right Arrow	ביאור: חץ שמאל-ימין
+Callout: Line	ביאור: קו
+Callout: Line with Accent Bar	ביאור: קו עם פס הדגשה
+Callout: Line with Border and Accent Bar	ביאור: קו עם מסגרת ופס הדגשה
+Callout: Line with No Border	ביאור: קו ללא מסגרת
+Callout: Quad Arrow	ביאור: חץ ארבעה כיוונים
+Callout: Right Arrow	ביאור: חץ ימינה
+Callout: Up Arrow	ביאור: חץ למעלה
+Callout: Up-Down Arrow	ביאור: חץ למעלה-למטה
+Callouts	ביאורים
+Cameo	קמיע
+Camera	מצלמה
+Camera capture is not available yet	לכידה מהמצלמה אינה זמינה עדיין
+Can Down	גליל למטה
+Can Up	גליל למעלה
+Cancel	ביטול
+Cap type	סוג קצה
+Capitalize Each Word	אות ראשונה רישית בכל מילה
+Capitalize first letter of sentences	אות ראשונה רישית במשפטים
+Capitalize names of days	אות רישית בשמות ימים
+Caps	קצוות (Caps)
+Captions under pictures	כיתובים מתחת לתמונות
+Cartoon	קריקטורה
+Cascade Down	מדורג למטה
+Cascade Up	מדורג למעלה
+Categories	קטגוריות
+Cell Margins	שולי תא
+Center	מרכז
+Center Shadow Rectangle	מלבן עם צל במרכז
+Center Tab	עצירה במרכז
+Centered	ממורכז
+Centered shadow	צל ממורכז
+Centimeters	סנטימטרים
+Centred title over the text	כותרת ממורכזת מעל הטקסט
+Change\nChart Type	שינוי\nסוג תרשים
+Change Case	שינוי רישיות
+Change Chart Type	שינוי סוג תרשים
+Change Colors	שינוי צבעים
+Change File Type	שינוי סוג קובץ
+Change Layout	שינוי פריסה
+Change Picture	שינוי תמונה
+Change Picture…	שינוי תמונה…
+Change Shape	שינוי צורה
+Change Spelling	שינוי איות
+Change to:	שנה ל:
+Character Spacing	ריווח תווים
+Character spacing must be a number	מרווח בין תווים חייב להיות מספר
+Characters	תווים
+Chart	תרשים
+Chart Data	נתוני תרשים
+Chart Design	עיצוב תרשים
+Chart Elements	רכיבי תרשים
+Chart Marker: Cross Lines	סמן תרשים: קווים מוצלבים
+Chart Marker: Plus Lines	סמן תרשים: קווי פלוס
+Chart Marker: Star Lines	סמן תרשים: קווי כוכב
+Chart cell	תא תרשים
+Chart from Spreadsheet	תרשים מגיליון אלקטרוני
+Chart from Spreadsheet…	תרשים מגיליון אלקטרוני…
+Chart type:	סוג תרשים:
+Charts	תרשימים
+Chart…	תרשים…
+Check	סימון
+Check\nAccessibility	בדיקת\nנגישות
+Check Accessibility	בדיקת נגישות
+Check Design	בדיקת עיצוב
+Check circle	עיגול סימון
+Check for Issues	בדיקת בעיות
+Check for Updates…	בדוק עדכונים…
+Check for updates…	בדיקת עדכונים…
+Checkerboard	לוח משבצות
+Chevron	שברון
+Chilly	צונן
+Choose a Diagram Graphic	בחירת גרפיקת תרשים
+Choose a body font.	בחר גופן לגוף הטקסט.
+Choose a font	בחירת גופן
+Choose a heading font.	בחר גופן לכותרות.
+Choose a slide to show it, or press G to return.	בחר שקופית להצגה, או הקש G כדי לחזור.
+Choose a spreadsheet file first.	בחר תחילה קובץ גיליון אלקטרוני.
+Choose where to save	בחר היכן לשמור
+Choose…	בחר…
+Choosing a presentation to reuse needs the desktop app	בחירת מצגת לשימוש חוזר דורשת את אפליקציית שולחן העבודה
+Choosing a sound file needs the desktop app	בחירת קובץ שמע דורשת את אפליקציית שולחן העבודה
+Chord	קטע מעגלי
+Circle	עיגול
+Circle In	עיגול פנימה
+Circle Out	עיגול החוצה
+Circle Pour	שפיכה עגולה
+Clapperboard	לוח צילום
+Classic	קלאסי
+Clear	ניקוי
+Clear All	ניקוי הכול
+Clear All Formatting	ניקוי כל העיצוב
+Clear material	חומר שקוף
+Clear the tab at {pos}"	ניקוי הטאב ב-{pos}"
+Clear thumbnail cache	ניקוי מטמון תמונות ממוזערות
+Click a colour in the picture to make it transparent	לחץ על צבע בתמונה כדי להפוך אותו לשקוף
+Click a symbol to insert it at the insertion point.	לחץ על סמל כדי להוסיפו במיקום הסמן.
+Click icon to add chart	לחץ על הסמל כדי להוסיף תרשים
+Click icon to add diagram	לחץ על הסמל כדי להוסיף דיאגרמה
+Click icon to add media	לחץ על הסמל כדי להוסיף מדיה
+Click icon to add picture	לחץ על הסמל כדי להוסיף תמונה
+Click icon to add table	לחץ על הסמל כדי להוסיף טבלה
+Click the preview to zoom.	לחץ על התצוגה המקדימה כדי להגדיל.
+Click the slide to take the colour under the pointer	לחץ על השקופית כדי לקחת את הצבע שמתחת לסמן
+Click the slide to zoom in. Esc cancels.	לחץ על השקופית כדי להגדיל. Esc מבטל.
+Click to add first slide	לחץ כדי להוסיף שקופית ראשונה
+Click to add notes	לחץ כדי להוסיף הערות
+Click to add subtitle	לחץ כדי להוסיף כותרת משנה
+Click to add text	לחץ כדי להוסיף טקסט
+Click to add title	לחץ כדי להוסיף כותרת
+Click to change this one; Shift-click to change all	לחץ כדי לשנות את זה; Shift+לחיצה כדי לשנות הכול
+Clipboard	לוח הגזירים
+Clock	שעון
+Clockwise	עם כיוון השעון
+Close	סגירה
+Close\nMaster View	סגירת\nתצוגת המאסטר
+Close Master View	סגירת תצוגת המאסטר
+Close Path	סגירת נתיב
+Close window	סגירת חלון
+Cloud	ענן
+Clustered Bar	פסים מקובצים
+Clustered Column	עמודות מקובצות
+Collapse	כיווץ
+Collapse the Ribbon	כיווץ הסרט
+Collated	מסודר
+Color At	צבע ב-
+Color Pulse	דופק צבע
+Colorful	צבעוני
+Colorful Range - Accent Colors 2 to 3	טווח צבעוני - צבעי הדגשה 2 עד 3
+Colorful Range - Accent Colors 3 to 4	טווח צבעוני - צבעי הדגשה 3 עד 4
+Colorful Range - Accent Colors 4 to 5	טווח צבעוני - צבעי הדגשה 4 עד 5
+Colorful Range - Accent Colors 5 to 6	טווח צבעוני - צבעי הדגשה 5 עד 6
+Colors	צבעים
+Column chart	תרשים עמודות
+Columns	עמודות
+Columns…	עמודות…
+Comb	מסרק
+Combo	משולב
+Command Palette	לוח פקודות
+Comment	הערה
+Comments	הערות
+Commit Composition	אישור הרכבת הטקסט
+Communication	תקשורת
+Community Links	קישורים לקהילה
+Company	חברה
+Compare	השוואה
+Compare needs the desktop app for now	השוואה דורשת כרגע את אפליקציית שולחן העבודה
+Compare this presentation with a revised copy from Review › Compare.	השווה מצגת זו לעותק מתוקן מתוך סקירה › השוואה.
+Compared with {name}	בהשוואה ל-{name}
+Compare…	השוואה…
+Comparison	השוואה
+Compass	מצפן
+Complementary Color	צבע משלים
+Compose Text	הרכבת טקסט
+Compound Frame, Black	מסגרת מורכבת, שחור
+Compound type	סוג מורכב
+Compress	דחיסה
+Compress Pictures	דחיסת תמונות
+Compressed {n} picture(s): {before} KB → {after} KB	נדחסו {n} תמונות: {before} KB → {after} KB
+Compression options	אפשרויות דחיסה
+Connect Shapes	חיבור צורות
+Connection Sites	נקודות חיבור
+Connector: Curved	מחבר: מעוקל
+Connector: Elbow	מחבר: זווית
+Connector: Elbow (one bend)	מחבר: זווית (כיפוף אחד)
+Content	תוכן
+Content with Caption	תוכן עם כיתוב
+Continuous Block Process	תהליך בלוקים רציף
+Continuous Cycle	מחזור רציף
+Contour	קו מתאר
+Contract	כווץ
+Contrast	ניגודיות
+Contrast {n}%	ניגודיות {n}%
+Contrasting	מנוגד
+Convert	המרה
+Convert to Diagram	המרה לדיאגרמה
+Convert to Shapes	המרה לצורות
+Convert to Text	המרה לטקסט
+Convex	קמור
+Conveyor	מסוע
+Cool slant	שיפוע קריר
+Copied the path	הנתיב הועתק
+Copies:	עותקים:
+Copy	העתקה
+Copy path	העתקת נתיב
+Coral Reef	שונית אלמוגים
+Corner Point	נקודת פינה
+Corner Tabs: Quarter Circles	לשוניות פינה: רבעי עיגול
+Corner Tabs: Squares	לשוניות פינה: ריבועים
+Corner Tabs: Triangles	לשוניות פינה: משולשים
+Correct TWo INitial CApitals	תיקון שתי אותיות רישיות בתחילת מילה
+Correct accidental use of cAPS LOCK key	תיקון שימוש בטעות במקש CAPS LOCK
+Corrections	תיקונים
+Couldn't create a private print preview: {e}	לא ניתן ליצור תצוגה מקדימה פרטית להדפסה: {e}
+Couldn't save AutoRecover information: {e}	לא ניתן לשמור מידע לשחזור אוטומטי: {e}
+Couldn't save {name}: {e}	שמירת {name} נכשלה: {e}
+Counterclockwise	נגד כיוון השעון
+Cover	כיסוי
+Create	יצירה
+Create Handouts	יצירת חומר למשתתפים
+Create New Theme Colors	יצירת צבעי ערכת נושא חדשים
+Create New Theme Fonts	יצירת גופני ערכת נושא חדשים
+Create PDF	יצירת PDF
+Create PDF Document	יצירת מסמך PDF
+Create a PDF Document	יצירת מסמך PDF
+Crescent Moon	ירח סהר
+Crisp	חד
+Crop	חיתוך
+Crop 10% each side	חיתוך 10% מכל צד
+Crop 20% each side	חיתוך 20% מכל צד
+Crop to Shape	חיתוך לצורה
+Cross	צלב
+Crush	מעיכה
+Cube	קובייה
+Currency	מטבע
+Curtains	וילונות
+Curve	עקומה
+Curve Down	עקומה למטה
+Curve Up	עקומה למעלה
+Curved Segment	קטע מעוקל
+Curved Square	ריבוע מעוקל
+Custom	מותאם אישית
+Custom\nShow	הצגה\nמותאמת
+Custom Path	נתיב מותאם
+Custom Range	טווח מותאם
+Custom Show	הצגה מותאמת
+Custom Show 1	הצגה מותאמת 1
+Custom Shows	הצגות מותאמות
+Custom Show…	הצגה מותאמת…
+Custom Slide Show	הצגת שקופיות מותאמת
+Custom character:	תו מותאם:
+Custom width	רוחב מותאם
+Customize Colors…	התאמה אישית של צבעים…
+Customize Fonts…	התאמה אישית של גופנים…
+Customize Quick Access Toolbar	התאמה אישית של סרגל הכלים לגישה מהירה
+Cut	גזירה
+Cutout	חיתוך
+Cycle	מחזור
+Cycle Matrix	מטריצת מחזור
+Cylinder	גליל
+Dark	כהה
+Dark\nMode	מצב\nכהה
+Dark Blue	כחול כהה
+Dark Mode	מצב כהה
+Dark Red	אדום כהה
+Dark Style 1	סגנון כהה 1
+Dark downward diagonal	אלכסון כהה למטה
+Dark horizontal	אופקי כהה
+Dark upward diagonal	אלכסון כהה למעלה
+Dark vertical	אנכי כהה
+Darken	הכהיה
+Darker 10%	כהה יותר ב-10%
+Darker 15%	כהה יותר ב-15%
+Darker 25%	כהה יותר ב-25%
+Darker 35%	כהה יותר ב-35%
+Darker 5%	כהה יותר ב-5%
+Darker 50%	כהה יותר ב-50%
+Darker 75%	כהה יותר ב-75%
+Darker 90%	כהה יותר ב-90%
+Dash	קו מקווקו
+Dash Dot	קו-נקודה
+Dashed downward diagonal	אלכסון מקווקו למטה
+Dashed horizontal	אופקי מקווקו
+Dashed upward diagonal	אלכסון מקווקו למעלה
+Dashed vertical	אנכי מקווקו
+Dashes	קווים מקווקוים
+Date	תאריך
+Date &\nTime	תאריך\nושעה
+Date & Time	תאריך ושעה
+Date and Time	תאריך ושעה
+Date and time	תאריך ושעה
+Decagon	עשר צלעות
+Decaying Wave	גל דועך
+Decimal Tab	טאב עשרוני
+Decorative Text	טקסט דקורטיבי
+Decorative Text style {n}	סגנון טקסט דקורטיבי {n}
+Decrease Font Size	הקטנת גודל הגופן
+Decrease List Level	הקטנת רמת רשימה
+Decrease {label}	הקטנת {label}
+Default Printer	מדפסת ברירת מחדל
+Default tab stops (in):	עצירות טאב ברירת מחדל (אינץ'):
+Deflate	ניפוח לפנים
+Deflate Bottom	הצטמצמות למטה
+Deflate Inflate	הצטמצמות והתנפחות
+Deflate Inflate Deflate	הצטמצמות, התנפחות, הצטמצמות
+Deflate Top	הצטמצמות למעלה
+Delay	השהיה
+Delay:	עיכוב:
+Delete	מחיקה
+Delete Columns	מחיקת עמודות
+Delete Comment	מחיקת הערה
+Delete Guide	מחיקת קו עזר
+Delete Layout	מחיקת פריסה
+Delete Point	מחיקת נקודה
+Delete Repeated Word	מחיקת מילה חוזרת
+Delete Rows	מחיקת שורות
+Delete Segment	מחיקת קטע
+Delete Slide	מחיקת שקופית
+Delete Surrounding Text	מחיקת הטקסט שמסביב
+Delete Table	מחיקת טבלה
+Delete Text	מחיקת טקסט
+Delete cropped areas of pictures	מחיקת אזורים חתוכים בתמונות
+Demote	הורדת רמה
+Depth	עומק
+Desaturate	הפחתת רוויה
+Deselect	בטל בחירה
+Design	עיצוב
+Design\nIdeas	רעיונות\nעיצוב
+Design Ideas	רעיונות עיצוב
+Diagonal Down Border	מסגרת אלכסונית למטה
+Diagonal Down Right	אלכסון למטה ימינה
+Diagonal Stripe	פס אלכסוני
+Diagonal Up Border	מסגרת אלכסונית למעלה
+Diagonal Up Right	אלכסון למעלה ימינה
+Diagonal brick	לבנים אלכסוניות
+Diagonal cross	צלב אלכסוני
+Diagram	דיאגרמה
+Diagram Design	עיצוב דיאגרמה
+Diagram Styles	סגנונות דיאגרמה
+Diagram items	פריטי דיאגרמה
+Diagram text	טקסט דיאגרמה
+Diamond	מעוין
+Diamond In	מעוין פנימה
+Diamond Out	מעוין החוצה
+Diamonds From Bottom	מעוינים מלמטה
+Diamonds From Left	מעוינים משמאל
+Diamonds From Right	מעוינים מימין
+Diamonds From Top	מעוינים מלמעלה
+Dictionary: {name}	מילון: {name}
+Direction	כיוון
+Disappear	היעלמות
+Discard Recovered Presentations	השלכת מצגות ששוחזרו
+Display	תצוגה
+Display drawing guides on screen	הצגת קווי עזר לציור על המסך
+Display grid on screen	הצגת רשת על המסך
+Display theme	ערכת נושא לתצוגה
+Display theme:	ערכת נושא לתצוגה:
+Dissolve	התמוססות
+Dissolve In	התמוססות פנימה
+Dissolve Out	התמוססות החוצה
+Distance	מרחק
+Distance from ground	מרחק מהקרקע
+Distribute	חלוקה שווה
+Distribute Columns	פיזור עמודות
+Distribute Horizontally	פיזור אופקי
+Distribute Rows	פיזור שורות
+Distribute Vertically	פיזור אנכי
+Distributed	מפוזר
+Division Sign	סימן חילוק
+Divot	גומה
+Dk edge	קצה כהה
+Do not Autofit	ללא התאמה אוטומטית
+Do not check spelling or grammar	ללא בדיקת איות ודקדוק
+Do you want to save the changes you made to {what}?	האם לשמור את השינויים שביצעת ב-{what}?
+Do you want to save the changes you made to “{name}”?	לשמור את השינויים שביצעת ב-“{name}”?
+Document	מסמך
+Dodecagon	שנים-עשרי צלעות
+Don't Save	אל תשמור
+Don't show on title slide	אל תציג בשקופית הכותרת
+Done	סיום
+Donut	טבעת
+Doors	דלתות
+Dot	נקודה
+Dotted	מנוקד
+Dotted diamond	מעוין מנוקד
+Dotted grid	רשת מנוקדת
+Double	כפול
+Double Brace	סוגריים מסולסלים כפולים
+Double Bracket	סוגריים מרובעים כפולים
+Double Frame, Black	מסגרת כפולה, שחור
+Double Left	כפול שמאלה
+Double Right	כפול ימינה
+Double Wave	גל כפול
+Double Wave 1	גל כפול 1
+Doughnut	טבעת
+Down	למטה
+Download	הורדה
+Download the file	הורדת הקובץ
+Downward diagonal	אלכסון למטה
+Drape	וילון
+Draw	ציור
+Draw Table	ציור טבלה
+Drop Shadow Rectangle	מלבן עם צל נופל
+Duplicate	שכפול
+Duplicate Selected Slides	שכפול השקופיות שנבחרו
+Duplicate Slide	שכפול שקופית
+Duration	משך
+Duration handle {n}	ידית משך {n}
+Duration:	משך:
+Dusk	דמדומים
+Dynamic Content	תוכן דינמי
+E-mail (96 ppi): minimise document size for sharing	דוא"ל (96 ppi): צמצום גודל המסמך לשיתוף
+Each row is a series	כל שורה היא סדרה
+Edit	עריכה
+Edit\nData	עריכת\nנתונים
+Edit\nShape	עריכת\nצורה
+Edit Alt Text…	עריכת טקסט חלופי…
+Edit Data	עריכת נתונים
+Edit Diagram Text	עריכת טקסט דיאגרמה
+Edit Header & Footer	עריכת כותרת עליונה ותחתונה
+Edit Photo Album…	עריכת אלבום תמונות…
+Edit Points	עריכת נקודות
+Edit Text	עריכת טקסט
+Edit the data: first row = series names, first column = categories.	ערוך את הנתונים: השורה הראשונה = שמות הסדרות, העמודה הראשונה = הקטגוריות.
+Editing	עריכה
+Effect\nOptions	אפשרויות\nאפקט
+Effect Options	אפשרויות אפקט
+Effects	אפקטים
+Email Address	כתובת דוא"ל
+Email address:	כתובת דוא"ל:
+Ember	גחלת
+Emphasis	הדגשה
+End	סוף
+End\nReview	סיום\nהסקירה
+End Review	סיום הסקירה
+End Show	סיום ההצגה
+End arrow	חץ בסוף
+End of slide show	סוף הצגת השקופיות
+End of slide show, click to exit.	סוף הצגת השקופיות, לחץ ליציאה.
+End size	גודל סיום
+End trim (s):	חיתוך סיום (ש'):
+English	אנגלית
+English (Australia)	אנגלית (אוסטרליה)
+English (Canada)	אנגלית (קנדה)
+English (United Kingdom)	אנגלית (בריטניה)
+English (United States)	אנגלית (ארצות הברית)
+Enter	Enter
+Enter a scheme name.	הזן שם לסכמה.
+Enter a zoom percent	הזן אחוז הגדלה
+Entrance	כניסה
+Equals	שווה
+Equation	משוואה
+Equation Shapes	צורות משוואה
+Erase	מחיקה
+Eraser	מחק
+Escape	Esc
+Exactly	בדיוק
+Exciting	מרגש
+Exit	יציאה
+Exit Edit Points	יציאה מעריכת נקודות
+Expand	הרחבה
+Explosion: 14 Points	פיצוץ: 14 קודקודים
+Explosion: 8 Points	פיצוץ: 8 קודקודים
+Export	ייצוא
+Export the presentation as:	ייצוא המצגת בתור:
+Exported {path}	יוצא אל {path}
+Export…	ייצוא…
+Extra Large (1920 px wide)	גדול במיוחד (רוחב 1920 פיקסלים)
+Eyedropper	טפטפת
+Eyedropper: click the slide (Esc cancels)	טפטפת: לחץ על השקופית (Esc מבטל)
+Facet	קטעים
+Fade	דהייה
+Fade Down	דהייה למטה
+Fade Left	דהייה שמאלה
+Fade Right	דהייה ימינה
+Fade Up	דהייה למעלה
+Fade in (s):	דהייה פנימה (ש'):
+Fade out (s):	דהייה החוצה (ש'):
+Fall Over	נפילה
+Ferris Wheel	גלגל ענק
+File	קובץ
+File (Alt+F)	קובץ (Alt+F)
+File › {page} needs an open presentation	קובץ › {page} דורש מצגת פתוחה
+Files	קבצים
+Fill	מילוי
+Fill & Line	מילוי וקו
+Fill Color	צבע מילוי
+Filled Radar	רדאר מלא
+Film Grain	גרגיריות סרט
+Find	חיפוש
+Find Next	חיפוש הבא
+Find and Replace	חיפוש והחלפה
+Find what could be hard to read before you share it.	מצא את מה שעלול להיות קשה לקריאה לפני שתשתף אותו.
+Find what:	חפש:
+Find whole words only	חיפוש מילים שלמות בלבד
+Find…	חיפוש…
+First	ראשון
+First Column	עמודה ראשונה
+First Slide	שקופית ראשונה
+First line	שורה ראשונה
+First {n} slides	{n} השקופיות הראשונות
+Fit	התאמה
+Fit slide to current window	התאמת השקופית לחלון הנוכחי
+Fit to\nWindow	התאמה\nלחלון
+Fit to Window	התאם לחלון
+Fit to slide	התאמה לשקופית
+Flag	דגל
+Flash	פלאש
+Flat	שטוח
+Flip	היפוך
+Flip Horizontal	היפוך אופקי
+Flip Vertical	היפוך אנכי
+Float In	ריחוף פנימה
+Float Out	ריחוף החוצה
+Flood	הצפה
+Flowchart	תרשים זרימה
+Flowchart: Alternate Process	תרשים זרימה: תהליך חלופי
+Flowchart: Card	תרשים זרימה: כרטיס
+Flowchart: Collate	תרשים זרימה: מיון
+Flowchart: Connector	תרשים זרימה: מחבר
+Flowchart: Data	תרשים זרימה: נתונים
+Flowchart: Decision	תרשים זרימה: החלטה
+Flowchart: Delay	תרשים זרימה: עיכוב
+Flowchart: Direct Access Storage	תרשים זרימה: אחסון גישה ישירה
+Flowchart: Display	תרשים זרימה: תצוגה
+Flowchart: Document	תרשים זרימה: מסמך
+Flowchart: Extract	תרשים זרימה: חילוץ
+Flowchart: Internal Storage	תרשים זרימה: אחסון פנימי
+Flowchart: Magnetic Disk	תרשים זרימה: דיסק מגנטי
+Flowchart: Manual Input	תרשים זרימה: קלט ידני
+Flowchart: Manual Operation	תרשים זרימה: פעולה ידנית
+Flowchart: Merge	תרשים זרימה: מיזוג
+Flowchart: Multidocument	תרשים זרימה: מסמכים מרובים
+Flowchart: Off-page Connector	תרשים זרימה: מחבר מחוץ לעמוד
+Flowchart: Offline Storage	תרשים זרימה: אחסון לא מקוון
+Flowchart: Or	תרשים זרימה: או
+Flowchart: Predefined Process	תרשים זרימה: תהליך מוגדר מראש
+Flowchart: Preparation	תרשים זרימה: הכנה
+Flowchart: Process	תרשים זרימה: תהליך
+Flowchart: Punched Tape	תרשים זרימה: סרט מנוקב
+Flowchart: Sequential Access Storage	תרשים זרימה: אחסון גישה סידורית
+Flowchart: Sort	תרשים זרימה: מיון
+Flowchart: Stored Data	תרשים זרימה: נתונים מאוחסנים
+Flowchart: Summing Junction	תרשים זרימה: צומת סיכום
+Flowchart: Terminator	תרשים זרימה: מסוף
+Fly In	טיסה פנימה
+Fly Out	טיסה החוצה
+Fly Through	טיסה דרך
+Folded Corner	פינה מקופלת
+Folder	תיקייה
+Follow Path	מעקב אחר נתיב
+Follow the layout	מעקב אחר הפריסה
+Followed Hyperlink	היפר-קישור שנפתח
+Font	גופן
+Font Color	צבע גופן
+Font Size	גודל גופן
+Font name	שם גופן
+Font size	גודל גופן
+Font size must be a number	גודל הגופן חייב להיות מספר
+Fonts	גופנים
+Fonts in Presentation	גופנים במצגת
+Font…	גופן…
+Football	כדורגל
+Footer	כותרת תחתונה
+Footers	כותרות תחתונות
+For rectangles and rounded rectangles	עבור מלבנים ומלבנים מעוגלים
+Foreground	חזית
+Forest	יער
+Format	עיצוב
+Format\nBackground	עיצוב\nרקע
+Format\nPane	חלונית\nעיצוב
+Format Background	עיצוב רקע
+Format Background…	עיצוב רקע…
+Format Painter	מברשת עיצוב
+Format Painter (double-click to keep it on)	מברשת עיצוב (לחיצה כפולה כדי להשאיר אותה פעילה)
+Format Shape	עיצוב צורה
+Format Shape…	עיצוב צורה…
+Formatting State	מצב עיצוב
+Forward 0.25 seconds	קדימה ב-0.25 שניות
+Fracture	שבר
+Frame	מסגרת
+Frame Slides	מסגור שקופיות
+Frame shape	צורת מסגרת
+Framed picture beside the title	תמונה במסגרת לצד הכותרת
+Freeform	חופשי
+Freeform: Scribble	צורה חופשית: שרבוט
+Freeform: Shape	צורה חופשית: צורה
+Freezing	קפוא
+French (France)	צרפתית (צרפת)
+Friendly	ידידותי
+From	מ-
+From\nBeginning	מ\nההתחלה
+From\nCurrent Slide	מ\nהשקופית הנוכחית
+From 	מ
+From Bottom	מלמטה
+From Bottom-Left	משמאל למטה
+From Bottom-Right	מימין למטה
+From Left	משמאל
+From Right	מימין
+From Spreadsheet…	מגיליון אלקטרוני…
+From Top	מלמעלה
+From Top-Left	משמאל למעלה
+From Top-Right	מימין למעלה
+From bottom left	משמאל למטה
+From bottom right	מימין למטה
+From center	מהמרכז
+From slide:	משקופית:
+From the top-left corner of the slide	מהפינה השמאלית העליונה של השקופית
+From top left	משמאל למעלה
+From top right	מימין למעלה
+Full	מלא
+Full Page Slides	שקופיות בעמוד מלא
+Full-bleed picture, title on a band	תמונה במלוא הרוחב, כותרת על רצועה
+Funnel	משפך
+GIF encoding failed: {e}	קידוד GIF נכשל: {e}
+Gallery	גלריה
+Gazette	גזטה
+Gear	גלגל שיניים
+Gear: 6 Teeth	גלגל שיניים: 6 שיניים
+Gear: 9 Teeth	גלגל שיניים: 9 שיניים
+Geometric	גיאומטרי
+German (Germany)	גרמנית (גרמניה)
+Get Text	קבלת טקסט
+Glitter	נוצץ
+Globe	כדור הארץ
+Glow	זוהר
+Glow Edges	קצוות זוהרים
+Go to	מעבר אל
+Go to Slide	מעבר לשקופית
+Go to slide {n}	מעבר לשקופית {n}
+Gradient Range - Accent 1	טווח מדרג - הדגשה 1
+Gradient Range - Accent 2	טווח מדרג - הדגשה 2
+Gradient Range - Accent 3	טווח מדרג - הדגשה 3
+Gradient Range - Accent 4	טווח מדרג - הדגשה 4
+Gradient Range - Accent 5	טווח מדרג - הדגשה 5
+Gradient Range - Accent 6	טווח מדרג - הדגשה 6
+Gradient bar	פס מדרג
+Gradient fill	מילוי מדורג
+Gradient stop {n}	נקודת עצירה במדרג {n}
+Gradient stops	נקודות עצירה במדרג
+Gradient…	מעבר צבעים…
+Grayscale	גווני אפור
+Greek	יוונית
+Green	ירוק
+Grid\nOptions	אפשרויות\nרשת
+Grid Matrix	מטריצת רשת
+Grid Options	אפשרויות רשת
+Grid Options…	אפשרויות רשת…
+Grid and Guides	רשת וקווי עזר
+Grid spacing	מרווח רשת
+Gridlines	קווי רשת
+Group	קבוצה
+Group Objects	קיבוץ אובייקטים
+Grow & Turn	הגדלה וסיבוב
+Grow/Shrink	הגדלה/הקטנה
+Guides	קווי עזר
+HD (330 ppi): good quality for high-definition displays	HD (330 ppi): איכות טובה לתצוגות באיכות גבוהה
+Half	חצי
+Half Circle Organization Chart	תרשים ארגוני חצי מעגל
+Half Frame	חצי מסגרת
+Hand	יד
+Handout\nMaster	מאסטר\nחומר למשתתפים
+Handout Master	מאסטר חומר למשתתפים
+Handout Placeholders	מציינים מיקום של חומר למשתתפים
+Handouts (1 slide per page)	חומר למשתתפים (שקופית אחת בעמוד)
+Handouts (2 slides per page)	חומר למשתתפים (2 שקופיות בעמוד)
+Handouts (3 slides per page)	חומר למשתתפים (3 שקופיות בעמוד)
+Handouts (4 slides per page)	חומר למשתתפים (4 שקופיות בעמוד)
+Handouts (6 slides per page)	חומר למשתתפים (6 שקופיות בעמוד)
+Handouts (9 slides per page)	חומר למשתתפים (9 שקופיות בעמוד)
+Hanging	תלוי
+Harbor	נמל
+Hard edge	קצה חד
+Hard-to-read text contrast (	ניגודיות טקסט קשה לקריאה (
+Hard-to-read text contrast ({ratio}:1)	ניגודיות טקסט קשה לקריאה ({ratio}:1)
+Harsh	קשה
+Header	כותרת עליונה
+Header &\nFooter	כותרת עליונה\nותחתונה
+Header Row	שורת כותרת
+Header and Footer	כותרת עליונה ותחתונה
+Header and Footer…	כותרת עליונה ותחתונה…
+Heading and body fonts for this presentation.	גופני כותרות וגוף למצגת זו.
+Heading font	גופן כותרות
+Heading sample  {font}	דוגמת כותרת  {font}
+Heading:	כותרת:
+Heart	לב
+Heartbeat	פעימה
+Heavy	כבד
+Height	גובה
+Height (in):	גובה (אינץ'):
+Height ({abbr}):	גובה ({abbr}):
+Height:	גובה:
+Help	עזרה
+Heptagon	שבעון (Heptagon)
+Hexagon	משושה
+Hexagons From Bottom	משושים מלמטה
+Hexagons From Left	משושים משמאל
+Hexagons From Right	משושים מימין
+Hexagons From Top	משושים מלמעלה
+Hidden	מוסתר
+Hidden slides	שקופיות מוסתרות
+Hide	הסתר
+Hide\nSlide	הסתרת\nשקופית
+Hide All	הסתר הכול
+Hide Background Graphics	הסתרת גרפיקה ברקע
+Hide During Show	הסתרה במהלך ההצגה
+Hide Slide	הסתרת שקופית
+Hide background graphics	הסתרת גרפיקה ברקע
+Hierarchy	היררכיה
+High	גבוה
+Highlight click	הדגשת לחיצה
+Highlighter	מרקר
+Histogram	היסטוגרמה
+Home	בית
+Honeycomb	חלת דבש
+Horizontal (in):	אופקי (אינץ'):
+Horizontal Bullet List	רשימת תבליטים אופקית
+Horizontal Figure 8	מספר 8 אופקי
+Horizontal Hierarchy	היררכיה אופקית
+Horizontal In	אופקי פנימה
+Horizontal Out	אופקי החוצה
+Horizontal Picture List	רשימת תמונות אופקית
+Horizontal brick	לבנים אופקיות
+Hourglass	שעון חול
+How would you describe this object and its context to someone who is blind or has low vision?	איך היית מתאר את האובייקט הזה ואת ההקשר שלו לאדם עיוור או בעל ראייה ירודה?
+Humanist	הומניסטי
+Hyperlink	היפר-קישור
+Hyperlink to:	היפר-קישור אל:
+Icon Gallery	גלריית סמלים
+Icons	סמלים
+Idea	רעיון
+Ignore All	התעלם מהכול
+In	פנימה
+In with Bounce	פנימה עם קפיצה
+Inches	אינצ'ים
+Include hidden slides	כלול שקופיות מוסתרות
+Includes work by other open-source authors (see NOTICE).	כולל יצירות של מחברים אחרים בקוד פתוח (ראה NOTICE).
+Increase Font Size	הגדלת גודל גופן
+Increase List Level	הגדלת רמת רשימה
+Increase {label}	הגדלת {label}
+Indent after text must be a number of inches	הזחה אחרי הטקסט חייבת להיות מספר באינצ'ים
+Indent before text must be a number of inches	הזחה לפני הטקסט חייבת להיות מספר באינצ'ים
+Indentation	כניסה
+Inflate	התנפחות
+Inflate Bottom	התנפחות למטה
+Inflate Top	התנפחות למעלה
+Info	מידע
+Ink to\nMath	דיו\nלמתמטיקה
+Ink to\nShape	דיו\nלצורה
+Ink to\nText	דיו ל\nטקסט
+Ink to Math (coming soon)	דיו למתמטיקה (בקרוב)
+Ink to Shape	דיו לצורה
+Ink to Shape: turn drawn lines, rectangles, ovals and triangles into shapes	דיו לצורה: הפיכת קווים, מלבנים, אליפסות ומשולשים מצוירים לצורות
+Ink to Text (coming soon)	דיו לטקסט (בקרוב)
+Inner	פנימי
+Inner shadow	צל פנימי
+Insert	הוספה
+Insert\nAbove	הוספה\nמעל
+Insert\nBelow	הוספה\nמתחת
+Insert\nLayout	הוספת\nפריסה
+Insert\nLeft	הוספה\nמשמאל
+Insert\nPlaceholder	הוספת\nמציין מיקום
+Insert\nRight	הוספה\nמימין
+Insert Above	הוספה מעל
+Insert Below	הוספה מתחת
+Insert Hyperlink	הוספת היפר-קישור
+Insert Layout	הוספת פריסה
+Insert Left	הוספה משמאל
+Insert Picture	הוספת תמונה
+Insert Picture in Diagram	הוספת תמונה לדיאגרמה
+Insert Picture in Diagram…	הוספת תמונה לדיאגרמה…
+Insert Placeholder	הוספת מציין מיקום
+Insert Right	הוספה מימין
+Insert Synonym	הוספת מילה נרדפת
+Insert Table	הוספת טבלה
+Insert Table…	הוספת טבלה…
+Insert picture from file…	הוספת תמונה מקובץ…
+Insert slides from {name} after the current slide:	הוספת שקופיות מ-{name} אחרי השקופית הנוכחית:
+Inserted {n} slides	הוספו {n} שקופיות
+Insert…	הוספה…
+Inset	הזחה פנימית
+Inside Borders	גבולות פנימיים
+Inside Horizontal Border	גבול אופקי פנימי
+Inside Vertical Border	גבול אנכי פנימי
+Inspect Shape	בדיקת צורה
+Inspect Slide	בדיקת שקופית
+Inspect Slide Actions	בדיקת פעולות שקופית
+Intense Effect	אפקט עז
+Interface language	שפת הממשק
+Interface language:	שפת הממשק:
+Interface size	גודל הממשק
+Interface size:	גודל הממשק:
+Inverted Chevron	שברון הפוך
+Inverted Pyramid	פירמידה הפוכה
+Inverted Triangle	משולש הפוך
+Isometric bottom down	איזומטרי תחתון למטה
+Isometric bottom up	איזומטרי תחתון למעלה
+Isometric left down	איזומטרי שמאל למטה
+Isometric left up	איזומטרי שמאל למעלה
+Isometric right down	איזומטרי ימין למטה
+Isometric right up	איזומטרי ימין למעלה
+Isometric top down	איזומטרי עליון למטה
+Isometric top up	איזומטרי עליון למעלה
+Isosceles Triangle	משולש שווה-שוקיים
+It was opened as a repaired copy; save it under a new name to keep the original file.	הקובץ נפתח כעותק שתוקן; שמור אותו בשם חדש כדי לשמור על הקובץ המקורי.
+Italian (Italy)	איטלקית (איטליה)
+Italic	נטוי
+JPEG image (current slide)	תמונת JPEG (השקופית הנוכחית)
+Japanese	יפנית
+Join type	סוג חיבור
+Justify	יישור לשני הצדדים
+Justify low	יישור נמוך
+Keep Mouse Cursor Visible	שמירה על הצגת סמן העכבר
+Keep Source Formatting	שמירה על עיצוב המקור
+Keep Text Only	שמירת טקסט בלבד
+Keep mouse cursor visible	שמירה על הצגת סמן העכבר
+Keep source formatting	שמירה על עיצוב המקור
+Keeps the layout, fonts and pictures	שומר על הפריסה, הגופנים והתמונות
+Key	מפתח
+Keyboard Shortcuts	קיצורי מקלדת
+Keyboard shortcuts	קיצורי מקלדת
+L-Shape	צורת L
+Landscape	לרוחב
+Landscape Orientation	כיוון לרוחב
+Language	שפה
+Language for All Text	שפה לכל הטקסט
+Language:	שפה:
+Large	גדול
+Large (1280 px wide)	גדול (רוחב 1280 פיקסלים)
+Large checkerboard	לוח משבצות גדול
+Large confetti	קונפטי גדול
+Large grid	רשת גדולה
+Last	אחרון
+Last Column	עמודה אחרונה
+Last Slide	שקופית אחרונה
+Last Slide Viewed	שקופית אחרונה שנצפתה
+Layout	פריסה
+Layout Placeholders	מציינים מיקום של פריסה
+Layouts	פריסות
+Learn\nMore	למידע\nנוסף
+Leave the slide background out: only what is on the slide is drawn	השמטת רקע השקופית: מצויר רק מה שנמצא בשקופית
+Ledger Paper (11x17 in)	נייר Ledger (11x17 אינץ')
+Left	שמאל
+Left Border	גבול שמאלי
+Left Brace	סוגריים מסולסלים שמאליים
+Left Bracket	סוגריים מרובעים שמאליים
+Left Down	שמאלה למטה
+Left Tab	טאב שמאלי
+Left Up	שמאלה למעלה
+Legacy wireframe	שלד חוטי מדור קודם
+Less Brightness	בהירות פחותה
+Less Contrast	ניגודיות פחותה
+Letter	מכתב
+Letter (8.5 × 11 in)	Letter (8.5 × 11 אינץ')
+Letter Paper (8.5x11 in)	נייר Letter (8.5x11 אינץ')
+Licence: MIT OR Apache-2.0	רישיון: MIT OR Apache-2.0
+Lift	הרמה
+Light	בהיר
+Light Blue	כחול בהיר
+Light Green	ירוק בהיר
+Light Style 1	סגנון בהיר 1
+Light Style 2	סגנון בהיר 2
+Light downward diagonal	אלכסון בהיר למטה
+Light horizontal	אופקי בהיר
+Light upward diagonal	אלכסון בהיר למעלה
+Light vertical	אנכי בהיר
+Lighten	הבהרה
+Lighter 10%	בהיר יותר ב-10%
+Lighter 15%	בהיר יותר ב-15%
+Lighter 25%	בהיר יותר ב-25%
+Lighter 35%	בהיר יותר ב-35%
+Lighter 40%	בהיר יותר ב-40%
+Lighter 5%	בהיר יותר ב-5%
+Lighter 50%	בהיר יותר ב-50%
+Lighter 60%	בהיר יותר ב-60%
+Lighter 75%	בהיר יותר ב-75%
+Lighter 80%	בהיר יותר ב-80%
+Lighter 90%	בהיר יותר ב-90%
+Lighting	תאורה
+Lightning Bolt	ברק
+Line	קו
+Line Color	צבע קו
+Line Drawing	ציור קווי
+Line Spacing	ריווח שורות
+Line Spacing Options…	אפשרויות מרווח בין שורות…
+Line spacing	מרווח בין שורות
+Line spacing must be a number	מרווח שורות חייב להיות מספר
+Line with Markers	קו עם סמנים
+Line: Rising	קו: עולה
+Linear	לינארי
+Linear Venn	ון ליניארי
+Lines	שורות
+Link	קישור
+Link…	קישור…
+List	רשימה
+List Commands	פקודות רשימה
+List Printers	הצגת מדפסות
+List Slides to Reuse	הצגת שקופיות לשימוש חוזר
+Location	מיקום
+Lock	נעל
+Lock aspect ratio	נעילת יחס גובה-רוחב
+Long Dash	קו מקווקו ארוך
+Long Dash Dot	קו מקווקו ארוך-נקודה
+Look up	חיפוש
+Looking for printers…	מחפש מדפסות…
+Loop Until Next Sound	לולאה עד הצליל הבא
+Loop continuously until 'Esc'	לולאה רציפה עד 'Esc'
+Loop de Loop	לולאה כפולה
+Loop forever	לולאה לנצח
+Loop until Stopped	לולאה עד העצירה
+Loops	לולאות
+Loose	רחב
+Low	נמוך
+Lámina can't export “{format}”	Lámina לא יכול לייצא ל-“{format}”
+Lámina can't find “{text}”.	Lámina לא מצא את “{text}”.
+Lámina prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	Lámina מדפיס דרך PDF: הקובץ יורד, מוכן להדפסה מהדפדפן או ממציג ה-PDF שלך.
+Lámina prints through a PDF: it opens in your PDF viewer, where you choose the printer.	Lámina מדפיס דרך PDF: הקובץ נפתח במציג ה-PDF שלך, ושם בוחרים את המדפסת.
+Mail	דואר
+Main menu	תפריט ראשי
+Map	מפה
+Margins (pt)	שוליים (נק')
+Mark all text in the presentation as:	סמן את כל הטקסט במצגת בתור:
+Mark as decorative	סימון כדקורטיבי
+Mark selected text as:	סימון הטקסט הנבחר כ:
+Marks	סימנים
+Match case	התאמת רישיות
+Match {n} of {total} on slide {slide}{where_}.	התאמה {n} מתוך {total} בשקופית {slide}{where_}.
+Math	מתמטיקה
+Matrix	מטריצה
+Matte	מט
+Maximize	הגדלה
+Maximize content (else ensure fit)	הגדלת התוכן (אחרת הבטחת התאמה)
+Meadow	אחו
+Measurement units	יחידות מידה
+Measurement units:	יחידות מידה:
+Media	מדיה
+Media Info	מידע על מדיה
+Media control	בקרת מדיה
+Media position	מיקום מדיה
+Medium	בינוני
+Medium (960 px wide)	בינוני (רוחב 960 פיקסלים)
+Medium Style 2	סגנון בינוני 2
+Medium Style 4	סגנון בינוני 4
+Megaphone	מגפון
+Mention	אזכור
+Merge\nCells	מיזוג\nתאים
+Merge\nShapes	מיזוג\nצורות
+Merge Cells	מיזוג תאים
+Merge Shapes	מיזוג צורות
+Message	הודעה
+Metal Frame	מסגרת מתכתית
+Metal Oval	אליפסה מתכתית
+Metal Rounded Rectangle	מלבן מתכתי מעוגל
+Middle	אמצע
+Minimize	מזעור
+Minus	מינוס
+Minus Sign	סימן מינוס
+Mirror	מראה
+Mirror type	סוג השתקפות
+Missing alternative text	חסר טקסט חלופי
+Missing slide title	חסרה כותרת שקופית
+Miter	חיתוך זווית
+Moderate Frame, Black	מסגרת בינונית, שחור
+Moderate Frame, White	מסגרת בינונית, לבן
+Month names are listed for English, Spanish, French, German, Italian and Portuguese. Other languages list the numeric date and 24-hour time.	שמות החודשים מוצגים באנגלית, בספרדית, בצרפתית, בגרמנית, באיטלקית ובפורטוגזית. שפות אחרות מציגות את התאריך המספרי ואת השעה בשעון 24 שעות.
+Moon	ירח
+More Brightness	בהירות נוספת
+More Colors… #	צבעים נוספים… #
+More Columns…	עמודות נוספות…
+More Contrast	ניגודיות נוספת
+More Picture Styles	סגנונות תמונה נוספים
+More presentations	מצגות נוספות
+More themes and templates	ערכות נושא ותבניות נוספות
+Morning	בוקר
+Morph	מורף
+Mosaic	פסיפס
+Motion	תנועה
+Motion Paths	נתיבי תנועה
+Mouse Click	לחיצת עכבר
+Mouse Over	מעבר עכבר
+Move	העברה
+Move Down	העברה למטה
+Move Guide	העברת קו עזר
+Move Handle	העברת ידית
+Move Insertion Point	העברת נקודת הוספה
+Move Point	העברת נקודה
+Move Section	העברת קטע
+Move Section Down	העברת קטע למטה
+Move Section Up	העברת קטע למעלה
+Move Slide	העברת שקופית
+Move Up	העברה למעלה
+Multidirectional Cycle	מחזור רב-כיווני
+Multiple	מרובה
+Multiplication Sign	סימן כפל
+Music	מוזיקה
+Mute	השתקה
+Name	שם
+Name and Title Organization Chart	תרשים ארגוני עם שם ותפקיד
+Name:	שם:
+Narrow	צר
+Narrow horizontal	אופקי צר
+Narrow vertical	אנכי צר
+Nested Target	מטרה מקוננת
+Neutral	ניטרלי
+Neutron	ניוטרון
+New	חדש
+New\nComment	הערה\nחדשה
+New\nSlide	שקופית\nחדשה
+New\nWindow	חלון\nחדש
+New Comment	הערה חדשה
+New Photo Album…	אלבום תמונות חדש…
+New Presentation	מצגת חדשה
+New Slide	שקופית חדשה
+New Slide (⇧⌘N)	שקופית חדשה (⇧⌘N)
+New Text Box	תיבת טקסט חדשה
+New Window	חלון חדש
+New Window needs a slide	חלון חדש דורש שקופית
+New Window needs an open presentation	חלון חדש דורש מצגת פתוחה
+New show name:	שם הצגה חדשה:
+Next	הבא
+Next Comment	ההערה הבאה
+Next Page	העמוד הבא
+Next Slide	השקופית הבאה
+Next Window	החלון הבא
+Next ▶	הבא ▶
+No Border	ללא גבול
+No Color	ללא צבע
+No Fill	ללא מילוי
+No Glow	ללא זוהר
+No Outline	ללא קו מתאר
+No Recolor	ללא צביעה מחדש
+No Reflection	ללא השתקפות
+No Shadow	ללא צל
+No Soft Edges	ללא קצוות רכים
+No Style, No Grid	ללא סגנון, ללא רשת
+No Style, Table Grid	ללא סגנון, רשת טבלה
+No Transform	ללא המרה
+No accessibility issues found. People with disabilities should not have difficulty reading this document.	לא נמצאו בעיות נגישות. אנשים עם מוגבלויות לא אמורים להתקשות בקריאת המצגת הזו.
+No comments.	אין הערות.
+No differences left.	לא נותרו הבדלים.
+No fill	ללא מילוי
+No glow	ללא זוהר
+No icons match.	אין סמלים תואמים.
+No line	ללא קו
+No notes.	אין הערות.
+No pictures yet	אין תמונות עדיין
+No presentation is open.	אין מצגת פתוחה.
+No printer found: Lámina prints through a PDF, which opens in your PDF viewer.	לא נמצאה מדפסת: Lámina מדפיס דרך PDF, שנפתח במציג ה-PDF שלך.
+No recent presentations match “{query}”.	אין מצגות אחרונות התואמות ל-“{query}”.
+No shadow	ללא צל
+No slides.	אין שקופיות.
+No soft edges	ללא קצוות רכים
+No sound: {err}	אין צליל: {err}
+No synonyms for "{word}".	אין מילים נרדפות ל-"{word}".
+No themes or templates match “{query}”.	אין ערכות נושא או תבניות התואמות ל-“{query}”.
+No {lang} dictionary is installed, so only common misspellings are found. Put a Hunspell .aff/.dic pair in {folder}.	מילון {lang} אינו מותקן, לכן מזוהות רק שגיאות כתיב נפוצות. הנח צמד קבצי Hunspell (.aff/.dic) בתיקייה {folder}.
+Nocturne	נוקטורן
+None	ללא
+Not Equal	לא שווה
+Not a copy of this presentation: slides are matched by position.	זה אינו עותק של המצגת הזו: שקופיות מותאמות לפי מיקום.
+Not saved yet	טרם נשמר
+Notes	הערות
+Notes\nMaster	מאסטר\nהערות
+Notes\nPage	דף\nהערות
+Notes Master	מאסטר הערות
+Notes Page	דף הערות
+Notes Pages	דפי הערות
+Notes Placeholders	מציינים מיקום של הערות
+Nothing to print: every slide in the range is hidden.	אין מה להדפיס: כל השקופיות בטווח מוסתרות.
+Nudge	דחיפה קלה
+Number must be a whole number from 1 to 16	המספר חייב להיות מספר שלם מ-1 עד 16
+Number of columns:	מספר עמודות:
+Number of rows:	מספר שורות:
+Number:	מספר:
+Numbered	מספור
+Numbering	מספור
+OK	אישור
+Object Color	צבע אובייקט
+Objects	אובייקטים
+Oblique bottom left	אלכסוני שמאל למטה
+Oblique bottom right	אלכסוני ימין למטה
+Oblique top left	אלכסוני שמאל למעלה
+Oblique top right	אלכסוני ימין למעלה
+Ocean	אוקיינוס
+Octagon	מתומן
+Office Compatible	תואם Office
+Offset X	היסט X
+Offset Y	קיזוז Y
+Offset bottom	קיזוז תחתון
+Offset left	קיזוז שמאלי
+Offset of duplicates and pasted objects	קיזוז של עותקים ואובייקטים מודבקים
+Offset right	קיזוז ימני
+Offset top	קיזוז עליון
+On Click	בלחיצה
+On Click of {name}	בלחיצה על {name}
+On Click of… (none)	בלחיצה על… (ללא)
+On Mouse Click	בלחיצת עכבר
+On-screen Show (16:10)	הצגה על המסך (16:10)
+Open	פתיחה
+Open Arrow	חץ פתוח
+Open Data	נתונים פתוחים
+Open Dialog	פתיחת תיבת דו-שיח
+Open Path	נתיב פתוח
+Open Recovered Presentations	פתיחת מצגות ששוחזרו
+Open a presentation from a folder (Ctrl+O)	פתיחת מצגת מתיקייה (Ctrl+O)
+Open another window on this presentation	פתיחת חלון נוסף למצגת זו
+Open as PDF Instead	פתח כ-PDF במקום
+Open file location	פתיחת מיקום הקובץ
+Opened the presentation as a PDF to print	המצגת נפתחה כ-PDF להדפסה
+Opening {name}…	פותח את {name}…
+Opens in PowerPoint and other presentation apps	נפתח ב-PowerPoint ובאפליקציות מצגות אחרות
+Opens on any device with a PDF viewer	נפתח בכל מכשיר עם מציג PDF
+Open…	פתח…
+Options	אפשרויות
+Orange	כתום
+Orbit	מסלול
+Order Objects	סידור אובייקטים
+Ordinals (1st) with superscript	מספרים סודרים (1st) עם כתב עילי
+Organization Chart	תרשים ארגוני
+Orientation	כיוון
+Orientation:	כיוון:
+Origami	אוריגמי
+Orthographic front	חזית אורתוגרפית
+Other Sound…	צליל אחר…
+Out	החוצה
+Out with Bounce	החוצה עם קפיצה
+Outer	חיצוני
+Outer shadow	צל חיצוני
+Outline	מתאר
+Outline\nView	תצוגת\nמתאר
+Outline (*.txt)	מתאר (*.txt)
+Outline (.txt)	מתאר (.txt)
+Outline View	תצוגת מתאר
+Outline/RTF (*.rtf)	מתאר/RTF (*.rtf)
+Outline/RTF (.rtf)	מתאר/RTF (.rtf)
+Outlined diamond	מעוין מתווה
+Outside Borders	גבולות חיצוניים
+Oval	אליפסה
+Oval ends	קצוות אליפטיים
+Overhead	מעל הראש
+PDF document (.pdf)	מסמך PDF (.pdf)
+PNG images (all slides)	תמונות PNG (כל השקופיות)
+PNG images (current slide)	תמונות PNG (השקופית הנוכחית)
+Page Curl	קיפול פינת הדף
+Page Number	מספר עמוד
+Page Setup…	הגדרת עמוד…
+PageDown	PageDown
+PageUp	PageUp
+Pan	הזזה
+Pane	חלונית
+Paper	נייר
+Paper size	גודל נייר
+Paragraph	פסקה
+Paragraph…	פסקה…
+Parallelogram	מקבילית
+Part of Nodalia	חלק מ-Nodalia
+Part of Nodalia. Open source under MIT OR Apache-2.0.	חלק מ-Nodalia. קוד פתוח לפי MIT OR Apache-2.0.
+Partial Circle	מעגל חלקי
+Particles In	חלקיקים פנימה
+Particles Out	חלקיקים החוצה
+Pass pictures to insert.photoAlbum	העברת תמונות אל insert.photoAlbum
+Paste	הדבקה
+Paste (⌘V)	הדבקה (⌘V)
+Paste Formatting	הדבקת עיצוב
+Paste Special	הדבקה מיוחדת
+Paste Special…	הדבקה מיוחדת…
+Paste and Match Formatting	הדבקה והתאמת עיצוב
+Paste or type an outline. Unindented lines become slide titles; tab-indented lines become bullets.	הדבק או הקלד מתאר. שורות ללא הזחה הופכות לכותרות שקופיות; שורות עם הזחה בטאב הופכות לתבליטים.
+Path	נתיב
+Pattern	תבנית
+Pattern fill	מילוי תבנית
+Pause	השהיה
+Pause animated GIF	השהיית GIF מונפש
+Peanut	בוטן
+Peek In	הצצה פנימה
+Peek Out	הצצה החוצה
+Peel Off	קילוף
+Pen	עט
+Pen Color	צבע עט
+Pen Style	סגנון עט
+Pen Weight	עובי עט
+Pencil	עיפרון
+Pencil Grayscale	עיפרון בגווני אפור
+Pentagon	מחומש
+People	אנשים
+Percent:	אחוז:
+Perspective	פרספקטיבה
+Perspective Shadow, White	צל פרספקטיבה, לבן
+Perspective above	פרספקטיבה מעל
+Perspective above left facing	פרספקטיבה מעל, פונה שמאלה
+Perspective above right facing	פרספקטיבה מעל, פונה ימינה
+Perspective below	פרספקטיבה מתחת
+Perspective contrasting left facing	פרספקטיבה מנוגדת, פונה שמאלה
+Perspective contrasting right facing	פרספקטיבה מנוגדת, פונה ימינה
+Perspective front	פרספקטיבה מלפנים
+Perspective heroic extreme left facing	פרספקטיבה הירואית, פונה שמאלה בקיצוניות
+Perspective heroic extreme right facing	פרספקטיבה הירואית, פונה ימינה בקיצוניות
+Perspective heroic left facing	פרספקטיבה הירואית, פונה שמאלה
+Perspective heroic right facing	פרספקטיבה הירואית, פונה ימינה
+Perspective left	פרספקטיבה שמאלה
+Perspective relaxed	פרספקטיבה רגועה
+Perspective relaxed moderately	פרספקטיבה רגועה במתינות
+Perspective right	פרספקטיבה ימינה
+Perspective shadow	צל פרספקטיבה
+Phone	טלפון
+Photo\nAlbum	אלבום\nתמונות
+Photo Album	אלבום תמונות
+Photo Album options	אפשרויות אלבום תמונות
+Photo Album…	אלבום תמונות…
+Photocopy	צילום
+Pick a design for this slide. Ideas are generated on your device.	בחר עיצוב לשקופית זו. רעיונות נוצרים במכשיר שלך.
+Pick a graphic; type one item per line.	בחר גרפיקה; הקלד פריט אחד בכל שורה.
+Picture	תמונה
+Picture (PNG)	תמונה (PNG)
+Picture Accent Process	תהליך תמונה מודגש
+Picture Border	גבול תמונה
+Picture Caption List	רשימת תמונות עם כיתובים
+Picture Format	עיצוב תמונה
+Picture Style Gallery	גלריית סגנונות תמונה
+Picture Styles	סגנונות תמונה
+Picture from File…	תמונה מקובץ…
+Picture layout	פריסת תמונה
+Picture left, text right	תמונה משמאל, טקסט מימין
+Picture or texture fill	מילוי בתמונה או במרקם
+Picture right, text left	תמונה מימין, טקסט משמאל
+Picture source	מקור התמונה
+Picture with Caption	תמונה עם כיתוב
+Pictures	תמונות
+Pictures are already at or below that resolution	התמונות כבר ברזולוציה זו או נמוכה ממנה
+Pictures in album	תמונות באלבום
+Pie	עוגה
+Pie chart	תרשים עוגה
+Pin	הצמדה
+Pixels	פיקסלים
+Placeholder colour	צבע מציין מיקום
+Places	מקומות
+Plaid	משבצות
+Plain	פשוט
+Plan\nBuild\nLaunch	תכנון\nבנייה\nהשקה
+Plaque	לוחית
+Plastic	פלסטיק
+Play	הפעלה
+Play Across Slides	הפעלה לאורך השקופיות
+Play Full Screen	הפעלה במסך מלא
+Play Narrations	הפעלת הקריינות
+Play animated GIF	הפעלת GIF מונפש
+Play from\nCurrent Slide	הפעלה מ\nהשקופית הנוכחית
+Play from\nStart	הפעלה מ\nההתחלה
+Play from Current Slide	הפעלה מהשקופית הנוכחית
+Play from Start	הפעלה מההתחלה
+Play or pause media	הפעלה או השהיה של מדיה
+Play the shape's media	הפעלת המדיה של הצורה
+Play this slide's animations on the canvas	הפעלת הנפשות השקופית הזו בקנבס
+Play this slide's transition	הפעלת המעבר של השקופית הזו
+Play/Pause	הפעלה/השהיה
+Play/Pause GIF	הפעלה/השהיה של GIF
+Playback	נגינה
+Plus	פלוס
+Plus In	פלוס פנימה
+Plus Out	פלוס החוצה
+Plus Sign	סימן פלוס
+Point Type	סוג נקודה
+Points	נקודות
+Polished	מלוטש
+Portrait	לאורך
+Portrait (9:16)	לאורך (9:16)
+Portrait Orientation	כיוון לאורך
+Portuguese (Brazil)	פורטוגזית (ברזיל)
+Position	מיקום
+Position Objects	מיקום אובייקטים
+Position and Size	מיקום וגודל
+Post	פוסט
+Poster Frame	מסגרת פוסטר
+Powder	אבקה
+PowerPoint Presentation (*.pptx)	מצגת PowerPoint (*.pptx)
+PowerPoint Presentation (.pptx)	מצגת PowerPoint (.pptx)
+Preferences	העדפות
+Preferences…	העדפות…
+Present	הצגה
+Presentation	מצגת
+Presentations	מצגות
+Presentations and slide shows, in pure Rust.	מצגות והצגות שקופיות, בשפת Rust טהורה.
+Presentations you open show up here. Use Open to browse for one.	מצגות שתפתח יופיעו כאן. השתמש ב"פתיחה" כדי לעיין באחת מהן.
+Presented by a speaker (full screen)	מוצגת על ידי מגיש (מסך מלא)
+Presenter	מגיש
+Presenter\nView	תצוגת\nמגיש
+Presenter View	תצוגת מגיש
+Preserve	שימור
+Preset gradients	מעברי צבע מוכנים
+Presets	הגדרות מוכנות
+Prestige	פרסטיז'
+Preview	תצוגה מקדימה
+Preview Animations	תצוגה מקדימה של הנפשות
+Previewing animations	תצוגה מקדימה של הנפשות
+Previous	הקודם
+Previous Comment	ההערה הקודמת
+Previous Page	העמוד הקודם
+Previous Slide	השקופית הקודמת
+Print	הדפסה
+Print (220 ppi): excellent quality on most printers and screens	הדפסה (220 ppi): איכות מצוינת ברוב המדפסות והמסכים
+Print All Slides	הדפסת כל השקופיות
+Print Current Slide	הדפסת השקופית הנוכחית
+Print Hidden Slides	הדפסת שקופיות מוסתרות
+Print layout	פריסת הדפסה
+Print layout:	פריסת הדפסה:
+Print on Both Sides (long edge)	הדפסה דו-צדדית (קצה ארוך)
+Print on Both Sides (short edge)	הדפסה דו-צדדית (קצה קצר)
+Print on One Side	הדפסה חד-צדדית
+Print range	טווח הדפסה
+Print them for your audience	הדפס אותן עבור הקהל שלך
+Print to Printer	הדפסה למדפסת
+Printer	מדפסת
+Printer's Own Setting	הגדרת המדפסת
+Print…	הדפסה…
+Process	תהליך
+Product Information	מידע על המוצר
+Program:	תוכנית:
+Promote	קידום
+Proofing	הגהה
+Properties	מאפיינים
+Pulse	דופק
+Punctuation	פיסוק
+Purple	סגול
+Push	דחיפה
+Put a picture in the selected node's picture placeholder	הכנס תמונה לתוך מציין המיקום לתמונה של הצומת שנבחר
+Pyramid	פירמידה
+Quarter Wedge	טריז רבעוני
+Quick\nStyles	סגנונות\nמהירים
+Quick Access Toolbar	סרגל כלים לגישה מהירה
+Quick Styles	סגנונות מהירים
+Quit	יציאה
+Radar	רדאר
+Random	אקראי
+Random Bars	פסים אקראיים
+Range, such as A1:D9 (optional):	טווח, למשל A1:D9 (אופציונלי):
+Reading\nView	תצוגת\nקריאה
+Reading View	תצוגת קריאה
+Reading the file: {n} s	קורא את הקובץ: {n} שנ'
+Recent	אחרונים
+Recolor	צביעה מחדש
+Recolor Gallery	גלריית צביעה מחדש
+Record	הקלטה
+Recording narration needs audio capture (coming soon)	הקלטת קריינות דורשת לכידת שמע (בקרוב)
+Recover Unsaved Presentations	שחזור מצגות שלא נשמרו
+Recovered Presentations	מצגות ששוחזרו
+Rectangle	מלבן
+Rectangle: Diagonal Corners Rounded	מלבן: פינות אלכסוניות מעוגלות
+Rectangle: Diagonal Corners Snipped	מלבן: פינות אלכסוניות חתוכות
+Rectangle: Rounded Corners	מלבן: פינות מעוגלות
+Rectangle: Single Corner Rounded	מלבן: פינה אחת מעוגלת
+Rectangle: Single Corner Snipped	מלבן: פינה אחת חתוכה
+Rectangle: Top Corners One Rounded and One Snipped	מלבן: פינות עליונות, אחת מעוגלת ואחת חתוכה
+Rectangle: Top Corners Rounded	מלבן: פינות עליונות מעוגלות
+Rectangle: Top Corners Snipped	מלבן: פינות עליונות חתוכות
+Rectangles	מלבנים
+Red	אדום
+Red Pen	עט אדום
+Redo	ביצוע מחדש
+Reflected Bevel, White	שיפוע מוחזר, לבן
+Reflected Rounded Rectangle	מלבן מעוגל מוחזר
+Reflection	השתקפות
+Refresh	רענון
+Regroup	קיבוץ מחדש
+Regular	רגיל
+Regular Pentagon	מחומש משוכלל
+Rehearse\nTimings	תרגול\nתזמונים
+Reject	דחייה
+Reject All ({n})	דחה הכול ({n})
+Reject Revision	דחה שינוי
+Relationship	קשר
+Relaxed inset	הזחה רגועה
+Remove	הסרה
+Remove\nBackground	הסרת\nרקע
+Remove All Animations	הסרת כל ההנפשות
+Remove All Sections	הסרת כל הקטעים
+Remove Animation	הסרת הנפשה
+Remove Background	הסרת רקע
+Remove Less (tighter)	הסרה פחות (הדוק יותר)
+Remove More (looser)	הסרה יותר (רופף יותר)
+Remove Section	הסרת קטע
+Remove Section & Slides	הסרת קטע ושקופיות
+Remove Shape	הסרת צורה
+Remove bullets and numbering	הסרת תבליטים ומספור
+Remove from Quick Access Toolbar	הסרה מסרגל הכלים לגישה מהירה
+Remove from Recent	הסר מהרשימה האחרונה
+Remove stop	הסרת נקודת עצירה
+Remove the picture style	הסרת סגנון התמונה
+Rename	שינוי שם
+Rename Layout	שינוי שם פריסה
+Rename Section	שינוי שם קטע
+Rename Section…	שינוי שם קטע…
+Rename Slide	שינוי שם שקופית
+Render Slide	הפיכת שקופית לתמונה
+Reopen	פתיחה מחדש
+Reorder Animation	סידור מחדש של הנפשה
+Reorder Objects	סידור מחדש של אובייקטים
+Repeated word	מילה חוזרת
+Replace	החלפה
+Replace All	החלפת הכול
+Replace Font	החלפת גופן
+Replace Fonts	החלפת גופנים
+Replace Fonts…	החלפת גופנים…
+Replace fractions (1/2) with fraction characters (½)	החלפת שברים (1/2) בתווי שברים (½)
+Replace straight quotes with smart quotes	החלפת מירכאות ישרות במירכאות חכמות
+Replace text as you type	החלפת טקסט בזמן ההקלדה
+Replace with:	החלפה ב:
+Replace:	החלף ב:
+Replaced {n} occurrence(s).	הוחלפו {n} מופעים.
+Replaced “{from}” with “{to}”.	“{from}” הוחלף ב-“{to}”.
+Replace…	החלפה…
+Reply	תגובה
+Reply…	תגובה…
+Report a problem or suggest an idea	דווח על בעיה או הצע רעיון
+Rescan Installed Fonts	סריקה מחדש של הגופנים המותקנים
+Reset	איפוס
+Reset 3-D	איפוס תלת-ממד
+Reset Background	איפוס רקע
+Reset Crop	איפוס חיתוך
+Reset Effects	איפוס אפקטים
+Reset Picture	איפוס תמונה
+Reset Slide	איפוס שקופית
+Reset Slide Background	איפוס רקע שקופית
+Reset Style	איפוס סגנון
+Reset to Defaults	איפוס לברירות המחדל
+Resize shape to fit text	שינוי גודל הצורה כך שתתאים לטקסט
+Resolution	רזולוציה
+Resolve	סימון כ"נפתר"
+Resolve Thread	סימון השרשור כנפתר
+Restore	שחזור
+Resume	המשך
+Reuse Slides	שימוש חוזר בשקופיות
+Reuse Slides (Keep Source Formatting)…	שימוש חוזר בשקופיות (שמירה על עיצוב המקור)…
+Reuse Slides needs the desktop app	שימוש חוזר בשקופיות דורש את אפליקציית שולחן העבודה
+Reuse Slides…	שימוש חוזר בשקופיות…
+Reveal	חשיפה
+Revert	החזרה למצב השמור
+Review	סקירה
+Revisions	שינויים
+Rewind after Playing	החזרה לאחור לאחר ההפעלה
+Ribbon Tab	כרטיסיית סרט
+Ribbon: Curved and Tilted Down	סרט: מעוקל ומוטה למטה
+Ribbon: Curved and Tilted Up	סרט: מעוקל ומוטה למעלה
+Ribbon: Left-Right Fold	סרט: קיפול שמאל-ימין
+Ribbon: Tilted Down	סרט: מוטה למטה
+Ribbon: Tilted Up	סרט: מוטה למעלה
+Riblet	ריבלט
+Right	ימין
+Right Border	גבול ימני
+Right Brace	סוגריים מסולסלים ימניים
+Right Bracket	סוגריים מרובעים ימניים
+Right Down	ימינה למטה
+Right Tab	טאב ימני
+Right Triangle	משולש ישר זווית
+Right Up	ימינה למעלה
+Right-click any ribbon button to add it.	לחץ לחיצה ימנית על כל לחצן בסרט כדי להוסיפו.
+Right-to-Left Text Direction	כיוון טקסט מימין לשמאל
+Ring Inside	טבעת פנימה
+Ring Outside	טבעת החוצה
+Ripple	אדווה
+Rise Up	עלייה למעלה
+Rotate	סיבוב
+Rotate Left	סיבוב שמאלה
+Rotate Left 90°	סיבוב שמאלה ב-90°
+Rotate Right	סיבוב ימינה
+Rotate Right 90°	סיבוב ימינה ב-90°
+Rotate all text 270°	סיבוב כל הטקסט ב-270°
+Rotate all text 90°	סיבוב כל הטקסט ב-90°
+Rotate with shape	סיבוב עם הצורה
+Rotated, White	מסובב, לבן
+Rotation	סיבוב
+Rotation (°):	סיבוב (°):
+Rotation {rot}°, brightness {brightness}, contrast {contrast}	סיבוב {rot}°, בהירות {brightness}, ניגודיות {contrast}
+Round	עגול
+Round Dot	נקודה עגולה
+Rounded	מעוגל
+Rounded Diagonal Corner, White	פינה אלכסונית מעוגלת, לבן
+Ruler	סרגל
+Run program:	הפעל תוכנית:
+S Curve 1	עקומת S 1
+S Curve 2	עקומת S 2
+Sample deck: Northern Lights	מצגת לדוגמה: זוהר הצפון
+Sandstone	אבן חול
+Saturation	רוויה
+Saturation {n}%	רוויה {n}%
+Save	שמירה
+Save As	שמירה בשם
+Save As…	שמור בשם…
+Save AutoRecover Information	שמירת מידע לשחזור אוטומטי
+Save AutoRecover information every	שמירת מידע לשחזור אוטומטי כל
+Save as Template…	שמירה כתבנית…
+Save as type	שמירה כסוג
+Save to Data	שמירה בנתונים
+Save to the page	שמירה לדף
+Saved	נשמר
+Saved {name}	{name} נשמר
+Saved {path}	נשמר {path}
+Saving a copy needs a file picker, which this window doesn't have.	שמירת עותק דורשת בוחר קבצים, שאין לחלון זה.
+Scale Height	קנה מידה לגובה
+Scale Width	קנה מידה לרוחב
+Scale X	קנה מידה X
+Scale Y	קנה מידה Y
+Scale height	קנה מידה לגובה
+Scale height (%):	קנה מידה לגובה (%):
+Scale width	קנה מידה לרוחב
+Scale width (%):	קנה מידה לרוחב (%):
+Scatter	פיזור
+Scheme name	שם הסכמה
+ScreenTip:	תיאור מסך:
+Screenshot	צילום מסך
+Screenshot (not available yet)	צילום מסך (עדיין לא זמין)
+Scribble	שרבוט
+Scroll ribbon left	גלילת רצועת הכלים שמאלה
+Scroll ribbon right	גלילת רצועת הכלים ימינה
+Scroll: Horizontal	גלילה: אופקית
+Scroll: Vertical	גלילה: אנכית
+Search	חיפוש
+Search commands	חפש פקודות
+Search commands  Ctrl+Shift+P	חיפוש פקודות  Ctrl+Shift+P
+Search commands  ⇧⌘P	חיפוש פקודות  ⇧⌘P
+Search commands…	חיפוש פקודות…
+Search for a file	חיפוש קובץ
+Search for a word	חיפוש מילה
+Search for themes and templates	חיפוש ערכות נושא ותבניות
+Search icons	חיפוש סמלים
+Search shortcuts	חפש קיצורים
+Seconds per slide:	שניות לשקופית:
+Seconds per slide: enter {min} to {max}	שניות לשקופית: הזן ערך מ-{min} עד {max}
+Section	קטע
+Section Header	כותרת קטע
+Section Zoom	הגדלת קטע
+Seek	דילוג לנקודה
+Segment Type	סוג מקטע
+Segmented Cycle	מחזור מקוטע
+Segmented Pyramid	פירמידה מקוטעת
+Select	בחירה
+Select All	בחירת הכול
+Select All Text	בחירת כל הטקסט
+Select Cells	בחירת תאים
+Select None	ביטול הבחירה
+Select Objects	בחירת אובייקטים
+Select Paragraph	בחירת פסקה
+Select Slide Range	בחירת טווח שקופיות
+Select Slides	בחירת שקופיות
+Select Text	בחירת טקסט
+Select Word	בחירת מילה
+Select a Diagram graphic to edit its text.	בחר גרפיקה של דיאגרמה כדי לערוך את הטקסט שלה.
+Select a chart first.	בחר תחילה תרשים.
+Select a picture to rotate it or change brightness and contrast	בחר תמונה כדי לסובב אותה או לשנות את הבהירות והניגודיות
+Select a shape to format it.	בחר צורה כדי לעצב אותה.
+Select a word on the slide, or type one above.	בחר מילה בשקופית, או הקלד מילה למעלה.
+Select an object on the slide and add an animation from the Animations tab.	בחר אובייקט בשקופית והוסף הנפשה מכרטיסיית ההנפשות.
+Selected text	הטקסט שנבחר
+Selection	בחירה
+Selection\nPane	חלונית\nהבחירה
+Selection Pane…	חלונית הבחירה…
+Send\nBackward	שליחה\nלאחור
+Send Backward	שליחה לאחור
+Send to Back	שליחה לתחתית הערימה
+Sent to the default printer	נשלח למדפסת ברירת המחדל
+Sent to {printer}	נשלח אל {printer}
+Sentence case.	אות גדולה בתחילת משפט.
+Sepia	ספיה
+Set	הגדרה
+Set Text	הגדרת טקסט
+Set Transparent Color	הגדרת צבע שקוף
+Set Transparent Color: click the colour in the picture (Esc cancels)	הגדרת צבע שקוף: לחץ על הצבע בתמונה (Esc מבטל)
+Set Up\nSlide Show	הגדרת\nהצגת שקופיות
+Set Up Show…	הגדרת הצגה…
+Set Up Slide Show	הגדרת הצגת שקופיות
+Set Up Slide Show…	הגדרת הצגת שקופיות…
+Set Zoom	הגדרת זום
+Set as Default Shape	הגדרה כצורת ברירת מחדל
+Settings	הגדרות
+Several slides on each page of a PDF	כמה שקופיות בכל עמוד של PDF
+Shading	הצללה
+Shadow	צל
+Shape	צורה
+Shape\nStyles	סגנונות\nצורה
+Shape Effects	אפקטים לצורה
+Shape Fill	מילוי צורה
+Shape Format	עיצוב צורה
+Shape Gallery	גלריית צורות
+Shape Outline	קו מתאר של צורה
+Shape {n}	צורה {n}
+Shapes	צורות
+Share	שיתוף
+Sheet (optional):	גיליון (אופציונלי):
+Shingle	רעפים
+Show	הצגה
+Show\nComments	הצגת\nהערות
+Show All	הצג הכול
+Show Media Controls	הצגת בקרי מדיה
+Show Slide	הצגת שקופית
+Show smart guides	הצגת קווי עזר חכמים
+Show the Start screen when Lámina starts	הצגת מסך הפתיחה בעת הפעלת Lámina
+Show thumbnails of recent files	הצגת תמונות ממוזערות של קבצים אחרונים
+Show type	סוג הצגה
+Show without animation	הצגה ללא הנפשה
+Show without narration	הצגה ללא קריינות
+Show/Hide	הצגה/הסתרה
+Shred	קיצוץ
+Shrink & Turn	כיווץ וסיבוב
+Shrink text on overflow	כיווץ הטקסט בעת חריגה
+Sides	צלעות
+Simple Fill	מילוי פשוט
+Simple Frame, Black	מסגרת פשוטה, שחור
+Simple Frame, White	מסגרת פשוטה, לבן
+Simple, white	פשוט, לבן
+Sine Wave	גל סינוסי
+Single	יחיד
+Single Left	בודד שמאלה
+Single Right	בודד ימינה
+Sink Down	שקיעה למטה
+Size	גודל
+Size & Properties	גודל ומאפיינים
+Size (% of text):	גודל (% מהטקסט):
+Size and Position	גודל ומיקום
+Size and Position…	גודל ומיקום…
+Size:	גודל:
+Slant Down	נטייה כלפי מטה
+Slant Up	נטייה כלפי מעלה
+Slate	צפחה
+Slide	שקופית
+Slide\nMaster	מאסטר\nשקופיות
+Slide\nNumber	מספר\nשקופית
+Slide\nSize	גודל\nשקופית
+Slide\nSorter	מיון\nשקופיות
+Slide Image	תמונת שקופית
+Slide Master	מאסטר שקופיות
+Slide Number	מספר שקופית
+Slide Show	הצגת שקופיות
+Slide Size	גודל שקופית
+Slide Sorter	מיון שקופיות
+Slide Zoom	זום לשקופית
+Slide background fill	מילוי רקע שקופית
+Slide inserted after {slide}	שקופית הוכנסה אחרי {slide}
+Slide number	מספר שקופית
+Slide text	טקסט שקופית
+Slide timings recorded.	תזמוני השקופיות נרשמו.
+Slide title	כותרת שקופית
+Slide {n}	שקופית {n}
+Slide {n} changed	שקופית {n} שונתה
+Slide {n} deleted	שקופית {n} נמחקה
+Slide {n} of {total}	שקופית {n} מתוך {total}
+Slide {n}: {issue}{name}	שקופית {n}: {issue}{name}
+Slide {n}: “{word}”	שקופית {n}: “{word}”
+Slide {slide}   Total {total}	שקופית {slide}   סה"כ {total}
+Slides	שקופיות
+Slides (e.g. 1,3,5):	שקופיות (למשל 1,3,5):
+Slides Per\nPage: {n}	שקופיות\nבעמוד: {n}
+Slides from Outline	שקופיות מתוך מתאר
+Slides from Outline…	שקופיות מתוך מתאר…
+Slides per page	שקופיות בעמוד
+Slides sized for:	גודל השקופיות מתאים ל:
+Slides:	שקופיות:
+Slides: choose a range from 1 to {n}	שקופיות: בחר טווח מ-1 עד {n}
+Slide…	שקופית…
+Slope	שיפוע
+Small	קטן
+Small (640 px wide)	קטן (רוחב 640 פיקסלים)
+Small caps	אותיות רישיות קטנות
+Small checkerboard	לוח משבצות קטן
+Small confetti	קונפטי קטן
+Small grid	רשת קטנה
+SmartArt Design	עיצוב SmartArt
+Smiley Face	פרצוף מחייך
+Smooth Corners	פינות חלקות
+Smooth Point	נקודה חלקה
+Smoothly	בצורה חלקה
+Smoothly From Left	בצורה חלקה משמאל
+Smoothly From Right	בצורה חלקה מימין
+Snap	הצמדה
+Snap objects to grid	הצמדת אובייקטים לרשת
+Snap objects to other objects	הצמדת אובייקטים לאובייקטים אחרים
+Snip Diagonal Corner, White	פינה אלכסונית חתוכה, לבן
+Soft	רך
+Soft Edge Oval	אליפסה עם קצוות רכים
+Soft Edge Rectangle	מלבן עם קצוות רכים
+Soft Edges	קצוות רכים
+Soft edge	קצה רך
+Soft round	עגול רך
+Softmetal	מתכת רכה
+Solid	מוצק
+Solid diamond	מעוין מלא
+Solid fill	מילוי אחיד
+Solid line	קו מלא
+Sound	צליל
+Sound:	צליל:
+Source code	קוד מקור
+Source on GitHub	המקור ב-GitHub
+Space	רווח
+Spacing	ריווח
+Spacing (in):	מרווח (אינץ'):
+Spacing (pt):	ריווח (נק'):
+Spacing after	מרווח אחרי
+Spacing after must be a number	המרווח אחרי חייב להיות מספר
+Spacing before	מרווח לפני
+Spacing before must be a number	המרווח לפני חייב להיות מספר
+Spacing must be from 0 to 22 inches	המרווח חייב להיות בין 0 ל-22 אינץ'
+Spanish (Mexico)	ספרדית (מקסיקו)
+Spanish (Spain)	ספרדית (ספרד)
+Special	מיוחד
+Special indent must be a number of inches	ההזחה המיוחדת חייבת להיות מספר באינצ'ים
+Specify the company	ציין את החברה
+Specify the subject	ציין את הנושא
+Speech Bubble: Oval	בועת דיבור: אליפסה
+Speech Bubble: Rectangle	בועת דיבור: מלבן
+Speech Bubble: Rectangle with Corners Rounded	בועת דיבור: מלבן עם פינות מעוגלות
+Spelling	איות
+Spelling Dictionary	מילון איות
+Spelling is checked for languages marked (dictionary).	איות נבדק לשפות שסומנו (מילון).
+Sphere	כדור
+Spin	סיבוב
+Spinner	מסובב
+Spiral Left	ספירלה שמאלה
+Spiral Right	ספירלה ימינה
+Split	פיצול
+Split\nCells	פיצול\nתאים
+Split Cells	פיצול תאים
+Spreadsheet file:	קובץ גיליון אלקטרוני:
+Spring	קפיץ
+Square	ריבוע
+Square (1:1)	ריבוע (1:1)
+Square Dot	נקודות מרובעות
+Stacked	מוערם
+Stacked Area	שטח מוערם
+Stacked Bar	פסים מוערמים
+Stacked Column	עמודות מוערמות
+Stacked Line	קו מוערם
+Stacked Venn	ונן מוערם
+Stairs Down	מדרגות למטה
+Standard (4:3)	רגיל (4:3)
+Standard Colors	צבעים סטנדרטיים
+Star	כוכב
+Star: 10 Points	כוכב 10 קודקודים
+Star: 12 Points	כוכב 12 קודקודים
+Star: 16 Points	כוכב 16 קודקודים
+Star: 24 Points	כוכב 24 קודקודים
+Star: 32 Points	כוכב 32 קודקודים
+Star: 4 Points	כוכב 4 קודקודים
+Star: 5 Points	כוכב 5 קודקודים
+Star: 6 Points	כוכב 6 קודקודים
+Star: 7 Points	כוכב 7 קודקודים
+Star: 8 Points	כוכב 8 קודקודים
+Stars and Banners	כוכבים ורצועות
+Start	התחלה
+Start After Previous	התחלה אחרי הקודם
+Start Automatically	התחלה אוטומטית
+Start On Click	התחלה בלחיצה
+Start With Previous	התחלה עם הקודם
+Start at:	התחלה ב:
+Start from Beginning	התחלה מההתחלה
+Start time (s):	זמן התחלה (שנ'):
+Start:	התחלה:
+Start: {start}s, End: {end}s	התחלה: {start} שנ', סיום: {end} שנ'
+Starter Templates	תבניות התחלה
+Stealth	סמוי
+Stealth end	סיום סמוי
+Step Up Process	תהליך מדורג עולה
+Still opening {name}	עדיין פותח את {name}
+Stock	מניות
+Stop	עצירה
+Stop Editing Text	סיום עריכת טקסט
+Stop color	צבע עצירה
+Stopped opening {name}	הפתיחה של {name} הופסקה
+Straight Point	נקודה ישרה
+Straight Segment	מקטע ישר
+Strikethrough	קו חוצה
+Strips	רצועות
+Strips In	רצועות פנימה
+Strips Out	רצועות החוצה
+Style {n}	סגנון {n}
+Subject	נושא
+Subscript	כתב תחתי
+Subtle	עדין
+Subtle Effect	אפקט עדין
+Summary Zoom	זום סיכום
+Sun	שמש
+Sunburst	שמש זורחת
+Sunrise	זריחה
+Sunset	שקיעה
+Superscript	כתב עילי
+Surface	משטח
+Swedish	שוודית
+Switch	החלפה
+Swivel	סיבוב
+Swoosh	סוויש
+Symbol	סמל
+System	מערכת
+Tab	טאב
+Tab stop position (in):	מיקום טאב (אינץ'):
+Tab stops:	טאבים:
+Table	טבלה
+Table Design	עיצוב טבלה
+Table Eraser	מחק טבלה
+Table List	רשימת טבלה
+Table Style Options	אפשרויות סגנון טבלה
+Table Styles	סגנונות טבלה
+Table…	טבלה…
+Tabs	טאבים
+Tabs…	טאבים…
+Tags	תגיות
+Target	יעד
+Task Pane	חלונית משימות
+Teardrop	טיפה
+Teeter	נדנדה
+Templates	תבניות
+Terrazzo	טרצו
+Text	טקסט
+Text\nBox	תיבת\nטקסט
+Text\nPane	חלונית\nטקסט
+Text Box	תיבת טקסט
+Text Box Margins	שוליים של תיבת טקסט
+Text Cycle	מחזור טקסט
+Text Direction	כיוון טקסט
+Text Effects	אפקטים של טקסט
+Text Fill	מילוי טקסט
+Text Highlight Color	צבע סימון טקסט
+Text Options	אפשרויות טקסט
+Text Outline	קו מתאר של טקסט
+Text Pane	חלונית טקסט
+Text Shadow	צל טקסט
+Text Transform	טרנספורמציה של טקסט
+Text Transparency	שקיפות טקסט
+Text above, title at the foot	טקסט מעל, כותרת בתחתית
+Text box:	תיבת טקסט:
+Text boxes have no picture options	לתיבות טקסט אין אפשרויות תמונה
+Text color 2	צבע טקסט 2
+Text color 2 Dark	צבע טקסט 2 כהה
+Text color 2 Light	צבע טקסט 2 בהיר
+Text is longer than 400 characters	הטקסט ארוך מ-400 תווים
+Text ruler	סרגל טקסט
+Text/Background - Dark 1	טקסט/רקע - כהה 1
+Text/Background - Dark 2	טקסט/רקע - כהה 2
+Text/Background - Light 1	טקסט/רקע - בהיר 1
+Text/Background - Light 2	טקסט/רקע - בהיר 2
+Text: {text}	טקסט: {text}
+That file is empty	הקובץ הזה ריק
+That picture is larger than 32 MB	התמונה הזו גדולה מ-32 MB
+The Eyedropper takes colours from a slide	הטפטפת לוקחת צבעים משקופית
+The current slide as a compressed picture	השקופית הנוכחית כתמונה דחוסה
+The current slide as a picture	השקופית הנוכחית כתמונה
+The picture list is invalid	רשימת התמונות אינה תקינה
+The presentation has no sections. Add one with Home › Section.	למצגת אין קטעים. הוסף קטע עם בית › קטע.
+The presentation keeps its own file	המצגת שומרת על הקובץ שלה
+The slide titles and bullet text as plain text	כותרות השקופיות וטקסט התבליטים כטקסט רגיל
+The slide titles and bullet text for word processors	כותרות השקופיות וטקסט התבליטים לעורכי טקסט
+The spelling check is complete. No issues found.	בדיקת האיות הושלמה. לא נמצאו בעיות.
+The web build inserts album pictures from data passed to insert.photoAlbum	גרסת הרשת מוסיפה תמונות אלבום מנתונים שהועברו אל insert.photoAlbum
+Theme Colors	צבעי ערכת נושא
+Theme Gallery	גלריית ערכות נושא
+Themes	ערכות נושא
+Themes (whole presentation)	ערכות נושא (כל המצגת)
+There are no unsaved changes.	אין שינויים שלא נשמרו.
+There are no unsaved presentations to recover	אין מצגות שלא נשמרו שאפשר לשחזר
+Thesaurus	אוצר מילים
+Thick Matte, Black	מט עבה, שחור
+Thick Thin	עבה דק
+Thin Thick	דק עבה
+This Document	המסמך הזה
+This presentation has never been saved.	מצגת זו מעולם לא נשמרה.
+This presentation has no custom shows (Slide Show ▸ Custom Slide Show).	למצגת זו אין הצגות מותאמות אישית (הצגת שקופיות ▸ הצגת שקופיות מותאמת אישית).
+This presentation has unsaved changes. Revert goes back to the saved file.	למצגת זו יש שינויים שלא נשמרו. שחזור יחזיר את הקובץ השמור.
+This slide has no animations	לשקופית זו אין הנפשות
+Thought Bubble: Cloud	בועת מחשבה: ענן
+Three a page leaves lines for notes	שלושה בעמוד, עם שורות להערות
+Three pt	3 נק'
+Through Black	דרך שחור
+Through Black From Left	דרך שחור משמאל
+Through Black From Right	דרך שחור מימין
+Thumbs up	אגודל למעלה
+Tick at least one slide to insert	סמן לפחות שקופית אחת להוספה
+Tight	צמוד
+Tile picture as texture	ריצוף התמונה כמרקם
+Time	זמן
+Timer	טיימר
+Timing	תזמון
+Timing bar {n}	סרגל זמנים {n}
+Title	כותרת
+Title Only	כותרת בלבד
+Title Slide	שקופית כותרת
+Title and Content	כותרת ותוכן
+Title and Vertical Text	כותרת וטקסט אנכי
+Title column beside the text	עמודת כותרת לצד הטקסט
+Titled Matrix	מטריצה עם כותרת
+To	אל
+To Bottom	לתחתית
+To Bottom-Left	לתחתית-שמאל
+To Bottom-Right	לתחתית-ימין
+To Left	שמאלה
+To Right	ימינה
+To Top	לראש
+To Top-Left	לראש-שמאל
+To Top-Right	לראש-ימין
+To slide:	לשקופית:
+Top	למעלה
+Top Border	גבול עליון
+Top Left	שמאל עליון
+Top Left Corner	פינה שמאלית עליונה
+Top Right	ימין עליון
+Top bevel	שיפוע עליון
+Top left	שמאל עליון
+Top right	ימין עליון
+Total Row	שורת סיכום
+Transform	טרנספורמציה
+Transition	מעבר
+Transition Gallery	גלריית מעברים
+Transitions	מעברים
+Translate	תרגום
+Translation needs a language model (not bundled)	התרגום דורש מודל שפה (לא כלול)
+Translucent powder	אבקה שקופה
+Transparency	שקיפות
+Transparent background	רקע שקוף
+Trapezoid	טרפז
+Trapezoid List	רשימת טרפזים
+Trapezoid: Uneven Sides	טרפז: צלעות לא שוות
+Treemap	מפת עצים
+Trellis	סורג
+Trend	מגמה
+Triangle	משולש
+Trigger	טריגר
+Trim	חיתוך
+Trim Media	חיתוך מדיה
+Triple	קו משולש
+Turns	סיבובים
+Two Content	שני תכנים
+Two pt	2 נק'
+Type	סוג
+Type Text	הקלדת טקסט
+Type an equation in linear form (e.g. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).	הקלד משוואה בצורה ליניארית (למשל a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).
+Type and organise the diagram's text	הקלד וארגן את טקסט התרשים
+Type the text for the new text box	הקלד את הטקסט לתיבת הטקסט החדשה
+Type your text here	הקלד את הטקסט כאן
+UPPERCASE	אותיות גדולות
+Uncover	חשיפה
+Underline	קו תחתון
+Undo	ביטול
+Undo levels	רמות ביטול
+Ungroup	ביטול קיבוץ
+Unlock	בטל נעילה
+Unsaved presentations are kept so they can be recovered after a crash.	מצגות שלא נשמרו נשמרות כדי שאפשר יהיה לשחזר אותן אחרי קריסה.
+Up	למעלה
+Update	עדכון
+Update automatically	עדכון אוטומטי
+Update from\nSource	עדכון מ\nמקור
+Update from Source	עדכון מהמקור
+Upward diagonal	אלכסון כלפי מעלה
+Use Destination Theme	שימוש בערכת נושא של היעד
+Use Timings	שימוש בתזמונים
+Use the desktop's	השתמש בזה של שולחן העבודה
+Use timings, if present	שימוש בתזמונים, אם קיימים
+User	משתמש
+Users	משתמשים
+Variant Gallery	גלריית וריאנטים
+Variants	וריאנטים
+Version {version}	גרסה {version}
+Version, links and licence.	גרסה, קישורים ורישיון.
+Vertical (in):	אנכי (אינץ'):
+Vertical Box List	רשימת תיבות אנכית
+Vertical Bullet List	רשימת תבליטים אנכית
+Vertical Figure 8	דמות 8 אנכית
+Vertical In	פנימה אנכית
+Vertical Out	החוצה אנכית
+Vertical Picture List	רשימת תמונות אנכית
+Vertical Process	תהליך אנכי
+Vertical Title and Text	כותרת וטקסט אנכיים
+Vertical alignment	יישור אנכי
+Very Loose	רווח רחב מאוד
+Very Tight	רווח צר מאוד
+Very loose	רחב מאוד
+Very tight	צפוף מאוד
+Video	וידאו
+Video from File…	וידאו מקובץ…
+View	תצוגה
+Volume	עוצמת קול
+Vortex	מערבולת
+Warm matte	מט חם
+Warning	אזהרה
+Warp	עיוות
+Washout	דהוי
+Waterfall	מפל
+Wave	גל
+Wave 1	גל 1
+Wave 2	גל 2
+Wave 4	גל 4
+Wavy	מתפתל
+Weave	שזירה
+Web (150 ppi): good for web pages and projectors	אינטרנט (150 ppi): מתאים לדפי אינטרנט ולמקרנים
+Web Page or File	דף אינטרנט או קובץ
+Wedge	טריז
+Weight	משקל
+Wheel	גלגל
+White	לבן
+White Outline	קו מתאר לבן
+White on	לבן על
+Whole presentation	כל המצגת
+Wide	רחב
+Wide downward diagonal	אלכסון רחב כלפי מטה
+Wide upward diagonal	אלכסון רחב כלפי מעלה
+Widescreen (13.333x7.5 in)	מסך רחב (13.333x7.5 אינץ')
+Widescreen (16:9)	מסך רחב (16:9)
+Width	רוחב
+Width (in):	רוחב (אינץ'):
+Width (pixels):	רוחב (פיקסלים):
+Width ({abbr}):	רוחב ({abbr}):
+Width:	רוחב:
+Width: 	רוחב:
+Width: enter {min} to {max} pixels	רוחב: הזן {min} עד {max} פיקסלים
+Wind	רוח
+Window	חלון
+Window controls	פקדי חלון
+Window controls:	פקדי חלון:
+Window title bar	שורת הכותרת של החלון
+Wipe	מחיקה
+With	עם
+With Previous	עם הקודם
+With:	עם:
+Words	מילים
+Wrap Text in Shape	גלישת טקסט בצורה
+Wrap text in shape	גלישת טקסט בצורה
+X Rotation	סיבוב X
+Y Rotation	סיבוב Y
+Yellow	צהוב
+Your changes will be lost if you don't save them.	השינויים יאבדו אם לא יישמרו.
+Your name (comments)	השם שלך (הערות)
+Your name (comments):	השם שלך (הערות):
+Z Rotation	סיבוב Z
+Zenith	זניט
+Zig zag	זיגזג
+Zoom	זום
+Zoom In	הגדלה
+Zoom Out	הקטנה
+Zoom and Rotate	זום וסיבוב
+Zoom level	רמת זום
+Zoom on	זום על
+Zoom to	זום ל
+Zoom…	זום…
+[No Sound]	[ללא קול]
+[Stop Previous Sound]	[עצירת הצליל הקודם]
+a GIF can have at most {n} slides	ל-GIF יכולות להיות לכל היותר {n} שקופיות
+a GIF can have at most {n} slides; choose a range	ל-GIF יכולות להיות לכל היותר {n} שקופיות; בחר טווח
+a dictionaries folder	תיקיית מילונים
+a master needs at least one layout	לתבנית מסטר נדרשת לפחות פריסה אחת
+a photo album holds at most 48 pictures or text boxes	אלבום תמונות מכיל לכל היותר 48 תמונות או תיבות טקסט
+a shape in a group can't be merged; ungroup it first	לא ניתן למזג צורה שבקבוצה; בטל תחילה את הקיבוץ שלה
+a shape in a group can't have its points edited; ungroup it first	לא ניתן לערוך נקודות של צורה שבקבוצה; בטל תחילה את הקיבוץ שלה
+a template is not a blank presentation	תבנית אינה מצגת ריקה
+a text box needs some text	תיבת טקסט דורשת טקסט כלשהו
+add at least one picture or text box	הוסף לפחות תמונה אחת או תיבת טקסט אחת
+already at the top level	כבר ברמה העליונה
+an outline keeps at least two points	קו מתאר שומר על שתי נקודות לפחות
+animation preview plays the current slide	תצוגה מקדימה של הנפשה מציגה את השקופית הנוכחית
+both shapes need connection sites (lines and groups have none)	לשני הצורות צריכות להיות נקודות חיבור (לקווים ולקבוצות אין כאלה)
+can't be placed: the slide has no size	לא ניתן להציב: לשקופית אין גודל
+can't delete the last column	לא ניתן למחוק את העמודה האחרונה
+can't delete the last row	לא ניתן למחוק את השורה האחרונה
+can't merge those cells	לא ניתן למזג את התאים האלה
+choose the slides (or sections) to zoom to	בחר את השקופיות (או הקטעים) שאליהם יש לזום
+command `{id}` is not available right now: {reason}	הפקודה `{id}` אינה זמינה כרגע: {reason}
+copy applies to slides	ההעתקה חלה על שקופיות
+copy shapes first to paste them as a picture	העתק קודם צורות כדי להדביק אותן כתמונה
+e.g. 1-3, 5	למשל 1-3, 5
+groups can be nested at most {n} deep	אפשר לקנן קבוצות לעומק של {n} לכל היותר
+insert failed	ההוספה נכשלה
+invalid parameters for `{id}`: {reason}	פרמטרים לא תקינים עבור `{id}`: {reason}
+key:Backspace	Backspace
+key:Delete	Delete
+key:End	End
+key:Enter	Enter
+key:Escape	Escape
+key:Home	Home
+key:PageDown	PageDown
+key:PageUp	PageUp
+key:Space	רווח
+lowercase	אותיות קטנות
+name is empty	השם ריק
+need at least two points	נדרשות לפחות שתי נקודות
+no active presentation	אין מצגת פעילה
+no animated GIF on this slide	אין GIF מונפש בשקופית זו
+no audio or video on this slide	אין שמע או וידאו בשקופית זו
+no background found: select a picture whose edges show its background	לא נמצא רקע: בחר תמונה שהשוליים שלה מציגים את הרקע
+no border to erase there	אין שם גבול למחיקה
+no comments	אין הערות
+no frame could be decoded there	לא ניתן לפענח שום מסגרת שם
+no handout master	אין תבנית לחומר למשתתפים
+no master	אין תבנית מסטר
+no matches	אין התאמות
+no media	אין מדיה
+no more comments	אין הערות נוספות
+no notes master	אין תבנית הערות
+no poster frame: {e}	אין מסגרת תצוגה: {e}
+no presentation	אין מצגת
+no presentation is open	אין מצגת פתוחה
+no presentation open	אין מצגת פתוחה
+no recovery folder is set	לא הוגדרה תיקיית שחזור
+no section	אין קטע
+no segment ends at that point	אף מקטע אינו מסתיים בנקודה הזו
+no shape	אין צורה
+no shapes selected	לא נבחרו צורות
+no slide	אין שקופית
+no slide to mark	אין שקופית לסימון
+no slide to preview	אין שקופית לתצוגה מקדימה
+no slides	אין שקופיות
+no slides to export (they are all hidden, or the presentation is empty)	אין שקופיות לייצוא (כולן מוסתרות, או שהמצגת ריקה)
+no such animation	אין הנפשה כזו
+no such cell	אין תא כזה
+no such comment	אין הערה כזו
+no such guide	אין קו עזר כזה
+no such layout	אין פריסה כזו
+no such line	אין קו כזה
+no such master	אין תבנית מסטר כזו
+no such node	אין צומת כזה
+no such path	אין נתיב כזה
+no such point	אין נקודה כזו
+no such revision	אין גרסה כזו
+no such section	אין קטע כזה
+no such segment	אין מקטע כזה
+no such shape	אין צורה כזו
+no such slide	אין שקופית כזו
+no table there	אין שם טבלה
+no target shapes selected	לא נבחרו צורות יעד
+no text box	אין תיבת טקסט
+no text insertion point	אין נקודת הכנסה לטקסט
+not a Diagram graphic	לא גרפיקת דיאגרמה
+not a chart	לא תרשים
+not a font Lámina can read (or already added)	לא גופן ש-Lámina יכולה לקרוא (או שכבר נוסף)
+not a freeform	לא צורה חופשית
+not a media shape	לא צורת מדיה
+not a table	לא טבלה
+not a theme or PowerPoint file	לא קובץ ערכת נושא או PowerPoint
+not an animated GIF	לא GIF מונפש
+not comparing	לא בתהליך השוואה
+not editing text	לא עורך טקסט
+not ink	לא דיו
+nothing above to demote under	אין מעליו פריט שאפשר להעביר מתחתיו
+nothing selected	לא נבחר דבר
+nothing to draw	אין מה לצייר
+nothing to group	אין מה לקבץ
+nothing to print: no presentation is open	אין מה להדפיס: לא פתוחה מצגת
+nothing to redo	אין פעולה לביצוע חוזר
+nothing to regroup	אין מה לקבץ מחדש
+nothing to undo	אין פעולה לביטול
+only a segment of a closed outline can be deleted	אפשר למחוק רק מקטע של קו מתאר סגור
+only a shape with an outline has points to edit	רק לצורה עם קו מתאר יש נקודות לעריכה
+only videos have poster frames	רק לסרטונים יש מסגרות תצוגה
+open Slide Master view	פתח את תצוגת תבנית השקופית
+open View ▸ Handout Master first	פתח קודם תצוגה ▸ תבנית חומר למשתתפים
+open View ▸ Notes Master first	פתח קודם תצוגה ▸ תבנית הערות
+open a presentation first	פתח קודם מצגת
+open the presentation to compare first	פתח קודם את המצגת להשוואה
+pick animations with the Animation Painter first	בחר קודם הנפשות עם מברשת ההנפשה
+pick formatting with the Format Painter first	בחר קודם עיצוב עם מברשת העיצוב
+picking a Diagram picture needs the desktop app	בחירת תמונת דיאגרמה דורשת את אפליקציית שולחן העבודה
+picture options need a picture background	אפשרויות תמונה דורשות רקע תמונה
+place the insertion point in text first	הצב קודם את נקודת ההוספה בטקסט
+printing isn't available on the web: export a PDF with file.export and print it	הדפסה אינה זמינה ברשת: ייצא PDF עם file.export והדפס אותו
+select a Diagram graphic	בחר גרפיקת דיאגרמה
+select a layout in Slide Master view	בחר פריסה בתצוגת תבנית השקופית
+select a picture	בחר תמונה
+select a picture, or pass all: true	בחר תמונה, או העבר all: true
+select a shape	בחר צורה
+select a shape with text	בחר צורה עם טקסט
+select a table	בחר טבלה
+select a text box	בחר תיבת טקסט
+select a text box on the slide	בחר תיבת טקסט בשקופית
+select an animated shape first	בחר קודם צורה מונפשת
+select one shape	בחר צורה אחת
+select text or a shape	בחר טקסט או צורה
+select two or more objects	בחר שני אובייקטים או יותר
+select two or more objects on the slide	בחר שני אובייקטים או יותר בשקופית
+select two or more shapes (not lines, groups, tables or charts)	בחר שתי צורות או יותר (לא קווים, קבוצות, טבלאות או תרשימים)
+shape {id} has no animations to copy	לצורה {id} אין הנפשות להעתקה
+size (pt)	גודל (נק')
+slide background fill applies to shapes and text boxes	מילוי רקע השקופית חל על צורות ותיבות טקסט
+slides use this layout	שקופיות משתמשות בפריסה זו
+tOGGLE cASE	הפיכת רישיות
+text is longer than 400 characters	הטקסט ארוך מ-400 תווים
+that cell isn't merged	התא הזה אינו ממוזג
+that photo album is no longer in this presentation	אלבום התמונות הזה כבר אינו במצגת
+that range holds no numbers to chart	הטווח הזה אינו מכיל מספרים לתרשים
+that side of the point has no handle	לצד הזה של הנקודה אין ידית
+that spot of the picture is already transparent	המקום הזה בתמונה כבר שקוף
+the album is larger than 64 MB	האלבום גדול מ-64 MB
+the equation is longer than 2000 characters	המשוואה ארוכה מ-2000 תווים
+the graphic isn't at the top of the slide	הגרפיקה אינה בראש השקופית
+the layout it was chosen for was deleted	הפריסה שנבחרה לו נמחקה
+the line doesn't divide any cell	הקו אינו מחלק אף תא
+the list is full	הרשימה מלאה
+the media data is missing	נתוני המדיה חסרים
+the object is locked	האובייקט נעול
+the outline is closed already	קו המתאר כבר סגור
+the outline is open already	קו המתאר כבר פתוח
+the pasted image is empty	התמונה שהודבקה ריקה
+the pasted image is too large	התמונה שהודבקה גדולה מדי
+the pasted image is {w}×{h} pixels; the limit is 16 megapixels	התמונה שהודבקה היא {w}×{h} פיקסלים; המגבלה היא 16 מגה-פיקסל
+the picture can't be read	לא ניתן לקרוא את התמונה
+the picture was not inserted	התמונה לא הוכנסה
+the picture's data is missing	נתוני התמונה חסרים
+the point is not on a selected picture	הנקודה אינה על תמונה שנבחרה
+the point is outside the slide	הנקודה נמצאת מחוץ לשקופית
+the presentation has unsaved changes: save it first, or pass {"discard": true} to close it without saving	למצגת יש שינויים שלא נשמרו: שמור אותה תחילה, או העבר {"discard": true} כדי לסגור אותה בלי לשמור
+the presentation has used every object id and can hold no more	למצגת נוצלו כל מזהי האובייקטים ואין בה מקום לעוד
+the presentation has {count} slides; “{part}” is outside them	למצגת יש {count} שקופיות; “{part}” מחוץ להן
+the processed picture couldn't be stored	לא ניתן לאחסן את התמונה המעובדת
+the selection is not in the text	הבחירה אינה בתוך הטקסט
+the shape has no position	לצורה אין מיקום
+the shape has no size of its own	לצורה אין גודל משלה
+the shape has no text	לצורה אין טקסט
+the shape is locked	הצורה נעולה
+the shapes could not be drawn	לא ניתן היה לצייר את הצורות
+the slide it was chosen for was deleted	השקופית שנבחרה לו נמחקה
+the slide list is not shown while editing a master	רשימת השקופיות אינה מוצגת בזמן עריכת תבנית
+the slide master it was chosen for was deleted	תבנית השקופית שנבחרה לו נמחקה
+the table is at its {n}-cell limit	הטבלה הגיעה למגבלת {n} התאים שלה
+the table is larger than {n} cells; edit refused	הטבלה גדולה מ-{n} תאים; העריכה נדחתה
+the text being edited is gone	הטקסט שנערך כבר לא קיים
+the word isn't there	המילה אינה שם
+the workbook can't be read: {e}	לא ניתן לקרוא את חוברת העבודה: {e}
+the workbook has no worksheet	לחוברת העבודה אין גיליון
+there are no slides to print: every slide in the range is hidden or the range is empty	אין שקופיות להדפסה: כל השקופיות בטווח מוסתרות או שהטווח ריק
+there are no values in that range	אין ערכים בטווח הזה
+there was no slide to put it on	לא הייתה שקופית שאפשר להציב אותה עליה
+this album holds more than the editor can carry; editing it would delete the rest	האלבום מכיל יותר ממה שהעורך יכול לשאת; עריכתו תמחק את השאר
+this format isn't available in that language	התבנית הזו אינה זמינה בשפה הזו
+this object doesn't hold text	האובייקט הזה אינו מכיל טקסט
+this picture's format can't be processed	לא ניתן לעבד את פורמט התמונה הזו
+this slide is not part of a photo album	השקופית הזו אינה חלק מאלבום תמונות
+too long	ארוך מדי
+too many guides	יותר מדי קווי עזר
+transparency needs a solid or picture background	שקיפות דורשת רקע מלא או רקע תמונה
+unknown effect	אפקט לא ידוע
+unknown layout	פריסה לא ידועה
+unknown style	סגנון לא ידוע
+updates are handled by the browser: reload the page	העדכונים מטופלים על ידי הדפדפן: טען מחדש את הדף
+{a} and {b}	{a} ו-{b}
+{a}, {b} and {c}	{a}, {b} ו-{c}
+{a}, {b}, {c} and {n} more	{a}, {b}, {c} ועוד {n}
+{cols}x{rows} Table	טבלה {cols}x{rows}
+{count} presentations	{count} מצגות
+{iw}×{ih} pixels is too large; compress the picture first	{iw}×{ih} פיקסלים גדול מדי; דחוס תחילה את התמונה
+{label} hex	{label} הקסדצימלי
+{label} must be a number	{label} חייב להיות מספר
+{label} value	ערך {label}
+{names} aren't installed on this computer. Text that uses them is shown in a similar font.	{names} אינם מותקנים במחשב הזה. טקסט שמשתמש בהם מוצג בגופן דומה.
+{names} isn't installed on this computer. Text that uses it is shown in a similar font.	{names} אינו מותקן במחשב הזה. טקסט שמשתמש בו מוצג בגופן דומה.
+{name}  (dictionary)	{name}  (מילון)
+{name} (Body)	{name} (גוף)
+{name} (Headings)	{name} (כותרות)
+{name} ({n} slides)	{name} ({n} שקופיות)
+{name} Slide Master	תבנית השקופית {name}
+{name} color	צבע {name}
+{name} has no audio	ל-{name} אין שמע
+{name} has no slides to reuse	ל-{name} אין שקופיות לשימוש חוזר
+{name} has no video	ל-{name} אין וידאו
+{name} is in a group; ungroup it first to merge it	{name} נמצא בקבוצה; בטל תחילה את הקיבוץ שלו כדי למזג אותו
+{name} is larger than 32 MB	{name} גדול מ-32 MB
+{name} is not a picture	{name} אינו תמונה
+{name} is not a sound file ({ct})	{name} אינו קובץ שמע ({ct})
+{name} is not a supported audio file ({ct})	{name} אינו קובץ שמע נתמך ({ct})
+{name} is not a supported video ({ct})	{name} אינו קובץ וידאו נתמך ({ct})
+{name} is password-protected. Lámina can't open password-protected presentations yet.	{name} מוגן בסיסמה. Lámina עדיין אינה יכולה לפתוח מצגות מוגנות בסיסמה.
+{name} needs a colour like #RRGGBB.	{name} דורש צבע בפורמט כמו #RRGGBB.
+{name} options	אפשרויות {name}
+{name} was inserted, but it can't be played ({codec} isn't supported yet)	{name} הוכנס, אך לא ניתן להפעילו ({codec} אינו נתמך עדיין)
+{name} was inserted, but it can't be played ({e})	{name} הוכנס, אך לא ניתן להפעילו ({e})
+{name} was inserted, but its video can't be played ({codec} isn't supported yet); only the audio plays	{name} הוכנס, אך לא ניתן להפעיל את הווידאו שלו ({codec} אינו נתמך עדיין); רק השמע מופעל
+{name} was not applied: the presentation it was chosen for is closed	{name} לא הוחל: המצגת שנבחרה לו סגורה
+{name} was not applied: {e}	{name} לא הוחל: {e}
+{name}: Lámina can't open this kind of file	{name}: Lámina אינה יכולה לפתוח סוג קובץ זה
+{name}: not a presentation Lámina can read	{name}: אינו מצגת ש-Lámina יכולה לקרוא
+{name}: reading the file stopped unexpectedly	{name}: קריאת הקובץ נעצרה באופן בלתי צפוי
+{name}: the picture can't be read	{name}: לא ניתן לקרוא את התמונה
+{n} Column	עמודה {n}
+{n} Columns	{n} עמודות
+{n} of {total}	{n} מתוך {total}
+{n} pictures or media files in this presentation couldn't be read and are empty.	{n} תמונות או קובצי מדיה במצגת זו לא נקראו ורקים.
+{n} slides at {w}×{h} is too large for a GIF; choose a smaller size or fewer slides	{n} שקופיות בגודל {w}×{h} גדולות מדי ל-GIF; בחר גודל קטן יותר או פחות שקופיות
+{n} slides in this file couldn't be read and were left out.	{n} שקופיות בקובץ זה לא נקראו והושמטו.
+{n} slides per page	{n} שקופיות בעמוד
+{path} was not loaded	{path} לא נטען
+{path} — this file can't be found	{path} — לא ניתן למצוא קובץ זה
+{path}: not a regular file	{path}: אינו קובץ רגיל
+{r} pt glow	זוהר {r} נק'
+{r} pt soft edges	קצוות רכים {r} נק'
+{style} - Accent {n}	{style} - הדגשה {n}
+{tab} (click to change)	{tab} (לחץ כדי לשנות)
+{when} · Resolved	{when} · נפתר
+“{from}” isn't used explicitly.	“{from}” אינו בשימוש במפורש.
+“{name}” is not available yet.	“{name}” אינו זמין עדיין.
+“{text}” isn't a valid slide range: use numbers and ranges such as 1-3, 5	“{text}” אינו טווח שקופיות תקין: השתמש במספרים וטווחים כמו 1-3, 5
+■ Stop	■ עצירה
+▶ Play All	▶ הפעל הכול
+▶ Play From	▶ הפעל מ-

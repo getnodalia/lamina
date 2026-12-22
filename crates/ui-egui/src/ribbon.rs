@@ -373,26 +373,14 @@ pub fn pretty_shortcut(s: &str) -> String {
     } else {
         s.replace("Cmd+", "Ctrl+")
     };
-    if crate::i18n::current() == crate::i18n::Language::Es { s.split('+').map(spanish_key).collect::<Vec<_>>().join("+") } else { s }
+    if crate::i18n::current() == crate::i18n::Language::En { s } else { s.split('+').map(local_key).collect::<Vec<_>>().join("+") }
 }
 
-/// The name of a key on a Spanish keyboard; the modifier glyphs a Mac shortcut starts with stay put.
-fn spanish_key(part: &str) -> String {
+/// The name of a key on the interface language's keyboard; the modifier glyphs a Mac shortcut starts with stay put.
+fn local_key(part: &str) -> String {
     let at = part.find(|c: char| !"⌘⇧⌥⌃".contains(c)).unwrap_or(part.len());
     let (glyphs, key) = part.split_at(at);
-    let key = match key {
-        "Backspace" => "Retroceso",
-        "Delete" => "Supr",
-        "Enter" => "Intro",
-        "Escape" => "Esc",
-        "PageUp" => "Re Pág",
-        "PageDown" => "Av Pág",
-        "Home" => "Inicio",
-        "End" => "Fin",
-        "Space" => "Espacio",
-        other => other,
-    };
-    format!("{glyphs}{key}")
+    format!("{glyphs}{}", crate::i18n::key_name(key))
 }
 
 fn scheme(app: &SlideApp) -> lamina_color::ColorScheme {
