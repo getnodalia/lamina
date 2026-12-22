@@ -60,7 +60,7 @@ Calibration is the same as for the full number (see [docs/target-app-parity.md](
 `.pptx`, present, add tables and charts, share as PDF, review. Core workflows work end to end (build a deck, open and save `.pptx`, present with
 transitions, animations, media and presenter view, export PDF), but depth, fidelity and polish
 have known gaps, and PPTX has never been tested on a corpus of real decks. Beta needs ~75% ready
-and no blocking gap in `.pptx`: the real-deck corpus, the round-trip losses (#70, #74),
+and no blocking gap in `.pptx`: the real-deck corpus, the round-trip loss (#70),
 EMF/SVG pictures, the data-loss and startup-crash bugs (#60, #40, #59) and the beta list in
 [docs/roadmap.md](docs/roadmap.md).
 
@@ -137,7 +137,7 @@ Ranked; detail and the full beta plan in [docs/roadmap.md](docs/roadmap.md).
 2. **PPTX on real decks:** the owned corpus now round-trips comments, links and actions, custom
    shows, rotated groups, inherited placeholders, text effects and body layout, theme effects,
    fills, bevels, connectors, tables, charts, animations, media, sections, masters, 3-D models
-   and animation bounce end. Still open: a corpus of real decks, #70, #74, EMF+ records,
+   and animation bounce end. Still open: a corpus of real decks, #70, EMF+ records,
    MicroType Express font subsets and SVG. 36–64 h.
 3. **Localization:** catalog, system language (#15), zh-Hans, es, fr, de, ja with IME. 27–46 h.
 4. **Output:** vector PDF, printing. 10–16 h.
@@ -155,6 +155,7 @@ app's JSON control channel (`lamina --control PORT`).
 | Date | What landed |
 |---|---|
 | 2026-12-21 | 0.19.0: Preferences gain View and Slide Show panes, the shape of new slides and the length of the recent list. Scores unchanged |
+| 2026-12-21 | 0.18.1: a video or sound keeps Start Automatically, Play Across Slides and Rewind after Playing when saved as PPTX (#74): a Play effect that opens the slide, `numSld` and the media node's `fill`. A Play effect that waits for a click, a delay or another effect stays in the Animation Pane. Evidence: `media_timing` tests, saved and opened twice; `lamina-pptx` and `lamina-engine` suites on Linux. Not opened in PowerPoint; scores unchanged |
 | 2026-12-19 | 0.17.0: Preferences › General offers System, Light and Dark for the interface theme (shared `office_prefs::theme_row`); a first run follows the desktop (portal read on Linux), saved Light/Dark choices are kept. Scores unchanged. Checked with light and dark screenshots on Linux only |
 | 2026-12-17 | 0.16.0: File screen redesign shared with Celdas and Letra (`nodalia_theme::office_file`): Home shows one row of themes and leaves templates to New; Info, Save As and Export open with a summary of the presentation; filled primary and quiet buttons replace the outlined squares; Check for Issues and Revert are action cards; the print preview stands on a sunken stage. Scores unchanged. Checked with light and dark screenshots on Linux only |
 | 2026-12-17 | 0.16.0: placeholder prompts, built-in layout names and Reuse Slides follow the interface language (Spanish; before: always English on the slide and in New Slide). `RenderOpts::prompts` is the hook; the names in the file are unchanged. Evidence: `i18n::tests::placeholder_prompts_and_built_in_layout_names_have_spanish`, `the_editor_draws_placeholder_prompts_in_the_interface_language`, light and dark screenshots on Linux (cloud). Limits: only English and Spanish exist in Lámina; layout names a file brings itself are shown as written; not checked on macOS or Windows. |

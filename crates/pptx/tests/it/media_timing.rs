@@ -4,6 +4,7 @@ use std::io::{Cursor, Read, Write};
 use std::sync::Arc;
 
 use lamina_geom::Xfrm;
+use lamina_model::anim::{AnimClass, AnimStart, Animation};
 use lamina_model::{MediaClip, ShapeId, ShapeKind, defaults};
 
 fn node(tag: &str, attrs: &str, spid: u32, media: &str, ctn: &str) -> String {
@@ -116,4 +117,107 @@ fn playback_options_survive_an_export_and_import_without_animations() {
     assert_eq!(c.len(), 2);
     assert_eq!((c[0].volume, c[0].loop_play, c[0].hide_while_not_playing, c[0].full_screen), (0.6, true, true, true));
     assert_eq!((c[1].volume, c[1].loop_play, c[1].hide_while_not_playing, c[1].full_screen), (1.0, false, false, false));
+}
+
+/// A one-slide deck with one clip per `clips` entry (a sound for each), and the clips' shape ids.
+fn deck(clips: Vec<MediaClip>) -> (lamina_model::Presentation, Vec<ShapeId>) {
+    let mut p = defaults::new_presentation(None);
+    let mut ids = vec![];
+    for clip in clips {
+        let media = p.add_media("clip.m4a", "audio/mp4", b"audio".to_vec()).expect("media");
+        let id = ShapeId(p.alloc_id().expect("id"));
+        ids.push(id);
+        Arc::make_mut(&mut p.slides[0]).shapes.push(lamina_model::Shape {
+            id,
+            name: "Clip".into(),
+            xfrm: Some(Xfrm::new(40.0, 40.0, 200.0, 100.0)),
+            kind: ShapeKind::Media(MediaClip { media, ..clip }),
+            ..Default::default()
+        });
+    }
+    (p, ids)
+}
+
+/// Save and open, twice: what the second save writes must still be what the first one did.
+fn twice(p: &lamina_model::Presentation) -> lamina_model::Presentation {
+    let once = lamina_pptx::import(&lamina_pptx::export(p).expect("export")).expect("import");
+    lamina_pptx::import(&lamina_pptx::export(&once).expect("export")).expect("import")
+}
+
+fn options(p: &lamina_model::Presentation) -> Vec<(bool, bool, bool)> {
+    p.slides[0]
+        .shapes
+        .iter()
+        .filter_map(|s| match &s.kind {
+            ShapeKind::Media(m) => Some((m.autoplay, m.play_across_slides, m.rewind)),
+            _ => None,
+        })
+        .collect()
+}
+
+fn effects(p: &lamina_model::Presentation) -> Vec<(&str, AnimStart)> {
+    p.slides[0].animations.iter().map(|a| (a.effect.as_str(), a.start)).collect()
+}
+
+fn anim(shape: ShapeId, class: AnimClass, effect: &str, start: AnimStart) -> Animation {
+    Animation { shape, class, effect: effect.into(), start, duration_ms: if class == AnimClass::Media { 0 } else { 500 }, ..Default::default() }
+}
+
+#[test]
+fn each_start_across_and_rewind_option_survives_on_its_own() {
+    let on = MediaClip { volume: 1.0, ..Default::default() };
+    let (p, _) = deck(vec![
+        MediaClip { autoplay: true, ..on.clone() },
+        MediaClip { play_across_slides: true, ..on.clone() },
+        MediaClip { rewind: true, ..on.clone() },
+        on,
+    ]);
+    let q = twice(&p);
+    assert_eq!(options(&q), [(true, false, false), (false, true, false), (false, false, true), (false, false, false)]);
+    assert_eq!(effects(&q), [], "starting automatically is the clip's option, not an effect in the Animation Pane");
+}
+
+#[test]
+fn a_clip_at_volume_zero_keeps_starting_automatically() {
+    let (p, _) = deck(vec![MediaClip { volume: 0.0, autoplay: true, ..Default::default() }]);
+    assert_eq!(options(&twice(&p)), [(true, false, false)]);
+}
+
+#[test]
+fn clips_that_start_automatically_leave_the_slides_effects_as_they_were() {
+    for start in [AnimStart::OnClick, AnimStart::WithPrevious, AnimStart::AfterPrevious] {
+        let on = MediaClip { volume: 1.0, autoplay: true, ..Default::default() };
+        let (mut p, ids) = deck(vec![on.clone(), on]);
+        Arc::make_mut(&mut p.slides[0]).animations =
+            vec![anim(ids[1], AnimClass::Entrance, "fade", start), anim(ids[0], AnimClass::Media, "pause", AnimStart::OnClick)];
+        let q = twice(&p);
+        assert_eq!(options(&q), [(true, false, false); 2]);
+        assert_eq!(effects(&q), [("fade", start), ("pause", AnimStart::OnClick)]);
+    }
+}
+
+#[test]
+fn a_play_effect_that_waits_its_turn_stays_in_the_animation_pane() {
+    let cases = [
+        // On a click.
+        (vec![AnimStart::OnClick], 0),
+        // At the start of the slide, but late.
+        (vec![AnimStart::AfterPrevious], 2000),
+    ];
+    for (starts, delay_ms) in cases {
+        let (mut p, ids) = deck(vec![MediaClip { volume: 1.0, ..Default::default() }]);
+        Arc::make_mut(&mut p.slides[0]).animations =
+            starts.iter().map(|s| Animation { delay_ms, ..anim(ids[0], AnimClass::Media, "play", *s) }).collect();
+        let q = twice(&p);
+        assert_eq!(options(&q), [(false, false, false)]);
+        assert_eq!(effects(&q), [("play", starts[0])]);
+        assert_eq!(q.slides[0].animations[0].delay_ms, delay_ms);
+    }
+    // After another effect of the slide.
+    let (mut p, ids) = deck(vec![MediaClip { volume: 1.0, ..Default::default() }]);
+    Arc::make_mut(&mut p.slides[0]).animations =
+        vec![anim(ids[0], AnimClass::Entrance, "fade", AnimStart::AfterPrevious), anim(ids[0], AnimClass::Media, "play", AnimStart::AfterPrevious)];
+    let q = twice(&p);
+    assert_eq!(options(&q), [(false, false, false)]);
+    assert_eq!(effects(&q), [("fade", AnimStart::AfterPrevious), ("play", AnimStart::AfterPrevious)]);
 }
