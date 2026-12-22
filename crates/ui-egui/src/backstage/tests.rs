@@ -585,6 +585,18 @@ fn a_missing_recent_file_does_not_hide_the_thumbnails_of_the_others() {
     let _ = std::fs::remove_dir_all(&dir);
 }
 
+/// With no presentation there is no Back row, and no empty space where it would be.
+#[test]
+fn on_the_start_screen_home_takes_the_place_of_back() {
+    let start = harness(SlideApp::new(Session::new(), Services::default()));
+    let mut over_deck = harness(new_app());
+    over_deck.get_by_label("File").click();
+    over_deck.run_steps(3);
+    // The Home row is the one in the side menu, not the page's title.
+    let home = start.query_all_by_label("Home").map(|n| n.rect()).find(|r| r.left() < 60.0).expect("Home is in the side menu");
+    assert_eq!(home.top(), over_deck.get_by_label("Back").rect().top());
+}
+
 /// The start screen is not a hidden slide: typing, pasting and IME events must not create or
 /// edit a presentation while the File-tab navigation keys still work.
 #[test]
