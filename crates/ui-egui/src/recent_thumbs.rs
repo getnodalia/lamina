@@ -14,16 +14,27 @@ thread_local! {
     static STORE: RefCell<Thumbs> = RefCell::new(Thumbs::new("lamina", std::sync::Arc::new(|path| render(path.to_str()?))));
 }
 
-/// The thumbnail of `path` (its texture and size) once it is drawn; the first call starts it.
-/// `None` while it is drawing, when the file has none, and with thumbnails off (`enabled`).
-pub(crate) fn get(ctx: &egui::Context, path: &str, enabled: bool) -> Option<(egui::TextureId, egui::Vec2)> {
+/// Turn thumbnails on or off (Preferences). Off, the pictures in memory go, so this is asked once
+/// for the whole list, never for one of its files.
+pub(crate) fn set_enabled(on: bool) {
     STORE.with(|store| {
         let mut store = store.borrow_mut();
-        if store.enabled() != enabled {
-            store.set_enabled(enabled);
+        if store.enabled() != on {
+            store.set_enabled(on);
         }
-        store.get(ctx, path)
-    })
+    });
+}
+
+/// The thumbnail of `path` (its texture and size) once it is drawn; the first call starts it.
+/// `None` while it is drawing, when the file has none or is gone, and with thumbnails off.
+pub(crate) fn get(ctx: &egui::Context, path: &str) -> Option<(egui::TextureId, egui::Vec2)> {
+    STORE.with(|store| store.borrow_mut().get(ctx, path))
+}
+
+/// How many pictures the list holds.
+#[cfg(test)]
+pub(crate) fn textures() -> usize {
+    STORE.with(|store| store.borrow().textures())
 }
 
 /// Empty the disk cache (Preferences › General › Clear thumbnail cache).

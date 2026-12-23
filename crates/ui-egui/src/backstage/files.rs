@@ -130,8 +130,10 @@ fn recent_list(app: &mut SlideApp, ui: &mut Ui, query: &str, limit: usize) {
     // With thumbnails the rows are taller and their text starts after a slide's width, for the
     // files that have none too, so the names stay in one column.
     let (row_h, text_x) = if thumbnails { (54.0, 88.0) } else { (44.0, 44.0) };
+    crate::recent_thumbs::set_enabled(thumbnails);
     for path in list {
         let missing = !app.recent_exists(&path);
+        let thumb = if missing { None } else { crate::recent_thumbs::get(ui.ctx(), &path) };
         let (name, folder) = split_path(&path);
         let (rect, resp) = ui.allocate_exact_size(vec2(width, row_h), Sense::click());
         resp.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, true, &name));
@@ -146,7 +148,7 @@ fn recent_list(app: &mut SlideApp, ui: &mut Ui, query: &str, limit: usize) {
         {
             let p = ui.painter();
             let mark = pos2(rect.left() + text_x / 2.0 - 2.0, rect.center().y);
-            match crate::recent_thumbs::get(ui.ctx(), &path, thumbnails && !missing) {
+            match thumb {
                 Some((id, size)) if size.x > 0.0 && size.y > 0.0 => {
                     let at = Rect::from_center_size(mark, size * (72.0 / size.x).min(42.0 / size.y));
                     p.image(id, at, Rect::from_min_max(pos2(0.0, 0.0), pos2(1.0, 1.0)), egui::Color32::WHITE);
