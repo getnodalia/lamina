@@ -14,6 +14,11 @@ La próxima versión de Lámina traduce al español los menús contextuales y to
 
 - **Deslizadores nuevos.** El zoom de la barra de estado, los paneles de formato y fondo y las esquinas suaves son ahora una cápsula de relleno suave. El valor se llena con el color de la aplicación hasta un pulgar blanco y redondo, que crece un poco al acercar el puntero, al arrastrar y al usar el teclado. Se manejan igual que antes.
 - **Barras de desplazamiento sin bordes.** Son una línea fina que se ensancha al acercar el puntero, sin carril ni contorno.
+- **Iconos propios.** La cinta y los menús usan 269 dibujos hechos por Nodalia para la suite Office. Son piezas sólidas y redondeadas, siempre con la misma separación entre ellas, y cada pieza tiene el color de lo que representa.
+- **Cada orden se reconoce.** Las órdenes de transiciones, animaciones, patrones, revisión o vista tienen ahora un dibujo de varias piezas en lugar de un trazo de un solo color.
+- **Los mismos en toda la suite.** Letra y Celdas dibujan sus iconos con el mismo juego.
+- **Nítidos en claro y en oscuro.** Los bordes se ajustan a los píxeles de la pantalla, y una orden desactivada muestra el mismo dibujo en un solo tono.
+- **Icono de la aplicación nuevo.** Cicerón sigue siendo la cara de Lámina, ahora dibujado por Nodalia en el color de la app, delante de su diapositiva. Las apps de Office comparten este trato, así que se reconocen juntas, y la cara se reconoce también a 16 píxeles.
 
 ## English
 
@@ -27,6 +32,11 @@ La próxima versión de Lámina traduce al español los menús contextuales y to
 
 - **New sliders.** The status bar zoom, the format and background panes and the smooth corners are now a softly filled capsule. The value fills with the app's colour up to a round white thumb, which grows a little under the pointer, while dragging and with the keyboard. They work as before.
 - **Borderless scroll bars.** A thin line that widens when the pointer comes near, with no track or outline.
+- **Our own icons.** The ribbon and the menus use 269 drawings made by Nodalia for the Office suite. They are solid, rounded pieces with the same gap between them, and each piece has the colour of what it stands for.
+- **Every command can be told apart.** The commands for transitions, animations, masters, review and view now have a drawing of several pieces instead of a one-colour line.
+- **The same across the suite.** Letra and Celdas draw their icons from the same set.
+- **Sharp in light and dark.** Edges are fitted to the pixels of the screen, and a disabled command shows the same drawing in a single tone.
+- **A new app icon.** Cicero is still the face of Lámina, now drawn by Nodalia in the app's colour, in front of its slide. The Office apps share this treatment, so they are recognised together, and the face also reads at 16 pixels.
 
 ## Descargas · Downloads
 
