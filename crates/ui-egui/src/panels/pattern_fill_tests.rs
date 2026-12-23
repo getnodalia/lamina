@@ -78,7 +78,7 @@ fn pick_hex(h: &mut Harness<'_, SlideApp>, button: &str, hex: &str) {
 fn shape_pattern_fill_picks_a_preset_from_the_gallery() {
     let (s, id) = patterned_shape();
     let mut h = harness(SlideApp::new(s, Services::default()), "format");
-    let _ = h.get_by_label("Pattern fill");
+    assert_eq!(h.get_by_role_and_label(egui::accesskit::Role::ComboBox, "Fill").value().as_deref(), Some("Pattern fill"));
     assert!(h.query_by_label("Transparency").is_none(), "a pattern has no solid-fill transparency");
     assert_eq!(crate::fillui::pattern_gallery().count(), 48);
     for name in crate::fillui::pattern_gallery() {

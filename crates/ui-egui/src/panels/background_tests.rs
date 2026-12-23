@@ -39,7 +39,7 @@ fn picture_fill_shows_transparency_and_tiling() {
     s.execute("design.background", &json!({"picture": PNG, "name": "dot.png"})).unwrap();
     let mut h = harness(SlideApp::new(s, Services::default()));
     assert!(h.query_all_by_label("Format Background").next().is_some(), "the pane is open");
-    let _ = h.get_by_label("Picture or texture fill");
+    assert_eq!(h.get_by_role_and_label(egui::accesskit::Role::ComboBox, "Fill").value().as_deref(), Some("Picture or texture fill"));
     assert!(h.query_all_by_label("Transparency").next().is_some());
     h.get_by_label("Tile picture as texture").click();
     h.run_steps(2);
@@ -56,7 +56,7 @@ fn solid_fill_shows_transparency_without_tile_options() {
     s.execute("design.background", &json!({"color": "accent1"})).unwrap();
     let h = harness(SlideApp::new(s, Services::default()));
     assert!(h.query_all_by_label("Transparency").next().is_some());
-    let _ = h.get_by_label("Solid fill");
+    assert_eq!(h.get_by_role_and_label(egui::accesskit::Role::ComboBox, "Fill").value().as_deref(), Some("Solid fill"));
     assert!(h.query_by_label("Tile picture as texture").is_none());
 }
 

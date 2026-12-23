@@ -173,28 +173,29 @@ pub fn gradient_editor(ui: &mut Ui, id: &str, g: &Gradient, sc: &ColorScheme) ->
         GradientShape::Path { .. } => "Radial",
     };
     ui.horizontal(|ui| {
-        let field = ui.add_sized(vec2(70.0, 20.0), egui::Label::new(crate::i18n::t("Type")));
-        let combo = nodalia_ui::ComboBox::from_id_salt((id, "kind")).selected_text(kind).width(120.0).show_ui(ui, |ui| {
-            for k in ["Linear", "Radial", "Rectangular", "Path"] {
-                if ui.selectable_label(kind == k, crate::i18n::t(k)).clicked() && kind != k {
-                    let focus = match &g.shape {
-                        GradientShape::Path { focus, .. } => *focus,
-                        _ => [0.5, 0.5, 0.5, 0.5],
-                    };
-                    let shape = match k {
-                        "Linear" => GradientShape::Linear { angle: 90.0, scaled: false },
-                        "Rectangular" => GradientShape::Path { path: "rect".into(), focus },
-                        "Path" => GradientShape::Path { path: "shape".into(), focus },
-                        _ => GradientShape::Path { path: "circle".into(), focus },
-                    };
-                    out = Some(Gradient { shape, ..g.clone() });
+        let field = widgets::row_label(ui, "Type");
+        let combo =
+            nodalia_ui::ComboBox::from_id_salt((id, "kind")).selected_text(crate::i18n::t(kind)).width(ui.available_width()).show_ui(ui, |ui| {
+                for k in ["Linear", "Radial", "Rectangular", "Path"] {
+                    if ui.selectable_label(kind == k, crate::i18n::t(k)).clicked() && kind != k {
+                        let focus = match &g.shape {
+                            GradientShape::Path { focus, .. } => *focus,
+                            _ => [0.5, 0.5, 0.5, 0.5],
+                        };
+                        let shape = match k {
+                            "Linear" => GradientShape::Linear { angle: 90.0, scaled: false },
+                            "Rectangular" => GradientShape::Path { path: "rect".into(), focus },
+                            "Path" => GradientShape::Path { path: "shape".into(), focus },
+                            _ => GradientShape::Path { path: "circle".into(), focus },
+                        };
+                        out = Some(Gradient { shape, ..g.clone() });
+                    }
                 }
-            }
-        });
+            });
         let _ = combo.response.labelled_by(field.id);
     });
     ui.horizontal_wrapped(|ui| {
-        ui.add_sized(vec2(70.0, 20.0), egui::Label::new(crate::i18n::t("Direction")));
+        widgets::row_label(ui, "Direction");
         match &g.shape {
             GradientShape::Linear { angle, .. } => {
                 for (l, a) in DIRECTIONS_LINEAR {
@@ -207,7 +208,7 @@ pub fn gradient_editor(ui: &mut Ui, id: &str, g: &Gradient, sc: &ColorScheme) ->
             GradientShape::Path { path, focus } => {
                 for (l, f) in DIRECTIONS_PATH {
                     let on = focus.iter().zip(f).all(|(a, b)| (a - b).abs() < 1e-3);
-                    if ui.selectable_label(on, l.trim_start_matches("From ")).on_hover_text(l).clicked() {
+                    if ui.selectable_label(on, crate::i18n::t(l)).clicked() {
                         out = Some(Gradient { shape: GradientShape::Path { path: path.clone(), focus: f }, ..g.clone() });
                     }
                 }
@@ -216,7 +217,7 @@ pub fn gradient_editor(ui: &mut Ui, id: &str, g: &Gradient, sc: &ColorScheme) ->
     });
     if let GradientShape::Linear { angle, .. } = &g.shape {
         ui.horizontal(|ui| {
-            ui.add_sized(vec2(70.0, 20.0), egui::Label::new(crate::i18n::t("Angle")));
+            widgets::row_label(ui, "Angle");
             if let Some(a) = widgets::spinner(ui, &format!("{id}-angle"), "Angle", *angle, 15.0, "°", 70.0) {
                 out = Some(Gradient { shape: GradientShape::Linear { angle: a.rem_euclid(360.0), scaled: false }, ..g.clone() });
             }
@@ -289,7 +290,7 @@ pub fn gradient_editor(ui: &mut Ui, id: &str, g: &Gradient, sc: &ColorScheme) ->
     // The selected stop.
     if let Some(s) = g.stops.get(sel) {
         ui.horizontal(|ui| {
-            ui.add_sized(vec2(70.0, 20.0), egui::Label::new(crate::i18n::t("Color")));
+            widgets::row_label(ui, "Color");
             let (sw, _) = ui.allocate_exact_size(vec2(18.0, 18.0), Sense::hover());
             ui.painter().rect(sw, CornerRadius::same(3), c32(&s.color, sc), Stroke::new(1.0, t.border), egui::StrokeKind::Inside);
             let r = widgets::drop_button(ui, "", vec2(24.0, 20.0), true);
@@ -314,7 +315,7 @@ pub fn gradient_editor(ui: &mut Ui, id: &str, g: &Gradient, sc: &ColorScheme) ->
             }
         });
         ui.horizontal(|ui| {
-            ui.add_sized(vec2(70.0, 20.0), egui::Label::new(crate::i18n::t("Position")));
+            widgets::row_label(ui, "Position");
             if let Some(v) = widgets::spinner(ui, &format!("{id}-pos-{sel}"), "Position", (s.pos * 100.0).round(), 5.0, "%", 70.0) {
                 let mut ng = g.clone();
                 ng.stops[sel].pos = (v / 100.0).clamp(0.0, 1.0);
@@ -323,7 +324,7 @@ pub fn gradient_editor(ui: &mut Ui, id: &str, g: &Gradient, sc: &ColorScheme) ->
             }
         });
         ui.horizontal(|ui| {
-            let label = ui.add_sized(vec2(70.0, 20.0), egui::Label::new(crate::i18n::t("Transparency")));
+            let label = widgets::row_label(ui, "Transparency");
             let key = ui.scope_id().with((id, "tr", sel));
             let mut tr: f32 = ui.data_mut(|d| d.get_temp(key).unwrap_or(((1.0 - alpha_of(&s.color)) * 100.0) as f32));
             let r = ui.add(nodalia_theme::slider::Slider::new(&mut tr, 0.0..=100.0).suffix("%")).labelled_by(label.id);
@@ -508,13 +509,13 @@ pub fn pattern_editor(ui: &mut Ui, pt: &PatternFill, sc: &ColorScheme) -> Option
     });
     for (label, foreground) in [("Foreground", true), ("Background", false)] {
         ui.horizontal(|ui| {
-            ui.add_sized(vec2(80.0, 20.0), egui::Label::new(label));
+            widgets::row_label(ui, label);
             let cur = if foreground { &pt.fg } else { &pt.bg };
             let (sw, _) = ui.allocate_exact_size(vec2(18.0, 18.0), Sense::hover());
             ui.painter().rect(sw, CornerRadius::same(3), c32(cur, sc), Stroke::new(1.0, t.border), egui::StrokeKind::Inside);
             let r = widgets::drop_button(ui, "", vec2(24.0, 20.0), true);
-            let name = format!("{label} color");
-            r.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, true, &name));
+            let name = if foreground { "Foreground color" } else { "Background color" };
+            r.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, true, crate::i18n::t(name)));
             widgets::color_popup(&r).show(|ui| {
                 if let Some(Some(c)) = widgets::color_grid(ui, sc, None) {
                     out = Some(if foreground { PatternFill { fg: c, ..pt.clone() } } else { PatternFill { bg: c, ..pt.clone() } });
