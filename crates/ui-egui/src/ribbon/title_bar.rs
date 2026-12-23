@@ -1,6 +1,6 @@
 use super::{Align2, Icon, Rect, Sense, SlideApp, Tokens, Ui, json, pos2, theme, vec2};
 use crate::widgets::ndl_icon_button;
-use nodalia_theme::titlebar::{self, Placement, Side};
+use nodalia_theme::titlebar::{self, Placement};
 
 /// The title bar's height where Lámina draws the whole window frame (Linux, the BSDs, Windows):
 /// room for Nodalia's 28 pt window controls with a margin above and below.
@@ -57,7 +57,10 @@ pub fn title_bar(app: &mut SlideApp, ui: &mut Ui) {
         // Where the window buttons are decides which end of the bar they take (Linux: the
         // desktop's side) and how much room the content leaves them.
         let placement = if app.draws_window_controls() { Placement::nodalia(titlebar::system_side()) } else { Placement::system() };
-        let insets = placement.insets(false);
+        let mut insets = placement.insets(false);
+        if nodalia_caption::WANTED && app.draws_window_controls() {
+            insets.right = nodalia_caption::WIDTH + titlebar::CONTENT_GAP;
+        }
         let left = left + insets.left;
         let mut child = ui.new_child(
             egui::UiBuilder::new()
@@ -79,7 +82,7 @@ pub fn title_bar(app: &mut SlideApp, ui: &mut Ui) {
         // Right side.
         let mut right_edge = rect.max.x - theme::ISLAND_GAP - 2.0;
         if app.draws_window_controls() {
-            window_controls(ui, placement.controls_rect(rect), placement.side);
+            window_controls(ui, rect, placement);
             right_edge = rect.max.x - theme::ISLAND_GAP - 2.0 - insets.right;
         }
         let mut right = ui.new_child(
@@ -209,13 +212,34 @@ fn search_field(ui: &mut Ui, height: f32) -> egui::Response {
     resp.on_hover_cursor(egui::CursorIcon::PointingHand)
 }
 
-/// Nodalia's minimize, maximize (or restore) and close buttons in `rect`.
-fn window_controls(ui: &Ui, rect: Rect, side: Side) {
+/// The minimize, maximize (or restore) and close buttons in `bar`: Nodalia's, or Windows' own style.
+fn window_controls(ui: &Ui, bar: Rect, placement: Placement) {
+    if nodalia_caption::WANTED {
+        let labels = nodalia_caption::Labels {
+            minimize: crate::i18n::t("Minimize"),
+            maximize: crate::i18n::t("Maximize"),
+            restore: crate::i18n::t("Restore"),
+            close: crate::i18n::t("Close"),
+        };
+        if let Some(command) = nodalia_caption::show(ui, bar, labels) {
+            ui.ctx().send_viewport_cmd(command);
+        }
+        return;
+    }
     let dark = Tokens::get(ui.ctx()).dark;
     let mode = if dark { nodalia_theme::Mode::Dark } else { nodalia_theme::Mode::Light };
     let (focused, maximized) = ui.input(|i| (i.viewport().focused.unwrap_or(true), i.viewport().maximized.unwrap_or(false)));
     let labels = nodalia_theme::window_controls::Labels { minimize: "Minimize", maximize: "Maximize", restore: "Restore", close: "Close" };
-    let action = nodalia_theme::window_controls::show_on(ui, rect, side, &theme::palette(dark), mode, focused, maximized, labels);
+    let action = nodalia_theme::window_controls::show_on(
+        ui,
+        placement.controls_rect(bar),
+        placement.side,
+        &theme::palette(dark),
+        mode,
+        focused,
+        maximized,
+        labels,
+    );
     use nodalia_theme::window_controls::Action;
     let cmd = match action {
         Some(Action::Minimize) => egui::ViewportCommand::Minimized(true),
