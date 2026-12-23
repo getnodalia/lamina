@@ -49,6 +49,8 @@ pub struct Show {
     pub rehearse: bool,
     /// Set Up Slide Show ▸ Keep mouse cursor visible: a still pointer is not hidden (#1445).
     pub keep_cursor: bool,
+    /// Whether the last slide is followed by the black end screen; without it the show closes.
+    pub end_screen: bool,
     timeline: Option<(usize, Timeline)>,
     step_start: f64,
     slide_start: f64,
@@ -230,6 +232,7 @@ impl Show {
             autoplay: false,
             rehearse: false,
             keep_cursor: false,
+            end_screen: true,
             timeline: None,
             step_start: 0.0,
             slide_start: 0.0,
@@ -573,7 +576,7 @@ impl Show {
             }
             ShowAction::End => {
                 self.ended = true;
-                if self.preview_only {
+                if self.preview_only || !self.end_screen {
                     return false;
                 }
             }

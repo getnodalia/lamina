@@ -17,7 +17,7 @@ pub fn specs() -> Vec<CommandSpec> {
             "New Presentation",
             ["File"],
             Some("Cmd+N"),
-            "{theme?: name, template?: starter id or name, lang?: \"en\"|\"es\" (the language a template is written in), size?: [w,h] pt, blank?: bool}",
+            "{theme?: name, template?: starter id or name, lang?: \"en\"|\"es\" (the language a template is written in), size?: [w,h] pt (else the one in Preferences), blank?: bool}",
             always,
             new
         ),
@@ -80,12 +80,12 @@ fn theme_named(name: &str) -> Option<lamina_model::Theme> {
     lamina_model::theme::builtin_themes().into_iter().find(|t| t.name.eq_ignore_ascii_case(name))
 }
 
-fn slide_size(p: &Value) -> lamina_geom::Size {
+fn slide_size(p: &Value, default: lamina_geom::Size) -> lamina_geom::Size {
     p.get("size")
         .and_then(Value::as_array)
         .and_then(|a| Some(lamina_geom::Size::new(a.first()?.as_f64()?, a.get(1)?.as_f64()?)))
         .filter(|s| s.width >= 1.0 && s.height >= 1.0 && s.width < 5000.0 && s.height < 5000.0)
-        .unwrap_or(defaults::WIDE)
+        .unwrap_or(default)
 }
 
 fn lang_param(p: &Value) -> crate::templates::Lang {
@@ -117,7 +117,7 @@ fn new(s: &mut Session, p: &Value) -> Result<Value> {
     if template.is_some() && bool_or(p, "blank", false) {
         return Err(bad("file.new", "a template is not a blank presentation"));
     }
-    let size = slide_size(p);
+    let size = slide_size(p, s.prefs.new_slide_size());
     let (doc, template_name) = if let Some(name) = template {
         let lang = lang_param(p);
         let doc = crate::templates::build(name, size, lang)?;

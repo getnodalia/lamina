@@ -12,6 +12,9 @@ pub(super) fn preferences_snapshot(app: &SlideApp) -> Value {
         "uiScale": app.ui.ui_scale,
         "windowControls": serde_json::to_value(app.ui.window_controls).unwrap_or(Value::Null),
         "startScreen": app.ui.start_screen,
+        "view": VIEW_SWITCHES.map(|(_, _, field)| *field(&mut app.ui.clone())),
+        "recentLimit": app.ui.recent_limit,
+        "recent": app.ui.recent,
         "prefs": serde_json::to_value(&app.session.prefs).unwrap_or(Value::Null),
     })
 }
@@ -42,16 +45,52 @@ pub(super) fn restore_preferences(app: &mut SlideApp, d: &Dialog) {
     if let Some(on) = before.get("startScreen").and_then(Value::as_bool) {
         app.ui.start_screen = on;
     }
+    if let Some(values) = before.get("view").and_then(Value::as_array) {
+        for ((_, _, field), value) in VIEW_SWITCHES.iter().zip(values) {
+            if let Some(on) = value.as_bool() {
+                *field(&mut app.ui) = on;
+            }
+        }
+    }
+    if let Some(limit) = before.get("recentLimit").and_then(Value::as_u64).and_then(|n| usize::try_from(n).ok()) {
+        app.ui.recent_limit = limit;
+    }
+    if let Some(recent) = before.get("recent").and_then(|r| serde_json::from_value(r.clone()).ok()) {
+        app.ui.recent = recent;
+    }
     if let Some(prefs) = before.get("prefs").and_then(|p| serde_json::from_value(p.clone()).ok()) {
         app.session.prefs = prefs;
     }
 }
 
+/// A yes-or-no setting of the window: the pane it is in, its label, and where it is kept.
+type Switch = (&'static str, &'static str, fn(&mut crate::UiState) -> &mut bool);
+
+/// What the editor shows around the slide, and how a slide show behaves.
+const VIEW_SWITCHES: [Switch; 8] = [
+    ("view", "Show the rulers", |ui| &mut ui.ruler),
+    ("view", "Show the gridlines", |ui| &mut ui.gridlines),
+    ("view", "Show the guides", |ui| &mut ui.guides),
+    ("view", "Show the notes below the slide", |ui| &mut ui.notes),
+    ("view", "Turn slides with the mouse wheel when the slide fits", |ui| &mut ui.wheel_turns_slides),
+    ("show", "Use Presenter View with a second screen", |ui| &mut ui.presenter_view),
+    ("show", "Keep mouse cursor visible", |ui| &mut ui.show_keep_cursor),
+    ("show", "End with a black slide", |ui| &mut ui.show_end_screen),
+];
+
+fn switches(app: &mut SlideApp, ui: &mut egui::Ui, pane: &str, lang: crate::i18n::Language, look: &office::Look) {
+    for (_, label, field) in VIEW_SWITCHES.iter().filter(|(id, ..)| *id == pane) {
+        office_prefs::toggle(ui, look, lang.tr(label), None, field(&mut app.ui));
+    }
+}
+
 /// The Preferences panes, as (id, label, icon). The first is shown when Preferences opens.
-pub(crate) const PREFERENCE_PANES: [(&str, &str, &str); 6] = [
+pub(crate) const PREFERENCE_PANES: [(&str, &str, &str); 8] = [
     ("general", "General", "settings"),
+    ("view", "View", "view"),
     ("editing", "Editing", "pencil"),
     ("proofing", "Proofing", "spellcheck"),
+    ("show", "Slide Show", "present"),
     ("save", "Save", "save"),
     ("assistant", "AI assistant", "sparkle"),
     ("advanced", "Advanced", "workspace"),
@@ -68,6 +107,7 @@ pub(crate) fn preference_controls(app: &mut SlideApp, ui: &mut egui::Ui, d: &mut
     let panes: Vec<Pane> = PREFERENCE_PANES.iter().map(|(id, label, icon)| Pane::new(id, lang.tr(label), icon)).collect();
     let mut keep = true;
     let picked = office_prefs::preferences(ui, &look, &panes, pane, |ui| match pane {
+        "view" | "show" => switches(app, ui, pane, lang, &look),
         "editing" => editing_pane(app, ui, lang, &look),
         "proofing" => keep = proofing_pane(app, ui, d, lang, &look),
         "save" => save_pane(app, ui, lang, &look),
@@ -103,18 +143,13 @@ fn general_pane(app: &mut SlideApp, ui: &mut egui::Ui, d: &mut Dialog, lang: cra
                 app.ui.window_controls = if value == "nodalia" { crate::WindowControls::Nodalia } else { crate::WindowControls::System };
             }
         }
-        let options = [("auto", lang.tr("Automatic")), ("en", "English"), ("es", "Español")];
-        let current = match app.ui.language {
-            None => "auto",
-            Some(crate::i18n::Language::En) => "en",
-            Some(crate::i18n::Language::Es) => "es",
-        };
+        // Each language under its own name, whatever language the interface is in.
+        let languages = crate::i18n::Language::for_picker();
+        let mut options = vec![("auto", lang.tr("Automatic"))];
+        options.extend(languages.iter().map(|l| (l.code(), l.name())));
+        let current = app.ui.language.map_or("auto", crate::i18n::Language::code);
         if let Some(value) = office_prefs::dropdown_row(ui, look, lang.tr("Interface language"), "language", current, &options) {
-            app.ui.language = match value.as_str() {
-                "en" => Some(crate::i18n::Language::En),
-                "es" => Some(crate::i18n::Language::Es),
-                _ => None,
-            };
+            app.ui.language = languages.iter().copied().find(|l| l.code() == value);
         }
         let sizes = [("75", "75%"), ("90", "90%"), ("100", lang.tr("Automatic")), ("110", "110%"), ("125", "125%"), ("150", "150%"), ("175", "175%")];
         let current = format!("{}", (app.ui.ui_scale * 100.0).round() as i32);
@@ -125,6 +160,11 @@ fn general_pane(app: &mut SlideApp, ui: &mut egui::Ui, d: &mut Dialog, lang: cra
             .unwrap_or("100");
         if let Some(value) = office_prefs::dropdown_row(ui, look, lang.tr("Interface size"), "interface_size", near, &sizes) {
             app.ui.ui_scale = value.parse::<f32>().unwrap_or(100.0) / 100.0;
+        }
+        let shapes = [("wide", lang.tr("Widescreen (16:9)")), ("standard", lang.tr("Standard (4:3)"))];
+        let current = if app.session.prefs.new_standard { "standard" } else { "wide" };
+        if let Some(value) = office_prefs::dropdown_row(ui, look, lang.tr("Slides of new presentations"), "new_slides", current, &shapes) {
+            app.session.prefs.new_standard = value == "standard";
         }
         if d.id == "preferences" {
             let mut author = app.session.prefs.author.clone();
@@ -216,6 +256,17 @@ fn save_pane(app: &mut SlideApp, ui: &mut egui::Ui, lang: crate::i18n::Language,
         }
     });
     office::hint(ui, look, lang.tr("Unsaved presentations are kept so they can be recovered after a crash."));
+    ui.add_space(10.0);
+    office::settings(ui, "preferences_recent", |ui| {
+        let sizes = ["5", "12", "20", "30", "50"].map(|n| (n, n));
+        let current = app.ui.recent_limit.to_string();
+        if let Some(n) = office_prefs::dropdown_row(ui, look, lang.tr("Recent presentations to remember"), "recent_limit", &current, &sizes) {
+            app.ui.recent_limit = n.parse().unwrap_or(crate::RECENT_MAX);
+        }
+    });
+    if ui.add_enabled(!app.ui.recent.is_empty(), egui::Button::new(lang.tr("Clear the recent list"))).clicked() {
+        app.ui.recent.clear();
+    }
 }
 
 fn assistant_pane(app: &mut SlideApp, ui: &mut egui::Ui) {

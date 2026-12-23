@@ -76,14 +76,14 @@ pub(super) fn font_dialog(app: &mut SlideApp, ui: &mut Ui, d: &mut Dialog) -> bo
         let edited = ui.add(egui::TextEdit::singleline(&mut spacing).desired_width(64.0).hint_text(crate::i18n::t("pt")));
         let mut picked = None;
         let combo = nodalia_ui::ComboBox::from_id_salt("font_dialog_spacing")
-            .selected_text(match spacing.as_str() {
+            .selected_text(crate::i18n::t(match spacing.as_str() {
                 "-3" => "Very tight",
                 "-1.5" => "Tight",
                 "0" => "Normal",
                 "3" => "Loose",
                 "6" => "Very loose",
                 other => other,
-            })
+            }))
             .width(120.0)
             .show_ui(ui, |ui| {
                 for (v, l) in [("-3", "Very tight"), ("-1.5", "Tight"), ("0", "Normal"), ("3", "Loose"), ("6", "Very loose")] {

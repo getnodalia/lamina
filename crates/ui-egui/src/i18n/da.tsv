@@ -1,0 +1,2634 @@
+# Danish (da) interface catalog. Format: english<TAB>translation, \n \t \\ are escapes.
+# Written from the meaning of the English source; product and technology names stay as they are.
+#
+   Height	Højde
+   Width	Bredde
+  Fixed date (empty = update automatically):	Fast dato (tom = opdatér automatisk):
+  Footer text:	Sidefodstekst:
+  Format:	Format:
+ (Repaired)	(Reparereret)
+ (centre)	(centreret)
+ (not checked)	(ikke markeret)
+ (notes)	(noter)
+ above centre	over midten
+ below centre	under midten
+ left of centre	til venstre for midten
+ right of centre	til højre for midten
+ — Edited	— Redigeret
+"Not Allowed" Symbol	Symbolet »Ikke tilladt«
+(missing)	(mangler)
+(no spelling suggestions)	(ingen stavningsforslag)
+(no title)	(ingen titel)
+(none)	(ingen)
++ Add	+ Tilføj
++ New Comment	+ Ny kommentar
++ New Slide	+ Nyt dias
++ Row	+ Række
++ Series	+ Serie
+1 Spoke	1 eger
+1 picture or media file in this presentation couldn't be read and is empty.	1 billede eller mediefil i denne præsentation kunne ikke læses og er tom.
+1 slide in this file couldn't be read and was left out.	1 dias i denne fil kunne ikke læses og er udeladt.
+100% Stacked Bar	100 % stablet stolpe
+100% Stacked Column	100 % stablet søjle
+2 Spokes	2 eger
+3 Spokes	3 eger
+3-D Format	3D-format
+3-D Rotation	3D-rotation
+35mm Slides	35 mm-dias
+4 Point Star	4-takket stjerne
+4 Spokes	4 eger
+5 Point Star	5-takket stjerne
+6 Point Star	6-takket stjerne
+8 Point Star	8-takket stjerne
+8 Spokes	8 eger
+A fixed copy that keeps its layout on any device	En fast kopi, der bevarer layoutet på alle enheder
+A photo album holds at most 48 pictures or text boxes	Et fotoalbum kan højst indeholde 48 billeder eller tekstbokse
+A3 Paper (297x420 mm)	A3-papir (297 x 420 mm)
+A4 Paper (210x297 mm)	A4-papir (210 x 297 mm)
+AI assistant	AI-assistent
+ALL pictures black and white	ALLE billeder i sort-hvid
+About	Om
+About this copy	Om denne kopi
+Accent 1	Accent 1
+Accent 2	Accent 2
+Accent 3	Accent 3
+Accent 4	Accent 4
+Accent 5	Accent 5
+Accent 6	Accent 6
+Accent Process	Accent-proces
+Accent color 1	Accentfarve 1
+Accent color 1 Dark	Accentfarve 1, mørk
+Accent color 1 Light	Accentfarve 1, lys
+Accent color 2	Accentfarve 2
+Accent color 2 Dark	Accentfarve 2, mørk
+Accent color 2 Light	Accentfarve 2, lys
+Accent color 3	Accentfarve 3
+Accent color 3 Dark	Accentfarve 3, mørk
+Accent color 3 Light	Accentfarve 3, lys
+Accent color 4	Accentfarve 4
+Accent color 4 Dark	Accentfarve 4, mørk
+Accent color 4 Light	Accentfarve 4, lys
+Accent color 5	Accentfarve 5
+Accent color 5 Dark	Accentfarve 5, mørk
+Accent color 5 Light	Accentfarve 5, lys
+Accent color 6	Accentfarve 6
+Accent color 6 Dark	Accentfarve 6, mørk
+Accent color 6 Light	Accentfarve 6, lys
+Accept	Acceptér
+Accept\nAll	Acceptér\nalle
+Accept All ({n})	Acceptér alle ({n})
+Accept Revision	Acceptér revision
+Accessibility Checker	Tilgængelighedskontrol
+Account	Konto
+Across	Tværs
+Action	Handling
+Action Button: Custom	Handlingsknap: Brugerdefineret
+Action Button: Document	Handlingsknap: Dokument
+Action Button: Get Information	Handlingsknap: Hent oplysninger
+Action Button: Go Back	Handlingsknap: Gå tilbage
+Action Button: Go Back or Previous	Handlingsknap: Gå tilbage eller til forrige
+Action Button: Go Forward or Next	Handlingsknap: Gå frem eller til næste
+Action Button: Go Home	Handlingsknap: Gå til start
+Action Button: Go to Beginning	Handlingsknap: Gå til begyndelsen
+Action Button: Go to End	Handlingsknap: Gå til slutningen
+Action Button: Help	Handlingsknap: Hjælp
+Action Button: Sound	Handlingsknap: Lyd
+Action Button: Video	Handlingsknap: Video
+Action Button: {kind}	Handlingsknap: {kind}
+Action Buttons	Handlingsknapper
+Action Settings	Handlingsindstillinger
+Action Settings…	Handlingsindstillinger…
+Action on click	Handling ved klik
+Action on mouse over	Handling ved musepeg
+Add	Tilføj
+Add\nAnimation	Tilføj\nanimation
+Add Animation	Tilføj animation
+Add Assistant	Tilføj assistent
+Add Font	Tilføj skrifttype
+Add Guide	Tilføj hjælpelinje
+Add Horizontal Guide	Tilføj vandret hjælpelinje
+Add Pictures…	Tilføj billeder…
+Add Point	Tilføj punkt
+Add Section	Tilføj afsnit
+Add Shape	Tilføj figur
+Add Shape Above	Tilføj form ovenfor
+Add Shape After	Tilføj form efter
+Add Shape Before	Tilføj form før
+Add Shape Below	Tilføj form nedenfor
+Add Vertical Guide	Tilføj lodret hjælpelinje
+Add a category	Tilføj en kategori
+Add a picture or a text box first	Tilføj først et billede eller en tekstboks
+Add a tag	Tilføj et mærke
+Add a title	Tilføj en titel
+Add a title with a picture or some text to get layout ideas.	Tilføj en titel med et billede eller noget tekst for at få layoutforslag.
+Add an author	Tilføj en forfatter
+Add comments	Tilføj kommentarer
+Add to Dictionary	Tilføj til ordbog
+Add to Quick Access Toolbar	Føj til værktøjslinjen Hurtig adgang
+Address:	Adresse:
+Adjust Shape	Justér form
+Advanced	Avanceret
+After	Efter
+After Previous	Efter forrige
+After text	Efter tekst
+After:	Efter:
+Airplane	Fly
+Album theme	Albumtema
+Alert	Advarsel
+Align	Justér
+Align Bottom	Justér nederst
+Align Cell Text	Justér celletekst
+Align Center	Centrér
+Align Left	Venstrejustér
+Align Middle	Justér midten
+Align Right	Højrejustér
+Align Selected Objects	Justér markerede objekter
+Align Text	Justér tekst
+Align Top	Justér øverst
+Align text to the bottom of the cell	Justér teksten til cellens bund
+Align text to the center of the cell	Justér teksten til cellens midte
+Align text to the top of the cell	Justér teksten til cellens top
+Align to Slide	Justér efter dias
+Alignment	Justering
+Alignment:	Justering:
+All	Alle
+All Borders	Alle kanter
+All caps	Alle store bogstaver
+All slides	Alle dias
+All slides on	Alle dias til
+All themes	Alle temaer
+Alt\nText	Alternativ\ntekst
+Alt Text	Alternativ tekst
+Alt text	Alternativ tekst
+Angle	Vinkel
+Animated GIF (.gif)	Animeret GIF (.gif)
+Animation\nPainter	Animations-\nmaler
+Animation\nPane	Animations-\nrude
+Animation Gallery	Animationsgalleri
+Animation Painter	Animationsmaler
+Animation Painter (double-click to keep it on)	Animationsmaler (dobbeltklik for at beholde den aktiv)
+Animation Pane	Animationsrude
+Animation Styles	Animationstyper
+Animations	Animationer
+Animations on Slide	Animationer på dias
+Appear	Vis
+Applies to this presentation's theme colours.	Gælder for denne præsentations temafarver.
+Apply	Anvend
+Apply\nTo All	Anvend\ntil alle
+Apply Animation	Anvend animation
+Apply Design Idea	Anvend designidé
+Apply To All	Anvend på alle
+Apply only to this picture	Anvend kun på dette billede
+Apply to All	Anvend på alle
+Apply to:	Anvend på:
+Arc	Bue
+Arch Down	Bue ned
+Arch Down Pour	Bue ned, hæld
+Arch Up	Bue op
+Arch Up Pour	Bue op, hæld
+Arcs	Buer
+Area	Areal
+Arrange	Arrangér
+Arrow	Pil
+Arrow at end	Pil i slutningen
+Arrow at start	Pil i starten
+Arrow down	Pil ned
+Arrow left	Pil venstre
+Arrow right	Pil højre
+Arrow up	Pil op
+Arrow: Bent	Pil: Bøjet
+Arrow: Bent-Up	Pil: Bøjet opad
+Arrow: Chevron	Pil: Chevron
+Arrow: Circular	Pil: Cirkulær
+Arrow: Circular Counter-clockwise	Pil: Cirkulær mod uret
+Arrow: Circular Two-headed	Pil: Cirkulær, dobbeltrettet
+Arrow: Curved Down	Pil: Buet ned
+Arrow: Curved Left	Pil: Buet venstre
+Arrow: Curved Right	Pil: Buet højre
+Arrow: Curved Up	Pil: Buet op
+Arrow: Down	Pil: Ned
+Arrow: Left	Pil: Venstre
+Arrow: Left-Right	Pil: Venstre-højre
+Arrow: Left-Right-Up	Pil: Venstre-højre-op
+Arrow: Left-Up	Pil: Venstre-op
+Arrow: Notched Right	Pil: Hakket højre
+Arrow: Pentagon	Pil: Femkant
+Arrow: Quad	Pil: Firrettet
+Arrow: Right	Pil: Højre
+Arrow: Striped Right	Pil: Stribet højre
+Arrow: Swoosh	Pil: Swoosh
+Arrow: U-Turn	Pil: U-vending
+Arrow: Up	Pil: Op
+Arrow: Up-Down	Pil: Op-ned
+ArrowLeft	ArrowLeft
+ArrowRight	ArrowRight
+Arrows	Pile
+Arrows at both ends	Pile i begge ender
+Art deco	Art deco
+Artistic\nEffects	Kunstneriske\neffekter
+Artistic Effects	Kunstneriske effekter
+As One Object	Som ét objekt
+As:	Som:
+Assistant	Assistent
+At	Ved
+Attachment	Vedhæftning
+Audio from File…	Lyd fra fil…
+Author	Forfatter
+AutoCorrect	Autokorrektur
+AutoCorrect Options	Indstillinger for autokorrektur
+AutoCorrect Options…	Indstillinger for autokorrektur…
+AutoCorrect as you type	Autokorrektur under skrivning
+Autofit	Autotilpas
+Automatic	Automatisk
+Automatic bulleted and numbered lists	Automatiske punkt- og nummerlister
+Available formats:	Tilgængelige formater:
+Award	Pris
+B4 (ISO) Paper (250x353 mm)	B4-papir (ISO) (250 x 353 mm)
+B5 (ISO) Paper (176x250 mm)	B5-papir (ISO) (176 x 250 mm)
+Back	Tilbage
+Back 0.25 seconds	Tilbage 0,25 sekunder
+Background	Baggrund
+Background\nStyles	Baggrunds-\ntypografier
+Backspace	Backspace
+Balanced	Afbalanceret
+Banded Columns	Kolonnebånd
+Banded Rows	Rækkebånd
+Banner	Banner
+Bar chart	Stolpediagram
+Baseline	Grundlinje
+Basic Bending Process	Grundlæggende bøjningsproces
+Basic Block List	Grundlæggende blokliste
+Basic Chevron Process	Grundlæggende chevron-proces
+Basic Cycle	Grundlæggende cyklus
+Basic List	Grundlæggende liste
+Basic Matrix	Grundlæggende matrix
+Basic Pie	Grundlæggende cirkeldiagram
+Basic Process	Grundlæggende proces
+Basic Pyramid	Grundlæggende pyramide
+Basic Radial	Grundlæggende radial
+Basic Shapes	Grundlæggende former
+Basic Target	Grundlæggende målskive
+Basic Timeline	Grundlæggende tidslinje
+Basic Venn	Grundlæggende Venn
+Bean	Bønne
+Before text	Før tekst
+Begin arrow	Startpil
+Begin size	Startstørrelse
+Bell	Klokke
+Berry	Bær
+Bevel	Facet
+Bevel Perspective	Perspektiv med facet
+Bevel Rectangle	Rektangel med facet
+Beveled Matte, White	Facetteret mat, hvid
+Beveled Oval, Black	Facetteret oval, sort
+Black	Sort
+Black Pen	Sort pen
+Black and White	Sort-hvid
+Black and White: 25%	Sort-hvid: 25 %
+Black and White: 50%	Sort-hvid: 50 %
+Black and White: 75%	Sort-hvid: 75 %
+Black on	Sort på
+Blank	Tom
+Blank Presentation	Tom præsentation
+Blinds	Persienner
+Block Arc	Blokbue
+Block Arrows	Blokpile
+Block Cycle	Blokcyklus
+Blue	Blå
+Blue Pen	Blå pen
+Blueprint	Blueprint
+Blur	Sløring
+Body	Brødtekst
+Body font	Brødtekstskrifttype
+Body sample  {font}	Brødtekstprøve  {font}
+Body:	Brødtekst:
+Bold	Fed
+Bold Flash	Fed blink
+Bolt	Lyn
+Bookmark	Bogmærke
+Borders	Kanter
+Botanica	Botanica
+Both	Begge
+Bottom	Nederst
+Bottom Border	Nederste kant
+Bottom Left	Nederst til venstre
+Bottom Right	Nederst til højre
+Bottom bevel	Nederste facet
+Bottom left	Nederst til venstre
+Bottom right	Nederst til højre
+Bottom shadow	Nederste skygge
+Bounce	Hop
+Bounce Left	Hop til venstre
+Bounce Right	Hop til højre
+Box	Boks
+Box In	Boks ind
+Box Out	Boks ud
+Box and Whisker	Boks og whisker
+Brick Scene	Murstensscene
+Briefcase	Aktetaske
+Bright room	Lyst rum
+Brightness	Lysstyrke
+Brightness {n}%	Lysstyrke {n} %
+Bring\nForward	Flyt\nfremad
+Bring Forward	Flyt fremad
+Bring to Front	Flyt forrest
+Browse	Gennemse
+Browse for Themes needs the desktop app for now	Gennemse temaer kræver foreløbig skrivebordsappen
+Browse for Themes…	Gennemse temaer…
+Browsed at a kiosk (full screen)	Vist på kiosk (fuld skærm)
+Browsed by an individual (window)	Vist af en person (vindue)
+Bubble	Boble
+Building	Bygning
+Bullet	Punkt
+Bulleted	Punktopstillet
+Bullets	Punkttegn
+Bullets and Numbering	Kugletegn og nummerering
+Bullets and Numbering…	Kugletegn og nummerering…
+Button	Knap
+Button Pour	Knap, hæld
+By	Efter
+By Paragraph	Efter afsnit
+Calendar	Kalender
+Callout: Bent Line	Forklaring: Bøjet linje
+Callout: Bent Line with Accent Bar	Forklaring: Bøjet linje med accentlinje
+Callout: Bent Line with Border and Accent Bar	Forklaring: Bøjet linje med kant og accentlinje
+Callout: Bent Line with No Border	Forklaring: Bøjet linje uden kant
+Callout: Double Bent Line	Forklaring: Dobbelt bøjet linje
+Callout: Double Bent Line with Accent Bar	Forklaring: Dobbelt bøjet linje med accentlinje
+Callout: Double Bent Line with Border and Accent Bar	Forklaring: Dobbelt bøjet linje med kant og accentlinje
+Callout: Double Bent Line with No Border	Forklaring: Dobbelt bøjet linje uden kant
+Callout: Down Arrow	Forklaring: Pil ned
+Callout: Left Arrow	Forklaring: Pil venstre
+Callout: Left-Right Arrow	Forklaring: Pil venstre-højre
+Callout: Line	Forklaring: Linje
+Callout: Line with Accent Bar	Forklaring: Linje med accentlinje
+Callout: Line with Border and Accent Bar	Forklaring: Linje med kant og accentlinje
+Callout: Line with No Border	Forklaring: Linje uden kant
+Callout: Quad Arrow	Forklaring: Firepilet
+Callout: Right Arrow	Forklaring: Pil højre
+Callout: Up Arrow	Forklaring: Pil op
+Callout: Up-Down Arrow	Forklaring: Pil op-ned
+Callouts	Forklaringsfelter
+Cameo	Kamé
+Camera	Kamera
+Camera capture is not available yet	Kameraoptagelse er endnu ikke tilgængelig
+Can Down	Cylinder ned
+Can Up	Cylinder op
+Cancel	Annullér
+Cap type	Hættetype
+Capitalize Each Word	Stort begyndelsesbogstav i hvert ord
+Capitalize first letter of sentences	Stort begyndelsesbogstav i starten af sætninger
+Capitalize names of days	Stort begyndelsesbogstav i ugedage
+Caps	Versaler
+Captions under pictures	Billedtekster under billeder
+Cartoon	Tegneserie
+Cascade Down	Kaskade nedad
+Cascade Up	Kaskade opad
+Categories	Kategorier
+Cell Margins	Cellemargener
+Center	Center
+Center Shadow Rectangle	Rektangel med midterskygge
+Center Tab	Centertabulator
+Centered	Centreret
+Centered shadow	Centreret skygge
+Centimeters	Centimeter
+Centred title over the text	Centreret titel over teksten
+Change\nChart Type	Skift\ndiagramtype
+Change Case	Ændr store/små bogstaver
+Change Chart Type	Skift diagramtype
+Change Colors	Skift farver
+Change File Type	Skift filtype
+Change Layout	Skift layout
+Change Picture	Skift billede
+Change Picture…	Skift billede…
+Change Shape	Skift form
+Change Spelling	Ret stavning
+Change to:	Skift til:
+Character Spacing	Tegnafstand
+Character spacing must be a number	Tegnafstand skal være et tal
+Characters	Tegn
+Chart	Diagram
+Chart Data	Diagramdata
+Chart Design	Diagramdesign
+Chart Elements	Diagramelementer
+Chart Marker: Cross Lines	Diagrammarkør: Krydslinjer
+Chart Marker: Plus Lines	Diagrammarkør: Plusslinjer
+Chart Marker: Star Lines	Diagrammarkør: Stjernelinjer
+Chart cell	Diagramcelle
+Chart from Spreadsheet	Diagram fra regneark
+Chart from Spreadsheet…	Diagram fra regneark…
+Chart type:	Diagramtype:
+Charts	Diagrammer
+Chart…	Diagram…
+Check	Kontrollér
+Check\nAccessibility	Kontrollér\ntilgængelighed
+Check Accessibility	Kontrollér tilgængelighed
+Check Design	Kontrollér design
+Check circle	Kontrolcirkel
+Check for Issues	Kontrollér for problemer
+Check for Updates…	Søg efter opdateringer…
+Check for updates…	Søg efter opdateringer…
+Checkerboard	Skakbræt
+Chevron	Chevron
+Chilly	Kølig
+Choose a Diagram Graphic	Vælg en diagramgrafik
+Choose a body font.	Vælg en brødtekstskrifttype.
+Choose a font	Vælg en skrifttype
+Choose a heading font.	Vælg en overskriftsskrifttype.
+Choose a slide to show it, or press G to return.	Vælg et dias for at vise det, eller tryk på G for at vende tilbage.
+Choose a spreadsheet file first.	Vælg først en regnearksfil.
+Choose where to save	Vælg, hvor der skal gemmes
+Choose…	Vælg…
+Choosing a presentation to reuse needs the desktop app	Valg af en præsentation til genbrug kræver skrivebordsappen
+Choosing a sound file needs the desktop app	Valg af en lydfil kræver skrivebordsappen
+Chord	Korde
+Circle	Cirkel
+Circle In	Cirkel ind
+Circle Out	Cirkel ud
+Circle Pour	Cirkel, hæld
+Clapperboard	Klaptavle
+Classic	Klassisk
+Clear	Ryd
+Clear All	Ryd alt
+Clear All Formatting	Ryd al formatering
+Clear material	Klart materiale
+Clear the tab at {pos}"	Ryd tabulatoren ved {pos}"
+Clear thumbnail cache	Ryd miniaturecache
+Click a colour in the picture to make it transparent	Klik på en farve i billedet for at gøre den gennemsigtig
+Click a symbol to insert it at the insertion point.	Klik på et symbol for at indsætte det ved indsætningspunktet.
+Click icon to add chart	Klik på ikonet for at tilføje et diagram
+Click icon to add diagram	Klik på ikonet for at tilføje SmartArt-grafik
+Click icon to add media	Klik på ikonet for at tilføje medier
+Click icon to add picture	Klik på ikonet for at tilføje et billede
+Click icon to add table	Klik på ikonet for at tilføje en tabel
+Click the preview to zoom.	Klik på forhåndsvisningen for at zoome.
+Click the slide to take the colour under the pointer	Klik på dias for at tage farven under markøren
+Click the slide to zoom in. Esc cancels.	Klik på dias for at zoome ind. Esc annullerer.
+Click to add first slide	Klik for at tilføje første dias
+Click to add notes	Klik for at tilføje noter
+Click to add subtitle	Klik for at tilføje undertitel
+Click to add text	Klik for at tilføje tekst
+Click to add title	Klik for at tilføje titel
+Click to change this one; Shift-click to change all	Klik for at ændre denne; Shift-klik for at ændre alle
+Clipboard	Udklipsholder
+Clock	Ur
+Clockwise	Med uret
+Close	Luk
+Close\nMaster View	Luk\nmastervisning
+Close Master View	Luk mastervisning
+Close Path	Luk sti
+Close window	Luk vindue
+Cloud	Sky
+Clustered Bar	Grupperet bjælke
+Clustered Column	Grupperet kolonne
+Collapse	Skjul
+Collapse the Ribbon	Skjul båndet
+Collated	Sorteret
+Color At	Farve ved
+Color Pulse	Farvepuls
+Colorful	Farverig
+Colorful Range - Accent Colors 2 to 3	Farverig serie - accentfarver 2 til 3
+Colorful Range - Accent Colors 3 to 4	Farverig serie - accentfarver 3 til 4
+Colorful Range - Accent Colors 4 to 5	Farverig serie - accentfarver 4 til 5
+Colorful Range - Accent Colors 5 to 6	Farverig serie - accentfarver 5 til 6
+Colors	Farver
+Column chart	Søjlediagram
+Columns	Kolonner
+Columns…	Kolonner…
+Comb	Kam
+Combo	Kombi
+Command Palette	Kommandopalet
+Comment	Kommentar
+Comments	Kommentarer
+Commit Composition	Bekræft sammensætning
+Communication	Kommunikation
+Community Links	Fællesskabslinks
+Company	Virksomhed
+Compare	Sammenlign
+Compare needs the desktop app for now	Sammenlign kræver foreløbig skrivebordsappen
+Compare this presentation with a revised copy from Review › Compare.	Sammenlign denne præsentation med en revideret kopi fra Gennemse › Sammenlign.
+Compared with {name}	Sammenlignet med {name}
+Compare…	Sammenlign…
+Comparison	Sammenligning
+Compass	Kompas
+Complementary Color	Komplementærfarve
+Compose Text	Skriv tekst
+Compound Frame, Black	Sammensat ramme, sort
+Compound type	Sammensat type
+Compress	Komprimer
+Compress Pictures	Komprimer billeder
+Compressed {n} picture(s): {before} KB → {after} KB	Komprimerede {n} billede(r): {before} KB → {after} KB
+Compression options	Komprimeringsindstillinger
+Connect Shapes	Forbind former
+Connection Sites	Forbindelsespunkter
+Connector: Curved	Forbindelse: Buet
+Connector: Elbow	Forbindelse: Vinkel
+Connector: Elbow (one bend)	Forbindelse: Vinkel (ét knæk)
+Content	Indhold
+Content with Caption	Indhold med billedtekst
+Continuous Block Process	Kontinuerlig blokproces
+Continuous Cycle	Kontinuerlig cyklus
+Contour	Kontur
+Contract	Sammentræk
+Contrast	Kontrast
+Contrast {n}%	Kontrast {n} %
+Contrasting	Kontrasterende
+Convert	Konvertér
+Convert to Diagram	Konvertér til diagram
+Convert to Shapes	Konvertér til former
+Convert to Text	Konvertér til tekst
+Convex	Konveks
+Conveyor	Transportbånd
+Cool slant	Kølig skråning
+Copied the path	Stien er kopieret
+Copies:	Kopier:
+Copy	Kopiér
+Copy path	Kopiér sti
+Coral Reef	Koralrev
+Corner Point	Hjørnepunkt
+Corner Tabs: Quarter Circles	Hjørnefaner: Kvartcirkler
+Corner Tabs: Squares	Hjørnefaner: Kvadrater
+Corner Tabs: Triangles	Hjørnefaner: Trekanter
+Correct TWo INitial CApitals	Ret to store bogstaver i begyndelsen
+Correct accidental use of cAPS LOCK key	Ret utilsigtet brug af Caps Lock-tasten
+Corrections	Rettelser
+Couldn't create a private print preview: {e}	Kunne ikke oprette en privat udskriftsforhåndsvisning: {e}
+Couldn't save AutoRecover information: {e}	Kunne ikke gemme oplysninger til automatisk gendannelse: {e}
+Couldn't save {name}: {e}	Kunne ikke gemme {name}: {e}
+Counterclockwise	Mod uret
+Cover	Forside
+Create	Opret
+Create Handouts	Opret uddelingsmateriale
+Create New Theme Colors	Opret nye temafarver
+Create New Theme Fonts	Opret nye temaskrifttyper
+Create PDF	Opret PDF
+Create PDF Document	Opret PDF-dokument
+Create a PDF Document	Opret et PDF-dokument
+Crescent Moon	Halvmåne
+Crisp	Klar
+Crop	Beskær
+Crop 10% each side	Beskær 10 % på hver side
+Crop 20% each side	Beskær 20 % på hver side
+Crop to Shape	Beskær til form
+Cross	Kors
+Crush	Knus
+Cube	Kubus
+Currency	Valuta
+Curtains	Gardiner
+Curve	Kurve
+Curve Down	Kurve ned
+Curve Up	Kurve op
+Curved Segment	Buet segment
+Curved Square	Buet firkant
+Custom	Brugerdefineret
+Custom\nShow	Brugerdefineret\nfremvisning
+Custom Path	Brugerdefineret sti
+Custom Range	Brugerdefineret interval
+Custom Show	Brugerdefineret fremvisning
+Custom Show 1	Brugerdefineret fremvisning 1
+Custom Shows	Brugerdefinerede fremvisninger
+Custom Show…	Brugerdefineret fremvisning…
+Custom Slide Show	Brugerdefineret diasfremvisning
+Custom character:	Brugerdefineret tegn:
+Custom width	Brugerdefineret bredde
+Customize Colors…	Tilpas farver…
+Customize Fonts…	Tilpas skrifttyper…
+Customize Quick Access Toolbar	Tilpas værktøjslinjen Hurtig adgang
+Cut	Klip
+Cutout	Udklip
+Cycle	Cyklus
+Cycle Matrix	Cyklusmatrix
+Cylinder	Cylinder
+Dark	Mørk
+Dark\nMode	Mørk\ntilstand
+Dark Blue	Mørkeblå
+Dark Mode	Mørk tilstand
+Dark Red	Mørkerød
+Dark Style 1	Mørk typografi 1
+Dark downward diagonal	Mørk nedadgående diagonal
+Dark horizontal	Mørk vandret
+Dark upward diagonal	Mørk opadgående diagonal
+Dark vertical	Mørk lodret
+Darken	Mørkere
+Darker 10%	Mørkere 10 %
+Darker 15%	Mørkere 15 %
+Darker 25%	Mørkere 25 %
+Darker 35%	Mørkere 35 %
+Darker 5%	Mørkere 5 %
+Darker 50%	Mørkere 50 %
+Darker 75%	Mørkere 75 %
+Darker 90%	Mørkere 90 %
+Dash	Streg
+Dash Dot	Streg-prik
+Dashed downward diagonal	Stiplet nedadgående diagonal
+Dashed horizontal	Stiplet vandret
+Dashed upward diagonal	Stiplet opadgående diagonal
+Dashed vertical	Stiplet lodret
+Dashes	Streger
+Date	Dato
+Date &\nTime	Dato &\nklokkeslæt
+Date & Time	Dato og klokkeslæt
+Date and Time	Dato og klokkeslæt
+Date and time	Dato og klokkeslæt
+Decagon	Tikant
+Decaying Wave	Aftagende bølge
+Decimal Tab	Decimaltabulator
+Decorative Text	Dekorativ tekst
+Decorative Text style {n}	Dekorativ teksttypografi {n}
+Decrease Font Size	Formindsk skriftstørrelse
+Decrease List Level	Sænk listeniveau
+Decrease {label}	Formindsk {label}
+Default Printer	Standardprinter
+Default tab stops (in):	Standardtabulatorer (tommer):
+Deflate	Komprimér
+Deflate Bottom	Indad, nederst
+Deflate Inflate	Indad udad
+Deflate Inflate Deflate	Indad udad indad
+Deflate Top	Indad, øverst
+Delay	Forsinkelse
+Delay:	Forsinkelse:
+Delete	Slet
+Delete Columns	Slet kolonner
+Delete Comment	Slet kommentar
+Delete Guide	Slet hjælpelinje
+Delete Layout	Slet layout
+Delete Point	Slet punkt
+Delete Repeated Word	Slet gentaget ord
+Delete Rows	Slet rækker
+Delete Segment	Slet segment
+Delete Slide	Slet dias
+Delete Surrounding Text	Slet omgivende tekst
+Delete Table	Slet tabel
+Delete Text	Slet tekst
+Delete cropped areas of pictures	Slet beskårne områder i billeder
+Demote	Nedgrader
+Depth	Dybde
+Desaturate	Afmæt
+Deselect	Fravælg
+Design	Design
+Design\nIdeas	Design-\nidéer
+Design Ideas	Designidéer
+Diagonal Down Border	Diagonal nedad-kant
+Diagonal Down Right	Diagonal nedad til højre
+Diagonal Stripe	Diagonal stribe
+Diagonal Up Border	Diagonal opad-kant
+Diagonal Up Right	Diagonal opad til højre
+Diagonal brick	Diagonal mursten
+Diagonal cross	Diagonalt kryds
+Diagram	Diagram
+Diagram Design	Diagramdesign
+Diagram Styles	Diagramtypografier
+Diagram items	Diagramelementer
+Diagram text	Diagramtekst
+Diamond	Diamant
+Diamond In	Diamant ind
+Diamond Out	Diamant ud
+Diamonds From Bottom	Diamanter nedefra
+Diamonds From Left	Diamanter fra venstre
+Diamonds From Right	Diamanter fra højre
+Diamonds From Top	Diamanter ovenfra
+Dictionary: {name}	Ordbog: {name}
+Direction	Retning
+Disappear	Forsvind
+Discard Recovered Presentations	Kassér gendannede præsentationer
+Display	Visning
+Display drawing guides on screen	Vis tegnehjælpelinjer på skærmen
+Display grid on screen	Vis gitter på skærmen
+Display theme	Visningstema
+Display theme:	Visningstema:
+Dissolve	Opløs
+Dissolve In	Opløs ind
+Dissolve Out	Opløs ud
+Distance	Afstand
+Distance from ground	Afstand fra jord
+Distribute	Fordel
+Distribute Columns	Fordel kolonner
+Distribute Horizontally	Fordel vandret
+Distribute Rows	Fordel rækker
+Distribute Vertically	Fordel lodret
+Distributed	Fordelt
+Division Sign	Divisionstegn
+Divot	Fordybning
+Dk edge	Mørk kant
+Do not Autofit	Brug ikke autotilpasning
+Do not check spelling or grammar	Kontrollér ikke stavning eller grammatik
+Do you want to save the changes you made to {what}?	Vil du gemme de ændringer, du har foretaget i {what}?
+Do you want to save the changes you made to “{name}”?	Vil du gemme de ændringer, du har foretaget i »{name}«?
+Document	Dokument
+Dodecagon	Tolvkant
+Don't Save	Gem ikke
+Don't show on title slide	Vis ikke på titeldias
+Done	Udført
+Donut	Donut
+Doors	Døre
+Dot	Prik
+Dotted	Prikket
+Dotted diamond	Pricket diamant
+Dotted grid	Pricket gitter
+Double	Dobbelt
+Double Brace	Dobbelt klammeparentes
+Double Bracket	Dobbelt parentes
+Double Frame, Black	Dobbelt ramme, sort
+Double Left	Dobbelt venstre
+Double Right	Dobbelt højre
+Double Wave	Dobbelt bølge
+Double Wave 1	Dobbelt bølge 1
+Doughnut	Donut
+Down	Ned
+Download	Download
+Download the file	Download filen
+Downward diagonal	Nedadgående diagonal
+Drape	Drapering
+Draw	Tegn
+Draw Table	Tegn tabel
+Drop Shadow Rectangle	Rektangel med slagskygge
+Duplicate	Duplikér
+Duplicate Selected Slides	Dupliker valgte dias
+Duplicate Slide	Dupliker dias
+Duration	Varighed
+Duration handle {n}	Varighedshåndtag {n}
+Duration:	Varighed:
+Dusk	Skumring
+Dynamic Content	Dynamisk indhold
+E-mail (96 ppi): minimise document size for sharing	E-mail (96 ppi): minimer dokumentstørrelse til deling
+Each row is a series	Hver række er en serie
+Edit	Redigér
+Edit\nData	Rediger\ndata
+Edit\nShape	Rediger\nform
+Edit Alt Text…	Rediger alternativ tekst…
+Edit Data	Rediger data
+Edit Diagram Text	Rediger diagramtekst
+Edit Header & Footer	Rediger sidehoved og sidefod
+Edit Photo Album…	Rediger fotoalbum…
+Edit Points	Rediger punkter
+Edit Text	Redigér tekst
+Edit the data: first row = series names, first column = categories.	Rediger dataene: første række = seriernavne, første kolonne = kategorier.
+Editing	Redigering
+Effect\nOptions	Effekt-\nindstillinger
+Effect Options	Effektindstillinger
+Effects	Effekter
+Email Address	E-mailadresse
+Email address:	E-mailadresse:
+Ember	Glød
+Emphasis	Fremhævning
+End	Slut
+End\nReview	Afslut\ngennemgang
+End Review	Afslut gennemgang
+End Show	Afslut fremvisning
+End arrow	Slutpil
+End of slide show	Slut på diasshow
+End of slide show, click to exit.	Slut på diasshow, klik for at afslutte.
+End size	Slutstørrelse
+End trim (s):	Slutbeskæring (s):
+English	Engelsk
+English (Australia)	Engelsk (Australien)
+English (Canada)	Engelsk (Canada)
+English (United Kingdom)	Engelsk (Storbritannien)
+English (United States)	Engelsk (USA)
+Enter	Enter
+Enter a scheme name.	Angiv et navn til skemaet.
+Enter a zoom percent	Angiv en zoomprocent
+Entrance	Indgang
+Equals	Lig med
+Equation	Ligning
+Equation Shapes	Ligningsformer
+Erase	Visk ud
+Eraser	Viskelæder
+Escape	Escape
+Exactly	Præcist
+Exciting	Spændende
+Exit	Afslut
+Exit Edit Points	Afslut redigering af punkter
+Expand	Udvid
+Explosion: 14 Points	Eksplosion: 14 takker
+Explosion: 8 Points	Eksplosion: 8 takker
+Export	Eksportér
+Export the presentation as:	Eksportér præsentationen som:
+Exported {path}	Eksporteret {path}
+Export…	Eksportér…
+Extra Large (1920 px wide)	Ekstra stor (1920 px bred)
+Eyedropper	Pipette
+Eyedropper: click the slide (Esc cancels)	Pipette: klik på dias (Esc annullerer)
+Facet	Facet
+Fade	Udtoning
+Fade Down	Toning ned
+Fade Left	Toning venstre
+Fade Right	Toning højre
+Fade Up	Toning op
+Fade in (s):	Tone ind (s):
+Fade out (s):	Tone ud (s):
+Fall Over	Vælt
+Ferris Wheel	Pariserhjul
+File	Filer
+File (Alt+F)	Fil (Alt+F)
+File › {page} needs an open presentation	Fil › {page} kræver en åben præsentation
+Files	Filer
+Fill	Udfyldning
+Fill & Line	Udfyldning og linje
+Fill Color	Udfyldningsfarve
+Filled Radar	Udfyldt radar
+Film Grain	Filmkorn
+Find	Find
+Find Next	Find næste
+Find and Replace	Søg og erstat
+Find what could be hard to read before you share it.	Find det, der kan være svært at læse, før du deler præsentationen.
+Find what:	Find:
+Find whole words only	Find kun hele ord
+Find…	Find…
+First	Første
+First Column	Første kolonne
+First Slide	Første dias
+First line	Første linje
+First {n} slides	De første {n} dias
+Fit	Tilpas
+Fit slide to current window	Tilpas dias til det aktuelle vindue
+Fit to\nWindow	Tilpas til\nvindue
+Fit to Window	Tilpas til vindue
+Fit to slide	Tilpas til dias
+Flag	Flag
+Flash	Blink
+Flat	Flad
+Flip	Vend
+Flip Horizontal	Vend vandret
+Flip Vertical	Vend lodret
+Float In	Svæv ind
+Float Out	Svæv ud
+Flood	Oversvømmelse
+Flowchart	Flowdiagram
+Flowchart: Alternate Process	Flowchart: Alternativ proces
+Flowchart: Card	Flowchart: Kort
+Flowchart: Collate	Flowchart: Sammenføj
+Flowchart: Connector	Flowchart: Forbindelse
+Flowchart: Data	Flowchart: Data
+Flowchart: Decision	Flowchart: Beslutning
+Flowchart: Delay	Flowchart: Forsinkelse
+Flowchart: Direct Access Storage	Flowchart: Direkte adgangslager
+Flowchart: Display	Flowchart: Visning
+Flowchart: Document	Flowchart: Dokument
+Flowchart: Extract	Flowchart: Udtræk
+Flowchart: Internal Storage	Flowchart: Internt lager
+Flowchart: Magnetic Disk	Flowchart: Magnetisk disk
+Flowchart: Manual Input	Flowchart: Manuel input
+Flowchart: Manual Operation	Flowchart: Manuel handling
+Flowchart: Merge	Flowchart: Flet
+Flowchart: Multidocument	Flowchart: Flere dokumenter
+Flowchart: Off-page Connector	Flowchart: Forbindelse uden for siden
+Flowchart: Offline Storage	Flowchart: Offline-lager
+Flowchart: Or	Flowchart: Eller
+Flowchart: Predefined Process	Flowchart: Foruddefineret proces
+Flowchart: Preparation	Flowchart: Forberedelse
+Flowchart: Process	Flowchart: Proces
+Flowchart: Punched Tape	Flowchart: Hulbånd
+Flowchart: Sequential Access Storage	Flowchart: Sekventielt lager
+Flowchart: Sort	Flowchart: Sortering
+Flowchart: Stored Data	Flowchart: Lagrede data
+Flowchart: Summing Junction	Flowchart: Summeringspunkt
+Flowchart: Terminator	Flowchart: Afslutning
+Fly In	Flyv ind
+Fly Out	Flyv ud
+Fly Through	Flyv igennem
+Folded Corner	Foldet hjørne
+Folder	Mappe
+Follow Path	Følg sti
+Follow the layout	Følg layoutet
+Followed Hyperlink	Besøgt hyperlink
+Font	Skrifttype
+Font Color	Skriftfarve
+Font Size	Skriftstørrelse
+Font name	Skriftnavn
+Font size	Skriftstørrelse
+Font size must be a number	Skriftstørrelse skal være et tal
+Fonts	Skrifttyper
+Fonts in Presentation	Skrifttyper i præsentation
+Font…	Skrifttype…
+Football	Amerikansk fodbold
+Footer	Sidefod
+Footers	Sidefødder
+For rectangles and rounded rectangles	Til rektangler og afrundede rektangler
+Foreground	Forgrund
+Forest	Skov
+Format	Format
+Format\nBackground	Formatér\nbaggrund
+Format\nPane	Formatér\nrude
+Format Background	Formatér baggrund
+Format Background…	Formatér baggrund…
+Format Painter	Formatpensel
+Format Painter (double-click to keep it on)	Formatpensel (dobbeltklik for at beholde den aktiveret)
+Format Shape	Formatér form
+Format Shape…	Formatér form…
+Formatting State	Formateringstilstand
+Forward 0.25 seconds	Frem 0,25 sekunder
+Fracture	Brud
+Frame	Ramme
+Frame Slides	Indram dias
+Frame shape	Rammeform
+Framed picture beside the title	Indrammet billede ved siden af titlen
+Freeform	Frihåndsform
+Freeform: Scribble	Frihånd: Krusedulle
+Freeform: Shape	Frihånd: Form
+Freezing	Frysning
+French (France)	Fransk (Frankrig)
+Friendly	Venlig
+From	Fra
+From\nBeginning	Fra\nbegyndelsen
+From\nCurrent Slide	Fra\naktuelt dias
+From 	Fra
+From Bottom	Nedefra
+From Bottom-Left	Fra nederst til venstre
+From Bottom-Right	Fra nederst til højre
+From Left	Fra venstre
+From Right	Fra højre
+From Spreadsheet…	Fra regneark…
+From Top	Oppefra
+From Top-Left	Fra øverst til venstre
+From Top-Right	Fra øverst til højre
+From bottom left	Fra nederst til venstre
+From bottom right	Fra nederst til højre
+From center	Fra midten
+From slide:	Fra dias:
+From the top-left corner of the slide	Fra det øverste venstre hjørne af diaset
+From top left	Fra øverst til venstre
+From top right	Fra øverst til højre
+Full	Fuld
+Full Page Slides	Dias i fuld side
+Full-bleed picture, title on a band	Helsides billede, titel på et bånd
+Funnel	Tragt
+GIF encoding failed: {e}	GIF-kodning mislykkedes: {e}
+Gallery	Galleri
+Gazette	Gazette
+Gear	Tandhjul
+Gear: 6 Teeth	Tandhjul: 6 tænder
+Gear: 9 Teeth	Tandhjul: 9 tænder
+Geometric	Geometrisk
+German (Germany)	Tysk (Tyskland)
+Get Text	Hent tekst
+Glitter	Glimmer
+Globe	Globus
+Glow	Glød
+Glow Edges	Glødende kanter
+Go to	Gå til
+Go to Slide	Gå til dias
+Go to slide {n}	Gå til dias {n}
+Gradient Range - Accent 1	Farveovergangsserie - Accent 1
+Gradient Range - Accent 2	Farveovergangsserie - Accent 2
+Gradient Range - Accent 3	Farveovergangsserie - Accent 3
+Gradient Range - Accent 4	Farveovergangsserie - Accent 4
+Gradient Range - Accent 5	Farveovergangsserie - Accent 5
+Gradient Range - Accent 6	Farveovergangsserie - Accent 6
+Gradient bar	Gradientbjælke
+Gradient fill	Gradientudfyldning
+Gradient stop {n}	Farveovergangsstop {n}
+Gradient stops	Gradientstop
+Gradient…	Gradient…
+Grayscale	Gråtoner
+Greek	Græsk
+Green	Grøn
+Grid\nOptions	Gitter-\nindstillinger
+Grid Matrix	Gittermatrix
+Grid Options	Gitterindstillinger
+Grid Options…	Gitterindstillinger…
+Grid and Guides	Gitter og hjælpelinjer
+Grid spacing	Gitterafstand
+Gridlines	Gitterlinjer
+Group	Gruppér
+Group Objects	Gruppér objekter
+Grow & Turn	Vokse og dreje
+Grow/Shrink	Forstør/formindsk
+Guides	Hjælpelinjer
+HD (330 ppi): good quality for high-definition displays	HD (330 ppi): god kvalitet til skærme i høj opløsning
+Half	Halv
+Half Circle Organization Chart	Halvcirkelorganisationsdiagram
+Half Frame	Halv ramme
+Hand	Hånd
+Handout\nMaster	Uddelingsmateriale-\nmaster
+Handout Master	Uddelingsmaster
+Handout Placeholders	Pladsholdere for uddelingsmateriale
+Handouts (1 slide per page)	Uddelingsmateriale (1 dias pr. side)
+Handouts (2 slides per page)	Uddelingsmateriale (2 dias pr. side)
+Handouts (3 slides per page)	Uddelingsmateriale (3 dias pr. side)
+Handouts (4 slides per page)	Uddelingsmateriale (4 dias pr. side)
+Handouts (6 slides per page)	Uddelingsmateriale (6 dias pr. side)
+Handouts (9 slides per page)	Uddelingsmateriale (9 dias pr. side)
+Hanging	Hængende
+Harbor	Havn
+Hard edge	Hård kant
+Hard-to-read text contrast (	Tekstkontrast, der er svær at læse (
+Hard-to-read text contrast ({ratio}:1)	Kontrast for svært læselig tekst ({ratio}:1)
+Harsh	Hård
+Header	Sidehoved
+Header &\nFooter	Sidehoved &\nsidefod
+Header Row	Overskriftsrække
+Header and Footer	Sidehoved og sidefod
+Header and Footer…	Sidehoved og sidefod…
+Heading and body fonts for this presentation.	Overskrifts- og brødtekstskrifttyper til denne præsentation.
+Heading font	Overskriftsskrifttype
+Heading sample  {font}	Overskriftsprøve  {font}
+Heading:	Overskrift:
+Heart	Hjerte
+Heartbeat	Hjerteslag
+Heavy	Kraftig
+Height	Højde
+Height (in):	Højde (tommer):
+Height ({abbr}):	Højde ({abbr}):
+Height:	Højde:
+Help	Hjælp
+Heptagon	Syvkant
+Hexagon	Sekskant
+Hexagons From Bottom	Sekskanter nedefra
+Hexagons From Left	Sekskanter fra venstre
+Hexagons From Right	Sekskanter fra højre
+Hexagons From Top	Sekskanter ovenfra
+Hidden	Skjult
+Hidden slides	Skjulte dias
+Hide	Skjul
+Hide\nSlide	Skjul\ndias
+Hide All	Skjul alle
+Hide Background Graphics	Skjul baggrundsgrafik
+Hide During Show	Skjul under fremvisning
+Hide Slide	Skjul dias
+Hide background graphics	Skjul baggrundsgrafik
+Hierarchy	Hierarki
+High	Høj
+Highlight click	Fremhæv klik
+Highlighter	Markeringspen
+Histogram	Histogram
+Home	Start
+Honeycomb	Bikube
+Horizontal (in):	Vandret (tommer):
+Horizontal Bullet List	Vandret punktliste
+Horizontal Figure 8	Vandret figur 8
+Horizontal Hierarchy	Vandret hierarki
+Horizontal In	Vandret ind
+Horizontal Out	Vandret ud
+Horizontal Picture List	Vandret billedliste
+Horizontal brick	Vandret mursten
+Hourglass	Timeglas
+How would you describe this object and its context to someone who is blind or has low vision?	Hvordan ville du beskrive dette objekt og dets sammenhæng for en person, der er blind eller har nedsat syn?
+Humanist	Humanistisk
+Hyperlink	Hyperlink
+Hyperlink to:	Hyperlink til:
+Icon Gallery	Ikongalleri
+Icons	Ikoner
+Idea	Idé
+Ignore All	Ignorér alle
+In	Ind
+In with Bounce	Ind med hop
+Inches	Tommer
+Include hidden slides	Inkludér skjulte dias
+Includes work by other open-source authors (see NOTICE).	Indeholder arbejde af andre open source-forfattere (se NOTICE).
+Increase Font Size	Forøg skriftstørrelse
+Increase List Level	Hæv listeniveau
+Increase {label}	Forøg {label}
+Indent after text must be a number of inches	Indrykning efter tekst skal være et antal tommer
+Indent before text must be a number of inches	Indrykning før tekst skal være et antal tommer
+Indentation	Indrykning
+Inflate	Udad
+Inflate Bottom	Udad, nederst
+Inflate Top	Udad, øverst
+Info	Info
+Ink to\nMath	Blæk til\nmatematik
+Ink to\nShape	Blæk til\nform
+Ink to\nText	Blæk til\ntekst
+Ink to Math (coming soon)	Blæk til matematik (kommer snart)
+Ink to Shape	Blæk til form
+Ink to Shape: turn drawn lines, rectangles, ovals and triangles into shapes	Blæk til form: omdan tegnede linjer, rektangler, ovaler og trekanter til former
+Ink to Text (coming soon)	Blæk til tekst (kommer snart)
+Inner	Indre
+Inner shadow	Indre skygge
+Insert	Indsæt
+Insert\nAbove	Indsæt\nover
+Insert\nBelow	Indsæt\nunder
+Insert\nLayout	Indsæt\nlayout
+Insert\nLeft	Indsæt\nvenstre
+Insert\nPlaceholder	Indsæt\npladsholder
+Insert\nRight	Indsæt\nhøjre
+Insert Above	Indsæt over
+Insert Below	Indsæt under
+Insert Hyperlink	Indsæt hyperlink
+Insert Layout	Indsæt layout
+Insert Left	Indsæt til venstre
+Insert Picture	Indsæt billede
+Insert Picture in Diagram	Indsæt billede i diagram
+Insert Picture in Diagram…	Indsæt billede i diagram…
+Insert Placeholder	Indsæt pladsholder
+Insert Right	Indsæt til højre
+Insert Synonym	Indsæt synonym
+Insert Table	Indsæt tabel
+Insert Table…	Indsæt tabel…
+Insert picture from file…	Indsæt billede fra fil…
+Insert slides from {name} after the current slide:	Indsæt dias fra {name} efter det aktuelle dias:
+Inserted {n} slides	Indsatte {n} dias
+Insert…	Indsæt…
+Inset	Indfældet
+Inside Borders	Indvendige kanter
+Inside Horizontal Border	Vandret indvendig kant
+Inside Vertical Border	Lodret indvendig kant
+Inspect Shape	Undersøg form
+Inspect Slide	Undersøg dias
+Inspect Slide Actions	Undersøg diashandlinger
+Intense Effect	Kraftig effekt
+Interface language	Grænsefladesprog
+Interface language:	Grænsefladesprog:
+Interface size	Grænsefladestørrelse
+Interface size:	Grænsefladestørrelse:
+Inverted Chevron	Omvendt chevron
+Inverted Pyramid	Omvendt pyramide
+Inverted Triangle	Omvendt trekant
+Isometric bottom down	Isometrisk nederst ned
+Isometric bottom up	Isometrisk nederst op
+Isometric left down	Isometrisk venstre ned
+Isometric left up	Isometrisk venstre op
+Isometric right down	Isometrisk højre ned
+Isometric right up	Isometrisk højre op
+Isometric top down	Isometrisk øverst ned
+Isometric top up	Isometrisk øverst op
+Isosceles Triangle	Ligebenet trekant
+It was opened as a repaired copy; save it under a new name to keep the original file.	Den blev åbnet som en reparereret kopi; gem den under et nyt navn for at bevare den oprindelige fil.
+Italian (Italy)	Italiensk (Italien)
+Italic	Kursiv
+JPEG image (current slide)	JPEG-billede (aktuelt dias)
+Japanese	Japansk
+Join type	Forbindelsestype
+Justify	Justér
+Justify low	Justér lavt
+Keep Mouse Cursor Visible	Hold musemarkøren synlig
+Keep Source Formatting	Behold kildeformatering
+Keep Text Only	Behold kun tekst
+Keep mouse cursor visible	Hold musemarkøren synlig
+Keep source formatting	Behold kildeformatering
+Keeps the layout, fonts and pictures	Bevarer layout, skrifttyper og billeder
+Key	Nøgle
+Keyboard Shortcuts	Tastaturgenveje
+Keyboard shortcuts	Tastaturgenveje
+L-Shape	L-form
+Landscape	Liggende
+Landscape Orientation	Liggende retning
+Language	Sprog
+Language for All Text	Sprog for al tekst
+Language:	Sprog:
+Large	Stor
+Large (1280 px wide)	Stor (1280 px bred)
+Large checkerboard	Stort skakbræt
+Large confetti	Stort konfetti
+Large grid	Stort gitter
+Last	Sidste
+Last Column	Sidste kolonne
+Last Slide	Sidste dias
+Last Slide Viewed	Sidst viste dias
+Layout	Layout
+Layout Placeholders	Layoutpladsholdere
+Layouts	Layouts
+Learn\nMore	Læs\nmere
+Leave the slide background out: only what is on the slide is drawn	Udelad diabaggrunden: kun det, der er på diaset, tegnes
+Ledger Paper (11x17 in)	Regnskabspapir (11 x 17 in)
+Left	Venstre
+Left Border	Venstre kant
+Left Brace	Venstre klammeparentes
+Left Bracket	Venstre firkantet parentes
+Left Down	Venstre ned
+Left Tab	Venstretabulator
+Left Up	Venstre op
+Legacy wireframe	Ældre wireframe
+Less Brightness	Mindre lysstyrke
+Less Contrast	Mindre kontrast
+Letter	Letter
+Letter (8.5 × 11 in)	Letter (8,5 × 11 tommer)
+Letter Paper (8.5x11 in)	Brevpapir (8,5 x 11 in)
+Licence: MIT OR Apache-2.0	Licens: MIT OR Apache-2.0
+Lift	Løft
+Light	Lys
+Light Blue	Lyseblå
+Light Green	Lysegrøn
+Light Style 1	Lys typografi 1
+Light Style 2	Lys typografi 2
+Light downward diagonal	Lys nedadgående diagonal
+Light horizontal	Lys vandret
+Light upward diagonal	Lys opadgående diagonal
+Light vertical	Lys lodret
+Lighten	Lysere
+Lighter 10%	Lysere 10 %
+Lighter 15%	Lysere 15 %
+Lighter 25%	Lysere 25 %
+Lighter 35%	Lysere 35 %
+Lighter 40%	Lysere 40 %
+Lighter 5%	Lysere 5 %
+Lighter 50%	Lysere 50 %
+Lighter 60%	Lysere 60 %
+Lighter 75%	Lysere 75 %
+Lighter 80%	Lysere 80 %
+Lighter 90%	Lysere 90 %
+Lighting	Belysning
+Lightning Bolt	Lynbolt
+Line	Linje
+Line Color	Linjefarve
+Line Drawing	Linjetegning
+Line Spacing	Linjeafstand
+Line Spacing Options…	Indstillinger for linjeafstand…
+Line spacing	Linjeafstand
+Line spacing must be a number	Linjeafstand skal være et tal
+Line with Markers	Linje med markører
+Line: Rising	Linje: Stigende
+Linear	Lineær
+Linear Venn	Lineært Venn-diagram
+Lines	Linjer
+Link	Link
+Link…	Link…
+List	Liste
+List Commands	Listekommandoer
+List Printers	Vis printere
+List Slides to Reuse	Vis dias til genbrug
+Location	Placering
+Lock	Lås
+Lock aspect ratio	Lås billedformat
+Long Dash	Lang streg
+Long Dash Dot	Lang streg-prik
+Look up	Slå op
+Looking for printers…	Søger efter printere…
+Loop Until Next Sound	Gentag indtil næste lyd
+Loop continuously until 'Esc'	Gentag løbende, indtil »Esc«
+Loop de Loop	Loop-de-loop
+Loop forever	Gentag for evigt
+Loop until Stopped	Gentag, indtil den stoppes
+Loops	Gentagelser
+Loose	Løs
+Low	Lav
+Lámina can't export “{format}”	Lámina kan ikke eksportere »{format}«
+Lámina can't find “{text}”.	Lámina kan ikke finde »{text}«.
+Lámina prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	Lámina udskriver via en PDF: den downloades, klar til udskrivning fra din browser eller PDF-fremviser.
+Lámina prints through a PDF: it opens in your PDF viewer, where you choose the printer.	Lámina udskriver via en PDF: den åbnes i din PDF-fremviser, hvor du vælger printeren.
+Mail	Mail
+Main menu	Hovedmenu
+Map	Kort
+Margins (pt)	Margener (pt)
+Mark all text in the presentation as:	Markér al tekst i præsentationen som:
+Mark as decorative	Markér som dekorativ
+Mark selected text as:	Markér valgt tekst som:
+Marks	Mærker
+Match case	Forskel på store og små bogstaver
+Match {n} of {total} on slide {slide}{where_}.	Match {n} af {total} på dias {slide}{where_}.
+Math	Matematik
+Matrix	Matrix
+Matte	Mat
+Maximize	Maksimér
+Maximize content (else ensure fit)	Maksimér indhold (ellers sikr tilpasning)
+Meadow	Eng
+Measurement units	Måleenheder
+Measurement units:	Måleenheder:
+Media	Medie
+Media Info	Medieoplysninger
+Media control	Medieafspilning
+Media position	Medieposition
+Medium	Mellem
+Medium (960 px wide)	Mellem (960 px bred)
+Medium Style 2	Mellemstil 2
+Medium Style 4	Mellemstil 4
+Megaphone	Megafon
+Mention	Omtale
+Merge\nCells	Flet\nceller
+Merge\nShapes	Flet\nformer
+Merge Cells	Flet celler
+Merge Shapes	Flet former
+Message	Besked
+Metal Frame	Metalramme
+Metal Oval	Metaloval
+Metal Rounded Rectangle	Metalafrundet rektangel
+Middle	Midten
+Minimize	Minimér
+Minus	Minus
+Minus Sign	Minustegn
+Mirror	Spejl
+Mirror type	Spejltype
+Missing alternative text	Manglende alternativ tekst
+Missing slide title	Manglende diastitel
+Miter	Spids
+Moderate Frame, Black	Moderat ramme, sort
+Moderate Frame, White	Moderat ramme, hvid
+Month names are listed for English, Spanish, French, German, Italian and Portuguese. Other languages list the numeric date and 24-hour time.	Månedsnavne vises for engelsk, spansk, fransk, tysk, italiensk og portugisisk. Andre sprog viser den numeriske dato og 24-timers tid.
+Moon	Måne
+More Brightness	Mere lys
+More Colors… #	Flere farver… #
+More Columns…	Flere kolonner…
+More Contrast	Mere kontrast
+More Picture Styles	Flere billedstile
+More presentations	Flere præsentationer
+More themes and templates	Flere temaer og skabeloner
+Morning	Morgen
+Morph	Morph
+Mosaic	Mosaik
+Motion	Bevægelse
+Motion Paths	Bevægelsesbaner
+Mouse Click	Museklik
+Mouse Over	Musepeg
+Move	Flyt
+Move Down	Flyt ned
+Move Guide	Flyt hjælpelinje
+Move Handle	Flyt håndtag
+Move Insertion Point	Flyt indsætningspunkt
+Move Point	Flyt punkt
+Move Section	Flyt afsnit
+Move Section Down	Flyt afsnit ned
+Move Section Up	Flyt afsnit op
+Move Slide	Flyt dias
+Move Up	Flyt op
+Multidirectional Cycle	Flerretningscyklus
+Multiple	Flere
+Multiplication Sign	Gangetegn
+Music	Musik
+Mute	Slå lyden fra
+Name	Navn
+Name and Title Organization Chart	Organisationsdiagram med navn og titel
+Name:	Navn:
+Narrow	Smal
+Narrow horizontal	Smal vandret
+Narrow vertical	Smal lodret
+Nested Target	Indlejret målskive
+Neutral	Neutral
+Neutron	Neutron
+New	Ny
+New\nComment	Ny\nkommentar
+New\nSlide	Nyt\ndias
+New\nWindow	Nyt\nvindue
+New Comment	Ny kommentar
+New Photo Album…	Nyt fotoalbum…
+New Presentation	Ny præsentation
+New Slide	Nyt dias
+New Slide (⇧⌘N)	Nyt dias (⇧⌘N)
+New Text Box	Ny tekstboks
+New Window	Nyt vindue
+New Window needs a slide	Nyt vindue kræver et dias
+New Window needs an open presentation	Nyt vindue kræver en åben præsentation
+New show name:	Navn på nyt diasshow:
+Next	Næste
+Next Comment	Næste kommentar
+Next Page	Næste side
+Next Slide	Næste dias
+Next Window	Næste vindue
+Next ▶	Næste ▶
+No Border	Ingen kant
+No Color	Ingen farve
+No Fill	Ingen udfyldning
+No Glow	Ingen glød
+No Outline	Ingen kontur
+No Recolor	Ingen omfarvning
+No Reflection	Ingen reflektion
+No Shadow	Ingen skygge
+No Soft Edges	Ingen bløde kanter
+No Style, No Grid	Ingen typografi, intet gitter
+No Style, Table Grid	Ingen typografi, tabelgitter
+No Transform	Ingen transformation
+No accessibility issues found. People with disabilities should not have difficulty reading this document.	Der er ingen tilgængelighedsproblemer. Personer med handicap bør ikke have svært ved at læse dette dokument.
+No comments.	Ingen kommentarer.
+No differences left.	Ingen forskelle tilbage.
+No fill	Ingen fyld
+No glow	Ingen glød
+No icons match.	Ingen ikoner matcher.
+No line	Ingen linje
+No notes.	Ingen noter.
+No pictures yet	Ingen billeder endnu
+No presentation is open.	Ingen præsentation er åben.
+No printer found: Lámina prints through a PDF, which opens in your PDF viewer.	Ingen printer fundet: Lámina udskriver via en PDF, som åbnes i din PDF-fremviser.
+No recent presentations match “{query}”.	Ingen nylige præsentationer matcher »{query}«.
+No shadow	Ingen skygge
+No slides.	Ingen dias.
+No soft edges	Ingen bløde kanter
+No sound: {err}	Ingen lyd: {err}
+No synonyms for "{word}".	Ingen synonymer til »{word}«.
+No themes or templates match “{query}”.	Ingen temaer eller skabeloner matcher »{query}«.
+No {lang} dictionary is installed, so only common misspellings are found. Put a Hunspell .aff/.dic pair in {folder}.	Der er ikke installeret nogen {lang}-ordbog, så kun almindelige stavefejl findes. Læg et Hunspell .aff/.dic-par i {folder}.
+Nocturne	Nocturne
+None	Ingen
+Not Equal	Ikke lig med
+Not a copy of this presentation: slides are matched by position.	Ikke en kopi af denne præsentation: dias matches efter position.
+Not saved yet	Ikke gemt endnu
+Notes	Noter
+Notes\nMaster	Noter\nmaster
+Notes\nPage	Noter\nside
+Notes Master	Notemaster
+Notes Page	Noteside
+Notes Pages	Notesider
+Notes Placeholders	Pladsholdere til noter
+Nothing to print: every slide in the range is hidden.	Intet at udskrive: alle dias i området er skjult.
+Nudge	Skub
+Number must be a whole number from 1 to 16	Tallet skal være et helt tal fra 1 til 16
+Number of columns:	Antal kolonner:
+Number of rows:	Antal rækker:
+Number:	Antal:
+Numbered	Nummereret
+Numbering	Nummerering
+OK	OK
+Object Color	Objektfarve
+Objects	Objekter
+Oblique bottom left	Skråt nederst til venstre
+Oblique bottom right	Skråt nederst til højre
+Oblique top left	Skråt øverst til venstre
+Oblique top right	Skråt øverst til højre
+Ocean	Ocean
+Octagon	Ottekant
+Office Compatible	Office-kompatibel
+Offset X	Forskydning X
+Offset Y	Forskydning Y
+Offset bottom	Forskydning nederst
+Offset left	Forskydning venstre
+Offset of duplicates and pasted objects	Forskydning af dubletter og indsatte objekter
+Offset right	Forskydning højre
+Offset top	Forskydning øverst
+On Click	Ved klik
+On Click of {name}	Ved klik på {name}
+On Click of… (none)	Ved klik på… (ingen)
+On Mouse Click	Ved museklik
+On-screen Show (16:10)	Diasshow på skærm (16:10)
+Open	Åbn
+Open Arrow	Åben pil
+Open Data	Åbn data
+Open Dialog	Åbn dialogboks
+Open Path	Åben sti
+Open Recovered Presentations	Åbn gendannede præsentationer
+Open a presentation from a folder (Ctrl+O)	Åbn en præsentation fra en mappe (Ctrl+O)
+Open another window on this presentation	Åbn et nyt vindue for denne præsentation
+Open as PDF Instead	Åbn som PDF i stedet
+Open file location	Åbn filplacering
+Opened the presentation as a PDF to print	Åbnede præsentationen som PDF til udskrivning
+Opening {name}…	Åbner {name}…
+Opens in PowerPoint and other presentation apps	Åbnes i PowerPoint og andre præsentationsprogrammer
+Opens on any device with a PDF viewer	Åbnes på enhver enhed med en PDF-fremviser
+Open…	Åbn…
+Options	Indstillinger
+Orange	Orange
+Orbit	Kredsløb
+Order Objects	Anordn objekter
+Ordinals (1st) with superscript	Ordenstal (1.) med hævet skrift
+Organization Chart	Organisationsdiagram
+Orientation	Orientering
+Orientation:	Orientering:
+Origami	Origami
+Orthographic front	Ortografisk forfra
+Other Sound…	Anden lyd…
+Out	Ud
+Out with Bounce	Ud med hop
+Outer	Ydre
+Outer shadow	Ydre skygge
+Outline	Kontur
+Outline\nView	Dispositions-\nvisning
+Outline (*.txt)	Disposition (*.txt)
+Outline (.txt)	Disposition (.txt)
+Outline View	Dispositionsvisning
+Outline/RTF (*.rtf)	Disposition/RTF (*.rtf)
+Outline/RTF (.rtf)	Disposition/RTF (.rtf)
+Outlined diamond	Diamant med kontur
+Outside Borders	Ydre kanter
+Oval	Oval
+Oval ends	Ovale ender
+Overhead	Overhead
+PDF document (.pdf)	PDF-dokument (.pdf)
+PNG images (all slides)	PNG-billeder (alle dias)
+PNG images (current slide)	PNG-billeder (aktuelt dias)
+Page Curl	Sidekrølle
+Page Number	Sidetal
+Page Setup…	Sideopsætning…
+PageDown	PageDown
+PageUp	PageUp
+Pan	Panorér
+Pane	Rude
+Paper	Papir
+Paper size	Papirstørrelse
+Paragraph	Afsnit
+Paragraph…	Afsnit…
+Parallelogram	Parallelogram
+Part of Nodalia	En del af Nodalia
+Part of Nodalia. Open source under MIT OR Apache-2.0.	En del af Nodalia. Open source under MIT OR Apache-2.0.
+Partial Circle	Delvis cirkel
+Particles In	Partikler ind
+Particles Out	Partikler ud
+Pass pictures to insert.photoAlbum	Angiv billeder til insert.photoAlbum
+Paste	Indsæt
+Paste (⌘V)	Sæt ind (⌘V)
+Paste Formatting	Sæt formatering ind
+Paste Special	Indsæt speciel
+Paste Special…	Sæt ind specielt…
+Paste and Match Formatting	Indsæt og tilpas formatering
+Paste or type an outline. Unindented lines become slide titles; tab-indented lines become bullets.	Indsæt eller skriv en disposition. Linjer uden indrykning bliver diastitler; linjer med tabulatorindrykning bliver punkttegn.
+Path	Sti
+Pattern	Mønster
+Pattern fill	Mønsterfyld
+Pause	Pause
+Pause animated GIF	Sæt animeret GIF på pause
+Peanut	Peanut
+Peek In	Kig ind
+Peek Out	Kig ud
+Peel Off	Flå af
+Pen	Pen
+Pen Color	Pennefarve
+Pen Style	Pennetype
+Pen Weight	Pennebredde
+Pencil	Blyant
+Pencil Grayscale	Blyant, gråtoner
+Pentagon	Femkant
+People	Personer
+Percent:	Procent:
+Perspective	Perspektiv
+Perspective Shadow, White	Perspektivskygge, hvid
+Perspective above	Perspektiv ovenfra
+Perspective above left facing	Perspektiv ovenfra, vender til venstre
+Perspective above right facing	Perspektiv ovenfra, vender til højre
+Perspective below	Perspektiv nedefra
+Perspective contrasting left facing	Kontrasterende perspektiv, vender til venstre
+Perspective contrasting right facing	Kontrasterende perspektiv, vender til højre
+Perspective front	Perspektiv forfra
+Perspective heroic extreme left facing	Heroisk perspektiv, ekstrem, vender til venstre
+Perspective heroic extreme right facing	Heroisk perspektiv, ekstrem, vender til højre
+Perspective heroic left facing	Heroisk perspektiv, vender til venstre
+Perspective heroic right facing	Heroisk perspektiv, vender til højre
+Perspective left	Perspektiv venstre
+Perspective relaxed	Afslappet perspektiv
+Perspective relaxed moderately	Afslappet perspektiv, moderat
+Perspective right	Perspektiv højre
+Perspective shadow	Perspektivskygge
+Phone	Telefon
+Photo\nAlbum	Foto-\nalbum
+Photo Album	Fotoalbum
+Photo Album options	Fotoalbumindstillinger
+Photo Album…	Fotoalbum…
+Photocopy	Fotokopi
+Pick a design for this slide. Ideas are generated on your device.	Vælg et design til dette dias. Ideerne genereres på din enhed.
+Pick a graphic; type one item per line.	Vælg en grafik; skriv ét punkt pr. linje.
+Picture	Billede
+Picture (PNG)	Billede (PNG)
+Picture Accent Process	Billedaccentproces
+Picture Border	Billedramme
+Picture Caption List	Billedtekstliste
+Picture Format	Billedformat
+Picture Style Gallery	Billedstilgalleri
+Picture Styles	Billedstile
+Picture from File…	Billede fra fil…
+Picture layout	Billedlayout
+Picture left, text right	Billede til venstre, tekst til højre
+Picture or texture fill	Billed- eller teksturfyld
+Picture right, text left	Billede til højre, tekst til venstre
+Picture source	Billedkilde
+Picture with Caption	Billede med billedtekst
+Pictures	Billeder
+Pictures are already at or below that resolution	Billederne har allerede den opløsning eller en lavere
+Pictures in album	Billeder i album
+Pie	Cirkeldiagram
+Pie chart	Cirkeldiagram
+Pin	Fastgør
+Pixels	Pixels
+Placeholder colour	Pladsholderfarve
+Places	Steder
+Plaid	Ternet
+Plain	Enkel
+Plan\nBuild\nLaunch	Planlæg\nbyg\nlancér
+Plaque	Plakette
+Plastic	Plastik
+Play	Afspil
+Play Across Slides	Afspil på tværs af dias
+Play Full Screen	Afspil på fuld skærm
+Play Narrations	Afspil fortællinger
+Play animated GIF	Afspil animeret GIF
+Play from\nCurrent Slide	Afspil fra\naktuelt dias
+Play from\nStart	Afspil fra\nstart
+Play from Current Slide	Afspil fra aktuelt dias
+Play from Start	Afspil fra start
+Play or pause media	Afspil eller sæt medier på pause
+Play the shape's media	Afspil formens medier
+Play this slide's animations on the canvas	Afspil dette diass animationer på lærredet
+Play this slide's transition	Afspil dette diass overgang
+Play/Pause	Afspil/pause
+Play/Pause GIF	Afspil/sæt GIF på pause
+Playback	Afspilning
+Plus	Plus
+Plus In	Plus ind
+Plus Out	Plus ud
+Plus Sign	Plustegn
+Point Type	Punkttype
+Points	Punkter
+Polished	Poleret
+Portrait	Stående
+Portrait (9:16)	Stående (9:16)
+Portrait Orientation	Stående retning
+Portuguese (Brazil)	Portugisisk (Brasilien)
+Position	Placering
+Position Objects	Placér objekter
+Position and Size	Placering og størrelse
+Post	Post
+Poster Frame	Plakatramme
+Powder	Powder
+PowerPoint Presentation (*.pptx)	PowerPoint-præsentation (*.pptx)
+PowerPoint Presentation (.pptx)	PowerPoint-præsentation (.pptx)
+Preferences	Præferencer
+Preferences…	Indstillinger…
+Present	Præsentér
+Presentation	Præsentation
+Presentations	Præsentationer
+Presentations and slide shows, in pure Rust.	Præsentationer og diasshows, i ren Rust.
+Presentations you open show up here. Use Open to browse for one.	Præsentationer, du åbner, vises her. Brug Åbn for at finde en.
+Presented by a speaker (full screen)	Vist af en taler (fuld skærm)
+Presenter	Taler
+Presenter\nView	Taler-\nvisning
+Presenter View	Talervisning
+Preserve	Bevar
+Preset gradients	Forudindstillede farveovergange
+Presets	Forudindstillinger
+Prestige	Prestige
+Preview	Forhåndsvisning
+Preview Animations	Forhåndsvis animationer
+Previewing animations	Forhåndsviser animationer
+Previous	Forrige
+Previous Comment	Forrige kommentar
+Previous Page	Forrige side
+Previous Slide	Forrige dias
+Print	Udskriv
+Print (220 ppi): excellent quality on most printers and screens	Udskrivning (220 ppi): fremragende kvalitet på de fleste printere og skærme
+Print All Slides	Udskriv alle dias
+Print Current Slide	Udskriv aktuelt dias
+Print Hidden Slides	Udskriv skjulte dias
+Print layout	Udskriftslayout
+Print layout:	Udskriftslayout:
+Print on Both Sides (long edge)	Dobbeltsidet (langside)
+Print on Both Sides (short edge)	Dobbeltsidet (kortside)
+Print on One Side	Enkeltsidet
+Print range	Udskriftsområde
+Print them for your audience	Udskriv dem til dit publikum
+Print to Printer	Udskriv til printer
+Printer	Printer
+Printer's Own Setting	Printerens egen indstilling
+Print…	Udskriv…
+Process	Proces
+Product Information	Produktoplysninger
+Program:	Program:
+Promote	Forfrem
+Proofing	Korrekturlæsning
+Properties	Egenskaber
+Pulse	Puls
+Punctuation	Tegnsætning
+Purple	Lilla
+Push	Skub
+Put a picture in the selected node's picture placeholder	Sæt et billede i den valgte knudes billedpladsholder
+Pyramid	Pyramide
+Quarter Wedge	Kvartkile
+Quick\nStyles	Hurtige\ntypografier
+Quick Access Toolbar	Værktøjslinjen Hurtig adgang
+Quick Styles	Hurtige typografier
+Quit	Afslut
+Radar	Radar
+Random	Tilfældig
+Random Bars	Tilfældige stolper
+Range, such as A1:D9 (optional):	Område, f.eks. A1:D9 (valgfrit):
+Reading\nView	Læse-\nvisning
+Reading View	Læsevisning
+Reading the file: {n} s	Læser filen: {n} s
+Recent	Seneste
+Recolor	Omfarv
+Recolor Gallery	Galleri til omfarvning
+Record	Optag
+Recording narration needs audio capture (coming soon)	Optagelse af fortælling kræver lydoptagelse (kommer snart)
+Recover Unsaved Presentations	Gendan ikke-gemte præsentationer
+Recovered Presentations	Gendannede præsentationer
+Rectangle	Rektangel
+Rectangle: Diagonal Corners Rounded	Rektangel: Diagonale hjørner afrundet
+Rectangle: Diagonal Corners Snipped	Rektangel: Diagonale hjørner afskåret
+Rectangle: Rounded Corners	Rektangel: Afrundede hjørner
+Rectangle: Single Corner Rounded	Rektangel: Ét hjørne afrundet
+Rectangle: Single Corner Snipped	Rektangel: Ét hjørne afskåret
+Rectangle: Top Corners One Rounded and One Snipped	Rektangel: Øverste hjørner, ét afrundet og ét afskåret
+Rectangle: Top Corners Rounded	Rektangel: Øverste hjørner afrundet
+Rectangle: Top Corners Snipped	Rektangel: Øverste hjørner afskåret
+Rectangles	Rektangler
+Red	Rød
+Red Pen	Rød pen
+Redo	Gentag
+Reflected Bevel, White	Spejlet facet, hvid
+Reflected Rounded Rectangle	Spejlet afrundet rektangel
+Reflection	Reflektion
+Refresh	Opdatér
+Regroup	Gruppér igen
+Regular	Normal
+Regular Pentagon	Regulær femkant
+Rehearse\nTimings	Øv\ntimings
+Reject	Afvis
+Reject All ({n})	Afvis alle ({n})
+Reject Revision	Afvis revision
+Relationship	Relation
+Relaxed inset	Afslappet indfældning
+Remove	Fjern
+Remove\nBackground	Fjern\nbaggrund
+Remove All Animations	Fjern alle animationer
+Remove All Sections	Fjern alle afsnit
+Remove Animation	Fjern animation
+Remove Background	Fjern baggrund
+Remove Less (tighter)	Fjern mindre (tættere)
+Remove More (looser)	Fjern mere (løsere)
+Remove Section	Fjern afsnit
+Remove Section & Slides	Fjern afsnit og dias
+Remove Shape	Fjern form
+Remove bullets and numbering	Fjern punkttegn og nummerering
+Remove from Quick Access Toolbar	Fjern fra værktøjslinjen Hurtig adgang
+Remove from Recent	Fjern fra seneste
+Remove stop	Fjern stop
+Remove the picture style	Fjern billedstilen
+Rename	Omdøb
+Rename Layout	Omdøb layout
+Rename Section	Omdøb afsnit
+Rename Section…	Omdøb afsnit…
+Rename Slide	Omdøb dias
+Render Slide	Gengiv dias
+Reopen	Åbn igen
+Reorder Animation	Omarrangér animation
+Reorder Objects	Omarrangér objekter
+Repeated word	Gentaget ord
+Replace	Erstat
+Replace All	Erstat alle
+Replace Font	Erstat skrifttype
+Replace Fonts	Erstat skrifttyper
+Replace Fonts…	Erstat skrifttyper…
+Replace fractions (1/2) with fraction characters (½)	Erstat brøker (1/2) med brøktegn (½)
+Replace straight quotes with smart quotes	Erstat lige anførselstegn med typografiske anførselstegn
+Replace text as you type	Erstat tekst under indtastning
+Replace with:	Erstat med:
+Replace:	Erstat:
+Replaced {n} occurrence(s).	Erstattede {n} forekomst(er).
+Replaced “{from}” with “{to}”.	Erstattede »{from}« med »{to}«.
+Replace…	Erstat…
+Reply	Svar
+Reply…	Svar…
+Report a problem or suggest an idea	Rapportér et problem eller foreslå en idé
+Rescan Installed Fonts	Scan installerede skrifttyper igen
+Reset	Nulstil
+Reset 3-D	Nulstil 3D
+Reset Background	Nulstil baggrund
+Reset Crop	Nulstil beskæring
+Reset Effects	Nulstil effekter
+Reset Picture	Nulstil billede
+Reset Slide	Nulstil dias
+Reset Slide Background	Nulstil diasbaggrund
+Reset Style	Nulstil stil
+Reset to Defaults	Nulstil til standard
+Resize shape to fit text	Tilpas formens størrelse til teksten
+Resolution	Opløsning
+Resolve	Løs
+Resolve Thread	Markér tråd som løst
+Restore	Gendan
+Resume	Genoptag
+Reuse Slides	Genbrug dias
+Reuse Slides (Keep Source Formatting)…	Genbrug dias (bevar kildeformatering)…
+Reuse Slides needs the desktop app	Genbrug dias kræver skrivebordsappen
+Reuse Slides…	Genbrug dias…
+Reveal	Afslør
+Revert	Gendan
+Review	Gennemgang
+Revisions	Revisioner
+Rewind after Playing	Spol tilbage efter afspilning
+Ribbon Tab	Båndfane
+Ribbon: Curved and Tilted Down	Bånd: Buet og hældende nedad
+Ribbon: Curved and Tilted Up	Bånd: Buet og hældende opad
+Ribbon: Left-Right Fold	Bånd: Fold venstre-højre
+Ribbon: Tilted Down	Bånd: Hældende nedad
+Ribbon: Tilted Up	Bånd: Hældende opad
+Riblet	Riblet
+Right	Højre
+Right Border	Højre kant
+Right Brace	Højre klammeparentes
+Right Bracket	Højre firkantet parentes
+Right Down	Højre ned
+Right Tab	Højre tabulator
+Right Triangle	Retvinklet trekant
+Right Up	Højre op
+Right-click any ribbon button to add it.	Højreklik på en knap i båndet for at tilføje den.
+Right-to-Left Text Direction	Tekstretning fra højre til venstre
+Ring Inside	Ring indad
+Ring Outside	Ring udad
+Ripple	Krusning
+Rise Up	Stig op
+Rotate	Rotér
+Rotate Left	Drej til venstre
+Rotate Left 90°	Roter 90° til venstre
+Rotate Right	Drej til højre
+Rotate Right 90°	Roter 90° til højre
+Rotate all text 270°	Roter al tekst 270°
+Rotate all text 90°	Roter al tekst 90°
+Rotate with shape	Roter med form
+Rotated, White	Roteret, hvid
+Rotation	Rotation
+Rotation (°):	Rotation (°):
+Rotation {rot}°, brightness {brightness}, contrast {contrast}	Rotation {rot}°, lysstyrke {brightness}, kontrast {contrast}
+Round	Rund
+Round Dot	Rund prik
+Rounded	Afrundet
+Rounded Diagonal Corner, White	Afrundet diagonalt hjørne, hvid
+Ruler	Lineal
+Run program:	Kør program:
+S Curve 1	S-kurve 1
+S Curve 2	S-kurve 2
+Sample deck: Northern Lights	Eksempelpræsentation: Nordlys
+Sandstone	Sandsten
+Saturation	Mætning
+Saturation {n}%	Mætning {n} %
+Save	Gem
+Save As	Gem som
+Save As…	Gem som…
+Save AutoRecover Information	Gem oplysninger til automatisk gendannelse
+Save AutoRecover information every	Gem oplysninger til automatisk gendannelse hvert
+Save as Template…	Gem som skabelon…
+Save as type	Gem som type
+Save to Data	Gem i data
+Save to the page	Gem på siden
+Saved	Gemt
+Saved {name}	Gemte {name}
+Saved {path}	Gemte {path}
+Saving a copy needs a file picker, which this window doesn't have.	Gem en kopi kræver en filvælger, som dette vindue ikke har.
+Scale Height	Skalér højde
+Scale Width	Skalér bredde
+Scale X	Skala X
+Scale Y	Skala Y
+Scale height	Skalér højde
+Scale height (%):	Skalér højde (%):
+Scale width	Skalér bredde
+Scale width (%):	Skalér bredde (%):
+Scatter	Spredning
+Scheme name	Navn på farveskema
+ScreenTip:	Skærmtip:
+Screenshot	Skærmbillede
+Screenshot (not available yet)	Skærmbillede (ikke tilgængeligt endnu)
+Scribble	Krusedulle
+Scroll ribbon left	Rul båndet til venstre
+Scroll ribbon right	Rul båndet til højre
+Scroll: Horizontal	Rul: Vandret
+Scroll: Vertical	Rul: Lodret
+Search	Søg
+Search commands	Søg i kommandoer
+Search commands  Ctrl+Shift+P	Søg i kommandoer  Ctrl+Shift+P
+Search commands  ⇧⌘P	Søg i kommandoer  ⇧⌘P
+Search commands…	Søg i kommandoer…
+Search for a file	Søg efter en fil
+Search for a word	Søg efter et ord
+Search for themes and templates	Søg efter temaer og skabeloner
+Search icons	Søg i ikoner
+Search shortcuts	Søg i genveje
+Seconds per slide:	Sekunder pr. dias:
+Seconds per slide: enter {min} to {max}	Sekunder pr. dias: angiv {min} til {max}
+Section	Afsnit
+Section Header	Afsnitsoverskrift
+Section Zoom	Zoom til afsnit
+Seek	Søg
+Segment Type	Segmenttype
+Segmented Cycle	Segmenteret cyklus
+Segmented Pyramid	Segmenteret pyramide
+Select	Markér
+Select All	Markér alt
+Select All Text	Markér al tekst
+Select Cells	Markér celler
+Select None	Fravælg alle
+Select Objects	Markér objekter
+Select Paragraph	Markér afsnit
+Select Slide Range	Markér diasområde
+Select Slides	Markér dias
+Select Text	Markér tekst
+Select Word	Markér ord
+Select a Diagram graphic to edit its text.	Markér en SmartArt-grafik for at redigere dens tekst.
+Select a chart first.	Markér først et diagram.
+Select a picture to rotate it or change brightness and contrast	Markér et billede for at rotere det eller ændre lysstyrke og kontrast
+Select a shape to format it.	Markér en form for at formatere den.
+Select a word on the slide, or type one above.	Markér et ord på dias, eller skriv et ovenfor.
+Select an object on the slide and add an animation from the Animations tab.	Markér et objekt på diaset, og tilføj en animation fra fanen Animationer.
+Selected text	Markeret tekst
+Selection	Markering
+Selection\nPane	Markerings-\nrude
+Selection Pane…	Markeringsrude…
+Send\nBackward	Send\nbagud
+Send Backward	Send bagud
+Send to Back	Send bagerst
+Sent to the default printer	Sendt til standardprinteren
+Sent to {printer}	Sendt til {printer}
+Sentence case.	Første bogstav i sætning med stort.
+Sepia	Sepia
+Set	Angiv
+Set Text	Angiv tekst
+Set Transparent Color	Angiv gennemsigtig farve
+Set Transparent Color: click the colour in the picture (Esc cancels)	Angiv gennemsigtig farve: klik på farven i billedet (Esc annullerer)
+Set Up\nSlide Show	Konfigurér\ndiasshow
+Set Up Show…	Konfigurér show…
+Set Up Slide Show	Konfigurér diasshow
+Set Up Slide Show…	Konfigurér diasshow…
+Set Zoom	Angiv zoom
+Set as Default Shape	Angiv som standardform
+Settings	Indstillinger
+Several slides on each page of a PDF	Flere dias på hver side i en PDF
+Shading	Skravering
+Shadow	Skygge
+Shape	Form
+Shape\nStyles	Form-\nstile
+Shape Effects	Formeffekter
+Shape Fill	Figurfyldning
+Shape Format	Figurformat
+Shape Gallery	Formgalleri
+Shape Outline	Figurkontur
+Shape {n}	Form {n}
+Shapes	Former
+Share	Del
+Sheet (optional):	Ark (valgfrit):
+Shingle	Shingle
+Show	Vis
+Show\nComments	Vis\nkommentarer
+Show All	Vis alle
+Show Media Controls	Vis medieknapper
+Show Slide	Vis dias
+Show smart guides	Vis smarte hjælpelinjer
+Show the Start screen when Lámina starts	Vis startskærmen, når Lámina starter
+Show thumbnails of recent files	Vis miniaturer af seneste filer
+Show type	Vis type
+Show without animation	Vis uden animation
+Show without narration	Vis uden fortælling
+Show/Hide	Vis/skjul
+Shred	Revne
+Shrink & Turn	Formindsk og drej
+Shrink text on overflow	Formindsk tekst ved overløb
+Sides	Sider
+Simple Fill	Enkel fyld
+Simple Frame, Black	Enkel ramme, sort
+Simple Frame, White	Enkel ramme, hvid
+Simple, white	Enkel, hvid
+Sine Wave	Sinusbølge
+Single	Enkelt
+Single Left	Enkelt venstre
+Single Right	Enkelt højre
+Sink Down	Sænk ned
+Size	Størrelse
+Size & Properties	Størrelse og egenskaber
+Size (% of text):	Størrelse (% af tekst):
+Size and Position	Størrelse og placering
+Size and Position…	Størrelse og placering…
+Size:	Størrelse:
+Slant Down	Hældning ned
+Slant Up	Hældning op
+Slate	Skifer
+Slide	Dias
+Slide\nMaster	Dias-\nmaster
+Slide\nNumber	Dias-\nnummer
+Slide\nSize	Dias-\nstørrelse
+Slide\nSorter	Dias-\noversigt
+Slide Image	Diasbillede
+Slide Master	Diasmaster
+Slide Number	Dias-nummer
+Slide Show	Diasshow
+Slide Size	Diasstørrelse
+Slide Sorter	Diasoversigt
+Slide Zoom	Zoom til dias
+Slide background fill	Diasbaggrundsfyld
+Slide inserted after {slide}	Dias indsat efter {slide}
+Slide number	Dias nummer
+Slide text	Diastekst
+Slide timings recorded.	Diastimings optaget.
+Slide title	Diastitel
+Slide {n}	Dias {n}
+Slide {n} changed	Dias {n} ændret
+Slide {n} deleted	Dias {n} slettet
+Slide {n} of {total}	Dias {n} af {total}
+Slide {n}: {issue}{name}	Dias {n}: {issue}{name}
+Slide {n}: “{word}”	Dias {n}: »{word}«
+Slide {slide}   Total {total}	Dias {slide}   I alt {total}
+Slides	Dias
+Slides (e.g. 1,3,5):	Dias (f.eks. 1,3,5):
+Slides Per\nPage: {n}	Dias pr.\nside: {n}
+Slides from Outline	Dias fra disposition
+Slides from Outline…	Dias fra disposition…
+Slides per page	Dias pr. side
+Slides sized for:	Diasstørrelse til:
+Slides:	Dias:
+Slides: choose a range from 1 to {n}	Dias: vælg et område fra 1 til {n}
+Slide…	Dias…
+Slope	Skråning
+Small	Lille
+Small (640 px wide)	Lille (640 px bred)
+Small caps	Småkapitæler
+Small checkerboard	Lille tjekbræt
+Small confetti	Lille konfetti
+Small grid	Lille gitter
+SmartArt Design	SmartArt-design
+Smiley Face	Smiley
+Smooth Corners	Glatte hjørner
+Smooth Point	Glat punkt
+Smoothly	Glat
+Smoothly From Left	Glat fra venstre
+Smoothly From Right	Glat fra højre
+Snap	Fastlås
+Snap objects to grid	Fastlås objekter til gitter
+Snap objects to other objects	Fastlås objekter til andre objekter
+Snip Diagonal Corner, White	Afskåret diagonalt hjørne, hvid
+Soft	Blød
+Soft Edge Oval	Oval med bløde kanter
+Soft Edge Rectangle	Rektangel med bløde kanter
+Soft Edges	Bløde kanter
+Soft edge	Bløde kanter
+Soft round	Blød rund
+Softmetal	Blødt metal
+Solid	Massiv
+Solid diamond	Massiv diamant
+Solid fill	Heldekkende fyld
+Solid line	Heltrukken linje
+Sound	Lyd
+Sound:	Lyd:
+Source code	Kildekode
+Source on GitHub	Kilde på GitHub
+Space	Mellemrum
+Spacing	Afstand
+Spacing (in):	Afstand (in):
+Spacing (pt):	Afstand (pt):
+Spacing after	Afstand efter
+Spacing after must be a number	Afstand efter skal være et tal
+Spacing before	Afstand før
+Spacing before must be a number	Afstand før skal være et tal
+Spacing must be from 0 to 22 inches	Afstanden skal være fra 0 til 22 tommer
+Spanish (Mexico)	Spansk (Mexico)
+Spanish (Spain)	Spansk (Spanien)
+Special	Speciel
+Special indent must be a number of inches	Speciel indrykning skal være et antal tommer
+Specify the company	Angiv firmaet
+Specify the subject	Angiv emnet
+Speech Bubble: Oval	Talebobbel: Oval
+Speech Bubble: Rectangle	Talebobbel: Rektangel
+Speech Bubble: Rectangle with Corners Rounded	Talebobbel: Rektangel med afrundede hjørner
+Spelling	Stavning
+Spelling Dictionary	Stavningsordbog
+Spelling is checked for languages marked (dictionary).	Stavning kontrolleres for sprog markeret (ordbog).
+Sphere	Kugle
+Spin	Snurr
+Spinner	Spinner
+Spiral Left	Spiral venstre
+Spiral Right	Spiral højre
+Split	Opdel
+Split\nCells	Opdel\nceller
+Split Cells	Opdel celler
+Spreadsheet file:	Regnearksfil:
+Spring	Fjeder
+Square	Kvadrat
+Square (1:1)	Kvadrat (1:1)
+Square Dot	Kvadratisk prik
+Stacked	Stablet
+Stacked Area	Stablet område
+Stacked Bar	Stablet søjlediagram
+Stacked Column	Stablet kolonnediagram
+Stacked Line	Stablet linje
+Stacked Venn	Stablet Venn-diagram
+Stairs Down	Trappe ned
+Standard (4:3)	Standard (4:3)
+Standard Colors	Standardfarver
+Star	Stjerne
+Star: 10 Points	Stjerne: 10 takker
+Star: 12 Points	Stjerne: 12 takker
+Star: 16 Points	Stjerne: 16 takker
+Star: 24 Points	Stjerne: 24 takker
+Star: 32 Points	Stjerne: 32 takker
+Star: 4 Points	Stjerne: 4 takker
+Star: 5 Points	Stjerne: 5 takker
+Star: 6 Points	Stjerne: 6 takker
+Star: 7 Points	Stjerne: 7 takker
+Star: 8 Points	Stjerne: 8 takker
+Stars and Banners	Stjerner og bannere
+Start	Start
+Start After Previous	Start efter forrige
+Start Automatically	Start automatisk
+Start On Click	Start ved klik
+Start With Previous	Start sammen med forrige
+Start at:	Start ved:
+Start from Beginning	Start fra begyndelsen
+Start time (s):	Starttid (s):
+Start:	Start:
+Start: {start}s, End: {end}s	Start: {start} s, slut: {end} s
+Starter Templates	Startskabeloner
+Stealth	Stealth
+Stealth end	Stealth-slutning
+Step Up Process	Trinvis proces opad
+Still opening {name}	Åbner stadig {name}
+Stock	Aktiekurs
+Stop	Stop
+Stop Editing Text	Stop redigering af tekst
+Stop color	Stopfarve
+Stopped opening {name}	Stoppede med at åbne {name}
+Straight Point	Lige punkt
+Straight Segment	Lige segment
+Strikethrough	Gennemstreget
+Strips	Striber
+Strips In	Striber ind
+Strips Out	Striber ud
+Style {n}	Stil {n}
+Subject	Emne
+Subscript	Sænket skrift
+Subtle	Subtil
+Subtle Effect	Subtil effekt
+Summary Zoom	Oversigtszoom
+Sun	Sol
+Sunburst	Solstråler
+Sunrise	Solopgang
+Sunset	Solnedgang
+Superscript	Hævet skrift
+Surface	Overflade
+Swedish	Svensk
+Switch	Skift
+Swivel	Drejning
+Swoosh	Swoosh
+Symbol	Symbol
+System	System
+Tab	Tabulator
+Tab stop position (in):	Tabulatorposition (in):
+Tab stops:	Tabulatorer:
+Table	Tabel
+Table Design	Tabeldesign
+Table Eraser	Tabelviskelæder
+Table List	Tabelliste
+Table Style Options	Indstillinger for tabelstil
+Table Styles	Tabelstile
+Table…	Tabel…
+Tabs	Tabulatorer
+Tabs…	Tabulatorer…
+Tags	Tags
+Target	Mål
+Task Pane	Opgaverude
+Teardrop	Dråbe
+Teeter	Vippe
+Templates	Skabeloner
+Terrazzo	Terrazzo
+Text	Tekst
+Text\nBox	Tekst-\nboks
+Text\nPane	Tekst-\nrude
+Text Box	Tekstboks
+Text Box Margins	Margener i tekstboks
+Text Cycle	Tekstcyklus
+Text Direction	Tekstretning
+Text Effects	Teksteffekter
+Text Fill	Tekstfyld
+Text Highlight Color	Farve til tekstmarkering
+Text Options	Tekstindstillinger
+Text Outline	Tekstkontur
+Text Pane	Tekstfelt
+Text Shadow	Tekstskygge
+Text Transform	Tekstomdannelse
+Text Transparency	Tekstgennemsigtighed
+Text above, title at the foot	Tekst ovenfor, titel nederst
+Text box:	Tekstboks:
+Text boxes have no picture options	Tekstbokse har ingen billedindstillinger
+Text color 2	Tekstfarve 2
+Text color 2 Dark	Tekstfarve 2, mørk
+Text color 2 Light	Tekstfarve 2, lys
+Text is longer than 400 characters	Teksten er længere end 400 tegn
+Text ruler	Tekstlineal
+Text/Background - Dark 1	Tekst/baggrund - mørk 1
+Text/Background - Dark 2	Tekst/baggrund - mørk 2
+Text/Background - Light 1	Tekst/baggrund - lys 1
+Text/Background - Light 2	Tekst/baggrund - lys 2
+Text: {text}	Tekst: {text}
+That file is empty	Filen er tom
+That picture is larger than 32 MB	Billedet er større end 32 MB
+The Eyedropper takes colours from a slide	Pipetten henter farver fra et dias
+The current slide as a compressed picture	Det aktuelle dias som et komprimeret billede
+The current slide as a picture	Det aktuelle dias som et billede
+The picture list is invalid	Billedlisten er ugyldig
+The presentation has no sections. Add one with Home › Section.	Præsentationen har ingen afsnit. Tilføj et med Start › Afsnit.
+The presentation keeps its own file	Præsentationen beholder sin egen fil
+The slide titles and bullet text as plain text	Diastitlerne og punkttegnsteksten som almindelig tekst
+The slide titles and bullet text for word processors	Diastitlerne og punkttegnsteksten til tekstbehandlingsprogrammer
+The spelling check is complete. No issues found.	Stavekontrollen er færdig. Der blev ikke fundet problemer.
+The web build inserts album pictures from data passed to insert.photoAlbum	Webversionen indsætter albumbilleder fra data angivet til insert.photoAlbum
+Theme Colors	Temafarver
+Theme Gallery	Temagalleri
+Themes	Temaer
+Themes (whole presentation)	Temaer (hele præsentationen)
+There are no unsaved changes.	Der er ingen ikke-gemte ændringer.
+There are no unsaved presentations to recover	Der er ingen ikke-gemte præsentationer at gendanne
+Thesaurus	Synonymsordbog
+Thick Matte, Black	Tyk mat, sort
+Thick Thin	Tyk tynd
+Thin Thick	Tynd tyk
+This Document	Dette dokument
+This presentation has never been saved.	Denne præsentation er aldrig blevet gemt.
+This presentation has no custom shows (Slide Show ▸ Custom Slide Show).	Denne præsentation har ingen brugerdefinerede shows (Diasshow ▸ Brugerdefineret diasshow).
+This presentation has unsaved changes. Revert goes back to the saved file.	Denne præsentation har ikke-gemte ændringer. Gendan går tilbage til den gemte fil.
+This slide has no animations	Dette dias har ingen animationer
+Thought Bubble: Cloud	Tankeboble: Sky
+Three a page leaves lines for notes	Tre pr. side med linjer til noter
+Three pt	3 pkt.
+Through Black	Gennem sort
+Through Black From Left	Gennem sort fra venstre
+Through Black From Right	Gennem sort fra højre
+Thumbs up	Tommel op
+Tick at least one slide to insert	Markér mindst ét dias for at indsætte
+Tight	Tæt
+Tile picture as texture	Fliselæg billede som tekstur
+Time	Tid
+Timer	Timer
+Timing	Tidsmåling
+Timing bar {n}	Timingslinje {n}
+Title	Titel
+Title Only	Kun titel
+Title Slide	Titeldias
+Title and Content	Titel og indhold
+Title and Vertical Text	Titel og lodret tekst
+Title column beside the text	Titelkolonne ved siden af teksten
+Titled Matrix	Titlet matrix
+To	Til
+To Bottom	Nedad
+To Bottom-Left	Ned til venstre
+To Bottom-Right	Ned til højre
+To Left	Til venstre
+To Right	Til højre
+To Top	Opad
+To Top-Left	Op til venstre
+To Top-Right	Op til højre
+To slide:	Til dias:
+Top	Øverst
+Top Border	Øvre kant
+Top Left	Øverst til venstre
+Top Left Corner	Øverste venstre hjørne
+Top Right	Øverst til højre
+Top bevel	Øverste facet
+Top left	Øverst til venstre
+Top right	Øverst til højre
+Total Row	Sumrække
+Transform	Transformér
+Transition	Overgang
+Transition Gallery	Overgangsgalleri
+Transitions	Overgange
+Translate	Oversæt
+Translation needs a language model (not bundled)	Oversættelse kræver en sprogmodel (ikke medleveret)
+Translucent powder	Gennemskinnelig pudder
+Transparency	Gennemsigtighed
+Transparent background	Gennemsigtig baggrund
+Trapezoid	Trapez
+Trapezoid List	Trapezliste
+Trapezoid: Uneven Sides	Trapez: Ulige sider
+Treemap	Træ-kort
+Trellis	Espalier
+Trend	Tendens
+Triangle	Trekant
+Trigger	Udløser
+Trim	Trim
+Trim Media	Beskær medier
+Triple	Tredobbelt
+Turns	Drejer
+Two Content	To indholdsområder
+Two pt	2 pkt.
+Type	Type
+Type Text	Skriv tekst
+Type an equation in linear form (e.g. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).	Skriv en ligning i lineær form (f.eks. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).
+Type and organise the diagram's text	Skriv og organisér SmartArt-grafikkens tekst
+Type the text for the new text box	Skriv teksten til den nye tekstboks
+Type your text here	Skriv din tekst her
+UPPERCASE	STORE BOGSTAVER
+Uncover	Afdæk
+Underline	Understreget
+Undo	Fortryd
+Undo levels	Antal fortrydelser
+Ungroup	Opløs gruppe
+Unlock	Lås op
+Unsaved presentations are kept so they can be recovered after a crash.	Ikke-gemte præsentationer gemmes, så de kan gendannes efter et nedbrud.
+Up	Op
+Update	Opdatér
+Update automatically	Opdatér automatisk
+Update from\nSource	Opdatér fra\nkilde
+Update from Source	Opdatér fra kilde
+Upward diagonal	Opadgående diagonal
+Use Destination Theme	Brug målets tema
+Use Timings	Brug timings
+Use the desktop's	Brug skrivebordets
+Use timings, if present	Brug timings, hvis de findes
+User	Bruger
+Users	Brugere
+Variant Gallery	Variantgalleri
+Variants	Varianter
+Version {version}	Version {version}
+Version, links and licence.	Version, links og licens.
+Vertical (in):	Lodret (in):
+Vertical Box List	Lodret feltliste
+Vertical Bullet List	Lodret punktliste
+Vertical Figure 8	Lodret figur 8
+Vertical In	Lodret ind
+Vertical Out	Lodret ud
+Vertical Picture List	Lodret billedliste
+Vertical Process	Lodret proces
+Vertical Title and Text	Lodret titel og tekst
+Vertical alignment	Lodret justering
+Very Loose	Meget løs
+Very Tight	Meget tæt
+Very loose	Meget løs
+Very tight	Meget tæt
+Video	Video
+Video from File…	Video fra fil…
+View	Vis
+Volume	Lydstyrke
+Vortex	Hvirvel
+Warm matte	Varm mat
+Warning	Advarsel
+Warp	Vridning
+Washout	Udvasket
+Waterfall	Vandfald
+Wave	Bølge
+Wave 1	Bølge 1
+Wave 2	Bølge 2
+Wave 4	Bølge 4
+Wavy	Bølget
+Weave	Væv
+Web (150 ppi): good for web pages and projectors	Web (150 ppi): god til websider og projektorer
+Web Page or File	Webside eller fil
+Wedge	Kile
+Weight	Vægt
+Wheel	Hjul
+White	Hvid
+White Outline	Hvid kontur
+White on	Hvid til
+Whole presentation	Hele præsentationen
+Wide	Bred
+Wide downward diagonal	Bred nedadgående diagonal
+Wide upward diagonal	Bred opadgående diagonal
+Widescreen (13.333x7.5 in)	Widescreen (13,333 x 7,5 in)
+Widescreen (16:9)	Widescreen (16:9)
+Width	Bredde
+Width (in):	Bredde (in):
+Width (pixels):	Bredde (pixels):
+Width ({abbr}):	Bredde ({abbr}):
+Width:	Bredde:
+Width: 	Bredde:
+Width: enter {min} to {max} pixels	Bredde: angiv {min} til {max} pixels
+Wind	Vind
+Window	Vindue
+Window controls	Vinduesknapper
+Window controls:	Vinduesknapper:
+Window title bar	Vinduets titellinje
+Wipe	Viske
+With	Med
+With Previous	Sammen med forrige
+With:	Med:
+Words	Ord
+Wrap Text in Shape	Tekstombrydning i form
+Wrap text in shape	Tekstombrydning i form
+X Rotation	X-rotation
+Y Rotation	Y-rotation
+Yellow	Gul
+Your changes will be lost if you don't save them.	Dine ændringer går tabt, hvis du ikke gemmer dem.
+Your name (comments)	Dit navn (kommentarer)
+Your name (comments):	Dit navn (kommentarer):
+Z Rotation	Z-rotation
+Zenith	Zenit
+Zig zag	Zigzag
+Zoom	Zoom
+Zoom In	Zoom ind
+Zoom Out	Zoom ud
+Zoom and Rotate	Zoom og roter
+Zoom level	Zoomniveau
+Zoom on	Zoom til
+Zoom to	Zoom til
+Zoom…	Zoom…
+[No Sound]	[Ingen lyd]
+[Stop Previous Sound]	[Stop forrige lyd]
+a GIF can have at most {n} slides	en GIF kan højst have {n} dias
+a GIF can have at most {n} slides; choose a range	en GIF kan højst have {n} dias; vælg et område
+a dictionaries folder	en ordbogsmappe
+a master needs at least one layout	en master skal have mindst én layout
+a photo album holds at most 48 pictures or text boxes	et fotoalbum kan højst indeholde 48 billeder eller tekstbokse
+a shape in a group can't be merged; ungroup it first	en form i en gruppe kan ikke flettes; opløs gruppen først
+a shape in a group can't have its points edited; ungroup it first	en form i en gruppe kan ikke få redigeret sine punkter; opløs gruppen først
+a template is not a blank presentation	en skabelon er ikke en tom præsentation
+a text box needs some text	en tekstboks skal have noget tekst
+add at least one picture or text box	tilføj mindst et billede eller en tekstboks
+already at the top level	er allerede på øverste niveau
+an outline keeps at least two points	en kontur skal have mindst to punkter
+animation preview plays the current slide	animationsforhåndsvisning afspiller det aktuelle dias
+both shapes need connection sites (lines and groups have none)	begge former skal have forbindelsespunkter (linjer og grupper har ingen)
+can't be placed: the slide has no size	kan ikke placeres: dias har ingen størrelse
+can't delete the last column	kan ikke slette den sidste kolonne
+can't delete the last row	kan ikke slette den sidste række
+can't merge those cells	kan ikke flette de celler
+choose the slides (or sections) to zoom to	vælg de dias (eller afsnit), der skal zoomes til
+command `{id}` is not available right now: {reason}	kommandoen `{id}` er ikke tilgængelig lige nu: {reason}
+copy applies to slides	kopi gælder for dias
+copy shapes first to paste them as a picture	kopiér først former for at indsætte dem som et billede
+e.g. 1-3, 5	f.eks. 1-3, 5
+groups can be nested at most {n} deep	grupper kan højst indlejres {n} niveauer dybt
+insert failed	indsættelse mislykkedes
+invalid parameters for `{id}`: {reason}	ugyldige parametre for `{id}`: {reason}
+key:Backspace	Backspace
+key:Delete	Slet
+key:End	End
+key:Enter	Enter
+key:Escape	Esc
+key:Home	Home
+key:PageDown	PageDown
+key:PageUp	PageUp
+key:Space	Mellemrum
+lowercase	små bogstaver
+name is empty	navnet er tomt
+need at least two points	kræver mindst to punkter
+no active presentation	ingen aktiv præsentation
+no animated GIF on this slide	ingen animeret GIF på dette dias
+no audio or video on this slide	ingen lyd eller video på dette dias
+no background found: select a picture whose edges show its background	ingen baggrund fundet: markér et billede, hvis kanter viser dets baggrund
+no border to erase there	ingen kant at viske ud der
+no comments	ingen kommentarer
+no frame could be decoded there	der kunne ikke afkodes nogen billedramme der
+no handout master	ingen uddelingsmaster
+no master	ingen master
+no matches	ingen match
+no media	ingen medier
+no more comments	ingen flere kommentarer
+no notes master	ingen notemaster
+no poster frame: {e}	ingen plakatramme: {e}
+no presentation	ingen præsentation
+no presentation is open	ingen præsentation er åben
+no presentation open	ingen præsentation åben
+no recovery folder is set	ingen gendannelsesmappe er angivet
+no section	intet afsnit
+no segment ends at that point	intet segment slutter på det punkt
+no shape	ingen form
+no shapes selected	ingen former markeret
+no slide	intet dias
+no slide to mark	intet dias at markere
+no slide to preview	intet dias at forhåndsvise
+no slides	ingen dias
+no slides to export (they are all hidden, or the presentation is empty)	ingen dias at eksportere (de er alle skjult, eller præsentationen er tom)
+no such animation	ingen sådan animation
+no such cell	ingen sådan celle
+no such comment	ingen sådan kommentar
+no such guide	ingen sådan hjælpelinje
+no such layout	ingen sådan layout
+no such line	ingen sådan linje
+no such master	ingen sådan master
+no such node	ingen sådan knude
+no such path	ingen sådan sti
+no such point	intet sådant punkt
+no such revision	ingen sådan revision
+no such section	intet sådant afsnit
+no such segment	intet sådant segment
+no such shape	ingen sådan form
+no such slide	intet sådant dias
+no table there	ingen tabel der
+no target shapes selected	ingen måleformer markeret
+no text box	ingen tekstboks
+no text insertion point	intet tekstindsætningspunkt
+not a Diagram graphic	ikke en SmartArt-grafik
+not a chart	ikke et diagram
+not a font Lámina can read (or already added)	ikke en skrifttype Lámina kan læse (eller allerede tilføjet)
+not a freeform	ikke en frihåndsform
+not a media shape	ikke en mediform
+not a table	ikke en tabel
+not a theme or PowerPoint file	ikke et tema eller en PowerPoint-fil
+not an animated GIF	ikke en animeret GIF
+not comparing	sammenligner ikke
+not editing text	redigerer ikke tekst
+not ink	ikke blæk
+nothing above to demote under	intet ovenfor at nedrykke under
+nothing selected	intet markeret
+nothing to draw	intet at tegne
+nothing to group	intet at gruppere
+nothing to print: no presentation is open	intet at udskrive: ingen præsentation er åben
+nothing to redo	intet at gentage
+nothing to regroup	intet at gruppere igen
+nothing to undo	intet at fortryde
+only a segment of a closed outline can be deleted	kun et segment af en lukket kontur kan slettes
+only a shape with an outline has points to edit	kun en form med kontur har punkter at redigere
+only videos have poster frames	kun videoer har plakatrammer
+open Slide Master view	åbn diasmastervisning
+open View ▸ Handout Master first	åbn først Vis ▸ Uddelingsmaster
+open View ▸ Notes Master first	åbn først Vis ▸ Notemaster
+open a presentation first	åbn først en præsentation
+open the presentation to compare first	åbn præsentationen for at sammenligne først
+pick animations with the Animation Painter first	vælg først animationer med Animationsmaler
+pick formatting with the Format Painter first	vælg først formatering med Formatmaler
+picking a Diagram picture needs the desktop app	valg af et SmartArt-billede kræver skrivebordsappen
+picture options need a picture background	billedindstillinger kræver en billedbaggrund
+place the insertion point in text first	placér først indsætningspunktet i teksten
+printing isn't available on the web: export a PDF with file.export and print it	udskrivning er ikke tilgængelig på nettet: eksportér en PDF med file.export og udskriv den
+select a Diagram graphic	markér en SmartArt-grafik
+select a layout in Slide Master view	markér en layout i diasmastervisning
+select a picture	markér et billede
+select a picture, or pass all: true	markér et billede, eller angiv all: true
+select a shape	markér en form
+select a shape with text	markér en form med tekst
+select a table	markér en tabel
+select a text box	markér en tekstboks
+select a text box on the slide	markér en tekstboks på diaset
+select an animated shape first	markér først en animeret form
+select one shape	markér én form
+select text or a shape	markér tekst eller en form
+select two or more objects	markér to eller flere objekter
+select two or more objects on the slide	markér to eller flere objekter på diaset
+select two or more shapes (not lines, groups, tables or charts)	markér to eller flere former (ikke linjer, grupper, tabeller eller diagrammer)
+shape {id} has no animations to copy	form {id} har ingen animationer at kopiere
+size (pt)	størrelse (pt)
+slide background fill applies to shapes and text boxes	diasbaggrundsfyld gælder for former og tekstbokse
+slides use this layout	dias bruger denne layout
+tOGGLE cASE	sKIFT STORE/SMÅ BOGSTAVER
+text is longer than 400 characters	teksten er længere end 400 tegn
+that cell isn't merged	den celle er ikke flettet
+that photo album is no longer in this presentation	det fotoalbum findes ikke længere i denne præsentation
+that range holds no numbers to chart	det område indeholder ingen tal at vise i et diagram
+that side of the point has no handle	den side af punktet har intet håndtag
+that spot of the picture is already transparent	det sted på billedet er allerede gennemsigtigt
+the album is larger than 64 MB	albummet er større end 64 MB
+the equation is longer than 2000 characters	ligningen er længere end 2000 tegn
+the graphic isn't at the top of the slide	grafikken er ikke øverst på diaset
+the layout it was chosen for was deleted	layoutet, den blev valgt til, er slettet
+the line doesn't divide any cell	linjen deler ingen celle
+the list is full	listen er fuld
+the media data is missing	mediedata mangler
+the object is locked	objektet er låst
+the outline is closed already	konturen er allerede lukket
+the outline is open already	konturen er allerede åben
+the pasted image is empty	det indsatte billede er tomt
+the pasted image is too large	det indsatte billede er for stort
+the pasted image is {w}×{h} pixels; the limit is 16 megapixels	det indsatte billede er {w}×{h} pixels; grænsen er 16 megapixels
+the picture can't be read	billedet kan ikke læses
+the picture was not inserted	billedet blev ikke indsat
+the picture's data is missing	billedets data mangler
+the point is not on a selected picture	punktet er ikke på et markeret billede
+the point is outside the slide	punktet er uden for diaset
+the presentation has unsaved changes: save it first, or pass {"discard": true} to close it without saving	præsentationen har ikke-gemte ændringer: gem den først, eller angiv {"discard": true} for at lukke den uden at gemme
+the presentation has used every object id and can hold no more	præsentationen har brugt alle objekt-id'er og kan ikke rumme flere
+the presentation has {count} slides; “{part}” is outside them	præsentationen har {count} dias; »{part}« ligger uden for dem
+the processed picture couldn't be stored	det behandlede billede kunne ikke gemmes
+the selection is not in the text	markeringen er ikke i teksten
+the shape has no position	formen har ingen position
+the shape has no size of its own	formen har ingen egen størrelse
+the shape has no text	formen har ingen tekst
+the shape is locked	formen er låst
+the shapes could not be drawn	formerne kunne ikke tegnes
+the slide it was chosen for was deleted	dias, den blev valgt til, er slettet
+the slide list is not shown while editing a master	diaslisten vises ikke, mens en master redigeres
+the slide master it was chosen for was deleted	diasmasteren, den blev valgt til, er slettet
+the table is at its {n}-cell limit	tabellen har nået sin grænse på {n} celler
+the table is larger than {n} cells; edit refused	tabellen er større end {n} celler; redigering afvist
+the text being edited is gone	teksten, der redigeres, er væk
+the word isn't there	ordet findes ikke
+the workbook can't be read: {e}	regnearksmappen kan ikke læses: {e}
+the workbook has no worksheet	regnearksmappen har intet regneark
+there are no slides to print: every slide in the range is hidden or the range is empty	der er ingen dias at udskrive: alle dias i området er skjult, eller området er tomt
+there are no values in that range	der er ingen værdier i det område
+there was no slide to put it on	der var intet dias at placere den på
+this album holds more than the editor can carry; editing it would delete the rest	dette album indeholder mere, end editoren kan håndtere; redigering ville slette resten
+this format isn't available in that language	dette format er ikke tilgængeligt på det sprog
+this object doesn't hold text	dette objekt indeholder ingen tekst
+this picture's format can't be processed	formatet på dette billede kan ikke behandles
+this slide is not part of a photo album	dette dias er ikke en del af et fotoalbum
+too long	for lang
+too many guides	for mange hjælpelinjer
+transparency needs a solid or picture background	gennemsigtighed kræver en massiv eller billedbaggrund
+unknown effect	ukendt effekt
+unknown layout	ukendt layout
+unknown style	ukendt stil
+updates are handled by the browser: reload the page	opdateringer håndteres af browseren: genindlæs siden
+{a} and {b}	{a} og {b}
+{a}, {b} and {c}	{a}, {b} og {c}
+{a}, {b}, {c} and {n} more	{a}, {b}, {c} og {n} flere
+{cols}x{rows} Table	Tabel {cols}×{rows}
+{count} presentations	{count} præsentationer
+{iw}×{ih} pixels is too large; compress the picture first	{iw}×{ih} pixels er for stort; komprimér billedet først
+{label} hex	{label} hex
+{label} must be a number	{label} skal være et tal
+{label} value	{label}-værdi
+{names} aren't installed on this computer. Text that uses them is shown in a similar font.	{names} er ikke installeret på denne computer. Tekst, der bruger dem, vises med en lignende skrifttype.
+{names} isn't installed on this computer. Text that uses it is shown in a similar font.	{names} er ikke installeret på denne computer. Tekst, der bruger den, vises med en lignende skrifttype.
+{name}  (dictionary)	{name}  (ordbog)
+{name} (Body)	{name} (brødtekst)
+{name} (Headings)	{name} (overskrifter)
+{name} ({n} slides)	{name} ({n} dias)
+{name} Slide Master	{name}-diasmaster
+{name} color	{name}-farve
+{name} has no audio	{name} har ingen lyd
+{name} has no slides to reuse	{name} har ingen dias at genbruge
+{name} has no video	{name} har ingen video
+{name} is in a group; ungroup it first to merge it	{name} er i en gruppe; opløs gruppen først for at flette den
+{name} is larger than 32 MB	{name} er større end 32 MB
+{name} is not a picture	{name} er ikke et billede
+{name} is not a sound file ({ct})	{name} er ikke en lydfil ({ct})
+{name} is not a supported audio file ({ct})	{name} er ikke en understøttet lydfil ({ct})
+{name} is not a supported video ({ct})	{name} er ikke en understøttet video ({ct})
+{name} is password-protected. Lámina can't open password-protected presentations yet.	{name} er adgangskodebeskyttet. Lámina kan endnu ikke åbne adgangskodebeskyttede præsentationer.
+{name} needs a colour like #RRGGBB.	{name} kræver en farve som #RRGGBB.
+{name} options	{name}-indstillinger
+{name} was inserted, but it can't be played ({codec} isn't supported yet)	{name} blev indsat, men den kan ikke afspilles ({codec} understøttes endnu ikke)
+{name} was inserted, but it can't be played ({e})	{name} blev indsat, men den kan ikke afspilles ({e})
+{name} was inserted, but its video can't be played ({codec} isn't supported yet); only the audio plays	{name} blev indsat, men dens video kan ikke afspilles ({codec} understøttes endnu ikke); kun lyden afspilles
+{name} was not applied: the presentation it was chosen for is closed	{name} blev ikke anvendt: præsentationen, den blev valgt til, er lukket
+{name} was not applied: {e}	{name} blev ikke anvendt: {e}
+{name}: Lámina can't open this kind of file	{name}: Lámina kan ikke åbne denne type fil
+{name}: not a presentation Lámina can read	{name}: ikke en præsentation Lámina kan læse
+{name}: reading the file stopped unexpectedly	{name}: læsning af filen stoppede uventet
+{name}: the picture can't be read	{name}: billedet kan ikke læses
+{n} Column	{n} kolonne
+{n} Columns	{n} kolonner
+{n} of {total}	{n} af {total}
+{n} pictures or media files in this presentation couldn't be read and are empty.	{n} billeder eller mediefiler i denne præsentation kunne ikke læses og er tomme.
+{n} slides at {w}×{h} is too large for a GIF; choose a smaller size or fewer slides	{n} dias ved {w}×{h} er for stort til en GIF; vælg en mindre størrelse eller færre dias
+{n} slides in this file couldn't be read and were left out.	{n} dias i denne fil kunne ikke læses og er udeladt.
+{n} slides per page	{n} dias pr. side
+{path} was not loaded	{path} blev ikke indlæst
+{path} — this file can't be found	{path} — denne fil kan ikke findes
+{path}: not a regular file	{path}: ikke en almindelig fil
+{r} pt glow	{r} pkt. glød
+{r} pt soft edges	{r} pkt. bløde kanter
+{style} - Accent {n}	{style} - Accent {n}
+{tab} (click to change)	{tab} (klik for at ændre)
+{when} · Resolved	{when} · Løst
+“{from}” isn't used explicitly.	»{from}« bruges ikke eksplicit.
+“{name}” is not available yet.	»{name}« er ikke tilgængelig endnu.
+“{text}” isn't a valid slide range: use numbers and ranges such as 1-3, 5	»{text}« er ikke et gyldigt diasområde: brug tal og områder som 1-3, 5
+■ Stop	■ Stop
+▶ Play All	▶ Afspil alle
+▶ Play From	▶ Afspil fra

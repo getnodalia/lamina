@@ -1,0 +1,2634 @@
+# Czech (cs) interface catalog. Format: english<TAB>translation, \n \t \\ are escapes.
+# Written from the meaning of the English source; product and technology names stay as they are.
+#
+   Height	Výška
+   Width	Šířka
+  Fixed date (empty = update automatically):	Pevné datum (prázdné = aktualizovat automaticky):
+  Footer text:	Text zápatí:
+  Format:	Formát:
+ (Repaired)	(opraveno)
+ (centre)	(střed)
+ (not checked)	(nezaškrtnuto)
+ (notes)	(poznámky)
+ above centre	nad středem
+ below centre	pod středem
+ left of centre	vlevo od středu
+ right of centre	vpravo od středu
+ — Edited	— upraveno
+"Not Allowed" Symbol	Symbol „Zakázáno“
+(missing)	(chybí)
+(no spelling suggestions)	(žádné návrhy pravopisu)
+(no title)	(bez názvu)
+(none)	(žádné)
++ Add	+ Přidat
++ New Comment	+ Nový komentář
++ New Slide	+ Nový snímek
++ Row	+ Řádek
++ Series	+ Řada
+1 Spoke	1 paprsek
+1 picture or media file in this presentation couldn't be read and is empty.	Jeden obrázek nebo mediální soubor v této prezentaci nelze načíst, je prázdný.
+1 slide in this file couldn't be read and was left out.	Jeden snímek v tomto souboru nelze načíst, byl vynechán.
+100% Stacked Bar	100% skládaný pruhový
+100% Stacked Column	100% skládaný sloupcový
+2 Spokes	2 paprsky
+3 Spokes	3 paprsky
+3-D Format	Formát 3D
+3-D Rotation	Otočení 3D
+35mm Slides	Diapozitivy 35 mm
+4 Point Star	Hvězda se 4 cípy
+4 Spokes	4 paprsky
+5 Point Star	Hvězda s 5 cípy
+6 Point Star	Hvězda se 6 cípy
+8 Point Star	Hvězda s 8 cípy
+8 Spokes	8 paprsků
+A fixed copy that keeps its layout on any device	Pevná kopie, která si zachová rozvržení na jakémkoli zařízení
+A photo album holds at most 48 pictures or text boxes	Fotoalbum obsahuje nejvýše 48 obrázků nebo textových polí
+A3 Paper (297x420 mm)	Papír A3 (297x420 mm)
+A4 Paper (210x297 mm)	Papír A4 (210x297 mm)
+AI assistant	Asistent AI
+ALL pictures black and white	VŠECHNY obrázky černobíle
+About	O aplikaci
+About this copy	O této kopii
+Accent 1	Zvýraznění 1
+Accent 2	Zvýraznění 2
+Accent 3	Zvýraznění 3
+Accent 4	Zvýraznění 4
+Accent 5	Zvýraznění 5
+Accent 6	Zvýraznění 6
+Accent Process	Zvýrazněný proces
+Accent color 1	Barva zvýraznění 1
+Accent color 1 Dark	Barva zvýraznění 1 tmavší
+Accent color 1 Light	Barva zvýraznění 1 světlejší
+Accent color 2	Barva zvýraznění 2
+Accent color 2 Dark	Barva zvýraznění 2 tmavší
+Accent color 2 Light	Barva zvýraznění 2 světlejší
+Accent color 3	Barva zvýraznění 3
+Accent color 3 Dark	Barva zvýraznění 3 tmavší
+Accent color 3 Light	Barva zvýraznění 3 světlejší
+Accent color 4	Barva zvýraznění 4
+Accent color 4 Dark	Barva zvýraznění 4 tmavší
+Accent color 4 Light	Barva zvýraznění 4 světlejší
+Accent color 5	Barva zvýraznění 5
+Accent color 5 Dark	Barva zvýraznění 5 tmavší
+Accent color 5 Light	Barva zvýraznění 5 světlejší
+Accent color 6	Barva zvýraznění 6
+Accent color 6 Dark	Barva zvýraznění 6 tmavší
+Accent color 6 Light	Barva zvýraznění 6 světlejší
+Accept	Přijmout
+Accept\nAll	Přijmout\nvše
+Accept All ({n})	Přijmout vše ({n})
+Accept Revision	Přijmout revizi
+Accessibility Checker	Kontrola přístupnosti
+Account	Účet
+Across	Napříč
+Action	Akce
+Action Button: Custom	Akční tlačítko: vlastní
+Action Button: Document	Akční tlačítko: dokument
+Action Button: Get Information	Akční tlačítko: získat informace
+Action Button: Go Back	Akční tlačítko: zpět
+Action Button: Go Back or Previous	Akční tlačítko: zpět nebo předchozí
+Action Button: Go Forward or Next	Akční tlačítko: vpřed nebo další
+Action Button: Go Home	Akční tlačítko: domů
+Action Button: Go to Beginning	Akční tlačítko: na začátek
+Action Button: Go to End	Akční tlačítko: na konec
+Action Button: Help	Akční tlačítko: nápověda
+Action Button: Sound	Akční tlačítko: zvuk
+Action Button: Video	Akční tlačítko: video
+Action Button: {kind}	Akční tlačítko: {kind}
+Action Buttons	Akční tlačítka
+Action Settings	Nastavení akce
+Action Settings…	Nastavení akce…
+Action on click	Akce po kliknutí
+Action on mouse over	Akce po najetí myší
+Add	Přidat
+Add\nAnimation	Přidat\nanimaci
+Add Animation	Přidat animaci
+Add Assistant	Přidat asistenta
+Add Font	Přidat písmo
+Add Guide	Přidat vodítko
+Add Horizontal Guide	Přidat vodorovné vodítko
+Add Pictures…	Přidat obrázky…
+Add Point	Přidat bod
+Add Section	Přidat oddíl
+Add Shape	Přidat tvar
+Add Shape Above	Přidat tvar nad
+Add Shape After	Přidat tvar za
+Add Shape Before	Přidat tvar před
+Add Shape Below	Přidat tvar pod
+Add Vertical Guide	Přidat svislé vodítko
+Add a category	Přidat kategorii
+Add a picture or a text box first	Nejprve přidejte obrázek nebo textové pole
+Add a tag	Přidat značku
+Add a title	Přidat nadpis
+Add a title with a picture or some text to get layout ideas.	Přidejte nadpis s obrázkem nebo textem a získejte nápady na rozvržení.
+Add an author	Přidat autora
+Add comments	Přidat komentáře
+Add to Dictionary	Přidat do slovníku
+Add to Quick Access Toolbar	Přidat na panel nástrojů Rychlý přístup
+Address:	Adresa:
+Adjust Shape	Upravit tvar
+Advanced	Upřesnit
+After	Po
+After Previous	Po předchozím
+After text	Za textem
+After:	Za:
+Airplane	Letadlo
+Album theme	Motiv alba
+Alert	Upozornění
+Align	Zarovnat
+Align Bottom	Zarovnat dolů
+Align Cell Text	Zarovnat text buňky
+Align Center	Zarovnat na střed
+Align Left	Zarovnat vlevo
+Align Middle	Zarovnat na střed
+Align Right	Zarovnat vpravo
+Align Selected Objects	Zarovnat vybrané objekty
+Align Text	Zarovnat text
+Align Top	Zarovnat nahoru
+Align text to the bottom of the cell	Zarovnat text na spodní okraj buňky
+Align text to the center of the cell	Zarovnat text na střed buňky
+Align text to the top of the cell	Zarovnat text na horní okraj buňky
+Align to Slide	Zarovnat na snímek
+Alignment	Zarovnání
+Alignment:	Zarovnání:
+All	Vše
+All Borders	Všechna ohraničení
+All caps	Všechna velká
+All slides	Všechny snímky
+All slides on	Všechny snímky zapnuto
+All themes	Všechny motivy
+Alt\nText	Alternativní\ntext
+Alt Text	Alternativní text
+Alt text	Alternativní text
+Angle	Úhel
+Animated GIF (.gif)	Animovaný GIF (.gif)
+Animation\nPainter	Kopírovat\nanimaci
+Animation\nPane	Podokno\nanimace
+Animation Gallery	Galerie animací
+Animation Painter	Kopírovat animaci
+Animation Painter (double-click to keep it on)	Kopírovat animaci (dvojklikem ji ponecháte zapnutou)
+Animation Pane	Podokno animace
+Animation Styles	Styly animace
+Animations	Animace
+Animations on Slide	Animace na snímku
+Appear	Objevit se
+Applies to this presentation's theme colours.	Platí pro barvy motivu této prezentace.
+Apply	Použít
+Apply\nTo All	Použít\nna vše
+Apply Animation	Použít animaci
+Apply Design Idea	Použít nápad na návrh
+Apply To All	Použít na vše
+Apply only to this picture	Použít jen na tento obrázek
+Apply to All	Použít na vše
+Apply to:	Použít na:
+Arc	Oblouk
+Arch Down	Oblouk dolů
+Arch Down Pour	Oblouk dolů, nalévání
+Arch Up	Oblouk nahoru
+Arch Up Pour	Oblouk nahoru, nalévání
+Arcs	Oblouky
+Area	Plošný
+Arrange	Uspořádat
+Arrow	Šipka
+Arrow at end	Šipka na konci
+Arrow at start	Šipka na začátku
+Arrow down	Šipka dolů
+Arrow left	Šipka vlevo
+Arrow right	Šipka vpravo
+Arrow up	Šipka nahoru
+Arrow: Bent	Šipka: ohnutá
+Arrow: Bent-Up	Šipka: ohnutá nahoru
+Arrow: Chevron	Šipka: šipkový pruh
+Arrow: Circular	Šipka: kruhová
+Arrow: Circular Counter-clockwise	Šipka: kruhová proti směru hodinových ručiček
+Arrow: Circular Two-headed	Šipka: kruhová oboustranná
+Arrow: Curved Down	Šipka: zakřivená dolů
+Arrow: Curved Left	Šipka: zakřivená vlevo
+Arrow: Curved Right	Šipka: zakřivená vpravo
+Arrow: Curved Up	Šipka: zakřivená nahoru
+Arrow: Down	Šipka: dolů
+Arrow: Left	Šipka: vlevo
+Arrow: Left-Right	Šipka: vlevo a vpravo
+Arrow: Left-Right-Up	Šipka: vlevo, vpravo a nahoru
+Arrow: Left-Up	Šipka: vlevo a nahoru
+Arrow: Notched Right	Šipka: vrubová vpravo
+Arrow: Pentagon	Šipka: pětiúhelník
+Arrow: Quad	Šipka: čtyřsměrná
+Arrow: Right	Šipka: vpravo
+Arrow: Striped Right	Šipka: pruhovaná vpravo
+Arrow: Swoosh	Šipka: vlnka
+Arrow: U-Turn	Šipka: otočka
+Arrow: Up	Šipka: nahoru
+Arrow: Up-Down	Šipka: nahoru a dolů
+ArrowLeft	Šipka vlevo
+ArrowRight	Šipka vpravo
+Arrows	Šipky
+Arrows at both ends	Šipky na obou koncích
+Art deco	Art deco
+Artistic\nEffects	Umělecké\nefekty
+Artistic Effects	Umělecké efekty
+As One Object	Jako jeden objekt
+As:	Jako:
+Assistant	Asistent
+At	Pozice
+Attachment	Příloha
+Audio from File…	Zvuk ze souboru…
+Author	Autor
+AutoCorrect	Automatické opravy
+AutoCorrect Options	Možnosti automatických oprav
+AutoCorrect Options…	Možnosti automatických oprav…
+AutoCorrect as you type	Automatické opravy při psaní
+Autofit	Automatické přizpůsobení
+Automatic	Automaticky
+Automatic bulleted and numbered lists	Automatické odrážky a číslované seznamy
+Available formats:	Dostupné formáty:
+Award	Ocenění
+B4 (ISO) Paper (250x353 mm)	Papír B4 (ISO) (250x353 mm)
+B5 (ISO) Paper (176x250 mm)	Papír B5 (ISO) (176x250 mm)
+Back	Zpět
+Back 0.25 seconds	Zpět o 0,25 s
+Background	Pozadí
+Background\nStyles	Styly\npozadí
+Backspace	Backspace
+Balanced	Vyvážený
+Banded Columns	Pruhované sloupce
+Banded Rows	Pruhované řádky
+Banner	Banner
+Bar chart	Pruhový graf
+Baseline	Základní čára
+Basic Bending Process	Základní ohybový proces
+Basic Block List	Základní blokový seznam
+Basic Chevron Process	Základní šipkový proces
+Basic Cycle	Základní cyklus
+Basic List	Základní seznam
+Basic Matrix	Základní matice
+Basic Pie	Základní koláč
+Basic Process	Základní proces
+Basic Pyramid	Základní pyramida
+Basic Radial	Základní paprskový
+Basic Shapes	Základní tvary
+Basic Target	Základní cíl
+Basic Timeline	Základní časová osa
+Basic Venn	Základní Vennův diagram
+Bean	Fazole
+Before text	Před textem
+Begin arrow	Počáteční šipka
+Begin size	Velikost začátku
+Bell	Zvonek
+Berry	Bobule
+Bevel	Zkosený
+Bevel Perspective	Perspektiva se zkosením
+Bevel Rectangle	Obdélník se zkosením
+Beveled Matte, White	Zkosený matný, bílý
+Beveled Oval, Black	Oválný se zkosením, černý
+Black	Černá
+Black Pen	Černé pero
+Black and White	Černobílé
+Black and White: 25%	Černobíle: 25 %
+Black and White: 50%	Černobíle: 50 %
+Black and White: 75%	Černobíle: 75 %
+Black on	Černobíle zapnuto
+Blank	Prázdné
+Blank Presentation	Prázdná prezentace
+Blinds	Žaluzie
+Block Arc	Blokový oblouk
+Block Arrows	Blokové šipky
+Block Cycle	Blokový cyklus
+Blue	Modrá
+Blue Pen	Modré pero
+Blueprint	Plán
+Blur	Rozostření
+Body	Text
+Body font	Písmo textu
+Body sample  {font}	Ukázka textu  {font}
+Body:	Text:
+Bold	Tučné
+Bold Flash	Tučný záblesk
+Bolt	Blesk
+Bookmark	Záložka
+Borders	Ohraničení
+Botanica	Botanica
+Both	Obojí
+Bottom	Dole
+Bottom Border	Dolní ohraničení
+Bottom Left	Vlevo dole
+Bottom Right	Vpravo dole
+Bottom bevel	Spodní zkosení
+Bottom left	Vlevo dole
+Bottom right	Vpravo dole
+Bottom shadow	Spodní stín
+Bounce	Odskok
+Bounce Left	Odskok vlevo
+Bounce Right	Odskok vpravo
+Box	Rámeček
+Box In	Rámeček dovnitř
+Box Out	Rámeček ven
+Box and Whisker	Krabicový graf s výběžky
+Brick Scene	Cihlová scéna
+Briefcase	Aktovka
+Bright room	Světlá místnost
+Brightness	Jas
+Brightness {n}%	Jas {n} %
+Bring\nForward	Přenést\npopředí
+Bring Forward	Přenést popředí
+Bring to Front	Přenést na přední plán
+Browse	Procházet
+Browse for Themes needs the desktop app for now	Procházení motivů zatím vyžaduje aplikaci pro počítač
+Browse for Themes…	Procházet motivy…
+Browsed at a kiosk (full screen)	Prohlíženo v kiosku (celá obrazovka)
+Browsed by an individual (window)	Prohlíženo jednotlivcem (okno)
+Bubble	Bublina
+Building	Budova
+Bullet	Odrážka
+Bulleted	Odrážky
+Bullets	Odrážky
+Bullets and Numbering	Odrážky a číslování
+Bullets and Numbering…	Odrážky a číslování…
+Button	Tlačítko
+Button Pour	Nalévání tlačítka
+By	Podle
+By Paragraph	Podle odstavce
+Calendar	Kalendář
+Callout: Bent Line	Výnosek: ohnutá čára
+Callout: Bent Line with Accent Bar	Výnosek: ohnutá čára s pruhem zvýraznění
+Callout: Bent Line with Border and Accent Bar	Výnosek: ohnutá čára s ohraničením a pruhem zvýraznění
+Callout: Bent Line with No Border	Výnosek: ohnutá čára bez ohraničení
+Callout: Double Bent Line	Výnosek: dvojitě ohnutá čára
+Callout: Double Bent Line with Accent Bar	Výnosek: dvojitě ohnutá čára s pruhem zvýraznění
+Callout: Double Bent Line with Border and Accent Bar	Výnosek: dvojitě ohnutá čára s ohraničením a pruhem zvýraznění
+Callout: Double Bent Line with No Border	Výnosek: dvojitě ohnutá čára bez ohraničení
+Callout: Down Arrow	Výnosek: šipka dolů
+Callout: Left Arrow	Výnosek: šipka vlevo
+Callout: Left-Right Arrow	Výnosek: šipka vlevo a vpravo
+Callout: Line	Výnosek: čára
+Callout: Line with Accent Bar	Výnosek: čára s pruhem zvýraznění
+Callout: Line with Border and Accent Bar	Výnosek: čára s ohraničením a pruhem zvýraznění
+Callout: Line with No Border	Výnosek: čára bez ohraničení
+Callout: Quad Arrow	Výnosek: čtyřsměrná šipka
+Callout: Right Arrow	Výnosek: šipka vpravo
+Callout: Up Arrow	Výnosek: šipka nahoru
+Callout: Up-Down Arrow	Výnosek: šipka nahoru a dolů
+Callouts	Výnosky
+Cameo	Kamej
+Camera	Fotoaparát
+Camera capture is not available yet	Záznam z fotoaparátu zatím není k dispozici
+Can Down	Válec dolů
+Can Up	Válec nahoru
+Cancel	Zrušit
+Cap type	Typ zakončení
+Capitalize Each Word	Velká Počáteční Písmena Slov
+Capitalize first letter of sentences	Velké první písmeno ve větách
+Capitalize names of days	Velké první písmeno v názvech dnů
+Caps	Konce
+Captions under pictures	Popisky pod obrázky
+Cartoon	Karikatura
+Cascade Down	Kaskáda dolů
+Cascade Up	Kaskáda nahoru
+Categories	Kategorie
+Cell Margins	Okraje buňky
+Center	Na střed
+Center Shadow Rectangle	Obdélník se středovým stínem
+Center Tab	Tabulátor na střed
+Centered	Na střed
+Centered shadow	Středový stín
+Centimeters	Centimetry
+Centred title over the text	Nadpis vystředěný nad textem
+Change\nChart Type	Změnit\ntyp grafu
+Change Case	Změnit velikost písmen
+Change Chart Type	Změnit typ grafu
+Change Colors	Změnit barvy
+Change File Type	Změnit typ souboru
+Change Layout	Změnit rozvržení
+Change Picture	Změnit obrázek
+Change Picture…	Změnit obrázek…
+Change Shape	Změnit tvar
+Change Spelling	Změnit pravopis
+Change to:	Změnit na:
+Character Spacing	Proložení znaků
+Character spacing must be a number	Proložení znaků musí být číslo
+Characters	Znaky
+Chart	Graf
+Chart Data	Data grafu
+Chart Design	Návrh grafu
+Chart Elements	Prvky grafu
+Chart Marker: Cross Lines	Značka grafu: křížové čáry
+Chart Marker: Plus Lines	Značka grafu: čáry plus
+Chart Marker: Star Lines	Značka grafu: hvězdicové čáry
+Chart cell	Buňka grafu
+Chart from Spreadsheet	Graf z tabulky
+Chart from Spreadsheet…	Graf z tabulky…
+Chart type:	Typ grafu:
+Charts	Grafy
+Chart…	Graf…
+Check	Zkontrolovat
+Check\nAccessibility	Zkontrolovat\npřístupnost
+Check Accessibility	Zkontrolovat přístupnost
+Check Design	Zkontrolovat návrh
+Check circle	Kruh se zaškrtnutím
+Check for Issues	Zkontrolovat problémy
+Check for Updates…	Zkontrolovat aktualizace…
+Check for updates…	Hledat aktualizace…
+Checkerboard	Šachovnice
+Chevron	Šipkový pruh
+Chilly	Chladný
+Choose a Diagram Graphic	Vyberte grafiku diagramu
+Choose a body font.	Vyberte písmo textu.
+Choose a font	Vyberte písmo
+Choose a heading font.	Vyberte písmo nadpisů.
+Choose a slide to show it, or press G to return.	Vyberte snímek, který chcete zobrazit, nebo stiskněte G pro návrat.
+Choose a spreadsheet file first.	Nejprve vyberte soubor tabulky.
+Choose where to save	Vyberte, kam uložit
+Choose…	Vybrat…
+Choosing a presentation to reuse needs the desktop app	Výběr prezentace k opětovnému použití vyžaduje aplikaci pro počítač
+Choosing a sound file needs the desktop app	Výběr zvukového souboru vyžaduje aplikaci pro počítač
+Chord	Výseč
+Circle	Kruh
+Circle In	Kruh dovnitř
+Circle Out	Kruh ven
+Circle Pour	Kruh, nalévání
+Clapperboard	Klapka
+Classic	Klasický
+Clear	Vymazat
+Clear All	Vymazat vše
+Clear All Formatting	Vymazat veškeré formátování
+Clear material	Průhledný materiál
+Clear the tab at {pos}"	Vymazat tabulátor na {pos}"
+Clear thumbnail cache	Vymazat mezipaměť miniatur
+Click a colour in the picture to make it transparent	Klikněte na barvu v obrázku, aby byla průhledná
+Click a symbol to insert it at the insertion point.	Klikněte na symbol, který chcete vložit na místo kurzoru.
+Click icon to add chart	Kliknutím na ikonu přidáte graf
+Click icon to add diagram	Kliknutím na ikonu přidáte diagram
+Click icon to add media	Kliknutím na ikonu přidáte média
+Click icon to add picture	Kliknutím na ikonu přidáte obrázek
+Click icon to add table	Kliknutím na ikonu přidáte tabulku
+Click the preview to zoom.	Kliknutím na náhled přiblížíte.
+Click the slide to take the colour under the pointer	Klikněte na snímek a převezměte barvu pod ukazatelem
+Click the slide to zoom in. Esc cancels.	Kliknutím na snímek přiblížíte. Esc zruší akci.
+Click to add first slide	Kliknutím přidáte první snímek
+Click to add notes	Kliknutím přidáte poznámky
+Click to add subtitle	Kliknutím přidáte podnadpis
+Click to add text	Kliknutím přidáte text
+Click to add title	Kliknutím přidáte nadpis
+Click to change this one; Shift-click to change all	Kliknutím změníte tento; Shift+kliknutím změníte všechny
+Clipboard	Schránka
+Clock	Hodiny
+Clockwise	Po směru hodinových ručiček
+Close	Zavřít
+Close\nMaster View	Zavřít\nzobrazení předlohy
+Close Master View	Zavřít zobrazení předlohy
+Close Path	Uzavřít cestu
+Close window	Zavřít okno
+Cloud	Oblak
+Clustered Bar	Skupinový pruhový
+Clustered Column	Skupinový sloupcový
+Collapse	Sbalit
+Collapse the Ribbon	Sbalit pás karet
+Collated	Řazené
+Color At	Barva v bodě
+Color Pulse	Pulzující barva
+Colorful	Barevné
+Colorful Range - Accent Colors 2 to 3	Barevný rozsah - barvy zvýraznění 2 až 3
+Colorful Range - Accent Colors 3 to 4	Barevný rozsah - barvy zvýraznění 3 až 4
+Colorful Range - Accent Colors 4 to 5	Barevný rozsah - barvy zvýraznění 4 až 5
+Colorful Range - Accent Colors 5 to 6	Barevný rozsah - barvy zvýraznění 5 až 6
+Colors	Barvy
+Column chart	Sloupcový graf
+Columns	Sloupce
+Columns…	Sloupce…
+Comb	Hřeben
+Combo	Kombinovaný
+Command Palette	Paleta příkazů
+Comment	Komentář
+Comments	Komentáře
+Commit Composition	Potvrdit skladbu
+Communication	Komunikace
+Community Links	Odkazy komunity
+Company	Společnost
+Compare	Porovnat
+Compare needs the desktop app for now	Porovnání zatím vyžaduje aplikaci pro počítač
+Compare this presentation with a revised copy from Review › Compare.	Porovnejte tuto prezentaci s upravenou kopií pomocí Revize › Porovnat.
+Compared with {name}	Porovnáno s {name}
+Compare…	Porovnat…
+Comparison	Porovnání
+Compass	Kompas
+Complementary Color	Doplňková barva
+Compose Text	Vytvořit text
+Compound Frame, Black	Složený rámeček, černý
+Compound type	Typ složené čáry
+Compress	Komprimovat
+Compress Pictures	Komprimovat obrázky
+Compressed {n} picture(s): {before} KB → {after} KB	Komprimováno obrázků: {n}: {before} KB → {after} KB
+Compression options	Možnosti komprese
+Connect Shapes	Propojit tvary
+Connection Sites	Místa připojení
+Connector: Curved	Spojnice: zakřivená
+Connector: Elbow	Spojnice: lomená
+Connector: Elbow (one bend)	Spojnice: lomená (jeden zlom)
+Content	Obsah
+Content with Caption	Obsah s popiskem
+Continuous Block Process	Nepřetržitý blokový proces
+Continuous Cycle	Nepřetržitý cyklus
+Contour	Obrys
+Contract	Zúžit
+Contrast	Kontrast
+Contrast {n}%	Kontrast {n} %
+Contrasting	Kontrastní
+Convert	Převést
+Convert to Diagram	Převést na diagram
+Convert to Shapes	Převést na tvary
+Convert to Text	Převést na text
+Convex	Konvexní
+Conveyor	Dopravník
+Cool slant	Chladný sklon
+Copied the path	Cesta zkopírována
+Copies:	Kopie:
+Copy	Kopírovat
+Copy path	Kopírovat cestu
+Coral Reef	Korálový útes
+Corner Point	Rohový bod
+Corner Tabs: Quarter Circles	Rohové záložky: čtvrtkruhy
+Corner Tabs: Squares	Rohové záložky: čtverce
+Corner Tabs: Triangles	Rohové záložky: trojúhelníky
+Correct TWo INitial CApitals	Opravovat DVě POčáteční VElká písmena
+Correct accidental use of cAPS LOCK key	Opravit omylem zapnutý CAPS LOCK
+Corrections	Opravy
+Couldn't create a private print preview: {e}	Soukromý náhled tisku se nepodařilo vytvořit: {e}
+Couldn't save AutoRecover information: {e}	Informace pro automatické obnovení se nepodařilo uložit: {e}
+Couldn't save {name}: {e}	{name} nelze uložit: {e}
+Counterclockwise	Proti směru hodinových ručiček
+Cover	Kryt
+Create	Vytvořit
+Create Handouts	Vytvořit podklady pro účastníky
+Create New Theme Colors	Vytvořit nové barvy motivu
+Create New Theme Fonts	Vytvořit nová písma motivu
+Create PDF	Vytvořit PDF
+Create PDF Document	Vytvořit dokument PDF
+Create a PDF Document	Vytvořit dokument PDF
+Crescent Moon	Půlměsíc
+Crisp	Ostrý
+Crop	Oříznout
+Crop 10% each side	Oříznout 10 % z každé strany
+Crop 20% each side	Oříznout 20 % z každé strany
+Crop to Shape	Oříznout do tvaru
+Cross	Kříž
+Crush	Stlačení
+Cube	Krychle
+Currency	Měna
+Curtains	Závěsy
+Curve	Křivka
+Curve Down	Křivka dolů
+Curve Up	Křivka nahoru
+Curved Segment	Zakřivený segment
+Curved Square	Zakřivený čtverec
+Custom	Vlastní
+Custom\nShow	Vlastní\nprezentace
+Custom Path	Vlastní dráha
+Custom Range	Vlastní rozsah
+Custom Show	Vlastní prezentace
+Custom Show 1	Vlastní prezentace 1
+Custom Shows	Vlastní prezentace
+Custom Show…	Vlastní prezentace…
+Custom Slide Show	Vlastní prezentace
+Custom character:	Vlastní znak:
+Custom width	Vlastní šířka
+Customize Colors…	Upravit barvy…
+Customize Fonts…	Upravit písma…
+Customize Quick Access Toolbar	Přizpůsobit panel nástrojů Rychlý přístup
+Cut	Vyjmout
+Cutout	Výřez
+Cycle	Cyklus
+Cycle Matrix	Maticový cyklus
+Cylinder	Válec
+Dark	Tmavý
+Dark\nMode	Tmavý\nrežim
+Dark Blue	Tmavě modrá
+Dark Mode	Tmavý režim
+Dark Red	Tmavě červená
+Dark Style 1	Tmavý styl 1
+Dark downward diagonal	Tmavé úhlopříčné dolů
+Dark horizontal	Tmavé vodorovné
+Dark upward diagonal	Tmavé úhlopříčné nahoru
+Dark vertical	Tmavé svislé
+Darken	Ztmavit
+Darker 10%	Tmavší 10 %
+Darker 15%	Tmavší 15 %
+Darker 25%	Tmavší 25 %
+Darker 35%	Tmavší 35 %
+Darker 5%	Tmavší 5 %
+Darker 50%	Tmavší 50 %
+Darker 75%	Tmavší 75 %
+Darker 90%	Tmavší 90 %
+Dash	Čárka
+Dash Dot	Čárka tečka
+Dashed downward diagonal	Čárkované úhlopříčné dolů
+Dashed horizontal	Čárkované vodorovné
+Dashed upward diagonal	Čárkované úhlopříčné nahoru
+Dashed vertical	Čárkované svislé
+Dashes	Čárky
+Date	Datum
+Date &\nTime	Datum a\nčas
+Date & Time	Datum a čas
+Date and Time	Datum a čas
+Date and time	Datum a čas
+Decagon	Desetiúhelník
+Decaying Wave	Doznívající vlna
+Decimal Tab	Desetinný tabulátor
+Decorative Text	Ozdobný text
+Decorative Text style {n}	Dekorativní styl textu {n}
+Decrease Font Size	Zmenšit velikost písma
+Decrease List Level	Snížit úroveň seznamu
+Decrease {label}	Snížit: {label}
+Default Printer	Výchozí tiskárna
+Default tab stops (in):	Výchozí tabulátory (palce):
+Deflate	Vyfouknutí
+Deflate Bottom	Smrštění dolů
+Deflate Inflate	Smrštění, nafouknutí
+Deflate Inflate Deflate	Smrštění, nafouknutí, smrštění
+Deflate Top	Smrštění nahoru
+Delay	Zpoždění
+Delay:	Zpoždění:
+Delete	Odstranit
+Delete Columns	Odstranit sloupce
+Delete Comment	Odstranit komentář
+Delete Guide	Odstranit vodítko
+Delete Layout	Odstranit rozvržení
+Delete Point	Odstranit bod
+Delete Repeated Word	Odstranit opakované slovo
+Delete Rows	Odstranit řádky
+Delete Segment	Odstranit segment
+Delete Slide	Odstranit snímek
+Delete Surrounding Text	Odstranit okolní text
+Delete Table	Odstranit tabulku
+Delete Text	Odstranit text
+Delete cropped areas of pictures	Odstranit oříznuté oblasti obrázků
+Demote	Snížit úroveň
+Depth	Hloubka
+Desaturate	Odbarvit
+Deselect	Zrušit výběr
+Design	Návrh
+Design\nIdeas	Nápady\nna návrh
+Design Ideas	Nápady na návrh
+Diagonal Down Border	Úhlopříčné ohraničení dolů
+Diagonal Down Right	Úhlopříčně dolů vpravo
+Diagonal Stripe	Úhlopříčné pruhy
+Diagonal Up Border	Úhlopříčné ohraničení nahoru
+Diagonal Up Right	Úhlopříčně nahoru vpravo
+Diagonal brick	Úhlopříčné cihly
+Diagonal cross	Úhlopříčný kříž
+Diagram	Diagram
+Diagram Design	Návrh diagramu
+Diagram Styles	Styly diagramu
+Diagram items	Položky diagramu
+Diagram text	Text diagramu
+Diamond	Kosočtverec
+Diamond In	Kosočtverec dovnitř
+Diamond Out	Kosočtverec ven
+Diamonds From Bottom	Kosočtverce zdola
+Diamonds From Left	Kosočtverce zleva
+Diamonds From Right	Kosočtverce zprava
+Diamonds From Top	Kosočtverce shora
+Dictionary: {name}	Slovník: {name}
+Direction	Směr
+Disappear	Zmizet
+Discard Recovered Presentations	Zahodit obnovené prezentace
+Display	Zobrazení
+Display drawing guides on screen	Zobrazovat vodítka na obrazovce
+Display grid on screen	Zobrazovat mřížku na obrazovce
+Display theme	Motiv zobrazení
+Display theme:	Motiv zobrazení:
+Dissolve	Rozpuštění
+Dissolve In	Rozpuštění dovnitř
+Dissolve Out	Rozpuštění ven
+Distance	Vzdálenost
+Distance from ground	Vzdálenost od země
+Distribute	Rozmístit
+Distribute Columns	Rovnoměrně rozložit sloupce
+Distribute Horizontally	Rozmístit vodorovně
+Distribute Rows	Rovnoměrně rozložit řádky
+Distribute Vertically	Rozmístit svisle
+Distributed	Rozdělené
+Division Sign	Znak dělení
+Divot	Důlek
+Dk edge	Tmavý okraj
+Do not Autofit	Nepřizpůsobovat automaticky
+Do not check spelling or grammar	Nekontrolovat pravopis ani mluvnici
+Do you want to save the changes you made to {what}?	Chcete uložit změny provedené v {what}?
+Do you want to save the changes you made to “{name}”?	Chcete uložit změny provedené v dokumentu „{name}“?
+Document	Dokument
+Dodecagon	Dvanáctiúhelník
+Don't Save	Neukládat
+Don't show on title slide	Nezobrazovat na úvodním snímku
+Done	Hotovo
+Donut	Prstenec
+Doors	Dveře
+Dot	Tečka
+Dotted	Tečkované
+Dotted diamond	Tečkovaný kosočtverec
+Dotted grid	Tečkovaná mřížka
+Double	Dvojité
+Double Brace	Dvojitá složená závorka
+Double Bracket	Dvojitá hranatá závorka
+Double Frame, Black	Dvojitý rámeček, černý
+Double Left	Dvojitě vlevo
+Double Right	Dvojitě vpravo
+Double Wave	Dvojitá vlna
+Double Wave 1	Dvojitá vlna 1
+Doughnut	Prstencový
+Down	Dolů
+Download	Stáhnout
+Download the file	Stáhnout soubor
+Downward diagonal	Úhlopříčné dolů
+Drape	Záclona
+Draw	Kreslit
+Draw Table	Nakreslit tabulku
+Drop Shadow Rectangle	Obdélník s vrženým stínem
+Duplicate	Duplikovat
+Duplicate Selected Slides	Duplikovat vybrané snímky
+Duplicate Slide	Duplikovat snímek
+Duration	Doba trvání
+Duration handle {n}	Úchyt trvání {n}
+Duration:	Doba trvání:
+Dusk	Soumrak
+Dynamic Content	Dynamický obsah
+E-mail (96 ppi): minimise document size for sharing	E-mail (96 ppi): minimalizovat velikost dokumentu pro sdílení
+Each row is a series	Každý řádek je řada
+Edit	Úpravy
+Edit\nData	Upravit\ndata
+Edit\nShape	Upravit\ntvar
+Edit Alt Text…	Upravit alternativní text…
+Edit Data	Upravit data
+Edit Diagram Text	Upravit text diagramu
+Edit Header & Footer	Upravit záhlaví a zápatí
+Edit Photo Album…	Upravit fotoalbum…
+Edit Points	Upravit body
+Edit Text	Upravit text
+Edit the data: first row = series names, first column = categories.	Upravte data: první řádek = názvy řad, první sloupec = kategorie.
+Editing	Úpravy
+Effect\nOptions	Možnosti\nefektu
+Effect Options	Možnosti efektu
+Effects	Efekty
+Email Address	E-mailová adresa
+Email address:	E-mailová adresa:
+Ember	Žhavý
+Emphasis	Zdůraznění
+End	Konec
+End\nReview	Ukončit\nrevizi
+End Review	Ukončit revizi
+End Show	Ukončit prezentaci
+End arrow	Šipka na konci
+End of slide show	Konec prezentace
+End of slide show, click to exit.	Konec prezentace, kliknutím ukončíte.
+End size	Velikost konce
+End trim (s):	Oříznutí konce (s):
+English	English
+English (Australia)	Angličtina (Austrálie)
+English (Canada)	Angličtina (Kanada)
+English (United Kingdom)	Angličtina (Spojené království)
+English (United States)	Angličtina (Spojené státy)
+Enter	Enter
+Enter a scheme name.	Zadejte název schématu.
+Enter a zoom percent	Zadejte procento přiblížení
+Entrance	Vstup
+Equals	Rovná se
+Equation	Rovnice
+Equation Shapes	Tvary rovnic
+Erase	Guma
+Eraser	Guma
+Escape	Esc
+Exactly	Přesně
+Exciting	Vzrušující
+Exit	Ukončit
+Exit Edit Points	Ukončit úpravu bodů
+Expand	Rozbalit
+Explosion: 14 Points	Výbuch: 14 cípů
+Explosion: 8 Points	Výbuch: 8 cípů
+Export	Exportovat
+Export the presentation as:	Exportovat prezentaci jako:
+Exported {path}	Exportováno: {path}
+Export…	Exportovat…
+Extra Large (1920 px wide)	Extra velký (šířka 1920 px)
+Eyedropper	Kapátko
+Eyedropper: click the slide (Esc cancels)	Kapátko: klikněte na snímek (Esc zruší)
+Facet	Fazetování
+Fade	Prolnutí
+Fade Down	Prolnutí dolů
+Fade Left	Prolnutí vlevo
+Fade Right	Prolnutí vpravo
+Fade Up	Prolnutí nahoru
+Fade in (s):	Zesílení (s):
+Fade out (s):	Zeslabení (s):
+Fall Over	Převrácení
+Ferris Wheel	Ruské kolo
+File	Soubor
+File (Alt+F)	Soubor (Alt+F)
+File › {page} needs an open presentation	Soubor › {page} vyžaduje otevřenou prezentaci
+Files	Soubory
+Fill	Výplň
+Fill & Line	Výplň a čára
+Fill Color	Barva výplně
+Filled Radar	Vyplněný radarový
+Film Grain	Filmové zrno
+Find	Najít
+Find Next	Najít další
+Find and Replace	Najít a nahradit
+Find what could be hard to read before you share it.	Najděte, co může být těžko čitelné, než prezentaci sdílíte.
+Find what:	Najít:
+Find whole words only	Pouze celá slova
+Find…	Najít…
+First	První
+First Column	První sloupec
+First Slide	První snímek
+First line	První řádek
+First {n} slides	První {n} snímky
+Fit	Přizpůsobit
+Fit slide to current window	Přizpůsobit snímek aktuálnímu oknu
+Fit to\nWindow	Přizpůsobit\noknu
+Fit to Window	Přizpůsobit oknu
+Fit to slide	Přizpůsobit snímku
+Flag	Vlajka
+Flash	Blesk
+Flat	Ploché
+Flip	Překlopit
+Flip Horizontal	Překlopit vodorovně
+Flip Vertical	Překlopit svisle
+Float In	Vlétnout
+Float Out	Vyletět
+Flood	Záplava
+Flowchart	Vývojový diagram
+Flowchart: Alternate Process	Vývojový diagram: alternativní proces
+Flowchart: Card	Vývojový diagram: karta
+Flowchart: Collate	Vývojový diagram: řazení
+Flowchart: Connector	Vývojový diagram: spojovací prvek
+Flowchart: Data	Vývojový diagram: data
+Flowchart: Decision	Vývojový diagram: rozhodnutí
+Flowchart: Delay	Vývojový diagram: zpoždění
+Flowchart: Direct Access Storage	Vývojový diagram: úložiště s přímým přístupem
+Flowchart: Display	Vývojový diagram: zobrazení
+Flowchart: Document	Vývojový diagram: dokument
+Flowchart: Extract	Vývojový diagram: extrakce
+Flowchart: Internal Storage	Vývojový diagram: interní paměť
+Flowchart: Magnetic Disk	Vývojový diagram: magnetický disk
+Flowchart: Manual Input	Vývojový diagram: ruční vstup
+Flowchart: Manual Operation	Vývojový diagram: ruční operace
+Flowchart: Merge	Vývojový diagram: sloučení
+Flowchart: Multidocument	Vývojový diagram: více dokumentů
+Flowchart: Off-page Connector	Vývojový diagram: spojka na jiné stránce
+Flowchart: Offline Storage	Vývojový diagram: offline úložiště
+Flowchart: Or	Vývojový diagram: nebo
+Flowchart: Predefined Process	Vývojový diagram: předdefinovaný proces
+Flowchart: Preparation	Vývojový diagram: příprava
+Flowchart: Process	Vývojový diagram: proces
+Flowchart: Punched Tape	Vývojový diagram: děrovaná páska
+Flowchart: Sequential Access Storage	Vývojový diagram: sekvenční paměť
+Flowchart: Sort	Vývojový diagram: třídění
+Flowchart: Stored Data	Vývojový diagram: uložená data
+Flowchart: Summing Junction	Vývojový diagram: sčítací uzel
+Flowchart: Terminator	Vývojový diagram: ukončení
+Fly In	Přiletět
+Fly Out	Odletět
+Fly Through	Proletět
+Folded Corner	Přehnutý roh
+Folder	Složka
+Follow Path	Sledovat dráhu
+Follow the layout	Podle rozvržení
+Followed Hyperlink	Navštívený hypertextový odkaz
+Font	Písmo
+Font Color	Barva písma
+Font Size	Velikost písma
+Font name	Název písma
+Font size	Velikost písma
+Font size must be a number	Velikost písma musí být číslo
+Fonts	Písma
+Fonts in Presentation	Písma v prezentaci
+Font…	Písmo…
+Football	Fotbalový míč
+Footer	Zápatí
+Footers	Zápatí
+For rectangles and rounded rectangles	Pro obdélníky a obdélníky se zaoblenými rohy
+Foreground	Popředí
+Forest	Les
+Format	Formát
+Format\nBackground	Formátovat\npozadí
+Format\nPane	Podokno\nformátu
+Format Background	Formátovat pozadí
+Format Background…	Formátovat pozadí…
+Format Painter	Štětec formátu
+Format Painter (double-click to keep it on)	Štětec formátu (dvojklikem zůstane zapnutý)
+Format Shape	Formát obrazce
+Format Shape…	Formátovat obrazec…
+Formatting State	Stav formátování
+Forward 0.25 seconds	Vpřed o 0,25 s
+Fracture	Zlomení
+Frame	Rámeček
+Frame Slides	Snímky s rámečky
+Frame shape	Tvar rámečku
+Framed picture beside the title	Obrázek v rámečku vedle nadpisu
+Freeform	Volný tvar
+Freeform: Scribble	Volný tvar: čmárance
+Freeform: Shape	Volný tvar: tvar
+Freezing	Mrznoucí
+French (France)	Francouzština (Francie)
+Friendly	Přátelský
+From	Od
+From\nBeginning	Od\nzačátku
+From\nCurrent Slide	Od\naktuálního snímku
+From 	Od
+From Bottom	Zdola
+From Bottom-Left	Zleva dole
+From Bottom-Right	Zprava dole
+From Left	Zleva
+From Right	Zprava
+From Spreadsheet…	Z tabulky…
+From Top	Shora
+From Top-Left	Zleva nahoře
+From Top-Right	Zprava nahoře
+From bottom left	Zleva dole
+From bottom right	Zprava dole
+From center	Od středu
+From slide:	Od snímku:
+From the top-left corner of the slide	Od levého horního rohu snímku
+From top left	Zleva nahoře
+From top right	Zprava nahoře
+Full	Plný
+Full Page Slides	Snímky na celou stránku
+Full-bleed picture, title on a band	Obrázek přes celou plochu, nadpis na pruhu
+Funnel	Trychtýř
+GIF encoding failed: {e}	Kódování GIF se nezdařilo: {e}
+Gallery	Galerie
+Gazette	Gazeta
+Gear	Ozubené kolo
+Gear: 6 Teeth	Ozubené kolo: 6 zubů
+Gear: 9 Teeth	Ozubené kolo: 9 zubů
+Geometric	Geometrický
+German (Germany)	Němčina (Německo)
+Get Text	Získat text
+Glitter	Třpyt
+Globe	Glóbus
+Glow	Záře
+Glow Edges	Záře po okraji
+Go to	Přejít na
+Go to Slide	Přejít na snímek
+Go to slide {n}	Přejít na snímek {n}
+Gradient Range - Accent 1	Rozsah přechodu - zvýraznění 1
+Gradient Range - Accent 2	Rozsah přechodu - zvýraznění 2
+Gradient Range - Accent 3	Rozsah přechodu - zvýraznění 3
+Gradient Range - Accent 4	Rozsah přechodu - zvýraznění 4
+Gradient Range - Accent 5	Rozsah přechodu - zvýraznění 5
+Gradient Range - Accent 6	Rozsah přechodu - zvýraznění 6
+Gradient bar	Pruh přechodu
+Gradient fill	Přechodová výplň
+Gradient stop {n}	Zarážka přechodu {n}
+Gradient stops	Zarážky přechodu
+Gradient…	Přechod…
+Grayscale	Stupně šedi
+Greek	Řecký
+Green	Zelená
+Grid\nOptions	Možnosti\nmřížky
+Grid Matrix	Mřížková matice
+Grid Options	Možnosti mřížky
+Grid Options…	Možnosti mřížky…
+Grid and Guides	Mřížka a vodítka
+Grid spacing	Rozteč rastru
+Gridlines	Mřížka
+Group	Seskupit
+Group Objects	Seskupit objekty
+Grow & Turn	Zvětšit a otočit
+Grow/Shrink	Zvětšit/zmenšit
+Guides	Vodítka
+HD (330 ppi): good quality for high-definition displays	HD (330 ppi): dobrá kvalita pro displeje s vysokým rozlišením
+Half	Polovina
+Half Circle Organization Chart	Půlkruhový organizační diagram
+Half Frame	Poloviční rámeček
+Hand	Ruka
+Handout\nMaster	Předloha\npodkladů
+Handout Master	Předloha podkladů pro účastníky
+Handout Placeholders	Zástupné symboly podkladů
+Handouts (1 slide per page)	Podklady pro účastníky (1 snímek na stránku)
+Handouts (2 slides per page)	Podklady pro účastníky (2 snímky na stránku)
+Handouts (3 slides per page)	Podklady pro účastníky (3 snímky na stránku)
+Handouts (4 slides per page)	Podklady pro účastníky (4 snímky na stránku)
+Handouts (6 slides per page)	Podklady pro účastníky (6 snímků na stránku)
+Handouts (9 slides per page)	Podklady pro účastníky (9 snímků na stránku)
+Hanging	Visutý
+Harbor	Přístav
+Hard edge	Ostrý okraj
+Hard-to-read text contrast (	Kontrast těžko čitelného textu (
+Hard-to-read text contrast ({ratio}:1)	Kontrast těžko čitelného textu ({ratio}:1)
+Harsh	Drsný
+Header	Záhlaví
+Header &\nFooter	Záhlaví a\nzápatí
+Header Row	Řádek záhlaví
+Header and Footer	Záhlaví a zápatí
+Header and Footer…	Záhlaví a zápatí…
+Heading and body fonts for this presentation.	Písma nadpisů a textu pro tuto prezentaci.
+Heading font	Písmo nadpisů
+Heading sample  {font}	Ukázka nadpisu  {font}
+Heading:	Nadpis:
+Heart	Srdce
+Heartbeat	Tep
+Heavy	Silný
+Height	Výška
+Height (in):	Výška (palce):
+Height ({abbr}):	Výška ({abbr}):
+Height:	Výška:
+Help	Nápověda
+Heptagon	Sedmiúhelník
+Hexagon	Šestiúhelník
+Hexagons From Bottom	Šestiúhelníky zdola
+Hexagons From Left	Šestiúhelníky zleva
+Hexagons From Right	Šestiúhelníky zprava
+Hexagons From Top	Šestiúhelníky shora
+Hidden	Skryté
+Hidden slides	Skryté snímky
+Hide	Skrýt
+Hide\nSlide	Skrýt\nsnímek
+Hide All	Skrýt vše
+Hide Background Graphics	Skrýt grafiku pozadí
+Hide During Show	Skrýt během prezentace
+Hide Slide	Skrýt snímek
+Hide background graphics	Skrýt grafiku pozadí
+Hierarchy	Hierarchie
+High	Vysoká
+Highlight click	Zvýraznit kliknutí
+Highlighter	Zvýrazňovač
+Histogram	Histogram
+Home	Domů
+Honeycomb	Plástev
+Horizontal (in):	Vodorovně (palce):
+Horizontal Bullet List	Vodorovný seznam s odrážkami
+Horizontal Figure 8	Vodorovná osmička
+Horizontal Hierarchy	Vodorovná hierarchie
+Horizontal In	Vodorovně dovnitř
+Horizontal Out	Vodorovně ven
+Horizontal Picture List	Vodorovný seznam obrázků
+Horizontal brick	Vodorovné cihly
+Hourglass	Přesýpací hodiny
+How would you describe this object and its context to someone who is blind or has low vision?	Jak byste popsali tento objekt a jeho souvislosti někomu, kdo je nevidomý nebo má slabý zrak?
+Humanist	Humanistický
+Hyperlink	Hypertextový odkaz
+Hyperlink to:	Hypertextový odkaz na:
+Icon Gallery	Galerie ikon
+Icons	Ikony
+Idea	Nápad
+Ignore All	Ignorovat vše
+In	Dovnitř
+In with Bounce	Dovnitř s odrazem
+Inches	Palce
+Include hidden slides	Zahrnout skryté snímky
+Includes work by other open-source authors (see NOTICE).	Obsahuje práci dalších autorů open source (viz NOTICE).
+Increase Font Size	Zvětšit velikost písma
+Increase List Level	Zvýšit úroveň seznamu
+Increase {label}	Zvýšit: {label}
+Indent after text must be a number of inches	Odsazení za textem musí být počet palců
+Indent before text must be a number of inches	Odsazení před textem musí být počet palců
+Indentation	Odsazení
+Inflate	Nafouknutí
+Inflate Bottom	Nafouknutí dolů
+Inflate Top	Nafouknutí nahoru
+Info	Informace
+Ink to\nMath	Rukopis na\nrovnici
+Ink to\nShape	Ink na\ntvar
+Ink to\nText	Ink na\ntext
+Ink to Math (coming soon)	Ink na matematiku (připravujeme)
+Ink to Shape	Rukopis na tvar
+Ink to Shape: turn drawn lines, rectangles, ovals and triangles into shapes	Ink na tvar: nakreslené čáry, obdélníky, elipsy a trojúhelníky převede na tvary
+Ink to Text (coming soon)	Ink na text (připravujeme)
+Inner	Vnitřní
+Inner shadow	Vnitřní stín
+Insert	Vložit
+Insert\nAbove	Vložit\nnad
+Insert\nBelow	Vložit\npod
+Insert\nLayout	Vložit\nrozvržení
+Insert\nLeft	Vložit\nvlevo
+Insert\nPlaceholder	Vložit\nzástupný symbol
+Insert\nRight	Vložit\nvpravo
+Insert Above	Vložit nad
+Insert Below	Vložit pod
+Insert Hyperlink	Vložit hypertextový odkaz
+Insert Layout	Vložit rozvržení
+Insert Left	Vložit vlevo
+Insert Picture	Vložit obrázek
+Insert Picture in Diagram	Vložit obrázek do diagramu
+Insert Picture in Diagram…	Vložit obrázek do diagramu…
+Insert Placeholder	Vložit zástupný symbol
+Insert Right	Vložit vpravo
+Insert Synonym	Vložit synonymum
+Insert Table	Vložit tabulku
+Insert Table…	Vložit tabulku…
+Insert picture from file…	Vložit obrázek ze souboru…
+Insert slides from {name} after the current slide:	Vložit snímky z {name} za aktuální snímek:
+Inserted {n} slides	Vloženo snímků: {n}
+Insert…	Vložit…
+Inset	Vsazení
+Inside Borders	Vnitřní ohraničení
+Inside Horizontal Border	Vnitřní vodorovné ohraničení
+Inside Vertical Border	Vnitřní svislé ohraničení
+Inspect Shape	Zkontrolovat tvar
+Inspect Slide	Zkontrolovat snímek
+Inspect Slide Actions	Zkontrolovat akce snímku
+Intense Effect	Intenzivní efekt
+Interface language	Jazyk rozhraní
+Interface language:	Jazyk rozhraní:
+Interface size	Velikost rozhraní
+Interface size:	Velikost rozhraní:
+Inverted Chevron	Obrácený šipkový pruh
+Inverted Pyramid	Obrácená pyramida
+Inverted Triangle	Obrácený trojúhelník
+Isometric bottom down	Izometrické dole dolů
+Isometric bottom up	Izometrické dole nahoru
+Isometric left down	Izometrické vlevo dolů
+Isometric left up	Izometrické vlevo nahoru
+Isometric right down	Izometrické vpravo dolů
+Isometric right up	Izometrické vpravo nahoru
+Isometric top down	Izometrické nahoře dolů
+Isometric top up	Izometrické nahoře nahoru
+Isosceles Triangle	Rovnoramenný trojúhelník
+It was opened as a repaired copy; save it under a new name to keep the original file.	Otevřeno jako opravená kopie; uložte ji pod novým názvem, abyste zachovali původní soubor.
+Italian (Italy)	Italština (Itálie)
+Italic	Kurzíva
+JPEG image (current slide)	Obrázek JPEG (aktuální snímek)
+Japanese	Japonština
+Join type	Typ spojení
+Justify	Zarovnat do bloku
+Justify low	Zarovnat dolů
+Keep Mouse Cursor Visible	Zachovat viditelnost kurzoru myši
+Keep Source Formatting	Zachovat formátování zdroje
+Keep Text Only	Zachovat pouze text
+Keep mouse cursor visible	Zachovat viditelnost kurzoru myši
+Keep source formatting	Zachovat formátování zdroje
+Keeps the layout, fonts and pictures	Zachová rozvržení, písma a obrázky
+Key	Klíč
+Keyboard Shortcuts	Klávesové zkratky
+Keyboard shortcuts	Klávesové zkratky
+L-Shape	Tvar L
+Landscape	Na šířku
+Landscape Orientation	Na šířku
+Language	Jazyk
+Language for All Text	Jazyk veškerého textu
+Language:	Jazyk:
+Large	Velký
+Large (1280 px wide)	Velký (šířka 1280 px)
+Large checkerboard	Velká šachovnice
+Large confetti	Velké konfety
+Large grid	Velká mřížka
+Last	Poslední
+Last Column	Poslední sloupec
+Last Slide	Poslední snímek
+Last Slide Viewed	Naposledy zobrazený snímek
+Layout	Rozvržení
+Layout Placeholders	Zástupné symboly rozvržení
+Layouts	Rozvržení
+Learn\nMore	Zjistit\nvíce
+Leave the slide background out: only what is on the slide is drawn	Vynechat pozadí snímku: kreslí se jen to, co je na snímku
+Ledger Paper (11x17 in)	Účetní papír (11x17 palců)
+Left	Vlevo
+Left Border	Levé ohraničení
+Left Brace	Levá složená závorka
+Left Bracket	Levá hranatá závorka
+Left Down	Vlevo dolů
+Left Tab	Tabulátor vlevo
+Left Up	Vlevo nahoru
+Legacy wireframe	Starý drátový model
+Less Brightness	Menší jas
+Less Contrast	Menší kontrast
+Letter	Letter
+Letter (8.5 × 11 in)	Letter (8,5 × 11 palců)
+Letter Paper (8.5x11 in)	Papír Letter (8,5x11 palců)
+Licence: MIT OR Apache-2.0	Licence: MIT OR Apache-2.0
+Lift	Zvednutí
+Light	Světlý
+Light Blue	Světle modrá
+Light Green	Světle zelená
+Light Style 1	Světlý styl 1
+Light Style 2	Světlý styl 2
+Light downward diagonal	Světlé úhlopříčné dolů
+Light horizontal	Světlé vodorovné
+Light upward diagonal	Světlé úhlopříčné nahoru
+Light vertical	Světlé svislé
+Lighten	Zesvětlit
+Lighter 10%	Světlejší 10 %
+Lighter 15%	Světlejší 15 %
+Lighter 25%	Světlejší 25 %
+Lighter 35%	Světlejší 35 %
+Lighter 40%	Světlejší 40 %
+Lighter 5%	Světlejší 5 %
+Lighter 50%	Světlejší 50 %
+Lighter 60%	Světlejší 60 %
+Lighter 75%	Světlejší 75 %
+Lighter 80%	Světlejší 80 %
+Lighter 90%	Světlejší 90 %
+Lighting	Osvětlení
+Lightning Bolt	Blesk
+Line	Čára
+Line Color	Barva čar
+Line Drawing	Kresba čárou
+Line Spacing	Řádkování
+Line Spacing Options…	Možnosti řádkování…
+Line spacing	Řádkování
+Line spacing must be a number	Řádkování musí být číslo
+Line with Markers	Spojnicový se značkami
+Line: Rising	Čára: stoupající
+Linear	Lineární
+Linear Venn	Lineární Vennův diagram
+Lines	Čáry
+Link	Odkaz
+Link…	Odkaz…
+List	Seznam
+List Commands	Příkazy seznamu
+List Printers	Vypsat tiskárny
+List Slides to Reuse	Vypsat snímky k opětovnému použití
+Location	Umístění
+Lock	Zamknout
+Lock aspect ratio	Zamknout poměr stran
+Long Dash	Dlouhá čárka
+Long Dash Dot	Dlouhá čárka tečka
+Look up	Vyhledat
+Looking for printers…	Hledání tiskáren…
+Loop Until Next Sound	Opakovat do dalšího zvuku
+Loop continuously until 'Esc'	Opakovat nepřetržitě, dokud nestisknete „Esc“
+Loop de Loop	Smyčka
+Loop forever	Opakovat stále
+Loop until Stopped	Opakovat, dokud nebude zastaveno
+Loops	Smyčky
+Loose	Volné
+Low	Nízká
+Lámina can't export “{format}”	Lámina nemůže exportovat „{format}“
+Lámina can't find “{text}”.	Lámina nemůže najít „{text}“.
+Lámina prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	Lámina tiskne přes PDF: soubor se stáhne a je připraven k tisku z prohlížeče nebo prohlížeče PDF.
+Lámina prints through a PDF: it opens in your PDF viewer, where you choose the printer.	Lámina tiskne přes PDF: soubor se otevře v prohlížeči PDF, kde vyberete tiskárnu.
+Mail	Pošta
+Main menu	Hlavní nabídka
+Map	Mapa
+Margins (pt)	Okraje (b)
+Mark all text in the presentation as:	Označit veškerý text v prezentaci jako:
+Mark as decorative	Označit jako dekorativní
+Mark selected text as:	Označit vybraný text jako:
+Marks	Značky
+Match case	Rozlišovat velikost písmen
+Match {n} of {total} on slide {slide}{where_}.	Shoda {n} z {total} na snímku {slide}{where_}.
+Math	Matematika
+Matrix	Matice
+Matte	Matný
+Maximize	Maximalizovat
+Maximize content (else ensure fit)	Maximalizovat obsah (jinak zajistit přizpůsobení)
+Meadow	Louka
+Measurement units	Jednotky měření
+Measurement units:	Jednotky měření:
+Media	Média
+Media Info	Informace o médiu
+Media control	Ovládání média
+Media position	Poloha média
+Medium	Střední
+Medium (960 px wide)	Střední (šířka 960 px)
+Medium Style 2	Střední styl 2
+Medium Style 4	Střední styl 4
+Megaphone	Megafon
+Mention	Zmínka
+Merge\nCells	Sloučit\nbuňky
+Merge\nShapes	Sloučit\ntvary
+Merge Cells	Sloučit buňky
+Merge Shapes	Sloučit tvary
+Message	Zpráva
+Metal Frame	Kovový rámeček
+Metal Oval	Kovová elipsa
+Metal Rounded Rectangle	Kovový obdélník se zaoblenými rohy
+Middle	Uprostřed
+Minimize	Minimalizovat
+Minus	Minus
+Minus Sign	Znaménko minus
+Mirror	Zrcadlo
+Mirror type	Typ zrcadla
+Missing alternative text	Chybí alternativní text
+Missing slide title	Chybí název snímku
+Miter	Ostrý
+Moderate Frame, Black	Střední rámeček, černý
+Moderate Frame, White	Střední rámeček, bílý
+Month names are listed for English, Spanish, French, German, Italian and Portuguese. Other languages list the numeric date and 24-hour time.	Názvy měsíců jsou uvedeny pro angličtinu, španělštinu, francouzštinu, němčinu, italštinu a portugalštinu. Pro ostatní jazyky je uvedeno číselné datum a 24hodinový čas.
+Moon	Měsíc
+More Brightness	Větší jas
+More Colors… #	Další barvy… #
+More Columns…	Další sloupce…
+More Contrast	Větší kontrast
+More Picture Styles	Další styly obrázků
+More presentations	Další prezentace
+More themes and templates	Další motivy a šablony
+Morning	Ráno
+Morph	Morf
+Mosaic	Mozaika
+Motion	Pohyb
+Motion Paths	Pohybové dráhy
+Mouse Click	Kliknutí myší
+Mouse Over	Najetí myší
+Move	Přesunout
+Move Down	Přesunout dolů
+Move Guide	Přesunout vodítko
+Move Handle	Přesunout úchyt
+Move Insertion Point	Přesunout kurzor
+Move Point	Přesunout bod
+Move Section	Přesunout oddíl
+Move Section Down	Přesunout oddíl dolů
+Move Section Up	Přesunout oddíl nahoru
+Move Slide	Přesunout snímek
+Move Up	Přesunout nahoru
+Multidirectional Cycle	Vícesměrný cyklus
+Multiple	Více
+Multiplication Sign	Znaménko násobení
+Music	Hudba
+Mute	Ztlumit
+Name	Název
+Name and Title Organization Chart	Organizační diagram se jménem a funkcí
+Name:	Název:
+Narrow	Úzký
+Narrow horizontal	Úzké vodorovné
+Narrow vertical	Úzké svislé
+Nested Target	Vnořený cíl
+Neutral	Neutrální
+Neutron	Neutron
+New	Nový
+New\nComment	Nový\nkomentář
+New\nSlide	Nový\nsnímek
+New\nWindow	Nové\nokno
+New Comment	Nový komentář
+New Photo Album…	Nové fotoalbum…
+New Presentation	Nová prezentace
+New Slide	Nový snímek
+New Slide (⇧⌘N)	Nový snímek (⇧⌘N)
+New Text Box	Nové textové pole
+New Window	Nové okno
+New Window needs a slide	Nové okno vyžaduje snímek
+New Window needs an open presentation	Nové okno vyžaduje otevřenou prezentaci
+New show name:	Název nové prezentace:
+Next	Další
+Next Comment	Další komentář
+Next Page	Další stránka
+Next Slide	Další snímek
+Next Window	Další okno
+Next ▶	Další ▶
+No Border	Bez ohraničení
+No Color	Bez barvy
+No Fill	Bez výplně
+No Glow	Bez záře
+No Outline	Bez obrysu
+No Recolor	Bez přebarvení
+No Reflection	Bez odrazu
+No Shadow	Bez stínu
+No Soft Edges	Bez měkkých okrajů
+No Style, No Grid	Bez stylu, bez mřížky
+No Style, Table Grid	Bez stylu, mřížka tabulky
+No Transform	Bez transformace
+No accessibility issues found. People with disabilities should not have difficulty reading this document.	Nebyly zjištěny žádné problémy s přístupností. Lidé se zdravotním postižením by neměli mít potíže s čtením tohoto dokumentu.
+No comments.	Žádné komentáře.
+No differences left.	Nezbývají žádné rozdíly.
+No fill	Bez výplně
+No glow	Bez záře
+No icons match.	Žádné ikony neodpovídají.
+No line	Bez čáry
+No notes.	Žádné poznámky.
+No pictures yet	Zatím žádné obrázky
+No presentation is open.	Není otevřena žádná prezentace.
+No printer found: Lámina prints through a PDF, which opens in your PDF viewer.	Tiskárna nenalezena: Lámina tiskne přes PDF, které se otevře v prohlížeči PDF.
+No recent presentations match “{query}”.	Žádné nedávné prezentace neodpovídají „{query}“.
+No shadow	Bez stínu
+No slides.	Žádné snímky.
+No soft edges	Bez měkkých okrajů
+No sound: {err}	Žádný zvuk: {err}
+No synonyms for "{word}".	Žádné synonymum pro "{word}".
+No themes or templates match “{query}”.	Žádné motivy ani šablony neodpovídají „{query}“.
+No {lang} dictionary is installed, so only common misspellings are found. Put a Hunspell .aff/.dic pair in {folder}.	Slovník jazyka {lang} není nainstalován, takže se najdou jen časté překlepy. Umístěte dvojici Hunspell .aff/.dic do složky {folder}.
+Nocturne	Noční
+None	Žádné
+Not Equal	Nerovná se
+Not a copy of this presentation: slides are matched by position.	Není kopií této prezentace: snímky se porovnávají podle pozice.
+Not saved yet	Ještě neuloženo
+Notes	Poznámky
+Notes\nMaster	Předloha\npoznámek
+Notes\nPage	Stránka\npoznámek
+Notes Master	Předloha poznámek
+Notes Page	Stránka poznámek
+Notes Pages	Stránky poznámek
+Notes Placeholders	Zástupné symboly poznámek
+Nothing to print: every slide in the range is hidden.	Není co tisknout: všechny snímky v rozsahu jsou skryté.
+Nudge	Posunutí
+Number must be a whole number from 1 to 16	Číslo musí být celé číslo od 1 do 16
+Number of columns:	Počet sloupců:
+Number of rows:	Počet řádků:
+Number:	Počet:
+Numbered	Číslované
+Numbering	Číslování
+OK	OK
+Object Color	Barva objektu
+Objects	Objekty
+Oblique bottom left	Šikmo vlevo dole
+Oblique bottom right	Šikmo vpravo dole
+Oblique top left	Šikmo vlevo nahoře
+Oblique top right	Šikmo vpravo nahoře
+Ocean	Oceán
+Octagon	Osmiúhelník
+Office Compatible	Kompatibilní s Office
+Offset X	Posun X
+Offset Y	Posun Y
+Offset bottom	Posun dolů
+Offset left	Posun vlevo
+Offset of duplicates and pasted objects	Posun duplikátů a vložených objektů
+Offset right	Posun vpravo
+Offset top	Posun nahoru
+On Click	Po kliknutí
+On Click of {name}	Po kliknutí na {name}
+On Click of… (none)	Po kliknutí na… (žádné)
+On Mouse Click	Po kliknutí myší
+On-screen Show (16:10)	Prezentace na obrazovce (16:10)
+Open	Otevřít
+Open Arrow	Otevřená šipka
+Open Data	Otevřít data
+Open Dialog	Otevřít dialogové okno
+Open Path	Otevřená dráha
+Open Recovered Presentations	Otevřít obnovené prezentace
+Open a presentation from a folder (Ctrl+O)	Otevřít prezentaci ze složky (Ctrl+O)
+Open another window on this presentation	Otevřít další okno této prezentace
+Open as PDF Instead	Otevřít místo toho jako PDF
+Open file location	Otevřít umístění souboru
+Opened the presentation as a PDF to print	Prezentace byla otevřena jako PDF k tisku
+Opening {name}…	Otevírání {name}…
+Opens in PowerPoint and other presentation apps	Otevře se v PowerPointu a dalších aplikacích pro prezentace
+Opens on any device with a PDF viewer	Otevře se na libovolném zařízení s prohlížečem PDF
+Open…	Otevřít…
+Options	Možnosti
+Orange	Oranžová
+Orbit	Orbit
+Order Objects	Uspořádat objekty
+Ordinals (1st) with superscript	Řadové číslovky (1.) s horním indexem
+Organization Chart	Organizační diagram
+Orientation	Orientace
+Orientation:	Orientace:
+Origami	Origami
+Orthographic front	Ortografický pohled zepředu
+Other Sound…	Jiný zvuk…
+Out	Ven
+Out with Bounce	Ven s odrazem
+Outer	Vnější
+Outer shadow	Vnější stín
+Outline	Osnova
+Outline\nView	Zobrazení\nosnovy
+Outline (*.txt)	Osnova (*.txt)
+Outline (.txt)	Osnova (.txt)
+Outline View	Zobrazení osnovy
+Outline/RTF (*.rtf)	Osnova/RTF (*.rtf)
+Outline/RTF (.rtf)	Osnova/RTF (.rtf)
+Outlined diamond	Kosočtverec s obrysem
+Outside Borders	Vnější ohraničení
+Oval	Ovál
+Oval ends	Oválné konce
+Overhead	Nad hlavou
+PDF document (.pdf)	Dokument PDF (.pdf)
+PNG images (all slides)	Obrázky PNG (všechny snímky)
+PNG images (current slide)	Obrázky PNG (aktuální snímek)
+Page Curl	Ohnutí stránky
+Page Number	Číslo stránky
+Page Setup…	Nastavení stránky…
+PageDown	PageDown
+PageUp	PageUp
+Pan	Panorama
+Pane	Podokno
+Paper	Papír
+Paper size	Velikost papíru
+Paragraph	Odstavec
+Paragraph…	Odstavec…
+Parallelogram	Rovnoběžník
+Part of Nodalia	Součást Nodalia
+Part of Nodalia. Open source under MIT OR Apache-2.0.	Součást Nodalia. Open source pod licencí MIT OR Apache-2.0.
+Partial Circle	Částečný kruh
+Particles In	Částice dovnitř
+Particles Out	Částice ven
+Pass pictures to insert.photoAlbum	Předejte obrázky příkazu insert.photoAlbum
+Paste	Vložit
+Paste (⌘V)	Vložit (⌘V)
+Paste Formatting	Vložit formátování
+Paste Special	Vložit jinak
+Paste Special…	Vložit jinak…
+Paste and Match Formatting	Vložit a přizpůsobit formátování
+Paste or type an outline. Unindented lines become slide titles; tab-indented lines become bullets.	Vložte nebo napište osnovu. Řádky bez odsazení se stanou názvy snímků; řádky odsazené tabulátorem se stanou odrážkami.
+Path	Cesta
+Pattern	Vzor
+Pattern fill	Výplň vzorem
+Pause	Pozastavit
+Pause animated GIF	Pozastavit animovaný GIF
+Peanut	Arašíd
+Peek In	Nahlédnutí dovnitř
+Peek Out	Nahlédnutí ven
+Peel Off	Odloupnutí
+Pen	Pero
+Pen Color	Barva pera
+Pen Style	Styl pera
+Pen Weight	Tloušťka pera
+Pencil	Tužka
+Pencil Grayscale	Tužka ve stupních šedi
+Pentagon	Pětiúhelník
+People	Lidé
+Percent:	Procento:
+Perspective	Perspektiva
+Perspective Shadow, White	Perspektivní stín, bílý
+Perspective above	Perspektiva shora
+Perspective above left facing	Perspektiva shora, otočená vlevo
+Perspective above right facing	Perspektiva shora, otočená vpravo
+Perspective below	Perspektiva zdola
+Perspective contrasting left facing	Kontrastní perspektiva, otočená vlevo
+Perspective contrasting right facing	Kontrastní perspektiva, otočená vpravo
+Perspective front	Perspektiva zepředu
+Perspective heroic extreme left facing	Hrdinská perspektiva, extrémně otočená vlevo
+Perspective heroic extreme right facing	Hrdinská perspektiva, extrémně otočená vpravo
+Perspective heroic left facing	Hrdinská perspektiva, otočená vlevo
+Perspective heroic right facing	Hrdinská perspektiva, otočená vpravo
+Perspective left	Perspektiva vlevo
+Perspective relaxed	Uvolněná perspektiva
+Perspective relaxed moderately	Mírně uvolněná perspektiva
+Perspective right	Perspektiva vpravo
+Perspective shadow	Perspektivní stín
+Phone	Telefon
+Photo\nAlbum	Foto\nalbum
+Photo Album	Fotoalbum
+Photo Album options	Možnosti fotoalba
+Photo Album…	Fotoalbum…
+Photocopy	Fotokopie
+Pick a design for this slide. Ideas are generated on your device.	Vyberte návrh pro tento snímek. Nápady se vytvářejí ve vašem zařízení.
+Pick a graphic; type one item per line.	Vyberte grafiku; každou položku napište na samostatný řádek.
+Picture	Obrázek
+Picture (PNG)	Obrázek (PNG)
+Picture Accent Process	Proces s obrázkem zvýraznění
+Picture Border	Ohraničení obrázku
+Picture Caption List	Seznam obrázků s popisky
+Picture Format	Formát obrázku
+Picture Style Gallery	Galerie stylů obrázků
+Picture Styles	Styly obrázků
+Picture from File…	Obrázek ze souboru…
+Picture layout	Rozvržení obrázku
+Picture left, text right	Obrázek vlevo, text vpravo
+Picture or texture fill	Výplň obrázkem nebo texturou
+Picture right, text left	Obrázek vpravo, text vlevo
+Picture source	Zdroj obrázku
+Picture with Caption	Obrázek s popiskem
+Pictures	Obrázky
+Pictures are already at or below that resolution	Obrázky už mají toto rozlišení nebo nižší
+Pictures in album	Obrázky v albu
+Pie	Výsečový
+Pie chart	Koláčový graf
+Pin	Připnout
+Pixels	Pixely
+Placeholder colour	Barva zástupného symbolu
+Places	Místa
+Plaid	Kostka
+Plain	Prostý
+Plan\nBuild\nLaunch	Plán\nvytvoření\nspuštění
+Plaque	Tabulka
+Plastic	Plast
+Play	Přehrát
+Play Across Slides	Přehrát přes snímky
+Play Full Screen	Přehrát na celou obrazovku
+Play Narrations	Přehrát komentáře
+Play animated GIF	Přehrát animovaný GIF
+Play from\nCurrent Slide	Přehrát od\naktuálního snímku
+Play from\nStart	Přehrát od\nzačátku
+Play from Current Slide	Přehrát od aktuálního snímku
+Play from Start	Přehrát od začátku
+Play or pause media	Přehrát nebo pozastavit médium
+Play the shape's media	Přehrát médium tvaru
+Play this slide's animations on the canvas	Přehrát animace tohoto snímku na plátně
+Play this slide's transition	Přehrát přechod tohoto snímku
+Play/Pause	Přehrát/pozastavit
+Play/Pause GIF	Přehrát/pozastavit GIF
+Playback	Přehrávání
+Plus	Plus
+Plus In	Plus dovnitř
+Plus Out	Plus ven
+Plus Sign	Znaménko plus
+Point Type	Typ bodu
+Points	Body
+Polished	Vyleštěný
+Portrait	Na výšku
+Portrait (9:16)	Na výšku (9:16)
+Portrait Orientation	Na výšku
+Portuguese (Brazil)	Portugalština (Brazílie)
+Position	Poloha
+Position Objects	Umístit objekty
+Position and Size	Poloha a velikost
+Post	Odeslat
+Poster Frame	Snímek náhledu
+Powder	Pudr
+PowerPoint Presentation (*.pptx)	Prezentace PowerPoint (*.pptx)
+PowerPoint Presentation (.pptx)	Prezentace PowerPoint (.pptx)
+Preferences	Předvolby
+Preferences…	Předvolby…
+Present	Prezentovat
+Presentation	Prezentace
+Presentations	Prezentace
+Presentations and slide shows, in pure Rust.	Prezentace a prezentace na obrazovce v čistém Rustu.
+Presentations you open show up here. Use Open to browse for one.	Otevřené prezentace se zobrazí zde. Pro výběr použijte Otevřít.
+Presented by a speaker (full screen)	Prezentováno řečníkem (celá obrazovka)
+Presenter	Prezentující
+Presenter\nView	Zobrazení\npřednášejícího
+Presenter View	Zobrazení přednášejícího
+Preserve	Zachovat
+Preset gradients	Předdefinované přechody
+Presets	Přednastavení
+Prestige	Prestiž
+Preview	Náhled
+Preview Animations	Náhled animací
+Previewing animations	Náhled animací
+Previous	Předchozí
+Previous Comment	Předchozí komentář
+Previous Page	Předchozí stránka
+Previous Slide	Předchozí snímek
+Print	Tisk
+Print (220 ppi): excellent quality on most printers and screens	Tisk (220 ppi): výborná kvalita na většině tiskáren a obrazovek
+Print All Slides	Vytisknout všechny snímky
+Print Current Slide	Vytisknout aktuální snímek
+Print Hidden Slides	Tisknout skryté snímky
+Print layout	Rozvržení tisku
+Print layout:	Rozvržení tisku:
+Print on Both Sides (long edge)	Oboustranný tisk (dlouhá hrana)
+Print on Both Sides (short edge)	Oboustranný tisk (krátká hrana)
+Print on One Side	Jednostranný tisk
+Print range	Rozsah tisku
+Print them for your audience	Vytiskněte je pro publikum
+Print to Printer	Tisknout na tiskárnu
+Printer	Tiskárna
+Printer's Own Setting	Vlastní nastavení tiskárny
+Print…	Tisk…
+Process	Proces
+Product Information	Informace o produktu
+Program:	Program:
+Promote	Povýšit úroveň
+Proofing	Kontrola pravopisu
+Properties	Vlastnosti
+Pulse	Puls
+Punctuation	Interpunkce
+Purple	Fialová
+Push	Posunout
+Put a picture in the selected node's picture placeholder	Vložte obrázek do zástupného symbolu obrázku vybraného uzlu
+Pyramid	Pyramida
+Quarter Wedge	Čtvrtkruhová výseč
+Quick\nStyles	Rychlé\nstyly
+Quick Access Toolbar	Panel nástrojů Rychlý přístup
+Quick Styles	Rychlé styly
+Quit	Ukončit
+Radar	Radar
+Random	Náhodně
+Random Bars	Náhodné pruhy
+Range, such as A1:D9 (optional):	Oblast, například A1:D9 (nepovinné):
+Reading\nView	Zobrazení\nčtení
+Reading View	Zobrazení pro čtení
+Reading the file: {n} s	Čtení souboru: {n} s
+Recent	Nedávné
+Recolor	Přebarvit
+Recolor Gallery	Galerie přebarvení
+Record	Nahrát
+Recording narration needs audio capture (coming soon)	Nahrávání komentáře vyžaduje zachycení zvuku (připravujeme)
+Recover Unsaved Presentations	Obnovit neuložené prezentace
+Recovered Presentations	Obnovené prezentace
+Rectangle	Obdélník
+Rectangle: Diagonal Corners Rounded	Obdélník: úhlopříčné zaoblené rohy
+Rectangle: Diagonal Corners Snipped	Obdélník: úhlopříčné seříznuté rohy
+Rectangle: Rounded Corners	Obdélník: zaoblené rohy
+Rectangle: Single Corner Rounded	Obdélník: jeden zaoblený roh
+Rectangle: Single Corner Snipped	Obdélník: jeden seříznutý roh
+Rectangle: Top Corners One Rounded and One Snipped	Obdélník: horní rohy jeden zaoblený a jeden seříznutý
+Rectangle: Top Corners Rounded	Obdélník: horní zaoblené rohy
+Rectangle: Top Corners Snipped	Obdélník: horní seříznuté rohy
+Rectangles	Obdélníky
+Red	Červená
+Red Pen	Červené pero
+Redo	Znovu
+Reflected Bevel, White	Odražené zkosení, bílé
+Reflected Rounded Rectangle	Odražený obdélník se zaoblenými rohy
+Reflection	Odraz
+Refresh	Obnovit
+Regroup	Znovu seskupit
+Regular	Běžný
+Regular Pentagon	Pravidelný pětiúhelník
+Rehearse\nTimings	Zkusit\ncasování
+Reject	Odmítnout
+Reject All ({n})	Odmítnout vše ({n})
+Reject Revision	Odmítnout revizi
+Relationship	Vztah
+Relaxed inset	Uvolněné vsazení
+Remove	Odebrat
+Remove\nBackground	Odstranit\npozadí
+Remove All Animations	Odebrat všechny animace
+Remove All Sections	Odebrat všechny oddíly
+Remove Animation	Odebrat animaci
+Remove Background	Odstranit pozadí
+Remove Less (tighter)	Odebrat méně (těsněji)
+Remove More (looser)	Odebrat více (volněji)
+Remove Section	Odebrat oddíl
+Remove Section & Slides	Odebrat oddíl a snímky
+Remove Shape	Odebrat tvar
+Remove bullets and numbering	Odebrat odrážky a číslování
+Remove from Quick Access Toolbar	Odebrat z panelu nástrojů Rychlý přístup
+Remove from Recent	Odebrat z nedávných
+Remove stop	Odebrat zarážku
+Remove the picture style	Odebrat styl obrázku
+Rename	Přejmenovat
+Rename Layout	Přejmenovat rozvržení
+Rename Section	Přejmenovat oddíl
+Rename Section…	Přejmenovat oddíl…
+Rename Slide	Přejmenovat snímek
+Render Slide	Vykreslit snímek
+Reopen	Znovu otevřít
+Reorder Animation	Změnit pořadí animace
+Reorder Objects	Změnit pořadí objektů
+Repeated word	Opakované slovo
+Replace	Nahradit
+Replace All	Nahradit vše
+Replace Font	Nahradit písmo
+Replace Fonts	Nahradit písma
+Replace Fonts…	Nahradit písma…
+Replace fractions (1/2) with fraction characters (½)	Nahradit zlomky (1/2) znaky zlomků (½)
+Replace straight quotes with smart quotes	Nahradit rovné uvozovky typografickými
+Replace text as you type	Nahrazovat text při psaní
+Replace with:	Nahradit za:
+Replace:	Nahradit:
+Replaced {n} occurrence(s).	Nahrazeno výskytů: {n}.
+Replaced “{from}” with “{to}”.	„{from}“ nahrazeno za „{to}“.
+Replace…	Nahradit…
+Reply	Odpovědět
+Reply…	Odpovědět…
+Report a problem or suggest an idea	Nahlásit problém nebo navrhnout nápad
+Rescan Installed Fonts	Znovu prohledat nainstalovaná písma
+Reset	Obnovit
+Reset 3-D	Obnovit 3D
+Reset Background	Obnovit pozadí
+Reset Crop	Obnovit oříznutí
+Reset Effects	Obnovit efekty
+Reset Picture	Obnovit obrázek
+Reset Slide	Obnovit snímek
+Reset Slide Background	Obnovit pozadí snímku
+Reset Style	Obnovit styl
+Reset to Defaults	Obnovit výchozí
+Resize shape to fit text	Přizpůsobit tvar textu
+Resolution	Rozlišení
+Resolve	Vyřešit
+Resolve Thread	Vyřešit vlákno
+Restore	Obnovit
+Resume	Pokračovat
+Reuse Slides	Znovu použít snímky
+Reuse Slides (Keep Source Formatting)…	Znovu použít snímky (zachovat formátování zdroje)…
+Reuse Slides needs the desktop app	Znovu použití snímků vyžaduje aplikaci pro počítač
+Reuse Slides…	Znovu použít snímky…
+Reveal	Odhalit
+Revert	Vrátit
+Review	Revize
+Revisions	Revize
+Rewind after Playing	Převinout po přehrání
+Ribbon Tab	Karta pásu karet
+Ribbon: Curved and Tilted Down	Stuha: zakřivená a nakloněná dolů
+Ribbon: Curved and Tilted Up	Stuha: zakřivená a nakloněná nahoru
+Ribbon: Left-Right Fold	Stuha: skládaná vlevo a vpravo
+Ribbon: Tilted Down	Stuha: nakloněná dolů
+Ribbon: Tilted Up	Stuha: nakloněná nahoru
+Riblet	Žebírko
+Right	Vpravo
+Right Border	Pravé ohraničení
+Right Brace	Pravá složená závorka
+Right Bracket	Pravá hranatá závorka
+Right Down	Vpravo dolů
+Right Tab	Tabulátor vpravo
+Right Triangle	Pravoúhlý trojúhelník
+Right Up	Vpravo nahoru
+Right-click any ribbon button to add it.	Kliknutím pravým tlačítkem na libovolné tlačítko pásu karet ho přidáte.
+Right-to-Left Text Direction	Směr textu zprava doleva
+Ring Inside	Prstenec dovnitř
+Ring Outside	Prstenec ven
+Ripple	Zčeření
+Rise Up	Vyzvednout nahoru
+Rotate	Otočit
+Rotate Left	Otočit vlevo
+Rotate Left 90°	Otočit doleva o 90°
+Rotate Right	Otočit vpravo
+Rotate Right 90°	Otočit doprava o 90°
+Rotate all text 270°	Otočit všechen text o 270°
+Rotate all text 90°	Otočit všechen text o 90°
+Rotate with shape	Otáčet s obrazcem
+Rotated, White	Otočený, bílý
+Rotation	Otočení
+Rotation (°):	Otočení (°):
+Rotation {rot}°, brightness {brightness}, contrast {contrast}	Otočení {rot}°, jas {brightness}, kontrast {contrast}
+Round	Kulatý
+Round Dot	Kulatá tečka
+Rounded	Zaoblený
+Rounded Diagonal Corner, White	Zaoblené úhlopříčné rohy, bílé
+Ruler	Pravítko
+Run program:	Spustit program:
+S Curve 1	Esovitá křivka 1
+S Curve 2	Esovitá křivka 2
+Sample deck: Northern Lights	Ukázková prezentace: Severní záře
+Sandstone	Pískovec
+Saturation	Sytost
+Saturation {n}%	Sytost {n} %
+Save	Uložit
+Save As	Uložit jako
+Save As…	Uložit jako…
+Save AutoRecover Information	Uložit informace pro automatické obnovení
+Save AutoRecover information every	Ukládat informace pro automatické obnovení každých
+Save as Template…	Uložit jako šablonu…
+Save as type	Uložit jako typ
+Save to Data	Uložit do dat
+Save to the page	Uložit na stránku
+Saved	Uloženo
+Saved {name}	Uloženo: {name}
+Saved {path}	Uloženo: {path}
+Saving a copy needs a file picker, which this window doesn't have.	Uložení kopie vyžaduje výběr souboru, který toto okno nemá.
+Scale Height	Měřítko výšky
+Scale Width	Měřítko šířky
+Scale X	Měřítko X
+Scale Y	Měřítko Y
+Scale height	Měřítko výšky
+Scale height (%):	Měřítko výšky (%):
+Scale width	Měřítko šířky
+Scale width (%):	Měřítko šířky (%):
+Scatter	Bodový
+Scheme name	Název schématu
+ScreenTip:	Popisek:
+Screenshot	Snímek obrazovky
+Screenshot (not available yet)	Snímek obrazovky (zatím není k dispozici)
+Scribble	Čmárance
+Scroll ribbon left	Posunout pás karet doleva
+Scroll ribbon right	Posunout pás karet doprava
+Scroll: Horizontal	Svitek: vodorovný
+Scroll: Vertical	Svitek: svislý
+Search	Hledat
+Search commands	Hledat příkazy
+Search commands  Ctrl+Shift+P	Hledat příkazy  Ctrl+Shift+P
+Search commands  ⇧⌘P	Hledat příkazy  ⇧⌘P
+Search commands…	Hledat příkazy…
+Search for a file	Hledat soubor
+Search for a word	Hledat slovo
+Search for themes and templates	Hledat motivy a šablony
+Search icons	Hledat ikony
+Search shortcuts	Hledat zkratky
+Seconds per slide:	Sekund na snímek:
+Seconds per slide: enter {min} to {max}	Sekund na snímek: zadejte hodnotu od {min} do {max}
+Section	Oddíl
+Section Header	Záhlaví oddílu
+Section Zoom	Zoom na oddíl
+Seek	Hledání
+Segment Type	Typ segmentu
+Segmented Cycle	Segmentovaný cyklus
+Segmented Pyramid	Segmentovaná pyramida
+Select	Vybrat
+Select All	Vybrat vše
+Select All Text	Vybrat veškerý text
+Select Cells	Vybrat buňky
+Select None	Zrušit výběr
+Select Objects	Vybrat objekty
+Select Paragraph	Vybrat odstavec
+Select Slide Range	Vybrat rozsah snímků
+Select Slides	Vybrat snímky
+Select Text	Vybrat text
+Select Word	Vybrat slovo
+Select a Diagram graphic to edit its text.	Vyberte grafiku diagramu a upravte její text.
+Select a chart first.	Nejprve vyberte graf.
+Select a picture to rotate it or change brightness and contrast	Vyberte obrázek, otočte ho nebo změňte jas a kontrast
+Select a shape to format it.	Vyberte tvar, který chcete formátovat.
+Select a word on the slide, or type one above.	Vyberte slovo na snímku nebo ho napište výše.
+Select an object on the slide and add an animation from the Animations tab.	Vyberte objekt na snímku a přidejte animaci na kartě Animace.
+Selected text	Vybraný text
+Selection	Výběr
+Selection\nPane	Podokno\nvýběru
+Selection Pane…	Podokno výběru…
+Send\nBackward	Přenést\nzpět
+Send Backward	Přenést zpět
+Send to Back	Přenést na pozadí
+Sent to the default printer	Odesláno na výchozí tiskárnu
+Sent to {printer}	Odesláno do {printer}
+Sentence case.	Velké písmeno na začátku věty.
+Sepia	Sépie
+Set	Nastavit
+Set Text	Nastavit text
+Set Transparent Color	Nastavit průhlednou barvu
+Set Transparent Color: click the colour in the picture (Esc cancels)	Nastavit průhlednou barvu: klikněte na barvu v obrázku (Esc zruší)
+Set Up\nSlide Show	Nastavit\nprezentaci
+Set Up Show…	Nastavit prezentaci…
+Set Up Slide Show	Nastavit prezentaci
+Set Up Slide Show…	Nastavit prezentaci…
+Set Zoom	Nastavit zvětšení
+Set as Default Shape	Nastavit jako výchozí tvar
+Settings	Nastavení
+Several slides on each page of a PDF	Několik snímků na každé stránce PDF
+Shading	Stínování
+Shadow	Stín
+Shape	Tvar
+Shape\nStyles	Styly\ntvarů
+Shape Effects	Efekty tvarů
+Shape Fill	Výplň tvaru
+Shape Format	Formát tvaru
+Shape Gallery	Galerie tvarů
+Shape Outline	Obrys tvaru
+Shape {n}	Tvar {n}
+Shapes	Tvary
+Share	Sdílet
+Sheet (optional):	List (nepovinné):
+Shingle	Šindel
+Show	Zobrazit
+Show\nComments	Zobrazit\nkomentáře
+Show All	Zobrazit vše
+Show Media Controls	Zobrazit ovládání médií
+Show Slide	Zobrazit snímek
+Show smart guides	Zobrazit chytrá vodítka
+Show the Start screen when Lámina starts	Zobrazit úvodní obrazovku při spuštění Lámina
+Show thumbnails of recent files	Zobrazovat miniatury posledních souborů
+Show type	Typ prezentace
+Show without animation	Zobrazit bez animace
+Show without narration	Prezentovat bez komentáře
+Show/Hide	Zobrazit/skrýt
+Shred	Skartovat
+Shrink & Turn	Zmenšit a otočit
+Shrink text on overflow	Zmenšit text při přetečení
+Sides	Počet stran
+Simple Fill	Jednoduchá výplň
+Simple Frame, Black	Jednoduchý rámeček, černý
+Simple Frame, White	Jednoduchý rámeček, bílý
+Simple, white	Jednoduchý, bílý
+Sine Wave	Sinusová vlna
+Single	Jednoduché
+Single Left	Jednoduše vlevo
+Single Right	Jednoduše vpravo
+Sink Down	Potopit dolů
+Size	Velikost
+Size & Properties	Velikost a vlastnosti
+Size (% of text):	Velikost (% textu):
+Size and Position	Velikost a poloha
+Size and Position…	Velikost a poloha…
+Size:	Velikost:
+Slant Down	Zkosení dolů
+Slant Up	Zkosení nahoru
+Slate	Břidlice
+Slide	Snímek
+Slide\nMaster	Předloha\nsnímků
+Slide\nNumber	Číslo\nsnímku
+Slide\nSize	Velikost\nsnímku
+Slide\nSorter	Třídič\nsnímků
+Slide Image	Obrázek snímku
+Slide Master	Předloha snímků
+Slide Number	Číslo snímku
+Slide Show	Prezentace
+Slide Size	Velikost snímku
+Slide Sorter	Třídič snímků
+Slide Zoom	Zoom snímku
+Slide background fill	Výplň pozadí snímku
+Slide inserted after {slide}	Snímek vložen za {slide}
+Slide number	Číslo snímku
+Slide text	Text snímku
+Slide timings recorded.	Časování snímků zaznamenáno.
+Slide title	Nadpis snímku
+Slide {n}	Snímek {n}
+Slide {n} changed	Snímek {n} změněn
+Slide {n} deleted	Snímek {n} odstraněn
+Slide {n} of {total}	Snímek {n} z {total}
+Slide {n}: {issue}{name}	Snímek {n}: {issue}{name}
+Slide {n}: “{word}”	Snímek {n}: „{word}“
+Slide {slide}   Total {total}	Snímek {slide}   Celkem {total}
+Slides	Snímky
+Slides (e.g. 1,3,5):	Snímky (např. 1,3,5):
+Slides Per\nPage: {n}	Snímků na\nstránku: {n}
+Slides from Outline	Snímky z osnovy
+Slides from Outline…	Snímky z osnovy…
+Slides per page	Snímků na stránku
+Slides sized for:	Velikost snímků pro:
+Slides:	Snímky:
+Slides: choose a range from 1 to {n}	Snímky: vyberte rozsah od 1 do {n}
+Slide…	Snímek…
+Slope	Sklon
+Small	Malý
+Small (640 px wide)	Malý (šířka 640 px)
+Small caps	Kapitálky
+Small checkerboard	Malá šachovnice
+Small confetti	Malé konfety
+Small grid	Malá mřížka
+SmartArt Design	Návrh SmartArt
+Smiley Face	Usměvavá tvář
+Smooth Corners	Vyhlazené rohy
+Smooth Point	Vyhlazený bod
+Smoothly	Plynule
+Smoothly From Left	Plynule zleva
+Smoothly From Right	Plynule zprava
+Snap	Přichytit
+Snap objects to grid	Přichytit objekty k mřížce
+Snap objects to other objects	Přichytit objekty k ostatním objektům
+Snip Diagonal Corner, White	Seříznutý úhlopříčný roh, bílý
+Soft	Měkký
+Soft Edge Oval	Elipsa s měkkými okraji
+Soft Edge Rectangle	Obdélník s měkkými okraji
+Soft Edges	Měkké okraje
+Soft edge	Měkký okraj
+Soft round	Měkké zaoblení
+Softmetal	Měkký kov
+Solid	Plný
+Solid diamond	Plný kosočtverec
+Solid fill	Plná výplň
+Solid line	Plná čára
+Sound	Zvuk
+Sound:	Zvuk:
+Source code	Zdrojový kód
+Source on GitHub	Zdroj na GitHubu
+Space	Mezera
+Spacing	Mezery
+Spacing (in):	Mezery (palce):
+Spacing (pt):	Mezery (b.):
+Spacing after	Mezery za
+Spacing after must be a number	Mezery za musí být číslo
+Spacing before	Mezery před
+Spacing before must be a number	Mezery před musí být číslo
+Spacing must be from 0 to 22 inches	Mezery musí být od 0 do 22 palců
+Spanish (Mexico)	Španělština (Mexiko)
+Spanish (Spain)	Španělština (Španělsko)
+Special	Speciální
+Special indent must be a number of inches	Zvláštní odsazení musí být počet palců
+Specify the company	Zadejte společnost
+Specify the subject	Zadejte předmět
+Speech Bubble: Oval	Bublina: oválná
+Speech Bubble: Rectangle	Bublina: obdélníková
+Speech Bubble: Rectangle with Corners Rounded	Bublina: obdélníková se zaoblenými rohy
+Spelling	Pravopis
+Spelling Dictionary	Slovník pravopisu
+Spelling is checked for languages marked (dictionary).	Pravopis se kontroluje u jazyků označených (slovník).
+Sphere	Koule
+Spin	Otáčení
+Spinner	Otáčecí
+Spiral Left	Spirála vlevo
+Spiral Right	Spirála vpravo
+Split	Rozdělit
+Split\nCells	Rozdělit\nbuňky
+Split Cells	Rozdělit buňky
+Spreadsheet file:	Soubor tabulky:
+Spring	Pružina
+Square	Čtverec
+Square (1:1)	Čtverec (1:1)
+Square Dot	Čtvercová tečka
+Stacked	Skládaný
+Stacked Area	Skládaná plošná
+Stacked Bar	Skládaný pruhový
+Stacked Column	Skládaný sloupcový
+Stacked Line	Skládaná spojnice
+Stacked Venn	Skládaný Vennův diagram
+Stairs Down	Schody dolů
+Standard (4:3)	Standardní (4:3)
+Standard Colors	Standardní barvy
+Star	Hvězda
+Star: 10 Points	Hvězda: 10 cípů
+Star: 12 Points	Hvězda: 12 cípů
+Star: 16 Points	Hvězda: 16 cípů
+Star: 24 Points	Hvězda: 24 cípů
+Star: 32 Points	Hvězda: 32 cípů
+Star: 4 Points	Hvězda: 4 cípy
+Star: 5 Points	Hvězda: 5 cípů
+Star: 6 Points	Hvězda: 6 cípů
+Star: 7 Points	Hvězda: 7 cípů
+Star: 8 Points	Hvězda: 8 cípů
+Stars and Banners	Hvězdy a bannery
+Start	Začátek
+Start After Previous	Začít po předchozím
+Start Automatically	Spustit automaticky
+Start On Click	Spustit po kliknutí
+Start With Previous	Začít s předchozím
+Start at:	Začít od:
+Start from Beginning	Začít od začátku
+Start time (s):	Čas začátku (s):
+Start:	Začátek:
+Start: {start}s, End: {end}s	Začátek: {start} s, konec: {end} s
+Starter Templates	Úvodní šablony
+Stealth	Tajný
+Stealth end	Tajný konec
+Step Up Process	Postupný proces nahoru
+Still opening {name}	Stále se otevírá {name}
+Stock	Burzovní
+Stop	Zastavit
+Stop Editing Text	Ukončit úpravu textu
+Stop color	Barva zarážky
+Stopped opening {name}	Otevírání {name} zastaveno
+Straight Point	Rovný bod
+Straight Segment	Rovný segment
+Strikethrough	Přeškrtnutí
+Strips	Pruhy
+Strips In	Pruhy dovnitř
+Strips Out	Pruhy ven
+Style {n}	Styl {n}
+Subject	Předmět
+Subscript	Dolní index
+Subtle	Jemný
+Subtle Effect	Jemný efekt
+Summary Zoom	Souhrnný zoom
+Sun	Slunce
+Sunburst	Sluneční paprsky
+Sunrise	Východ slunce
+Sunset	Západ slunce
+Superscript	Horní index
+Surface	Povrch
+Swedish	Švédština
+Switch	Přepnout
+Swivel	Otočný
+Swoosh	Vlnka
+Symbol	Symbol
+System	Systémový
+Tab	Tabulátor
+Tab stop position (in):	Poloha zarážky tabulátoru (palce):
+Tab stops:	Tabulátory:
+Table	Tabulka
+Table Design	Návrh tabulky
+Table Eraser	Guma tabulky
+Table List	Seznam s tabulkou
+Table Style Options	Možnosti stylu tabulky
+Table Styles	Styly tabulky
+Table…	Tabulka…
+Tabs	Tabulátory
+Tabs…	Tabulátory…
+Tags	Značky
+Target	Cíl
+Task Pane	Podokno úloh
+Teardrop	Kapka
+Teeter	Houpání
+Templates	Šablony
+Terrazzo	Terrazzo
+Text	Text
+Text\nBox	Textové\npole
+Text\nPane	Podokno\ntextu
+Text Box	Textové pole
+Text Box Margins	Okraje textového pole
+Text Cycle	Textový cyklus
+Text Direction	Směr textu
+Text Effects	Textové efekty
+Text Fill	Výplň textu
+Text Highlight Color	Barva zvýraznění textu
+Text Options	Možnosti textu
+Text Outline	Obrys textu
+Text Pane	Podokno textu
+Text Shadow	Stín textu
+Text Transform	Transformace textu
+Text Transparency	Průhlednost textu
+Text above, title at the foot	Text nahoře, nadpis dole
+Text box:	Textové pole:
+Text boxes have no picture options	Textová pole nemají možnosti obrázků
+Text color 2	Barva textu 2
+Text color 2 Dark	Barva textu 2 tmavší
+Text color 2 Light	Barva textu 2 světlejší
+Text is longer than 400 characters	Text je delší než 400 znaků
+Text ruler	Pravítko textu
+Text/Background - Dark 1	Text/pozadí - tmavé 1
+Text/Background - Dark 2	Text/pozadí - tmavé 2
+Text/Background - Light 1	Text/pozadí - světlé 1
+Text/Background - Light 2	Text/pozadí - světlé 2
+Text: {text}	Text: {text}
+That file is empty	Tento soubor je prázdný
+That picture is larger than 32 MB	Tento obrázek je větší než 32 MB
+The Eyedropper takes colours from a slide	Kapátko převezme barvy ze snímku
+The current slide as a compressed picture	Aktuální snímek jako komprimovaný obrázek
+The current slide as a picture	Aktuální snímek jako obrázek
+The picture list is invalid	Seznam obrázků je neplatný
+The presentation has no sections. Add one with Home › Section.	Prezentace nemá žádné oddíly. Přidejte je v Domů › Oddíl.
+The presentation keeps its own file	Prezentace si zachovává vlastní soubor
+The slide titles and bullet text as plain text	Nadpisy snímků a text odrážek jako prostý text
+The slide titles and bullet text for word processors	Nadpisy snímků a text odrážek pro textové procesory
+The spelling check is complete. No issues found.	Kontrola pravopisu je dokončena. Nebyly nalezeny žádné problémy.
+The web build inserts album pictures from data passed to insert.photoAlbum	Webová verze vkládá obrázky alba z dat předaných příkazu insert.photoAlbum
+Theme Colors	Barvy motivu
+Theme Gallery	Galerie motivů
+Themes	Motivy
+Themes (whole presentation)	Motivy (celá prezentace)
+There are no unsaved changes.	Nejsou žádné neuložené změny.
+There are no unsaved presentations to recover	Nejsou žádné neuložené prezentace k obnovení
+Thesaurus	Tezaurus
+Thick Matte, Black	Silný matný, černý
+Thick Thin	Silná tenká
+Thin Thick	Tenká silná
+This Document	Tento dokument
+This presentation has never been saved.	Tato prezentace ještě nebyla uložena.
+This presentation has no custom shows (Slide Show ▸ Custom Slide Show).	Tato prezentace nemá žádné vlastní prezentace (Prezentace ▸ Vlastní prezentace).
+This presentation has unsaved changes. Revert goes back to the saved file.	Tato prezentace má neuložené změny. Vrátit přejde zpět k uloženému souboru.
+This slide has no animations	Tento snímek nemá žádné animace
+Thought Bubble: Cloud	Bublina myšlenky: oblak
+Three a page leaves lines for notes	Tři na stránku, s linkami pro poznámky
+Three pt	Tři b.
+Through Black	Přes černou
+Through Black From Left	Přes černou zleva
+Through Black From Right	Přes černou zprava
+Thumbs up	Palec nahoru
+Tick at least one slide to insert	Zaškrtněte alespoň jeden snímek k vložení
+Tight	Těsné
+Tile picture as texture	Dlaždicovat obrázek jako texturu
+Time	Čas
+Timer	Časovač
+Timing	Časování
+Timing bar {n}	Pruh časování {n}
+Title	Název
+Title Only	Pouze nadpis
+Title Slide	Úvodní snímek
+Title and Content	Nadpis a obsah
+Title and Vertical Text	Nadpis a svislý text
+Title column beside the text	Sloupec nadpisu vedle textu
+Titled Matrix	Matice s nadpisy
+To	Do
+To Bottom	Dolů
+To Bottom-Left	Dolů vlevo
+To Bottom-Right	Dolů vpravo
+To Left	Doleva
+To Right	Doprava
+To Top	Nahoru
+To Top-Left	Nahoru vlevo
+To Top-Right	Nahoru vpravo
+To slide:	Na snímek:
+Top	Nahoře
+Top Border	Horní ohraničení
+Top Left	Vlevo nahoře
+Top Left Corner	Levý horní roh
+Top Right	Vpravo nahoře
+Top bevel	Horní zkosení
+Top left	Vlevo nahoře
+Top right	Vpravo nahoře
+Total Row	Řádek součtů
+Transform	Transformace
+Transition	Přechod
+Transition Gallery	Galerie přechodů
+Transitions	Přechody
+Translate	Přeložit
+Translation needs a language model (not bundled)	Překlad vyžaduje jazykový model (není součástí)
+Translucent powder	Průsvitný pudr
+Transparency	Průhlednost
+Transparent background	Průhledné pozadí
+Trapezoid	Lichoběžník
+Trapezoid List	Seznam lichoběžníků
+Trapezoid: Uneven Sides	Lichoběžník: nerovné strany
+Treemap	Stromová mapa
+Trellis	Mříž
+Trend	Trend
+Triangle	Trojúhelník
+Trigger	Spouštěč
+Trim	Oříznout
+Trim Media	Oříznout médium
+Triple	Trojité
+Turns	Otočky
+Two Content	Dva obsahy
+Two pt	Dva b.
+Type	Typ
+Type Text	Zadat text
+Type an equation in linear form (e.g. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).	Zadejte rovnici v lineárním tvaru (např. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).
+Type and organise the diagram's text	Zadejte a uspořádejte text diagramu
+Type the text for the new text box	Zadejte text pro nové textové pole
+Type your text here	Zadejte text sem
+UPPERCASE	VELKÁ PÍSMENA
+Uncover	Odkrýt
+Underline	Podtržení
+Undo	Zpět
+Undo levels	Úrovně zpět
+Ungroup	Zrušit seskupení
+Unlock	Odemknout
+Unsaved presentations are kept so they can be recovered after a crash.	Neuložené prezentace se uchovávají, aby je bylo možné po pádu obnovit.
+Up	Nahoru
+Update	Aktualizovat
+Update automatically	Aktualizovat automaticky
+Update from\nSource	Aktualizovat\nze zdroje
+Update from Source	Aktualizovat ze zdroje
+Upward diagonal	Úhlopříčné nahoru
+Use Destination Theme	Použít cílový motiv
+Use Timings	Použít časování
+Use the desktop's	Systémové
+Use timings, if present	Použít časování, pokud je k dispozici
+User	Uživatel
+Users	Uživatelé
+Variant Gallery	Galerie variant
+Variants	Varianty
+Version {version}	Verze {version}
+Version, links and licence.	Verze, odkazy a licence.
+Vertical (in):	Svisle (palce):
+Vertical Box List	Svislý seznam rámečků
+Vertical Bullet List	Svislý seznam s odrážkami
+Vertical Figure 8	Svislá osmička
+Vertical In	Svisle dovnitř
+Vertical Out	Svisle ven
+Vertical Picture List	Svislý seznam obrázků
+Vertical Process	Svislý proces
+Vertical Title and Text	Svislý nadpis a text
+Vertical alignment	Svislé zarovnání
+Very Loose	Velmi volné
+Very Tight	Velmi těsné
+Very loose	Velmi volné
+Very tight	Velmi těsné
+Video	Video
+Video from File…	Video ze souboru…
+View	Zobrazení
+Volume	Hlasitost
+Vortex	Vír
+Warm matte	Teplý matný
+Warning	Upozornění
+Warp	Deformace
+Washout	Vybledlé
+Waterfall	Vodopád
+Wave	Vlna
+Wave 1	Vlna 1
+Wave 2	Vlna 2
+Wave 4	Vlna 4
+Wavy	Vlnitý
+Weave	Splétání
+Web (150 ppi): good for web pages and projectors	Web (150 ppi): vhodné pro webové stránky a projektory
+Web Page or File	Webová stránka nebo soubor
+Wedge	Klín
+Weight	Tloušťka
+Wheel	Kolo
+White	Bílá
+White Outline	Bílý obrys
+White on	Bíle zapnuto
+Whole presentation	Celá prezentace
+Wide	Široké
+Wide downward diagonal	Široké úhlopříčné dolů
+Wide upward diagonal	Široké úhlopříčné nahoru
+Widescreen (13.333x7.5 in)	Širokoúhlý (13,333x7,5 palce)
+Widescreen (16:9)	Širokoúhlý (16:9)
+Width	Šířka
+Width (in):	Šířka (palce):
+Width (pixels):	Šířka (pixely):
+Width ({abbr}):	Šířka ({abbr}):
+Width:	Šířka:
+Width: 	Šířka:
+Width: enter {min} to {max} pixels	Šířka: zadejte hodnotu od {min} do {max} pixelů
+Wind	Vítr
+Window	Okno
+Window controls	Ovládací prvky okna
+Window controls:	Ovládací prvky okna:
+Window title bar	Pruh názvu okna
+Wipe	Vytírání
+With	Spolu s
+With Previous	Spolu s předchozím
+With:	Čím:
+Words	Slova
+Wrap Text in Shape	Zalomit text v tvaru
+Wrap text in shape	Zalomit text v tvaru
+X Rotation	Otočení X
+Y Rotation	Otočení Y
+Yellow	Žlutá
+Your changes will be lost if you don't save them.	Pokud změny neuložíte, budou ztraceny.
+Your name (comments)	Vaše jméno (komentáře)
+Your name (comments):	Vaše jméno (komentáře):
+Z Rotation	Otočení Z
+Zenith	Zenit
+Zig zag	Cikcak
+Zoom	Přiblížení
+Zoom In	Přiblížit
+Zoom Out	Oddálit
+Zoom and Rotate	Přiblížit a otočit
+Zoom level	Úroveň přiblížení
+Zoom on	Přiblížit na
+Zoom to	Přiblížit na
+Zoom…	Přiblížení…
+[No Sound]	[Bez zvuku]
+[Stop Previous Sound]	[Zastavit předchozí zvuk]
+a GIF can have at most {n} slides	GIF může mít nejvýše {n} snímků
+a GIF can have at most {n} slides; choose a range	GIF může mít nejvýše {n} snímků; vyberte rozsah
+a dictionaries folder	složka se slovníky
+a master needs at least one layout	předloha musí mít alespoň jedno rozvržení
+a photo album holds at most 48 pictures or text boxes	fotoalbum obsahuje nejvýše 48 obrázků nebo textových polí
+a shape in a group can't be merged; ungroup it first	tvar ve skupině nelze sloučit; nejprve jej zrušte ze skupiny
+a shape in a group can't have its points edited; ungroup it first	body tvaru ve skupině nelze upravit; nejprve jej zrušte ze skupiny
+a template is not a blank presentation	šablona není prázdná prezentace
+a text box needs some text	textové pole potřebuje text
+add at least one picture or text box	přidejte alespoň jeden obrázek nebo textové pole
+already at the top level	už je na nejvyšší úrovni
+an outline keeps at least two points	obrys zachovává alespoň dva body
+animation preview plays the current slide	náhled animace přehrává aktuální snímek
+both shapes need connection sites (lines and groups have none)	oba tvary potřebují místa připojení (čáry a skupiny je nemají)
+can't be placed: the slide has no size	nelze umístit: snímek nemá velikost
+can't delete the last column	nelze odstranit poslední sloupec
+can't delete the last row	nelze odstranit poslední řádek
+can't merge those cells	tyto buňky nelze sloučit
+choose the slides (or sections) to zoom to	vyberte snímky (nebo oddíly), na které se má přiblížit
+command `{id}` is not available right now: {reason}	příkaz `{id}` teď není k dispozici: {reason}
+copy applies to slides	kopírování se týká snímků
+copy shapes first to paste them as a picture	nejprve zkopírujte tvary, aby je bylo možné vložit jako obrázek
+e.g. 1-3, 5	např. 1-3, 5
+groups can be nested at most {n} deep	skupiny lze vnořovat nejvýše do {n} úrovní
+insert failed	vložení se nezdařilo
+invalid parameters for `{id}`: {reason}	neplatné parametry pro `{id}`: {reason}
+key:Backspace	Backspace
+key:Delete	Delete
+key:End	End
+key:Enter	Enter
+key:Escape	Esc
+key:Home	Home
+key:PageDown	PgDn
+key:PageUp	PgUp
+key:Space	Mezerník
+lowercase	malá písmena
+name is empty	název je prázdný
+need at least two points	jsou potřeba alespoň dva body
+no active presentation	žádná aktivní prezentace
+no animated GIF on this slide	na tomto snímku není animovaný GIF
+no audio or video on this slide	na tomto snímku není zvuk ani video
+no background found: select a picture whose edges show its background	pozadí nenalezeno: vyberte obrázek, jehož okraje ukazují pozadí
+no border to erase there	tam není žádný okraj k vymazání
+no comments	žádné komentáře
+no frame could be decoded there	tam nelze dekódovat žádný snímek
+no handout master	žádná předloha podkladů
+no master	žádná předloha
+no matches	žádné shody
+no media	žádná média
+no more comments	žádné další komentáře
+no notes master	žádná předloha poznámek
+no poster frame: {e}	žádný snímek náhledu: {e}
+no presentation	žádná prezentace
+no presentation is open	není otevřena žádná prezentace
+no presentation open	není otevřena žádná prezentace
+no recovery folder is set	není nastavena složka pro obnovu
+no section	žádný oddíl
+no segment ends at that point	žádný segment nekončí v tomto bodě
+no shape	žádný tvar
+no shapes selected	nejsou vybrány žádné tvary
+no slide	žádný snímek
+no slide to mark	žádný snímek k označení
+no slide to preview	žádný snímek k náhledu
+no slides	žádné snímky
+no slides to export (they are all hidden, or the presentation is empty)	žádné snímky k exportu (všechny jsou skryté nebo je prezentace prázdná)
+no such animation	taková animace neexistuje
+no such cell	taková buňka neexistuje
+no such comment	takový komentář neexistuje
+no such guide	takové vodítko neexistuje
+no such layout	takové rozvržení neexistuje
+no such line	taková čára neexistuje
+no such master	taková předloha neexistuje
+no such node	takový uzel neexistuje
+no such path	taková dráha neexistuje
+no such point	takový bod neexistuje
+no such revision	taková revize neexistuje
+no such section	takový oddíl neexistuje
+no such segment	takový segment neexistuje
+no such shape	takový tvar neexistuje
+no such slide	takový snímek neexistuje
+no table there	tam není žádná tabulka
+no target shapes selected	nejsou vybrány žádné cílové tvary
+no text box	žádné textové pole
+no text insertion point	žádný kurzor pro vkládání textu
+not a Diagram graphic	není grafikou diagramu
+not a chart	není graf
+not a font Lámina can read (or already added)	není písmo, které Lámina umí číst (nebo už je přidáno)
+not a freeform	není volný tvar
+not a media shape	není mediální tvar
+not a table	není tabulka
+not a theme or PowerPoint file	není motiv ani soubor PowerPoint
+not an animated GIF	není animovaný GIF
+not comparing	neporovnává se
+not editing text	neupravuje se text
+not ink	není inkoust
+nothing above to demote under	nad tím není nic, pod čím by se dalo snížit úroveň
+nothing selected	nic není vybráno
+nothing to draw	nic ke kreslení
+nothing to group	nic k seskupení
+nothing to print: no presentation is open	není co tisknout: není otevřena žádná prezentace
+nothing to redo	není co provést znovu
+nothing to regroup	nic k opětovnému seskupení
+nothing to undo	není co vrátit zpět
+only a segment of a closed outline can be deleted	smazat lze jen segment uzavřeného obrysu
+only a shape with an outline has points to edit	body k úpravě má jen tvar s obrysem
+only videos have poster frames	snímky mají náhled jen u videí
+open Slide Master view	otevřete zobrazení předlohy snímků
+open View ▸ Handout Master first	nejprve otevřete Zobrazení ▸ Předloha podkladů
+open View ▸ Notes Master first	nejprve otevřete Zobrazení ▸ Předloha poznámek
+open a presentation first	nejprve otevřete prezentaci
+open the presentation to compare first	nejprve otevřete prezentaci k porovnání
+pick animations with the Animation Painter first	nejprve vyberte animace pomocí Kopírování animace
+pick formatting with the Format Painter first	nejprve vyberte formátování pomocí Štětce formátů
+picking a Diagram picture needs the desktop app	výběr obrázku diagramu vyžaduje aplikaci pro počítač
+picture options need a picture background	možnosti obrázku vyžadují obrázkové pozadí
+place the insertion point in text first	nejprve umístěte kurzor do textu
+printing isn't available on the web: export a PDF with file.export and print it	tisk není na webu dostupný: exportujte PDF pomocí file.export a vytiskněte jej
+select a Diagram graphic	vyberte grafiku diagramu
+select a layout in Slide Master view	v zobrazení předlohy snímků vyberte rozvržení
+select a picture	vyberte obrázek
+select a picture, or pass all: true	vyberte obrázek nebo předejte all: true
+select a shape	vyberte tvar
+select a shape with text	vyberte tvar s textem
+select a table	vyberte tabulku
+select a text box	vyberte textové pole
+select a text box on the slide	vyberte textové pole na snímku
+select an animated shape first	nejprve vyberte animovaný tvar
+select one shape	vyberte jeden tvar
+select text or a shape	vyberte text nebo tvar
+select two or more objects	vyberte dva nebo více objektů
+select two or more objects on the slide	na snímku vyberte dva nebo více objektů
+select two or more shapes (not lines, groups, tables or charts)	vyberte dva nebo více tvarů (ne čáry, skupiny, tabulky ani grafy)
+shape {id} has no animations to copy	tvar {id} nemá žádné animace ke kopírování
+size (pt)	velikost (b)
+slide background fill applies to shapes and text boxes	výplň pozadí snímku se týká tvarů a textových polí
+slides use this layout	snímky používají toto rozvržení
+tOGGLE cASE	pŘEPNOUT vELIKOST pÍSMEN
+text is longer than 400 characters	text je delší než 400 znaků
+that cell isn't merged	tato buňka není sloučena
+that photo album is no longer in this presentation	toto fotoalbum už není v této prezentaci
+that range holds no numbers to chart	tento rozsah neobsahuje čísla pro graf
+that side of the point has no handle	tato strana bodu nemá úchyt
+that spot of the picture is already transparent	toto místo obrázku je již průhledné
+the album is larger than 64 MB	album je větší než 64 MB
+the equation is longer than 2000 characters	rovnice je delší než 2000 znaků
+the graphic isn't at the top of the slide	grafika není nahoře na snímku
+the layout it was chosen for was deleted	rozvržení, pro které byl zvolen, bylo odstraněno
+the line doesn't divide any cell	čára nerozděluje žádnou buňku
+the list is full	seznam je plný
+the media data is missing	chybí data média
+the object is locked	objekt je zamčen
+the outline is closed already	obrys je již uzavřen
+the outline is open already	obrys je již otevřen
+the pasted image is empty	vložený obrázek je prázdný
+the pasted image is too large	vložený obrázek je příliš velký
+the pasted image is {w}×{h} pixels; the limit is 16 megapixels	vložený obrázek má {w}×{h} pixelů; limit je 16 megapixelů
+the picture can't be read	obrázek nelze načíst
+the picture was not inserted	obrázek nebyl vložen
+the picture's data is missing	chybí data obrázku
+the point is not on a selected picture	bod není na vybraném obrázku
+the point is outside the slide	bod je mimo snímek
+the presentation has unsaved changes: save it first, or pass {"discard": true} to close it without saving	prezentace obsahuje neuložené změny: nejprve ji uložte, nebo předejte {"discard": true} a zavřete ji bez uložení
+the presentation has used every object id and can hold no more	prezentace využila všechna ID objektů a nemůže obsahovat další
+the presentation has {count} slides; “{part}” is outside them	prezentace má {count} snímků; „{part}“ je mimo ně
+the processed picture couldn't be stored	zpracovaný obrázek nelze uložit
+the selection is not in the text	výběr není v textu
+the shape has no position	tvar nemá polohu
+the shape has no size of its own	tvar nemá vlastní velikost
+the shape has no text	tvar nemá text
+the shape is locked	tvar je zamčen
+the shapes could not be drawn	tvary nebylo možné nakreslit
+the slide it was chosen for was deleted	snímek, pro který byl zvolen, byl odstraněn
+the slide list is not shown while editing a master	seznam snímků se při úpravě předlohy nezobrazuje
+the slide master it was chosen for was deleted	předloha snímků, pro kterou byla zvolena, byla odstraněna
+the table is at its {n}-cell limit	tabulka dosáhla limitu {n} buněk
+the table is larger than {n} cells; edit refused	tabulka má více než {n} buněk; úprava odmítnuta
+the text being edited is gone	upravovaný text již neexistuje
+the word isn't there	slovo tam není
+the workbook can't be read: {e}	sešit nelze načíst: {e}
+the workbook has no worksheet	sešit neobsahuje list
+there are no slides to print: every slide in the range is hidden or the range is empty	není co tisknout: všechny snímky v rozsahu jsou skryté nebo je rozsah prázdný
+there are no values in that range	v tomto rozsahu nejsou žádné hodnoty
+there was no slide to put it on	nebyl žádný snímek, na který by se to dalo umístit
+this album holds more than the editor can carry; editing it would delete the rest	toto album obsahuje víc, než editor zvládne; úpravou by se ostatní smazaly
+this format isn't available in that language	tento formát není v tomto jazyce dostupný
+this object doesn't hold text	tento objekt neobsahuje text
+this picture's format can't be processed	formát tohoto obrázku nelze zpracovat
+this slide is not part of a photo album	tento snímek není součástí fotoalba
+too long	příliš dlouhé
+too many guides	příliš mnoho vodítek
+transparency needs a solid or picture background	průhlednost vyžaduje plné nebo obrázkové pozadí
+unknown effect	neznámý efekt
+unknown layout	neznámé rozvržení
+unknown style	neznámý styl
+updates are handled by the browser: reload the page	aktualizace řeší prohlížeč: znovu načtěte stránku
+{a} and {b}	{a} a {b}
+{a}, {b} and {c}	{a}, {b} a {c}
+{a}, {b}, {c} and {n} more	{a}, {b}, {c} a ještě {n}
+{cols}x{rows} Table	Tabulka {cols}x{rows}
+{count} presentations	{count} prezentací
+{iw}×{ih} pixels is too large; compress the picture first	{iw}×{ih} pixelů je příliš velké; nejprve obrázek komprimujte
+{label} hex	{label} hex
+{label} must be a number	{label} musí být číslo
+{label} value	hodnota {label}
+{names} aren't installed on this computer. Text that uses them is shown in a similar font.	{names} nejsou na tomto počítači nainstalována. Text, který je používá, se zobrazí podobným písmem.
+{names} isn't installed on this computer. Text that uses it is shown in a similar font.	{names} není na tomto počítači nainstalováno. Text, který je používá, se zobrazí podobným písmem.
+{name}  (dictionary)	{name}  (slovník)
+{name} (Body)	{name} (text)
+{name} (Headings)	{name} (nadpisy)
+{name} ({n} slides)	{name} ({n} snímků)
+{name} Slide Master	Předloha snímků: {name}
+{name} color	barva: {name}
+{name} has no audio	{name} nemá zvuk
+{name} has no slides to reuse	{name} nemá snímky k opětovnému použití
+{name} has no video	{name} nemá video
+{name} is in a group; ungroup it first to merge it	{name} je ve skupině; nejprve jej zrušte ze skupiny, aby se mohl sloučit
+{name} is larger than 32 MB	{name} je větší než 32 MB
+{name} is not a picture	{name} není obrázek
+{name} is not a sound file ({ct})	{name} není zvukový soubor ({ct})
+{name} is not a supported audio file ({ct})	{name} není podporovaný zvukový soubor ({ct})
+{name} is not a supported video ({ct})	{name} není podporované video ({ct})
+{name} is password-protected. Lámina can't open password-protected presentations yet.	{name} je chráněn heslem. Lámina zatím nedokáže otevírat prezentace chráněné heslem.
+{name} needs a colour like #RRGGBB.	{name} potřebuje barvu ve tvaru #RRGGBB.
+{name} options	Možnosti: {name}
+{name} was inserted, but it can't be played ({codec} isn't supported yet)	{name} byl vložen, ale nelze jej přehrát (kodek {codec} zatím není podporován)
+{name} was inserted, but it can't be played ({e})	{name} byl vložen, ale nelze jej přehrát ({e})
+{name} was inserted, but its video can't be played ({codec} isn't supported yet); only the audio plays	{name} byl vložen, ale jeho video nelze přehrát (kodek {codec} zatím není podporován); přehrává se jen zvuk
+{name} was not applied: the presentation it was chosen for is closed	{name} nebyl použit: prezentace, pro kterou byl zvolen, je zavřená
+{name} was not applied: {e}	{name} nebyl použit: {e}
+{name}: Lámina can't open this kind of file	{name}: Lámina tento typ souboru neumí otevřít
+{name}: not a presentation Lámina can read	{name}: není prezentace, kterou Lámina umí číst
+{name}: reading the file stopped unexpectedly	{name}: čtení souboru neočekávaně skončilo
+{name}: the picture can't be read	{name}: obrázek nelze načíst
+{n} Column	{n} sloupec
+{n} Columns	{n} sloupce
+{n} of {total}	{n} z {total}
+{n} pictures or media files in this presentation couldn't be read and are empty.	{n} obrázků nebo mediálních souborů v této prezentaci nelze načíst a jsou prázdné.
+{n} slides at {w}×{h} is too large for a GIF; choose a smaller size or fewer slides	{n} snímků při {w}×{h} je pro GIF příliš velké; zvolte menší velikost nebo méně snímků
+{n} slides in this file couldn't be read and were left out.	{n} snímků v tomto souboru nelze načíst a byly vynechány.
+{n} slides per page	{n} snímků na stránku
+{path} was not loaded	{path} nebyl načten
+{path} — this file can't be found	{path} — tento soubor nelze najít
+{path}: not a regular file	{path}: není běžný soubor
+{r} pt glow	Záře {r} b
+{r} pt soft edges	Měkké okraje {r} b
+{style} - Accent {n}	{style} - zvýraznění {n}
+{tab} (click to change)	{tab} (kliknutím změníte)
+{when} · Resolved	{when} · Vyřešeno
+“{from}” isn't used explicitly.	„{from}“ není použito výslovně.
+“{name}” is not available yet.	„{name}“ zatím není k dispozici.
+“{text}” isn't a valid slide range: use numbers and ranges such as 1-3, 5	„{text}“ není platný rozsah snímků: použijte čísla a rozsahy, například 1-3, 5
+■ Stop	■ Zastavit
+▶ Play All	▶ Přehrát vše
+▶ Play From	▶ Přehrát od

@@ -4,7 +4,7 @@
 #   assets/app-icon/lamina.ico    Windows (16–256 px, from hicolor/*)
 #   assets/app-icon/lamina.icns   macOS (16–1024 px, from lamina-1024.png; needs sips + iconutil)
 #
-# The PNGs themselves are rendered by Lámina from assets/app-icon/icon-source.lamina.
+# The PNGs themselves are made by tools/app-icon in nodalia-design.
 # The outputs are committed, so builds and packaging never need these tools; package scripts
 # call this only when an output is missing.
 #

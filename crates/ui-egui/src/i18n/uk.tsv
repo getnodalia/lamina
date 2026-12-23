@@ -1,0 +1,2634 @@
+# Ukrainian (uk) interface catalog. Format: english<TAB>translation, \n \t \\ are escapes.
+# Written from the meaning of the English source; product and technology names stay as they are.
+#
+   Height	Висота
+   Width	Ширина
+  Fixed date (empty = update automatically):	Фіксована дата (порожньо = оновлювати автоматично):
+  Footer text:	Текст нижнього колонтитула:
+  Format:	Формат:
+ (Repaired)	(відновлено)
+ (centre)	(центр)
+ (not checked)	(не позначено)
+ (notes)	(примітки)
+ above centre	над центром
+ below centre	під центром
+ left of centre	ліворуч від центру
+ right of centre	праворуч від центру
+ — Edited	— змінено
+"Not Allowed" Symbol	Символ «Заборонено»
+(missing)	(відсутній)
+(no spelling suggestions)	(немає варіантів правопису)
+(no title)	(без назви)
+(none)	(немає)
++ Add	+ Додати
++ New Comment	+ Новий коментар
++ New Slide	+ Новий слайд
++ Row	+ Рядок
++ Series	+ Ряд
+1 Spoke	1 промінь
+1 picture or media file in this presentation couldn't be read and is empty.	Один рисунок або медіафайл у цій презентації не вдалося прочитати, тому він порожній.
+1 slide in this file couldn't be read and was left out.	Один слайд у цьому файлі не вдалося прочитати, тому його пропущено.
+100% Stacked Bar	Нормована лінійчата з накопиченням
+100% Stacked Column	Нормована гістограма з накопиченням
+2 Spokes	2 промені
+3 Spokes	3 промені
+3-D Format	Формат 3-W
+3-D Rotation	Поворот 3-W
+35mm Slides	Слайди 35 мм
+4 Point Star	4-кінцева зірка
+4 Spokes	4 промені
+5 Point Star	5-кінцева зірка
+6 Point Star	6-кінцева зірка
+8 Point Star	8-кінцева зірка
+8 Spokes	8 променів
+A fixed copy that keeps its layout on any device	Фіксована копія, яка зберігає макет на будь-якому пристрої
+A photo album holds at most 48 pictures or text boxes	Фотоальбом може містити не більше 48 рисунків або текстових полів
+A3 Paper (297x420 mm)	Аркуш A3 (297x420 мм)
+A4 Paper (210x297 mm)	Аркуш A4 (210x297 мм)
+AI assistant	ШІ-асистент
+ALL pictures black and white	УСІ рисунки чорно-білі
+About	Про програму
+About this copy	Про цю копію
+Accent 1	Акцент 1
+Accent 2	Акцент 2
+Accent 3	Акцент 3
+Accent 4	Акцент 4
+Accent 5	Акцент 5
+Accent 6	Акцент 6
+Accent Process	Процес з акцентом
+Accent color 1	Колір акценту 1
+Accent color 1 Dark	Колір акценту 1, темніший
+Accent color 1 Light	Колір акценту 1, світліший
+Accent color 2	Колір акценту 2
+Accent color 2 Dark	Колір акценту 2, темніший
+Accent color 2 Light	Колір акценту 2, світліший
+Accent color 3	Колір акценту 3
+Accent color 3 Dark	Колір акценту 3, темніший
+Accent color 3 Light	Колір акценту 3, світліший
+Accent color 4	Колір акценту 4
+Accent color 4 Dark	Колір акценту 4, темніший
+Accent color 4 Light	Колір акценту 4, світліший
+Accent color 5	Колір акценту 5
+Accent color 5 Dark	Колір акценту 5, темніший
+Accent color 5 Light	Колір акценту 5, світліший
+Accent color 6	Колір акценту 6
+Accent color 6 Dark	Колір акценту 6, темніший
+Accent color 6 Light	Колір акценту 6, світліший
+Accept	Прийняти
+Accept\nAll	Прийняти\nвсе
+Accept All ({n})	Прийняти все ({n})
+Accept Revision	Прийняти зміну
+Accessibility Checker	Перевірка доступності
+Account	Обліковий запис
+Across	Поперек
+Action	Дія
+Action Button: Custom	Кнопка дії: користувацька
+Action Button: Document	Кнопка дії: документ
+Action Button: Get Information	Кнопка дії: отримати інформацію
+Action Button: Go Back	Кнопка дії: назад
+Action Button: Go Back or Previous	Кнопка дії: назад або попередня
+Action Button: Go Forward or Next	Кнопка дії: вперед або наступна
+Action Button: Go Home	Кнопка дії: головна
+Action Button: Go to Beginning	Кнопка дії: на початок
+Action Button: Go to End	Кнопка дії: у кінець
+Action Button: Help	Кнопка дії: довідка
+Action Button: Sound	Кнопка дії: звук
+Action Button: Video	Кнопка дії: відео
+Action Button: {kind}	Кнопка дії: {kind}
+Action Buttons	Кнопки дій
+Action Settings	Параметри дії
+Action Settings…	Параметри дії…
+Action on click	Дія під час клацання
+Action on mouse over	Дія під час наведення миші
+Add	Додати
+Add\nAnimation	Додати\nанімацію
+Add Animation	Додати анімацію
+Add Assistant	Додати асистента
+Add Font	Додати шрифт
+Add Guide	Додати напрямну
+Add Horizontal Guide	Додати горизонтальну направляючу
+Add Pictures…	Додати рисунки…
+Add Point	Додати точку
+Add Section	Додати розділ
+Add Shape	Додати фігуру
+Add Shape Above	Додати фігуру зверху
+Add Shape After	Додати фігуру після
+Add Shape Before	Додати фігуру перед
+Add Shape Below	Додати фігуру знизу
+Add Vertical Guide	Додати вертикальну направляючу
+Add a category	Додати категорію
+Add a picture or a text box first	Спочатку додайте рисунок або текстове поле
+Add a tag	Додати тег
+Add a title	Додати заголовок
+Add a title with a picture or some text to get layout ideas.	Додайте заголовок, рисунок або текст, щоб отримати ідеї для макета.
+Add an author	Додати автора
+Add comments	Додати коментарі
+Add to Dictionary	Додати до словника
+Add to Quick Access Toolbar	Додати на панель швидкого доступу
+Address:	Адреса:
+Adjust Shape	Змінити фігуру
+Advanced	Додатково
+After	Після
+After Previous	Після попереднього
+After text	Після тексту
+After:	Після:
+Airplane	Літак
+Album theme	Тема альбому
+Alert	Попередження
+Align	Вирівняти
+Align Bottom	По нижньому краю
+Align Cell Text	Вирівнювання тексту в комірці
+Align Center	Вирівняти по центру
+Align Left	Вирівняти ліворуч
+Align Middle	По центру
+Align Right	Вирівняти праворуч
+Align Selected Objects	Вирівняти вибрані об’єкти
+Align Text	Вирівняти текст
+Align Top	По верхньому краю
+Align text to the bottom of the cell	Вирівняти текст по нижньому краю комірки
+Align text to the center of the cell	Вирівняти текст по центру комірки
+Align text to the top of the cell	Вирівняти текст по верхньому краю комірки
+Align to Slide	Вирівняти по слайду
+Alignment	Вирівнювання
+Alignment:	Вирівнювання:
+All	Усі
+All Borders	Усі межі
+All caps	Усі великі літери
+All slides	Усі слайди
+All slides on	Усі слайди з
+All themes	Усі теми
+Alt\nText	Альтернативний\nтекст
+Alt Text	Альтернативний текст
+Alt text	Альтернативний текст
+Angle	Кут
+Animated GIF (.gif)	Анімований GIF (.gif)
+Animation\nPainter	Копіювання\nанімації
+Animation\nPane	Область\nанімації
+Animation Gallery	Галерея анімації
+Animation Painter	Копіювання анімації
+Animation Painter (double-click to keep it on)	Копіювання анімації (двічі клацніть, щоб залишити увімкненим)
+Animation Pane	Область анімації
+Animation Styles	Стилі анімації
+Animations	Анімація
+Animations on Slide	Анімації на слайді
+Appear	З’явлення
+Applies to this presentation's theme colours.	Застосовується до кольорів теми цієї презентації.
+Apply	Застосувати
+Apply\nTo All	Застосувати\nдо всіх
+Apply Animation	Застосувати анімацію
+Apply Design Idea	Застосувати ідею оформлення
+Apply To All	Застосувати до всіх
+Apply only to this picture	Застосувати лише до цього рисунка
+Apply to All	Застосувати до всіх
+Apply to:	Застосувати до:
+Arc	Дуга
+Arch Down	Арка вниз
+Arch Down Pour	Зливання дугою вниз
+Arch Up	Арка вгору
+Arch Up Pour	Зливання дугою вгору
+Arcs	Дуги
+Area	Площинна
+Arrange	Упорядкувати
+Arrow	Стрілка
+Arrow at end	Стрілка в кінці
+Arrow at start	Стрілка на початку
+Arrow down	Стрілка вниз
+Arrow left	Стрілка ліворуч
+Arrow right	Стрілка праворуч
+Arrow up	Стрілка вгору
+Arrow: Bent	Стрілка: зігнута
+Arrow: Bent-Up	Стрілка: зігнута вгору
+Arrow: Chevron	Стрілка: шеврон
+Arrow: Circular	Стрілка: кругова
+Arrow: Circular Counter-clockwise	Стрілка: кругова проти годинникової стрілки
+Arrow: Circular Two-headed	Стрілка: кругова двостороння
+Arrow: Curved Down	Стрілка: вигнута вниз
+Arrow: Curved Left	Стрілка: вигнута ліворуч
+Arrow: Curved Right	Стрілка: вигнута праворуч
+Arrow: Curved Up	Стрілка: вигнута вгору
+Arrow: Down	Стрілка: вниз
+Arrow: Left	Стрілка: ліворуч
+Arrow: Left-Right	Стрілка: ліворуч-праворуч
+Arrow: Left-Right-Up	Стрілка: ліворуч-праворуч-вгору
+Arrow: Left-Up	Стрілка: ліворуч-вгору
+Arrow: Notched Right	Стрілка: з виїмкою праворуч
+Arrow: Pentagon	Стрілка: п’ятикутник
+Arrow: Quad	Стрілка: чотиристороння
+Arrow: Right	Стрілка: праворуч
+Arrow: Striped Right	Стрілка: смугаста праворуч
+Arrow: Swoosh	Стрілка: змах
+Arrow: U-Turn	Стрілка: розворот
+Arrow: Up	Стрілка: вгору
+Arrow: Up-Down	Стрілка: вгору-вниз
+ArrowLeft	Стрілка ліворуч
+ArrowRight	Стрілка праворуч
+Arrows	Стрілки
+Arrows at both ends	Стрілки з обох кінців
+Art deco	Ар-деко
+Artistic\nEffects	Художні\nефекти
+Artistic Effects	Художні ефекти
+As One Object	Як один об’єкт
+As:	Як:
+Assistant	Асистент
+At	У точці
+Attachment	Вкладення
+Audio from File…	Аудіо з файлу…
+Author	Автор
+AutoCorrect	Автовиправлення
+AutoCorrect Options	Параметри автовиправлення
+AutoCorrect Options…	Параметри автовиправлення…
+AutoCorrect as you type	Автовиправлення під час введення
+Autofit	Автопідбір
+Automatic	Автоматично
+Automatic bulleted and numbered lists	Автоматичні маркеровані та нумеровані списки
+Available formats:	Доступні формати:
+Award	Нагорода
+B4 (ISO) Paper (250x353 mm)	Аркуш B4 (ISO) (250x353 мм)
+B5 (ISO) Paper (176x250 mm)	Аркуш B5 (ISO) (176x250 мм)
+Back	Назад
+Back 0.25 seconds	Назад на 0,25 секунди
+Background	Фон
+Background\nStyles	Стилі\nфону
+Backspace	Backspace
+Balanced	Збалансований
+Banded Columns	Смугасті стовпці
+Banded Rows	Смугасті рядки
+Banner	Банер
+Bar chart	Лінійчата діаграма
+Baseline	Базова лінія
+Basic Bending Process	Простий процес із вигинами
+Basic Block List	Простий блоковий список
+Basic Chevron Process	Простий процес шевронами
+Basic Cycle	Простий цикл
+Basic List	Простий список
+Basic Matrix	Проста матриця
+Basic Pie	Простий круговий
+Basic Process	Простий процес
+Basic Pyramid	Проста піраміда
+Basic Radial	Проста радіальна
+Basic Shapes	Основні фігури
+Basic Target	Проста мішень
+Basic Timeline	Простий часовий графік
+Basic Venn	Проста діаграма Венна
+Bean	Квасолина
+Before text	Перед текстом
+Begin arrow	Початкова стрілка
+Begin size	Початковий розмір
+Bell	Дзвін
+Berry	Ягода
+Bevel	Скіс
+Bevel Perspective	Перспектива скосу
+Bevel Rectangle	Прямокутник зі скосом
+Beveled Matte, White	Матовий зі скосом, білий
+Beveled Oval, Black	Овал зі скосом, чорний
+Black	Чорний
+Black Pen	Чорна ручка
+Black and White	Чорно-білий
+Black and White: 25%	Чорно-білий: 25%
+Black and White: 50%	Чорно-білий: 50%
+Black and White: 75%	Чорно-білий: 75%
+Black on	Чорний на
+Blank	Порожній
+Blank Presentation	Порожня презентація
+Blinds	Жалюзі
+Block Arc	Блокова дуга
+Block Arrows	Блокові стрілки
+Block Cycle	Блоковий цикл
+Blue	Синій
+Blue Pen	Синя ручка
+Blueprint	Креслення
+Blur	Розмиття
+Body	Основний текст
+Body font	Шрифт основного тексту
+Body sample  {font}	Зразок основного тексту  {font}
+Body:	Основний текст:
+Bold	Жирний
+Bold Flash	Жирний спалах
+Bolt	Блискавка
+Bookmark	Закладка
+Borders	Межі
+Botanica	Ботаніка
+Both	Обидва
+Bottom	Знизу
+Bottom Border	Нижня межа
+Bottom Left	Знизу ліворуч
+Bottom Right	Знизу праворуч
+Bottom bevel	Нижній скіс
+Bottom left	Знизу ліворуч
+Bottom right	Знизу праворуч
+Bottom shadow	Нижня тінь
+Bounce	Відскок
+Bounce Left	Відскок ліворуч
+Bounce Right	Відскок праворуч
+Box	Коробка
+Box In	Коробка всередину
+Box Out	Коробка назовні
+Box and Whisker	Ящикова діаграма
+Brick Scene	Цегляна сцена
+Briefcase	Портфель
+Bright room	Яскрава кімната
+Brightness	Яскравість
+Brightness {n}%	Яскравість {n}%
+Bring\nForward	Перенести\nвперед
+Bring Forward	Перенести вперед
+Bring to Front	На передній план
+Browse	Огляд
+Browse for Themes needs the desktop app for now	Перегляд тем поки що доступний лише в настільному застосунку
+Browse for Themes…	Переглянути теми…
+Browsed at a kiosk (full screen)	Перегляд на кіоску (повноекранний)
+Browsed by an individual (window)	Перегляд окремою особою (у вікні)
+Bubble	Бульбашка
+Building	Будівля
+Bullet	Маркер
+Bulleted	Маркеровані
+Bullets	Маркери
+Bullets and Numbering	Маркери та нумерація
+Bullets and Numbering…	Маркери та нумерація…
+Button	Кнопка
+Button Pour	Зливання кнопками
+By	За
+By Paragraph	За абзацом
+Calendar	Календар
+Callout: Bent Line	Виноска: зігнута лінія
+Callout: Bent Line with Accent Bar	Виноска: зігнута лінія з акцентною смугою
+Callout: Bent Line with Border and Accent Bar	Виноска: зігнута лінія з рамкою та акцентною смугою
+Callout: Bent Line with No Border	Виноска: зігнута лінія без рамки
+Callout: Double Bent Line	Виноска: подвійна зігнута лінія
+Callout: Double Bent Line with Accent Bar	Виноска: подвійна зігнута лінія з акцентною смугою
+Callout: Double Bent Line with Border and Accent Bar	Виноска: подвійна зігнута лінія з рамкою та акцентною смугою
+Callout: Double Bent Line with No Border	Виноска: подвійна зігнута лінія без рамки
+Callout: Down Arrow	Виноска: стрілка вниз
+Callout: Left Arrow	Виноска: стрілка ліворуч
+Callout: Left-Right Arrow	Виноска: стрілка ліворуч-праворуч
+Callout: Line	Виноска: лінія
+Callout: Line with Accent Bar	Виноска: лінія з акцентною смугою
+Callout: Line with Border and Accent Bar	Виноска: лінія з рамкою та акцентною смугою
+Callout: Line with No Border	Виноска: лінія без рамки
+Callout: Quad Arrow	Виноска: чотиристороння стрілка
+Callout: Right Arrow	Виноска: стрілка праворуч
+Callout: Up Arrow	Виноска: стрілка вгору
+Callout: Up-Down Arrow	Виноска: стрілка вгору-вниз
+Callouts	Виноски
+Cameo	Камея
+Camera	Камера
+Camera capture is not available yet	Захоплення з камери ще недоступне
+Can Down	Циліндр вниз
+Can Up	Циліндр вгору
+Cancel	Скасувати
+Cap type	Тип закінчення
+Capitalize Each Word	Кожне слово з великої літери
+Capitalize first letter of sentences	Перша літера речення велика
+Capitalize names of days	Назви днів із великої літери
+Caps	Кінці
+Captions under pictures	Підписи під рисунками
+Cartoon	Мультфільм
+Cascade Down	Каскад вниз
+Cascade Up	Каскад вгору
+Categories	Категорії
+Cell Margins	Поля клітинки
+Center	По центру
+Center Shadow Rectangle	Прямокутник із центральною тінню
+Center Tab	Центральна табуляція
+Centered	По центру
+Centered shadow	Центральна тінь
+Centimeters	Сантиметри
+Centred title over the text	Заголовок по центру над текстом
+Change\nChart Type	Змінити тип\nдіаграми
+Change Case	Змінити регістр
+Change Chart Type	Змінити тип діаграми
+Change Colors	Змінити кольори
+Change File Type	Змінити тип файлу
+Change Layout	Змінити макет
+Change Picture	Змінити зображення
+Change Picture…	Змінити зображення…
+Change Shape	Змінити фігуру
+Change Spelling	Змінити написання
+Change to:	Змінити на:
+Character Spacing	Інтервал між символами
+Character spacing must be a number	Міжсимвольний інтервал має бути числом
+Characters	Символи
+Chart	Діаграма
+Chart Data	Дані діаграми
+Chart Design	Конструктор діаграм
+Chart Elements	Елементи діаграми
+Chart Marker: Cross Lines	Маркер діаграми: перехресні лінії
+Chart Marker: Plus Lines	Маркер діаграми: лінії плюса
+Chart Marker: Star Lines	Маркер діаграми: зіркові лінії
+Chart cell	Комірка діаграми
+Chart from Spreadsheet	Діаграма з електронної таблиці
+Chart from Spreadsheet…	Діаграма з електронної таблиці…
+Chart type:	Тип діаграми:
+Charts	Діаграми
+Chart…	Діаграма…
+Check	Перевірити
+Check\nAccessibility	Перевірити\nдоступність
+Check Accessibility	Перевірити доступність
+Check Design	Перевірити дизайн
+Check circle	Коло з позначкою
+Check for Issues	Перевірити проблеми
+Check for Updates…	Перевірити оновлення…
+Check for updates…	Перевірити оновлення…
+Checkerboard	Шахівниця
+Chevron	Шеврон
+Chilly	Прохолодний
+Choose a Diagram Graphic	Виберіть графічну схему
+Choose a body font.	Виберіть шрифт основного тексту.
+Choose a font	Виберіть шрифт
+Choose a heading font.	Виберіть шрифт заголовка.
+Choose a slide to show it, or press G to return.	Виберіть слайд для показу або натисніть G, щоб повернутися.
+Choose a spreadsheet file first.	Спочатку виберіть файл електронної таблиці.
+Choose where to save	Виберіть, де зберегти
+Choose…	Вибрати…
+Choosing a presentation to reuse needs the desktop app	Вибір презентації для повторного використання поки що доступний лише в настільному застосунку
+Choosing a sound file needs the desktop app	Вибір звукового файлу поки що доступний лише в настільному застосунку
+Chord	Хорда
+Circle	Коло
+Circle In	Коло всередину
+Circle Out	Коло назовні
+Circle Pour	Зливання колом
+Clapperboard	Кінохлопавка
+Classic	Класичний
+Clear	Очистити
+Clear All	Очистити все
+Clear All Formatting	Очистити все форматування
+Clear material	Прозорий матеріал
+Clear the tab at {pos}"	Очистити табуляцію на {pos}"
+Clear thumbnail cache	Очистити кеш мініатюр
+Click a colour in the picture to make it transparent	Клацніть колір у рисунку, щоб зробити його прозорим
+Click a symbol to insert it at the insertion point.	Клацніть символ, щоб вставити його в точку вставлення.
+Click icon to add chart	Клацніть піктограму, щоб додати діаграму
+Click icon to add diagram	Клацніть піктограму, щоб додати схему
+Click icon to add media	Клацніть піктограму, щоб додати медіа
+Click icon to add picture	Клацніть піктограму, щоб додати рисунок
+Click icon to add table	Клацніть піктограму, щоб додати таблицю
+Click the preview to zoom.	Клацніть попередній перегляд, щоб збільшити.
+Click the slide to take the colour under the pointer	Клацніть слайд, щоб узяти колір під покажчиком
+Click the slide to zoom in. Esc cancels.	Клацніть слайд, щоб збільшити. Esc скасовує.
+Click to add first slide	Клацніть, щоб додати перший слайд
+Click to add notes	Клацніть, щоб додати примітки
+Click to add subtitle	Клацніть, щоб додати підзаголовок
+Click to add text	Клацніть, щоб додати текст
+Click to add title	Клацніть, щоб додати заголовок
+Click to change this one; Shift-click to change all	Клацніть, щоб змінити цей; Shift+клацання, щоб змінити всі
+Clipboard	Буфер обміну
+Clock	Годинник
+Clockwise	За годинниковою стрілкою
+Close	Закрити
+Close\nMaster View	Закрити\nрежим зразка
+Close Master View	Закрити режим зразка
+Close Path	Замкнути контур
+Close window	Закрити вікно
+Cloud	Хмара
+Clustered Bar	Лінійчата з групуванням
+Clustered Column	Гістограма з групуванням
+Collapse	Згорнути
+Collapse the Ribbon	Згорнути стрічку
+Collated	Розібрані за копіями
+Color At	Колір у точці
+Color Pulse	Пульсація кольору
+Colorful	Різнокольоровий
+Colorful Range - Accent Colors 2 to 3	Різнобарвний діапазон: кольори акценту з 2 по 3
+Colorful Range - Accent Colors 3 to 4	Різнобарвний діапазон: кольори акценту з 3 по 4
+Colorful Range - Accent Colors 4 to 5	Різнобарвний діапазон: кольори акценту з 4 по 5
+Colorful Range - Accent Colors 5 to 6	Різнобарвний діапазон: кольори акценту з 5 по 6
+Colors	Кольори
+Column chart	Стовпчаста діаграма
+Columns	Стовпці
+Columns…	Стовпці…
+Comb	Гребінець
+Combo	Комбінована
+Command Palette	Палітра команд
+Comment	Коментар
+Comments	Коментарі
+Commit Composition	Завершити введення
+Communication	Спілкування
+Community Links	Посилання спільноти
+Company	Компанія
+Compare	Порівняти
+Compare needs the desktop app for now	Порівняння поки що доступне лише в настільному застосунку
+Compare this presentation with a revised copy from Review › Compare.	Порівняйте цю презентацію з відредагованою копією: Рецензування › Порівняти.
+Compared with {name}	Порівняно з {name}
+Compare…	Порівняти…
+Comparison	Порівняння
+Compass	Компас
+Complementary Color	Додатковий колір
+Compose Text	Введення тексту
+Compound Frame, Black	Складена рамка, чорна
+Compound type	Тип складної лінії
+Compress	Стиснути
+Compress Pictures	Стиснути зображення
+Compressed {n} picture(s): {before} KB → {after} KB	Стиснуто {n} рисунків: {before} КБ → {after} КБ
+Compression options	Параметри стиснення
+Connect Shapes	З'єднати фігури
+Connection Sites	Точки з’єднання
+Connector: Curved	Сполучна лінія: вигнута
+Connector: Elbow	Сполучна лінія: ламана
+Connector: Elbow (one bend)	Ламана (один згин)
+Content	Вміст
+Content with Caption	Вміст з підписом
+Continuous Block Process	Безперервний блоковий процес
+Continuous Cycle	Безперервний цикл
+Contour	Контур
+Contract	Стиснути
+Contrast	Контраст
+Contrast {n}%	Контраст {n}%
+Contrasting	Контрастний
+Convert	Перетворити
+Convert to Diagram	Перетворити на схему
+Convert to Shapes	Перетворити на фігури
+Convert to Text	Перетворити на текст
+Convex	Опуклий
+Conveyor	Конвеєр
+Cool slant	Холодний нахил
+Copied the path	Шлях скопійовано
+Copies:	Копії:
+Copy	Копіювати
+Copy path	Копіювати шлях
+Coral Reef	Коралові рифи
+Corner Point	Кутова точка
+Corner Tabs: Quarter Circles	Кутові табуляції: чверті кіл
+Corner Tabs: Squares	Кутові табуляції: квадрати
+Corner Tabs: Triangles	Кутові табуляції: трикутники
+Correct TWo INitial CApitals	Виправляти ДВі ВЕликі літери на початку слова
+Correct accidental use of cAPS LOCK key	Виправляти випадкове натискання CAPS LOCK
+Corrections	Виправлення
+Couldn't create a private print preview: {e}	Не вдалося створити приватний попередній перегляд друку: {e}
+Couldn't save AutoRecover information: {e}	Не вдалося зберегти дані автовідновлення: {e}
+Couldn't save {name}: {e}	Не вдалося зберегти {name}: {e}
+Counterclockwise	Проти годинникової стрілки
+Cover	Обкладинка
+Create	Створити
+Create Handouts	Створити роздаткові матеріали
+Create New Theme Colors	Створити нові кольори теми
+Create New Theme Fonts	Створити нові шрифти теми
+Create PDF	Створити PDF
+Create PDF Document	Створити документ PDF
+Create a PDF Document	Створити документ PDF
+Crescent Moon	Серп місяця
+Crisp	Чітке
+Crop	Обрізати
+Crop 10% each side	Обрізати по 10% з кожного боку
+Crop 20% each side	Обрізати по 20% з кожного боку
+Crop to Shape	Обрізати за фігурою
+Cross	Хрест
+Crush	Стиснення
+Cube	Куб
+Currency	Грошовий
+Curtains	Завіси
+Curve	Крива
+Curve Down	Вигин вниз
+Curve Up	Вигин вгору
+Curved Segment	Вигнутий сегмент
+Curved Square	Вигнутий квадрат
+Custom	Користувацький
+Custom\nShow	Користувацький\nпоказ
+Custom Path	Користувацький шлях
+Custom Range	Користувацький діапазон
+Custom Show	Користувацький показ
+Custom Show 1	Користувацький показ 1
+Custom Shows	Користувацькі покази
+Custom Show…	Користувацький показ…
+Custom Slide Show	Користувацький показ слайдів
+Custom character:	Власний символ:
+Custom width	Власна ширина
+Customize Colors…	Налаштувати кольори…
+Customize Fonts…	Налаштувати шрифти…
+Customize Quick Access Toolbar	Налаштувати панель швидкого доступу
+Cut	Вирізати
+Cutout	Аплікація
+Cycle	Цикл
+Cycle Matrix	Циклічна матриця
+Cylinder	Циліндр
+Dark	Темний
+Dark\nMode	Темний\nрежим
+Dark Blue	Темно-синій
+Dark Mode	Темний режим
+Dark Red	Темно-червоний
+Dark Style 1	Темний стиль 1
+Dark downward diagonal	Темна діагональ вниз
+Dark horizontal	Темна горизонтальна
+Dark upward diagonal	Темна діагональ вгору
+Dark vertical	Темна вертикальна
+Darken	Затемнення
+Darker 10%	Темніший на 10%
+Darker 15%	Темніший на 15%
+Darker 25%	Темніший на 25%
+Darker 35%	Темніший на 35%
+Darker 5%	Темніший на 5%
+Darker 50%	Темніший на 50%
+Darker 75%	Темніший на 75%
+Darker 90%	Темніший на 90%
+Dash	Штрих
+Dash Dot	Штрих-крапка
+Dashed downward diagonal	Штрихова діагональ вниз
+Dashed horizontal	Штрихова горизонтальна
+Dashed upward diagonal	Штрихова діагональ вгору
+Dashed vertical	Штрихова вертикальна
+Dashes	Штрихи
+Date	Дата
+Date &\nTime	Дата й\nчас
+Date & Time	Дата й час
+Date and Time	Дата й час
+Date and time	Дата і час
+Decagon	Десятикутник
+Decaying Wave	Згасаюча хвиля
+Decimal Tab	Десяткова табуляція
+Decorative Text	Декоративний текст
+Decorative Text style {n}	Декоративний стиль тексту {n}
+Decrease Font Size	Зменшити розмір шрифту
+Decrease List Level	Зменшити рівень списку
+Decrease {label}	Зменшити: {label}
+Default Printer	Принтер за замовчуванням
+Default tab stops (in):	Стандартні позиції табуляції (дюйми):
+Deflate	Стиснення
+Deflate Bottom	Стиснути знизу
+Deflate Inflate	Стиснення і роздування
+Deflate Inflate Deflate	Стиснення, роздування, стиснення
+Deflate Top	Стиснути зверху
+Delay	Затримка
+Delay:	Затримка:
+Delete	Видалити
+Delete Columns	Видалити стовпці
+Delete Comment	Видалити коментар
+Delete Guide	Видалити напрямну
+Delete Layout	Видалити аркуш
+Delete Point	Видалити точку
+Delete Repeated Word	Видалити повторюване слово
+Delete Rows	Видалити рядки
+Delete Segment	Видалити сегмент
+Delete Slide	Видалити слайд
+Delete Surrounding Text	Видалити навколишній текст
+Delete Table	Видалити таблицю
+Delete Text	Видалити текст
+Delete cropped areas of pictures	Видалити обрізані ділянки рисунків
+Demote	Понизити рівень
+Depth	Глибина
+Desaturate	Знебарвити
+Deselect	Скасувати вибір
+Design	Дизайн
+Design\nIdeas	Ідеї\nоформлення
+Design Ideas	Ідеї оформлення
+Diagonal Down Border	Діагональна рамка вниз
+Diagonal Down Right	Діагональ вниз праворуч
+Diagonal Stripe	Діагональна смуга
+Diagonal Up Border	Діагональна рамка вгору
+Diagonal Up Right	Діагональ вгору праворуч
+Diagonal brick	Діагональна цегла
+Diagonal cross	Діагональний хрест
+Diagram	Схема
+Diagram Design	Оформлення схеми
+Diagram Styles	Стилі схеми
+Diagram items	Елементи схеми
+Diagram text	Текст схеми
+Diamond	Ромб
+Diamond In	Ромб всередину
+Diamond Out	Ромб назовні
+Diamonds From Bottom	Ромби знизу
+Diamonds From Left	Ромби зліва
+Diamonds From Right	Ромби справа
+Diamonds From Top	Ромби зверху
+Dictionary: {name}	Словник: {name}
+Direction	Напрямок
+Disappear	Зникнення
+Discard Recovered Presentations	Відхилити відновлені презентації
+Display	Відображення
+Display drawing guides on screen	Показувати допоміжні лінії на екрані
+Display grid on screen	Показувати сітку на екрані
+Display theme	Тема відображення
+Display theme:	Тема відображення:
+Dissolve	Розчинення
+Dissolve In	Поява розчиненням
+Dissolve Out	Зникнення розчиненням
+Distance	Відстань
+Distance from ground	Відстань від землі
+Distribute	Розподілити
+Distribute Columns	Розподілити стовпці
+Distribute Horizontally	Розподілити горизонтально
+Distribute Rows	Розподілити рядки
+Distribute Vertically	Розподілити вертикально
+Distributed	Розподілено
+Division Sign	Знак ділення
+Divot	Ямка
+Dk edge	Темний край
+Do not Autofit	Без автопідбору
+Do not check spelling or grammar	Не перевіряти правопис і граматику
+Do you want to save the changes you made to {what}?	Зберегти зміни, внесені до {what}?
+Do you want to save the changes you made to “{name}”?	Зберегти зміни, внесені до «{name}»?
+Document	Документ
+Dodecagon	Дванадцятикутник
+Don't Save	Не зберігати
+Don't show on title slide	Не показувати на титульному слайді
+Done	Готово
+Donut	Кільце
+Doors	Двері
+Dot	Крапка
+Dotted	Пунктирна
+Dotted diamond	Пунктирний ромб
+Dotted grid	Пунктирна сітка
+Double	Подвійна
+Double Brace	Подвійна фігурна дужка
+Double Bracket	Подвійна квадратна дужка
+Double Frame, Black	Подвійна рамка, чорна
+Double Left	Подвійна ліворуч
+Double Right	Подвійна праворуч
+Double Wave	Подвійна хвиля
+Double Wave 1	Подвійна хвиля 1
+Doughnut	Кільцева
+Down	Униз
+Download	Завантажити
+Download the file	Завантажити файл
+Downward diagonal	Діагональ вниз
+Drape	Драпірування
+Draw	Малювання
+Draw Table	Намалювати таблицю
+Drop Shadow Rectangle	Прямокутник з тінню
+Duplicate	Дублювати
+Duplicate Selected Slides	Дублювати вибрані слайди
+Duplicate Slide	Дублювати слайд
+Duration	Тривалість
+Duration handle {n}	Маркер тривалості {n}
+Duration:	Тривалість:
+Dusk	Сутінки
+Dynamic Content	Динамічний вміст
+E-mail (96 ppi): minimise document size for sharing	Електронна пошта (96 ppi): мінімізувати розмір документа для надсилання
+Each row is a series	Кожен рядок — це ряд
+Edit	Редагування
+Edit\nData	Редагувати\nдані
+Edit\nShape	Змінити\nфігуру
+Edit Alt Text…	Змінити альтернативний текст…
+Edit Data	Редагувати дані
+Edit Diagram Text	Змінити текст схеми
+Edit Header & Footer	Змінити колонтитули
+Edit Photo Album…	Змінити фотоальбом…
+Edit Points	Змінити точки
+Edit Text	Редагувати текст
+Edit the data: first row = series names, first column = categories.	Змініть дані: перший рядок — назви рядів, перший стовпець — категорії.
+Editing	Редагування
+Effect\nOptions	Параметри\nефекту
+Effect Options	Параметри ефекту
+Effects	Ефекти
+Email Address	Адреса електронної пошти
+Email address:	Адреса електронної пошти:
+Ember	Жар
+Emphasis	Виділення
+End	Кінець
+End\nReview	Завершити\nрецензування
+End Review	Завершити рецензування
+End Show	Завершити показ
+End arrow	Кінцева стрілка
+End of slide show	Кінець показу слайдів
+End of slide show, click to exit.	Кінець показу слайдів. Клацніть, щоб вийти.
+End size	Кінцевий розмір
+End trim (s):	Кінець обрізання (с):
+English	English
+English (Australia)	Англійська (Австралія)
+English (Canada)	Англійська (Канада)
+English (United Kingdom)	Англійська (Велика Британія)
+English (United States)	Англійська (США)
+Enter	Enter
+Enter a scheme name.	Введіть назву схеми.
+Enter a zoom percent	Введіть відсоток масштабування
+Entrance	Поява
+Equals	Дорівнює
+Equation	Рівняння
+Equation Shapes	Фігури рівнянь
+Erase	Стерти
+Eraser	Гумка
+Escape	Esc
+Exactly	Точно
+Exciting	Захопливий
+Exit	Вийти
+Exit Edit Points	Вийти з редагування точок
+Expand	Розгорнути
+Explosion: 14 Points	Вибух: 14 променів
+Explosion: 8 Points	Вибух: 8 променів
+Export	Експорт
+Export the presentation as:	Експортувати презентацію як:
+Exported {path}	Експортовано: {path}
+Export…	Експортувати…
+Extra Large (1920 px wide)	Дуже великий (ширина 1920 пікс.)
+Eyedropper	Піпетка
+Eyedropper: click the slide (Esc cancels)	Піпетка: клацніть слайд (Esc скасовує)
+Facet	Огранювання
+Fade	Згасання
+Fade Down	Згасання вниз
+Fade Left	Згасання ліворуч
+Fade Right	Згасання праворуч
+Fade Up	Згасання вгору
+Fade in (s):	Поступове з’явлення (с):
+Fade out (s):	Поступове зникнення (с):
+Fall Over	Падіння
+Ferris Wheel	Колесо огляду
+File	Файл
+File (Alt+F)	Файл (Alt+F)
+File › {page} needs an open presentation	Файл › {page} потребує відкритої презентації
+Files	Файли
+Fill	Заливка
+Fill & Line	Заливка та контур
+Fill Color	Колір заливки
+Filled Radar	Заповнена радарна
+Film Grain	Плівкове зерно
+Find	Знайти
+Find Next	Знайти далі
+Find and Replace	Знайти й замінити
+Find what could be hard to read before you share it.	Знайдіть, що може бути важко прочитати, перш ніж надіслати.
+Find what:	Знайти:
+Find whole words only	Лише цілі слова
+Find…	Знайти…
+First	Перший
+First Column	Перший стовпець
+First Slide	Перший слайд
+First line	Перший рядок
+First {n} slides	Перші {n} слайдів
+Fit	Вмістити
+Fit slide to current window	Вмістити слайд у поточне вікно
+Fit to\nWindow	Вмістити\nу вікно
+Fit to Window	Вмістити у вікно
+Fit to slide	Вмістити в слайд
+Flag	Прапор
+Flash	Спалах
+Flat	Плоский
+Flip	Відобразити
+Flip Horizontal	Відобразити горизонтально
+Flip Vertical	Відобразити вертикально
+Float In	Плавна поява
+Float Out	Плавне зникнення
+Flood	Заливання
+Flowchart	Блок-схема
+Flowchart: Alternate Process	Блок-схема: альтернативний процес
+Flowchart: Card	Блок-схема: картка
+Flowchart: Collate	Блок-схема: сортування
+Flowchart: Connector	Блок-схема: з’єднувач
+Flowchart: Data	Блок-схема: дані
+Flowchart: Decision	Блок-схема: рішення
+Flowchart: Delay	Блок-схема: затримка
+Flowchart: Direct Access Storage	Блок-схема: пам’ять прямого доступу
+Flowchart: Display	Блок-схема: дисплей
+Flowchart: Document	Блок-схема: документ
+Flowchart: Extract	Блок-схема: вилучення
+Flowchart: Internal Storage	Блок-схема: внутрішня пам’ять
+Flowchart: Magnetic Disk	Блок-схема: магнітний диск
+Flowchart: Manual Input	Блок-схема: ручне введення
+Flowchart: Manual Operation	Блок-схема: ручна операція
+Flowchart: Merge	Блок-схема: об’єднання
+Flowchart: Multidocument	Блок-схема: багатодокументний
+Flowchart: Off-page Connector	Блок-схема: з’єднувач на іншій сторінці
+Flowchart: Offline Storage	Блок-схема: автономна пам’ять
+Flowchart: Or	Блок-схема: або
+Flowchart: Predefined Process	Блок-схема: заздалегідь визначений процес
+Flowchart: Preparation	Блок-схема: підготовка
+Flowchart: Process	Блок-схема: процес
+Flowchart: Punched Tape	Блок-схема: перфострічка
+Flowchart: Sequential Access Storage	Блок-схема: пам’ять послідовного доступу
+Flowchart: Sort	Блок-схема: сортування
+Flowchart: Stored Data	Блок-схема: збережені дані
+Flowchart: Summing Junction	Блок-схема: суматор
+Flowchart: Terminator	Блок-схема: термінатор
+Fly In	Влітання
+Fly Out	Вилітання
+Fly Through	Проліт
+Folded Corner	Загнутий кут
+Folder	Папка
+Follow Path	Рух по шляху
+Follow the layout	Дотримуватися макета
+Followed Hyperlink	Відвідане гіперпосилання
+Font	Шрифт
+Font Color	Колір шрифту
+Font Size	Розмір шрифту
+Font name	Назва шрифту
+Font size	Розмір шрифту
+Font size must be a number	Розмір шрифту має бути числом
+Fonts	Шрифти
+Fonts in Presentation	Шрифти в презентації
+Font…	Шрифт…
+Football	Футбол
+Footer	Нижній колонтитул
+Footers	Колонтитули
+For rectangles and rounded rectangles	Для прямокутників і прямокутників із заокругленими кутами
+Foreground	Передній план
+Forest	Лісовий
+Format	Формат
+Format\nBackground	Формат\nфону
+Format\nPane	Область\nформату
+Format Background	Формат фону
+Format Background…	Формат фону…
+Format Painter	Пензель форматування
+Format Painter (double-click to keep it on)	Формат за зразком (двічі клацніть, щоб закріпити)
+Format Shape	Формат фігури
+Format Shape…	Формат фігури…
+Formatting State	Стан форматування
+Forward 0.25 seconds	Вперед на 0,25 секунди
+Fracture	Розлом
+Frame	Рамка
+Frame Slides	Слайди в рамці
+Frame shape	Форма рамки
+Framed picture beside the title	Рисунок у рамці поруч із заголовком
+Freeform	Довільна форма
+Freeform: Scribble	Довільна форма: штрихи
+Freeform: Shape	Довільна форма: фігура
+Freezing	Заморожування
+French (France)	Французька (Франція)
+Friendly	Дружній
+From	Від
+From\nBeginning	З\nпочатку
+From\nCurrent Slide	З поточного\nслайда
+From 	Від
+From Bottom	Знизу
+From Bottom-Left	Знизу ліворуч
+From Bottom-Right	Знизу праворуч
+From Left	Зліва
+From Right	Справа
+From Spreadsheet…	З електронної таблиці…
+From Top	Зверху
+From Top-Left	Зверху ліворуч
+From Top-Right	Зверху праворуч
+From bottom left	Знизу ліворуч
+From bottom right	Знизу праворуч
+From center	Від центру
+From slide:	Від слайда:
+From the top-left corner of the slide	Від лівого верхнього кута слайда
+From top left	Зверху ліворуч
+From top right	Зверху праворуч
+Full	Повна
+Full Page Slides	Слайди на повну сторінку
+Full-bleed picture, title on a band	Рисунок на всю ширину, заголовок на смузі
+Funnel	Воронка
+GIF encoding failed: {e}	Не вдалося закодувати GIF: {e}
+Gallery	Галерея
+Gazette	Газета
+Gear	Шестерня
+Gear: 6 Teeth	Шестерня: 6 зубців
+Gear: 9 Teeth	Шестерня: 9 зубців
+Geometric	Геометричний
+German (Germany)	Німецька (Німеччина)
+Get Text	Отримати текст
+Glitter	Блиск
+Globe	Глобус
+Glow	Світіння
+Glow Edges	Світіння країв
+Go to	Перейти
+Go to Slide	Перейти до слайда
+Go to slide {n}	Перейти до слайда {n}
+Gradient Range - Accent 1	Діапазон градієнта: акцент 1
+Gradient Range - Accent 2	Діапазон градієнта: акцент 2
+Gradient Range - Accent 3	Діапазон градієнта: акцент 3
+Gradient Range - Accent 4	Діапазон градієнта: акцент 4
+Gradient Range - Accent 5	Діапазон градієнта: акцент 5
+Gradient Range - Accent 6	Діапазон градієнта: акцент 6
+Gradient bar	Смуга градієнта
+Gradient fill	Градієнтна заливка
+Gradient stop {n}	Зупинка градієнта {n}
+Gradient stops	Точки градієнта
+Gradient…	Градієнт…
+Grayscale	Відтінки сірого
+Greek	Грецька
+Green	Зелений
+Grid\nOptions	Параметри\nсітки
+Grid Matrix	Сіткова матриця
+Grid Options	Параметри сітки
+Grid Options…	Параметри сітки…
+Grid and Guides	Сітка та направляючі
+Grid spacing	Крок сітки
+Gridlines	Лінії сітки
+Group	Групувати
+Group Objects	Групувати об’єкти
+Grow & Turn	Зростання і поворот
+Grow/Shrink	Збільшення/зменшення
+Guides	Напрямні
+HD (330 ppi): good quality for high-definition displays	HD (330 ppi): хороша якість для дисплеїв високої чіткості
+Half	Половина
+Half Circle Organization Chart	Напівкругла організаційна діаграма
+Half Frame	Половина рамки
+Hand	Рука
+Handout\nMaster	Зразок\nроздаткових матеріалів
+Handout Master	Зразок роздаткових матеріалів
+Handout Placeholders	Заповнювачі роздаткових матеріалів
+Handouts (1 slide per page)	Роздаткові матеріали (1 слайд на сторінці)
+Handouts (2 slides per page)	Роздаткові матеріали (2 слайди на сторінці)
+Handouts (3 slides per page)	Роздаткові матеріали (3 слайди на сторінці)
+Handouts (4 slides per page)	Роздаткові матеріали (4 слайди на сторінці)
+Handouts (6 slides per page)	Роздаткові матеріали (6 слайдів на сторінці)
+Handouts (9 slides per page)	Роздаткові матеріали (9 слайдів на сторінці)
+Hanging	Звисання
+Harbor	Гавань
+Hard edge	Жорсткий край
+Hard-to-read text contrast (	Контраст тексту, який важко читати (
+Hard-to-read text contrast ({ratio}:1)	Контраст тексту, який важко читати ({ratio}:1)
+Harsh	Різкий
+Header	Верхній колонтитул
+Header &\nFooter	Верхній і\nнижній колонтитули
+Header Row	Рядок заголовка
+Header and Footer	Колонтитули
+Header and Footer…	Колонтитули…
+Heading and body fonts for this presentation.	Шрифти заголовка та основного тексту для цієї презентації.
+Heading font	Шрифт заголовка
+Heading sample  {font}	Зразок заголовка  {font}
+Heading:	Заголовок:
+Heart	Серце
+Heartbeat	Серцебиття
+Heavy	Важкий
+Height	Висота
+Height (in):	Висота (дюйми):
+Height ({abbr}):	Висота ({abbr}):
+Height:	Висота:
+Help	Довідка
+Heptagon	Семикутник
+Hexagon	Шестикутник
+Hexagons From Bottom	Шестикутники знизу
+Hexagons From Left	Шестикутники зліва
+Hexagons From Right	Шестикутники справа
+Hexagons From Top	Шестикутники зверху
+Hidden	Приховано
+Hidden slides	Приховані слайди
+Hide	Приховати
+Hide\nSlide	Приховати\nслайд
+Hide All	Приховати все
+Hide Background Graphics	Приховати графіку фону
+Hide During Show	Приховати під час показу
+Hide Slide	Приховати слайд
+Hide background graphics	Приховати графіку фону
+Hierarchy	Ієрархія
+High	Висока
+Highlight click	Підсвічування клацань
+Highlighter	Маркер
+Histogram	Гістограма
+Home	Основне
+Honeycomb	Стільники
+Horizontal (in):	Горизонтально (дюйми):
+Horizontal Bullet List	Горизонтальний маркерований список
+Horizontal Figure 8	Горизонтальна вісімка
+Horizontal Hierarchy	Горизонтальна ієрархія
+Horizontal In	Горизонтально всередину
+Horizontal Out	Горизонтально назовні
+Horizontal Picture List	Горизонтальний список рисунків
+Horizontal brick	Горизонтальна цегла
+Hourglass	Пісочний годинник
+How would you describe this object and its context to someone who is blind or has low vision?	Як би ви описали цей об’єкт і його контекст людині, яка незряча або має слабкий зір?
+Humanist	Гуманістичний
+Hyperlink	Гіперпосилання
+Hyperlink to:	Гіперпосилання на:
+Icon Gallery	Галерея піктограм
+Icons	Піктограми
+Idea	Ідея
+Ignore All	Ігнорувати все
+In	Усередину
+In with Bounce	Усередину з відскоком
+Inches	Дюйми
+Include hidden slides	Включити приховані слайди
+Includes work by other open-source authors (see NOTICE).	Містить роботи інших авторів з відкритим кодом (див. NOTICE).
+Increase Font Size	Збільшити розмір шрифту
+Increase List Level	Збільшити рівень списку
+Increase {label}	Збільшити: {label}
+Indent after text must be a number of inches	Відступ після тексту має бути числом дюймів
+Indent before text must be a number of inches	Відступ перед текстом має бути числом дюймів
+Indentation	Відступи
+Inflate	Роздування
+Inflate Bottom	Роздути знизу
+Inflate Top	Роздути зверху
+Info	Відомості
+Ink to\nMath	Рукопис\nу формулу
+Ink to\nShape	Рукопис у\nфігуру
+Ink to\nText	Рукопис у\nтекст
+Ink to Math (coming soon)	Рукопис у формулу (незабаром)
+Ink to Shape	Рукопис у фігуру
+Ink to Shape: turn drawn lines, rectangles, ovals and triangles into shapes	Рукопис у фігуру: перетворити намальовані лінії, прямокутники, овали та трикутники на фігури
+Ink to Text (coming soon)	Рукопис у текст (незабаром)
+Inner	Внутрішня
+Inner shadow	Внутрішня тінь
+Insert	Вставити
+Insert\nAbove	Вставити\nвище
+Insert\nBelow	Вставити\nнижче
+Insert\nLayout	Вставити\nмакет
+Insert\nLeft	Вставити\nліворуч
+Insert\nPlaceholder	Вставити\nзаповнювач
+Insert\nRight	Вставити\nправоруч
+Insert Above	Вставити вище
+Insert Below	Вставити нижче
+Insert Hyperlink	Вставити гіперпосилання
+Insert Layout	Вставити макет
+Insert Left	Вставити ліворуч
+Insert Picture	Вставити рисунок
+Insert Picture in Diagram	Вставити рисунок у схему
+Insert Picture in Diagram…	Вставити рисунок у схему…
+Insert Placeholder	Вставити заповнювач
+Insert Right	Вставити праворуч
+Insert Synonym	Вставити синонім
+Insert Table	Вставити таблицю
+Insert Table…	Вставити таблицю…
+Insert picture from file…	Вставити рисунок з файлу…
+Insert slides from {name} after the current slide:	Вставити слайди з {name} після поточного слайда:
+Inserted {n} slides	Вставлено слайдів: {n}
+Insert…	Вставити…
+Inset	Вставка
+Inside Borders	Внутрішні межі
+Inside Horizontal Border	Внутрішня горизонтальна межа
+Inside Vertical Border	Внутрішня вертикальна межа
+Inspect Shape	Перевірити фігуру
+Inspect Slide	Перевірити слайд
+Inspect Slide Actions	Перевірити дії слайда
+Intense Effect	Інтенсивний ефект
+Interface language	Мова інтерфейсу
+Interface language:	Мова інтерфейсу:
+Interface size	Розмір інтерфейсу
+Interface size:	Розмір інтерфейсу:
+Inverted Chevron	Перевернутий шеврон
+Inverted Pyramid	Перевернута піраміда
+Inverted Triangle	Перевернутий трикутник
+Isometric bottom down	Ізометрично: знизу вниз
+Isometric bottom up	Ізометрично: знизу вгору
+Isometric left down	Ізометрично: ліворуч вниз
+Isometric left up	Ізометрично: ліворуч вгору
+Isometric right down	Ізометрично: праворуч вниз
+Isometric right up	Ізометрично: праворуч вгору
+Isometric top down	Ізометрично: зверху вниз
+Isometric top up	Ізометрично: зверху вгору
+Isosceles Triangle	Рівнобедрений трикутник
+It was opened as a repaired copy; save it under a new name to keep the original file.	Файл відкрито як відновлену копію; збережіть його під новою назвою, щоб зберегти оригінал.
+Italian (Italy)	Італійська (Італія)
+Italic	Курсив
+JPEG image (current slide)	Зображення JPEG (поточний слайд)
+Japanese	Японська
+Join type	Тип з’єднання
+Justify	За шириною
+Justify low	Низьке вирівнювання за шириною
+Keep Mouse Cursor Visible	Залишати вказівник миші видимим
+Keep Source Formatting	Зберегти вихідне форматування
+Keep Text Only	Зберегти лише текст
+Keep mouse cursor visible	Залишати вказівник миші видимим
+Keep source formatting	Зберегти вихідне форматування
+Keeps the layout, fonts and pictures	Зберігає макет, шрифти та рисунки
+Key	Ключ
+Keyboard Shortcuts	Комбінації клавіш
+Keyboard shortcuts	Комбінації клавіш
+L-Shape	Г-подібна фігура
+Landscape	Альбомна
+Landscape Orientation	Альбомна орієнтація
+Language	Мова
+Language for All Text	Мова для всього тексту
+Language:	Мова:
+Large	Великий
+Large (1280 px wide)	Великий (ширина 1280 пікс.)
+Large checkerboard	Велика шахівниця
+Large confetti	Велике конфетті
+Large grid	Велика сітка
+Last	Останній
+Last Column	Останній стовпець
+Last Slide	Останній слайд
+Last Slide Viewed	Останній переглянутий слайд
+Layout	Макет
+Layout Placeholders	Заповнювачі макета
+Layouts	Макети
+Learn\nMore	Докладніше
+Leave the slide background out: only what is on the slide is drawn	Не відображати фон слайда: малюється лише те, що є на слайді
+Ledger Paper (11x17 in)	Бухгалтерський аркуш (11x17 дюймів)
+Left	Ліворуч
+Left Border	Ліва межа
+Left Brace	Ліва фігурна дужка
+Left Bracket	Ліва квадратна дужка
+Left Down	Ліворуч вниз
+Left Tab	Ліва табуляція
+Left Up	Ліворуч вгору
+Legacy wireframe	Застарілий каркас
+Less Brightness	Менша яскравість
+Less Contrast	Менший контраст
+Letter	Лист
+Letter (8.5 × 11 in)	Лист (8,5 × 11 дюймів)
+Letter Paper (8.5x11 in)	Аркуш Letter (8,5x11 дюймів)
+Licence: MIT OR Apache-2.0	Ліцензія: MIT OR Apache-2.0
+Lift	Вилучити без зсуву
+Light	Світлий
+Light Blue	Світло-синій
+Light Green	Світло-зелений
+Light Style 1	Світлий стиль 1
+Light Style 2	Світлий стиль 2
+Light downward diagonal	Світла діагональ вниз
+Light horizontal	Світла горизонтальна
+Light upward diagonal	Світла діагональ вгору
+Light vertical	Світла вертикальна
+Lighten	Освітлення
+Lighter 10%	Світліший на 10%
+Lighter 15%	Світліший на 15%
+Lighter 25%	Світліший на 25%
+Lighter 35%	Світліший на 35%
+Lighter 40%	Світліший на 40%
+Lighter 5%	Світліший на 5%
+Lighter 50%	Світліший на 50%
+Lighter 60%	Світліший на 60%
+Lighter 75%	Світліший на 75%
+Lighter 80%	Світліший на 80%
+Lighter 90%	Світліший на 90%
+Lighting	Освітлення
+Lightning Bolt	Блискавка
+Line	Лінія
+Line Color	Колір лінії
+Line Drawing	Лінійний малюнок
+Line Spacing	Міжрядковий інтервал
+Line Spacing Options…	Параметри міжрядкового інтервалу…
+Line spacing	Міжрядковий інтервал
+Line spacing must be a number	Міжрядковий інтервал має бути числом
+Line with Markers	Графік із маркерами
+Line: Rising	Лінія: зростання
+Linear	Лінійний
+Linear Venn	Лінійна діаграма Венна
+Lines	Лінії
+Link	Посилання
+Link…	Посилання…
+List	Список
+List Commands	Команди списку
+List Printers	Список принтерів
+List Slides to Reuse	Перелічити слайди для повторного використання
+Location	Розташування
+Lock	Заблокувати
+Lock aspect ratio	Зберігати пропорції
+Long Dash	Довгий штрих
+Long Dash Dot	Довгий штрих-крапка
+Look up	Знайти
+Looking for printers…	Пошук принтерів…
+Loop Until Next Sound	Повторювати до наступного звуку
+Loop continuously until 'Esc'	Повторювати безперервно, доки не натиснуто 'Esc'
+Loop de Loop	Петля
+Loop forever	Повторювати безкінечно
+Loop until Stopped	Повторювати до зупинки
+Loops	Петлі
+Loose	Вільний
+Low	Низька
+Lámina can't export “{format}”	Lámina не може експортувати “{format}”
+Lámina can't find “{text}”.	Lámina не може знайти “{text}”.
+Lámina prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	Lámina друкує через PDF: файл завантажується, готовий до друку з вашого браузера або переглядача PDF.
+Lámina prints through a PDF: it opens in your PDF viewer, where you choose the printer.	Lámina друкує через PDF: файл відкривається у переглядачі PDF, де ви вибираєте принтер.
+Mail	Пошта
+Main menu	Головне меню
+Map	Карта
+Margins (pt)	Поля (пт)
+Mark all text in the presentation as:	Позначити весь текст у презентації як:
+Mark as decorative	Позначити як декоративний
+Mark selected text as:	Позначити виділений текст як:
+Marks	Мітки
+Match case	Враховувати регістр
+Match {n} of {total} on slide {slide}{where_}.	Збіг {n} з {total} на слайді {slide}{where_}.
+Math	Математика
+Matrix	Матриця
+Matte	Підкладка
+Maximize	Розгорнути
+Maximize content (else ensure fit)	Розширити вміст (інакше забезпечити вміщення)
+Meadow	Луг
+Measurement units	Одиниці вимірювання
+Measurement units:	Одиниці виміру:
+Media	Медіа
+Media Info	Відомості про медіа
+Media control	Керування медіа
+Media position	Позиція медіа
+Medium	Середній
+Medium (960 px wide)	Середній (ширина 960 пікс.)
+Medium Style 2	Середній стиль 2
+Medium Style 4	Середній стиль 4
+Megaphone	Мегафон
+Mention	Згадка
+Merge\nCells	Об’єднати\nкомірки
+Merge\nShapes	Об’єднати\nфігури
+Merge Cells	Об’єднати комірки
+Merge Shapes	Об’єднати фігури
+Message	Повідомлення
+Metal Frame	Металева рамка
+Metal Oval	Металевий овал
+Metal Rounded Rectangle	Металевий прямокутник із заокругленими кутами
+Middle	По центру
+Minimize	Згорнути
+Minus	Мінус
+Minus Sign	Знак мінус
+Mirror	Дзеркало
+Mirror type	Тип дзеркала
+Missing alternative text	Немає альтернативного тексту
+Missing slide title	Немає заголовка слайда
+Miter	Загострений кут
+Moderate Frame, Black	Помірна рамка, чорна
+Moderate Frame, White	Помірна рамка, біла
+Month names are listed for English, Spanish, French, German, Italian and Portuguese. Other languages list the numeric date and 24-hour time.	Назви місяців наведено для англійської, іспанської, французької, німецької, італійської та португальської мов. В інших мовах наводиться числова дата та 24-годинний час.
+Moon	Місяць
+More Brightness	Більша яскравість
+More Colors… #	Інші кольори… #
+More Columns…	Інші стовпці…
+More Contrast	Більший контраст
+More Picture Styles	Інші стилі рисунків
+More presentations	Інші презентації
+More themes and templates	Інші теми та шаблони
+Morning	Ранок
+Morph	Морфінг
+Mosaic	Мозаїка
+Motion	Рух
+Motion Paths	Шляхи руху
+Mouse Click	Клацання миші
+Mouse Over	Наведення миші
+Move	Перемістити
+Move Down	Перемістити вниз
+Move Guide	Перемістити напрямну
+Move Handle	Маркер переміщення
+Move Insertion Point	Перемістити точку вставлення
+Move Point	Перемістити точку
+Move Section	Перемістити розділ
+Move Section Down	Перемістити розділ вниз
+Move Section Up	Перемістити розділ вгору
+Move Slide	Перемістити слайд
+Move Up	Перемістити вгору
+Multidirectional Cycle	Багатонаправлений цикл
+Multiple	Кілька
+Multiplication Sign	Знак множення
+Music	Музика
+Mute	Вимкнути звук
+Name	Назва
+Name and Title Organization Chart	Організаційна діаграма з іменами та посадами
+Name:	Назва:
+Narrow	Вузький
+Narrow horizontal	Вузька горизонтальна
+Narrow vertical	Вузька вертикальна
+Nested Target	Вкладена мішень
+Neutral	Нейтральний
+Neutron	Нейтрон
+New	Створити
+New\nComment	Новий\nкоментар
+New\nSlide	Новий\nслайд
+New\nWindow	Нове\nвікно
+New Comment	Новий коментар
+New Photo Album…	Новий фотоальбом…
+New Presentation	Нова презентація
+New Slide	Новий слайд
+New Slide (⇧⌘N)	Новий слайд (⇧⌘N)
+New Text Box	Нове текстове поле
+New Window	Нове вікно
+New Window needs a slide	Новому вікну потрібен слайд
+New Window needs an open presentation	Новому вікну потрібна відкрита презентація
+New show name:	Назва нового показу:
+Next	Далі
+Next Comment	Наступний коментар
+Next Page	Наступна сторінка
+Next Slide	Наступний слайд
+Next Window	Наступне вікно
+Next ▶	Далі ▶
+No Border	Без меж
+No Color	Без кольору
+No Fill	Без заливки
+No Glow	Без світіння
+No Outline	Без контуру
+No Recolor	Без перефарбування
+No Reflection	Без відбиття
+No Shadow	Без тіні
+No Soft Edges	Без м'яких країв
+No Style, No Grid	Без стилю, без сітки
+No Style, Table Grid	Без стилю, сітка таблиці
+No Transform	Без перетворення
+No accessibility issues found. People with disabilities should not have difficulty reading this document.	Проблем із доступністю не знайдено. Люди з інвалідністю не повинні мати труднощів із читанням цього документа.
+No comments.	Коментарів немає.
+No differences left.	Відмінностей не залишилося.
+No fill	Без заливки
+No glow	Без світіння
+No icons match.	Жодна піктограма не відповідає.
+No line	Без лінії
+No notes.	Приміток немає.
+No pictures yet	Рисунків ще немає
+No presentation is open.	Жодна презентація не відкрита.
+No printer found: Lámina prints through a PDF, which opens in your PDF viewer.	Принтера не знайдено: Lámina друкує через PDF, який відкривається у вашому переглядачі PDF.
+No recent presentations match “{query}”.	Жодна нещодавня презентація не відповідає “{query}”.
+No shadow	Без тіні
+No slides.	Слайдів немає.
+No soft edges	Без м’яких країв
+No sound: {err}	Немає звуку: {err}
+No synonyms for "{word}".	Немає синонімів для «{word}».
+No themes or templates match “{query}”.	Жодна тема чи шаблон не відповідає “{query}”.
+No {lang} dictionary is installed, so only common misspellings are found. Put a Hunspell .aff/.dic pair in {folder}.	Словник мови {lang} не встановлено, тому знаходяться лише поширені помилки. Помістіть пару Hunspell .aff/.dic у {folder}.
+Nocturne	Ноктюрн
+None	Немає
+Not Equal	Не дорівнює
+Not a copy of this presentation: slides are matched by position.	Це не копія цієї презентації: слайди зіставляються за положенням.
+Not saved yet	Ще не збережено
+Notes	Примітки
+Notes\nMaster	Зразок\nприміток
+Notes\nPage	Сторінка\nприміток
+Notes Master	Зразок приміток
+Notes Page	Сторінка приміток
+Notes Pages	Сторінки приміток
+Notes Placeholders	Заповнювачі приміток
+Nothing to print: every slide in the range is hidden.	Немає чого друкувати: усі слайди в діапазоні приховано.
+Nudge	Зсув
+Number must be a whole number from 1 to 16	Число має бути цілим від 1 до 16
+Number of columns:	Кількість стовпців:
+Number of rows:	Кількість рядків:
+Number:	Номер:
+Numbered	Нумеровані
+Numbering	Нумерація
+OK	OK
+Object Color	Колір об’єкта
+Objects	Об’єкти
+Oblique bottom left	Похилий знизу ліворуч
+Oblique bottom right	Похилий знизу праворуч
+Oblique top left	Похилий зверху ліворуч
+Oblique top right	Похилий зверху праворуч
+Ocean	Океан
+Octagon	Восьмикутник
+Office Compatible	Сумісно з Office
+Offset X	Зміщення X
+Offset Y	Зміщення Y
+Offset bottom	Зсув знизу
+Offset left	Зсув ліворуч
+Offset of duplicates and pasted objects	Зсув дублікатів і вставлених об’єктів
+Offset right	Зсув праворуч
+Offset top	Зсув зверху
+On Click	По клацанню
+On Click of {name}	По клацанню {name}
+On Click of… (none)	По клацанню… (немає)
+On Mouse Click	По клацанню миші
+On-screen Show (16:10)	Показ на екрані (16:10)
+Open	Відкрити
+Open Arrow	Відкрита стрілка
+Open Data	Відкрити дані
+Open Dialog	Відкрити діалогове вікно
+Open Path	Відкритий шлях
+Open Recovered Presentations	Відкрити відновлені презентації
+Open a presentation from a folder (Ctrl+O)	Відкрити презентацію з папки (Ctrl+O)
+Open another window on this presentation	Відкрити ще одне вікно цієї презентації
+Open as PDF Instead	Відкрити натомість як PDF
+Open file location	Відкрити розташування файлу
+Opened the presentation as a PDF to print	Презентацію відкрито як PDF для друку
+Opening {name}…	Відкривається {name}…
+Opens in PowerPoint and other presentation apps	Відкривається в PowerPoint та інших програмах для презентацій
+Opens on any device with a PDF viewer	Відкривається на будь-якому пристрої з переглядачем PDF
+Open…	Відкрити…
+Options	Параметри
+Orange	Помаранчевий
+Orbit	Орбіта
+Order Objects	Упорядкувати об’єкти
+Ordinals (1st) with superscript	Порядкові (1-й) з верхнім індексом
+Organization Chart	Організаційна діаграма
+Orientation	Орієнтація
+Orientation:	Орієнтація:
+Origami	Орігамі
+Orthographic front	Ортографічно спереду
+Other Sound…	Інший звук…
+Out	Назовні
+Out with Bounce	Назовні з відскоком
+Outer	Зовнішня
+Outer shadow	Зовнішня тінь
+Outline	Контур
+Outline\nView	Режим\nструктури
+Outline (*.txt)	Структура (*.txt)
+Outline (.txt)	Структура (.txt)
+Outline View	Режим структури
+Outline/RTF (*.rtf)	Структура/RTF (*.rtf)
+Outline/RTF (.rtf)	Структура/RTF (.rtf)
+Outlined diamond	Ромб з контуром
+Outside Borders	Зовнішні межі
+Oval	Овал
+Oval ends	Овальні кінці
+Overhead	Верхнє освітлення
+PDF document (.pdf)	Документ PDF (.pdf)
+PNG images (all slides)	Зображення PNG (усі слайди)
+PNG images (current slide)	Зображення PNG (поточний слайд)
+Page Curl	Загин сторінки
+Page Number	Номер сторінки
+Page Setup…	Параметри сторінки…
+PageDown	PgDn
+PageUp	PgUp
+Pan	Панорама
+Pane	Область
+Paper	Папір
+Paper size	Розмір паперу
+Paragraph	Абзац
+Paragraph…	Абзац…
+Parallelogram	Паралелограм
+Part of Nodalia	Частина Nodalia
+Part of Nodalia. Open source under MIT OR Apache-2.0.	Частина Nodalia. Відкритий код за ліцензією MIT OR Apache-2.0.
+Partial Circle	Частина кола
+Particles In	Частинки всередину
+Particles Out	Частинки назовні
+Pass pictures to insert.photoAlbum	Передати рисунки в insert.photoAlbum
+Paste	Вставити
+Paste (⌘V)	Вставити (⌘V)
+Paste Formatting	Вставити форматування
+Paste Special	Спеціальне вставлення
+Paste Special…	Спеціальна вставка…
+Paste and Match Formatting	Вставити й узгодити форматування
+Paste or type an outline. Unindented lines become slide titles; tab-indented lines become bullets.	Вставте або введіть структуру. Рядки без відступу стають заголовками слайдів, рядки з відступом табуляції — маркерами.
+Path	Контур
+Pattern	Візерунок
+Pattern fill	Візерункова заливка
+Pause	Пауза
+Pause animated GIF	Призупинити анімований GIF
+Peanut	Арахіс
+Peek In	Зазирання всередину
+Peek Out	Зазирання назовні
+Peel Off	Відшаровування
+Pen	Перо
+Pen Color	Колір пера
+Pen Style	Стиль пера
+Pen Weight	Товщина пера
+Pencil	Олівець
+Pencil Grayscale	Олівець у відтінках сірого
+Pentagon	П'ятикутник
+People	Люди
+Percent:	Відсотки:
+Perspective	Перспектива
+Perspective Shadow, White	Перспективна тінь, біла
+Perspective above	Перспектива зверху
+Perspective above left facing	Перспектива зверху, повернуто ліворуч
+Perspective above right facing	Перспектива зверху, повернуто праворуч
+Perspective below	Перспектива знизу
+Perspective contrasting left facing	Контрастна перспектива, повернуто ліворуч
+Perspective contrasting right facing	Контрастна перспектива, повернуто праворуч
+Perspective front	Перспектива спереду
+Perspective heroic extreme left facing	Героїчна перспектива, крайній поворот ліворуч
+Perspective heroic extreme right facing	Героїчна перспектива, крайній поворот праворуч
+Perspective heroic left facing	Героїчна перспектива, поворот ліворуч
+Perspective heroic right facing	Героїчна перспектива, поворот праворуч
+Perspective left	Перспектива ліворуч
+Perspective relaxed	Спокійна перспектива
+Perspective relaxed moderately	Помірно спокійна перспектива
+Perspective right	Перспектива праворуч
+Perspective shadow	Перспективна тінь
+Phone	Телефон
+Photo\nAlbum	Фото\nальбом
+Photo Album	Фотоальбом
+Photo Album options	Параметри фотоальбому
+Photo Album…	Фотоальбом…
+Photocopy	Фотокопія
+Pick a design for this slide. Ideas are generated on your device.	Виберіть оформлення для цього слайда. Ідеї створюються на вашому пристрої.
+Pick a graphic; type one item per line.	Виберіть графіку; вводьте по одному елементу в рядку.
+Picture	Зображення
+Picture (PNG)	Рисунок (PNG)
+Picture Accent Process	Процес із рисунками та акцентом
+Picture Border	Межа зображення
+Picture Caption List	Список рисунків з підписами
+Picture Format	Формат зображення
+Picture Style Gallery	Галерея стилів рисунків
+Picture Styles	Стилі зображень
+Picture from File…	Рисунок з файлу…
+Picture layout	Макет із рисунком
+Picture left, text right	Рисунок ліворуч, текст праворуч
+Picture or texture fill	Заливка рисунком або текстурою
+Picture right, text left	Рисунок праворуч, текст ліворуч
+Picture source	Джерело рисунка
+Picture with Caption	Рисунок з підписом
+Pictures	Зображення
+Pictures are already at or below that resolution	Рисунки вже мають таку роздільну здатність або меншу
+Pictures in album	Рисунки в альбомі
+Pie	Кругова
+Pie chart	Кругова діаграма
+Pin	Закріпити
+Pixels	Пікселі
+Placeholder colour	Колір заповнювача
+Places	Розташування
+Plaid	Картата
+Plain	Простий
+Plan\nBuild\nLaunch	Планувати\nБудувати\nЗапускати
+Plaque	Табличка
+Plastic	Пластик
+Play	Відтворити
+Play Across Slides	Відтворювати між слайдами
+Play Full Screen	Відтворювати на весь екран
+Play Narrations	Відтворювати озвучення
+Play animated GIF	Відтворити анімований GIF
+Play from\nCurrent Slide	Відтворити з\nпоточного слайда
+Play from\nStart	Відтворити з\nпочатку
+Play from Current Slide	Відтворити з поточного слайда
+Play from Start	Відтворити з початку
+Play or pause media	Відтворити або призупинити медіа
+Play the shape's media	Відтворити медіа фігури
+Play this slide's animations on the canvas	Відтворити анімації цього слайда на полотні
+Play this slide's transition	Відтворити перехід цього слайда
+Play/Pause	Відтворити/пауза
+Play/Pause GIF	Відтворити/призупинити GIF
+Playback	Відтворення
+Plus	Плюс
+Plus In	Плюс всередину
+Plus Out	Плюс назовні
+Plus Sign	Знак плюс
+Point Type	Тип точки
+Points	Пункти
+Polished	Відполірований
+Portrait	Книжкова
+Portrait (9:16)	Книжкова (9:16)
+Portrait Orientation	Книжкова орієнтація
+Portuguese (Brazil)	Португальська (Бразилія)
+Position	Положення
+Position Objects	Розташувати об’єкти
+Position and Size	Положення та розмір
+Post	Пост
+Poster Frame	Кадр обкладинки
+Powder	Порошок
+PowerPoint Presentation (*.pptx)	Презентація PowerPoint (*.pptx)
+PowerPoint Presentation (.pptx)	Презентація PowerPoint (.pptx)
+Preferences	Налаштування
+Preferences…	Налаштування…
+Present	Показати
+Presentation	Представлення
+Presentations	Презентації
+Presentations and slide shows, in pure Rust.	Презентації та показ слайдів на чистому Rust.
+Presentations you open show up here. Use Open to browse for one.	Відкриті презентації з’являться тут. Скористайтеся командою «Відкрити», щоб знайти потрібну.
+Presented by a speaker (full screen)	Показ доповідачем (на весь екран)
+Presenter	Доповідач
+Presenter\nView	Режим\nдоповідача
+Presenter View	Режим доповідача
+Preserve	Зберегти
+Preset gradients	Готові градієнти
+Presets	Попередні налаштування
+Prestige	Престиж
+Preview	Попередній перегляд
+Preview Animations	Попередній перегляд анімацій
+Previewing animations	Попередній перегляд анімацій
+Previous	Попередній
+Previous Comment	Попередній коментар
+Previous Page	Попередня сторінка
+Previous Slide	Попередній слайд
+Print	Друк
+Print (220 ppi): excellent quality on most printers and screens	Друк (220 ppi): відмінна якість для більшості принтерів і екранів
+Print All Slides	Друкувати всі слайди
+Print Current Slide	Друкувати поточний слайд
+Print Hidden Slides	Друкувати приховані слайди
+Print layout	Макет друку
+Print layout:	Макет друку:
+Print on Both Sides (long edge)	Двосторонній друк (довгий край)
+Print on Both Sides (short edge)	Двосторонній друк (короткий край)
+Print on One Side	Друк на одному боці
+Print range	Діапазон друку
+Print them for your audience	Надрукуйте їх для аудиторії
+Print to Printer	Друкувати на принтері
+Printer	Принтер
+Printer's Own Setting	Власне налаштування принтера
+Print…	Друк…
+Process	Процес
+Product Information	Відомості про продукт
+Program:	Програма:
+Promote	Підвищити рівень
+Proofing	Перевірка
+Properties	Властивості
+Pulse	Пульс
+Punctuation	Пунктуація
+Purple	Фіолетовий
+Push	Витискання
+Put a picture in the selected node's picture placeholder	Помістіть рисунок у заповнювач рисунка вибраного вузла
+Pyramid	Піраміда
+Quarter Wedge	Чверть клина
+Quick\nStyles	Експрес-\nстилі
+Quick Access Toolbar	Панель швидкого доступу
+Quick Styles	Експрес-стилі
+Quit	Вийти
+Radar	Радар
+Random	Випадково
+Random Bars	Випадкові смуги
+Range, such as A1:D9 (optional):	Діапазон, наприклад A1:D9 (необов’язково):
+Reading\nView	Режим\nчитання
+Reading View	Режим читання
+Reading the file: {n} s	Читання файлу: {n} с
+Recent	Нещодавні
+Recolor	Перефарбувати
+Recolor Gallery	Галерея перефарбування
+Record	Запис
+Recording narration needs audio capture (coming soon)	Запис озвучення потребує захоплення звуку (незабаром)
+Recover Unsaved Presentations	Відновити незбережені презентації
+Recovered Presentations	Відновлені презентації
+Rectangle	Прямокутник
+Rectangle: Diagonal Corners Rounded	Прямокутник: діагональні кути заокруглено
+Rectangle: Diagonal Corners Snipped	Прямокутник: діагональні кути зрізано
+Rectangle: Rounded Corners	Прямокутник: заокруглені кути
+Rectangle: Single Corner Rounded	Прямокутник: один кут заокруглено
+Rectangle: Single Corner Snipped	Прямокутник: один кут зрізано
+Rectangle: Top Corners One Rounded and One Snipped	Прямокутник: верхні кути, один заокруглено, один зрізано
+Rectangle: Top Corners Rounded	Прямокутник: верхні кути заокруглено
+Rectangle: Top Corners Snipped	Прямокутник: верхні кути зрізано
+Rectangles	Прямокутники
+Red	Червоний
+Red Pen	Червона ручка
+Redo	Повторити
+Reflected Bevel, White	Відбитий скіс, білий
+Reflected Rounded Rectangle	Відбитий прямокутник із заокругленими кутами
+Reflection	Відбиття
+Refresh	Оновити
+Regroup	Перегрупувати
+Regular	Звичайний
+Regular Pentagon	Правильний п’ятикутник
+Rehearse\nTimings	Репетиція\nчасу
+Reject	Відхилити
+Reject All ({n})	Відхилити все ({n})
+Reject Revision	Відхилити зміну
+Relationship	Зв’язок
+Relaxed inset	Спокійний відступ
+Remove	Видалити
+Remove\nBackground	Видалити\nфон
+Remove All Animations	Видалити всі анімації
+Remove All Sections	Видалити всі розділи
+Remove Animation	Видалити анімацію
+Remove Background	Видалити фон
+Remove Less (tighter)	Видалити менше (щільніше)
+Remove More (looser)	Видалити більше (вільніше)
+Remove Section	Видалити розділ
+Remove Section & Slides	Видалити розділ і слайди
+Remove Shape	Видалити фігуру
+Remove bullets and numbering	Видалити маркери та нумерацію
+Remove from Quick Access Toolbar	Видалити з панелі швидкого доступу
+Remove from Recent	Видалити з нещодавніх
+Remove stop	Видалити зупинку
+Remove the picture style	Видалити стиль рисунка
+Rename	Перейменувати
+Rename Layout	Перейменувати аркуш
+Rename Section	Перейменувати розділ
+Rename Section…	Перейменувати розділ…
+Rename Slide	Перейменувати слайд
+Render Slide	Візуалізувати слайд
+Reopen	Відкрити знову
+Reorder Animation	Змінити порядок анімації
+Reorder Objects	Змінити порядок об'єктів
+Repeated word	Повторюване слово
+Replace	Замінити
+Replace All	Замінити все
+Replace Font	Замінити шрифт
+Replace Fonts	Замінити шрифти
+Replace Fonts…	Замінити шрифти…
+Replace fractions (1/2) with fraction characters (½)	Замінювати дроби (1/2) символами дробів (½)
+Replace straight quotes with smart quotes	Замінювати прямі лапки на типографські
+Replace text as you type	Замінювати текст під час введення
+Replace with:	Замінити на:
+Replace:	Замінити:
+Replaced {n} occurrence(s).	Замінено: {n}.
+Replaced “{from}” with “{to}”.	“{from}” замінено на “{to}”.
+Replace…	Замінити…
+Reply	Відповісти
+Reply…	Відповісти…
+Report a problem or suggest an idea	Повідомити про проблему або запропонувати ідею
+Rescan Installed Fonts	Повторно сканувати встановлені шрифти
+Reset	Скинути
+Reset 3-D	Скинути 3-W
+Reset Background	Скинути фон
+Reset Crop	Скинути обрізання
+Reset Effects	Скинути ефекти
+Reset Picture	Скинути зображення
+Reset Slide	Скинути слайд
+Reset Slide Background	Скинути фон слайда
+Reset Style	Скинути стиль
+Reset to Defaults	Скинути до типових
+Resize shape to fit text	Змінити розмір фігури під текст
+Resolution	Роздільна здатність
+Resolve	Вирішити
+Resolve Thread	Позначити обговорення як вирішене
+Restore	Відновити
+Resume	Продовжити
+Reuse Slides	Повторне використання слайдів
+Reuse Slides (Keep Source Formatting)…	Повторне використання слайдів (зберегти вихідне форматування)…
+Reuse Slides needs the desktop app	Повторне використання слайдів поки що доступне лише в настільному застосунку
+Reuse Slides…	Повторне використання слайдів…
+Reveal	Відкриття
+Revert	Повернути
+Review	Рецензування
+Revisions	Зміни
+Rewind after Playing	Перемотати на початок після відтворення
+Ribbon Tab	Вкладка стрічки
+Ribbon: Curved and Tilted Down	Стрічка: вигнута і нахилена вниз
+Ribbon: Curved and Tilted Up	Стрічка: вигнута і нахилена вгору
+Ribbon: Left-Right Fold	Стрічка: складання ліворуч-праворуч
+Ribbon: Tilted Down	Стрічка: нахилена вниз
+Ribbon: Tilted Up	Стрічка: нахилена вгору
+Riblet	Ребристий
+Right	Праворуч
+Right Border	Права межа
+Right Brace	Права фігурна дужка
+Right Bracket	Права квадратна дужка
+Right Down	Праворуч вниз
+Right Tab	Права табуляція
+Right Triangle	Прямокутний трикутник
+Right Up	Праворуч вгору
+Right-click any ribbon button to add it.	Клацніть правою кнопкою будь-яку кнопку стрічки, щоб додати її.
+Right-to-Left Text Direction	Напрямок тексту справа наліво
+Ring Inside	Кільце всередину
+Ring Outside	Кільце назовні
+Ripple	Брижі
+Rise Up	Підйом вгору
+Rotate	Повернути
+Rotate Left	Повернути ліворуч
+Rotate Left 90°	Повернути ліворуч на 90°
+Rotate Right	Повернути праворуч
+Rotate Right 90°	Повернути праворуч на 90°
+Rotate all text 270°	Повернути весь текст на 270°
+Rotate all text 90°	Повернути весь текст на 90°
+Rotate with shape	Обертати разом із фігурою
+Rotated, White	Повернутий, білий
+Rotation	Поворот
+Rotation (°):	Поворот (°):
+Rotation {rot}°, brightness {brightness}, contrast {contrast}	Поворот {rot}°, яскравість {brightness}, контраст {contrast}
+Round	Округлений
+Round Dot	Округла крапка
+Rounded	Заокруглений
+Rounded Diagonal Corner, White	Прямокутник з округленим діагональним кутом, білий
+Ruler	Лінійка
+Run program:	Запустити програму:
+S Curve 1	S-подібна крива 1
+S Curve 2	S-подібна крива 2
+Sample deck: Northern Lights	Зразок презентації: Північне сяйво
+Sandstone	Пісковик
+Saturation	Насиченість
+Saturation {n}%	Насиченість {n}%
+Save	Зберегти
+Save As	Зберегти як
+Save As…	Зберегти як…
+Save AutoRecover Information	Зберегти дані автовідновлення
+Save AutoRecover information every	Зберігати дані автовідновлення кожні
+Save as Template…	Зберегти як шаблон…
+Save as type	Тип файлу
+Save to Data	Зберегти в дані
+Save to the page	Зберегти на сторінку
+Saved	Збережено
+Saved {name}	Збережено {name}
+Saved {path}	Збережено: {path}
+Saving a copy needs a file picker, which this window doesn't have.	Для збереження копії потрібне вікно вибору файлу, якого в цьому вікні немає.
+Scale Height	Масштабувати висоту
+Scale Width	Масштабувати ширину
+Scale X	Масштаб X
+Scale Y	Масштаб Y
+Scale height	Масштаб висоти
+Scale height (%):	Масштаб висоти (%):
+Scale width	Масштаб ширини
+Scale width (%):	Масштаб ширини (%):
+Scatter	Точкова
+Scheme name	Назва схеми
+ScreenTip:	Підказка:
+Screenshot	Знімок екрана
+Screenshot (not available yet)	Знімок екрана (ще недоступно)
+Scribble	Штрихи
+Scroll ribbon left	Прокрутити стрічку ліворуч
+Scroll ribbon right	Прокрутити стрічку праворуч
+Scroll: Horizontal	Прокручування: горизонтальне
+Scroll: Vertical	Прокручування: вертикальне
+Search	Пошук
+Search commands	Пошук команд
+Search commands  Ctrl+Shift+P	Пошук команд  Ctrl+Shift+P
+Search commands  ⇧⌘P	Пошук команд  ⇧⌘P
+Search commands…	Пошук команд…
+Search for a file	Пошук файлу
+Search for a word	Пошук слова
+Search for themes and templates	Пошук тем і шаблонів
+Search icons	Пошук піктограм
+Search shortcuts	Пошук скорочень
+Seconds per slide:	Секунд на слайд:
+Seconds per slide: enter {min} to {max}	Секунд на слайд: введіть від {min} до {max}
+Section	Розділ
+Section Header	Заголовок розділу
+Section Zoom	Масштаб розділу
+Seek	Перехід
+Segment Type	Тип сегмента
+Segmented Cycle	Сегментований цикл
+Segmented Pyramid	Сегментована піраміда
+Select	Вибрати
+Select All	Виділити все
+Select All Text	Вибрати весь текст
+Select Cells	Вибрати комірки
+Select None	Зняти вибір
+Select Objects	Вибрати об’єкти
+Select Paragraph	Вибрати абзац
+Select Slide Range	Вибрати діапазон слайдів
+Select Slides	Вибрати слайди
+Select Text	Виділити текст
+Select Word	Виділити слово
+Select a Diagram graphic to edit its text.	Виберіть графічний елемент схеми, щоб змінити його текст.
+Select a chart first.	Спочатку виділіть діаграму.
+Select a picture to rotate it or change brightness and contrast	Виберіть рисунок, щоб повернути його або змінити яскравість і контраст
+Select a shape to format it.	Виберіть фігуру, щоб відформатувати її.
+Select a word on the slide, or type one above.	Виберіть слово на слайді або введіть його вище.
+Select an object on the slide and add an animation from the Animations tab.	Виберіть об’єкт на слайді та додайте анімацію на вкладці «Анімація».
+Selected text	До виділеного тексту
+Selection	Виділення
+Selection\nPane	Область\nвиділення
+Selection Pane…	Область виділення…
+Send\nBackward	Перенести\nназад
+Send Backward	Перенести назад
+Send to Back	На задній план
+Sent to the default printer	Надіслано на принтер за замовчуванням
+Sent to {printer}	Надіслано на {printer}
+Sentence case.	Як у реченні.
+Sepia	Сепія
+Set	Задати
+Set Text	Задати текст
+Set Transparent Color	Встановити прозорий колір
+Set Transparent Color: click the colour in the picture (Esc cancels)	Встановити прозорий колір: клацніть колір у рисунку (Esc скасовує)
+Set Up\nSlide Show	Налаштувати\nпоказ слайдів
+Set Up Show…	Налаштувати показ…
+Set Up Slide Show	Налаштувати показ слайдів
+Set Up Slide Show…	Налаштувати показ слайдів…
+Set Zoom	Задати масштаб
+Set as Default Shape	Установити як фігуру за замовчуванням
+Settings	Налаштування
+Several slides on each page of a PDF	Кілька слайдів на кожній сторінці PDF
+Shading	Затінення
+Shadow	Тінь
+Shape	Фігура
+Shape\nStyles	Стилі\nфігур
+Shape Effects	Ефекти фігури
+Shape Fill	Заливка фігури
+Shape Format	Формат фігури
+Shape Gallery	Галерея фігур
+Shape Outline	Контур фігури
+Shape {n}	Фігура {n}
+Shapes	Фігури
+Share	Поділитися
+Sheet (optional):	Аркуш (необов’язково):
+Shingle	Черепиця
+Show	Показати
+Show\nComments	Показати\nкоментарі
+Show All	Показати все
+Show Media Controls	Показувати елементи керування медіа
+Show Slide	Показати слайд
+Show smart guides	Показувати розумні направляючі
+Show the Start screen when Lámina starts	Показувати початковий екран під час запуску Lámina
+Show thumbnails of recent files	Показувати мініатюри останніх файлів
+Show type	Тип показу
+Show without animation	Показати без анімації
+Show without narration	Показати без озвучення
+Show/Hide	Показати/приховати
+Shred	Подрібнення
+Shrink & Turn	Зменшення і поворот
+Shrink text on overflow	Зменшувати текст, якщо він не вміщується
+Sides	Сторони
+Simple Fill	Проста заливка
+Simple Frame, Black	Проста рамка, чорна
+Simple Frame, White	Проста рамка, біла
+Simple, white	Простий, білий
+Sine Wave	Синусоїда
+Single	Одиничний
+Single Left	Одинарний ліворуч
+Single Right	Одинарний праворуч
+Sink Down	Занурення вниз
+Size	Розмір
+Size & Properties	Розмір і властивості
+Size (% of text):	Розмір (% від тексту):
+Size and Position	Розмір і положення
+Size and Position…	Розмір і положення…
+Size:	Розмір:
+Slant Down	Нахил униз
+Slant Up	Нахил угору
+Slate	Сланець
+Slide	Слайд
+Slide\nMaster	Зразок\nслайдів
+Slide\nNumber	Номер\nслайда
+Slide\nSize	Розмір\nслайда
+Slide\nSorter	Сортувальник\nслайдів
+Slide Image	Зображення слайда
+Slide Master	Зразок слайдів
+Slide Number	Номер слайда
+Slide Show	Показ слайдів
+Slide Size	Розмір слайда
+Slide Sorter	Сортувальник слайдів
+Slide Zoom	Масштаб слайда
+Slide background fill	Заливка фону слайда
+Slide inserted after {slide}	Слайд вставлено після {slide}
+Slide number	Номер слайда
+Slide text	Текст слайда
+Slide timings recorded.	Тривалість слайдів записано.
+Slide title	Заголовок слайда
+Slide {n}	Слайд {n}
+Slide {n} changed	Слайд {n} змінено
+Slide {n} deleted	Слайд {n} видалено
+Slide {n} of {total}	Слайд {n} з {total}
+Slide {n}: {issue}{name}	Слайд {n}: {issue}{name}
+Slide {n}: “{word}”	Слайд {n}: “{word}”
+Slide {slide}   Total {total}	Слайд {slide}   Усього {total}
+Slides	Слайди
+Slides (e.g. 1,3,5):	Слайди (наприклад, 1,3,5):
+Slides Per\nPage: {n}	Слайдів на\nсторінці: {n}
+Slides from Outline	Слайди зі структури
+Slides from Outline…	Слайди зі структури…
+Slides per page	Слайдів на сторінці
+Slides sized for:	Розмір слайдів для:
+Slides:	Слайди:
+Slides: choose a range from 1 to {n}	Слайди: виберіть діапазон від 1 до {n}
+Slide…	Слайд…
+Slope	Схил
+Small	Малий
+Small (640 px wide)	Малий (ширина 640 пікс.)
+Small caps	Малі прописні
+Small checkerboard	Мала шахівниця
+Small confetti	Мале конфетті
+Small grid	Мала сітка
+SmartArt Design	Конструктор SmartArt
+Smiley Face	Усмішка
+Smooth Corners	Згладжені кути
+Smooth Point	Згладжена точка
+Smoothly	Плавно
+Smoothly From Left	Плавно зліва
+Smoothly From Right	Плавно справа
+Snap	Прив'язка
+Snap objects to grid	Прив’язувати об’єкти до сітки
+Snap objects to other objects	Прив’язувати об’єкти до інших об’єктів
+Snip Diagonal Corner, White	Діагональний зрізаний кут, білий
+Soft	М’який
+Soft Edge Oval	Овал з м’якими краями
+Soft Edge Rectangle	Прямокутник з м’якими краями
+Soft Edges	М'які краї
+Soft edge	М’який край
+Soft round	М’яке округлення
+Softmetal	М’який метал
+Solid	Суцільний
+Solid diamond	Суцільний ромб
+Solid fill	Суцільна заливка
+Solid line	Суцільна лінія
+Sound	Звук
+Sound:	Звук:
+Source code	Вихідний код
+Source on GitHub	Джерело на GitHub
+Space	Пробіл
+Spacing	Інтервал
+Spacing (in):	Інтервал (дюйми):
+Spacing (pt):	Інтервал (пункти):
+Spacing after	Інтервал після
+Spacing after must be a number	Інтервал після має бути числом
+Spacing before	Інтервал перед
+Spacing before must be a number	Інтервал перед має бути числом
+Spacing must be from 0 to 22 inches	Інтервал має бути від 0 до 22 дюймів
+Spanish (Mexico)	Іспанська (Мексика)
+Spanish (Spain)	Іспанська (Іспанія)
+Special	Спеціальний
+Special indent must be a number of inches	Спеціальний відступ має бути числом дюймів
+Specify the company	Вкажіть компанію
+Specify the subject	Вкажіть тему
+Speech Bubble: Oval	Виноска-мовлення: овал
+Speech Bubble: Rectangle	Виноска-мовлення: прямокутник
+Speech Bubble: Rectangle with Corners Rounded	Виноска-мовлення: прямокутник із заокругленими кутами
+Spelling	Правопис
+Spelling Dictionary	Словник правопису
+Spelling is checked for languages marked (dictionary).	Правопис перевіряється для мов, позначених (словник).
+Sphere	Сфера
+Spin	Обертання
+Spinner	Спінер
+Spiral Left	Спіраль ліворуч
+Spiral Right	Спіраль праворуч
+Split	Розділення
+Split\nCells	Розділити\nкомірки
+Split Cells	Розділити клітинки
+Spreadsheet file:	Файл електронної таблиці:
+Spring	Пружина
+Square	Квадрат
+Square (1:1)	Квадрат (1:1)
+Square Dot	Квадратна крапка
+Stacked	Накопичена
+Stacked Area	Накопичена площинна
+Stacked Bar	Накопичена лінійчата
+Stacked Column	Накопичена гістограма
+Stacked Line	Накопичена лінійна
+Stacked Venn	Накопичена діаграма Венна
+Stairs Down	Сходи вниз
+Standard (4:3)	Стандартний (4:3)
+Standard Colors	Стандартні кольори
+Star	Зірка
+Star: 10 Points	Зірка: 10 променів
+Star: 12 Points	Зірка: 12 променів
+Star: 16 Points	Зірка: 16 променів
+Star: 24 Points	Зірка: 24 промені
+Star: 32 Points	Зірка: 32 промені
+Star: 4 Points	Зірка: 4 промені
+Star: 5 Points	Зірка: 5 променів
+Star: 6 Points	Зірка: 6 променів
+Star: 7 Points	Зірка: 7 променів
+Star: 8 Points	Зірка: 8 променів
+Stars and Banners	Зірки та стрічки
+Start	Початок
+Start After Previous	Після попереднього
+Start Automatically	Запускати автоматично
+Start On Click	Запускати після клацання
+Start With Previous	Разом із попереднім
+Start at:	Почати з:
+Start from Beginning	Почати з початку
+Start time (s):	Час початку (с):
+Start:	Початок:
+Start: {start}s, End: {end}s	Початок: {start} с, кінець: {end} с
+Starter Templates	Стартові шаблони
+Stealth	Невидимка
+Stealth end	Невидимка, кінець
+Step Up Process	Процес сходинками
+Still opening {name}	Ще відкривається {name}
+Stock	Біржова діаграма
+Stop	Зупинити
+Stop Editing Text	Припинити редагування тексту
+Stop color	Колір зупинки
+Stopped opening {name}	Припинено відкриття {name}
+Straight Point	Пряма точка
+Straight Segment	Прямий сегмент
+Strikethrough	Закреслений
+Strips	Смуги
+Strips In	Смуги всередину
+Strips Out	Смуги назовні
+Style {n}	Стиль {n}
+Subject	Тема
+Subscript	Підрядковий
+Subtle	Тонкий
+Subtle Effect	Тонкий ефект
+Summary Zoom	Масштаб підсумку
+Sun	Сонце
+Sunburst	Сонячний спалах
+Sunrise	Схід сонця
+Sunset	Захід сонця
+Superscript	Надрядковий
+Surface	Поверхня
+Swedish	Шведська
+Switch	Перемикач
+Swivel	Поворот
+Swoosh	Змах
+Symbol	Символ
+System	Системна
+Tab	Табуляція
+Tab stop position (in):	Позиція табуляції (дюйми):
+Tab stops:	Позиції табуляції:
+Table	Таблиця
+Table Design	Конструктор таблиць
+Table Eraser	Гумка таблиці
+Table List	Список таблиць
+Table Style Options	Параметри стилю таблиці
+Table Styles	Стилі таблиць
+Table…	Таблиця…
+Tabs	Табуляція
+Tabs…	Табуляція…
+Tags	Теги
+Target	Мішень
+Task Pane	Область завдань
+Teardrop	Крапля
+Teeter	Гойдання
+Templates	Шаблони
+Terrazzo	Тераццо
+Text	Текст
+Text\nBox	Текстове\nполе
+Text\nPane	Область\nтексту
+Text Box	Текстове поле
+Text Box Margins	Поля текстового поля
+Text Cycle	Текстовий цикл
+Text Direction	Напрямок тексту
+Text Effects	Текстові ефекти
+Text Fill	Заливка тексту
+Text Highlight Color	Колір виділення тексту
+Text Options	Параметри тексту
+Text Outline	Контур тексту
+Text Pane	Область тексту
+Text Shadow	Тінь тексту
+Text Transform	Перетворення тексту
+Text Transparency	Прозорість тексту
+Text above, title at the foot	Текст зверху, заголовок внизу
+Text box:	Текстове поле:
+Text boxes have no picture options	Текстові поля не мають параметрів рисунка
+Text color 2	Колір тексту 2
+Text color 2 Dark	Колір тексту 2, темніший
+Text color 2 Light	Колір тексту 2, світліший
+Text is longer than 400 characters	Текст довший за 400 символів
+Text ruler	Текстова лінійка
+Text/Background - Dark 1	Текст/фон — темний 1
+Text/Background - Dark 2	Текст/фон — темний 2
+Text/Background - Light 1	Текст/фон — світлий 1
+Text/Background - Light 2	Текст/фон — світлий 2
+Text: {text}	Текст: {text}
+That file is empty	Цей файл порожній
+That picture is larger than 32 MB	Цей рисунок більший за 32 МБ
+The Eyedropper takes colours from a slide	Піпетка бере кольори з слайда
+The current slide as a compressed picture	Поточний слайд як стиснутий рисунок
+The current slide as a picture	Поточний слайд як рисунок
+The picture list is invalid	Список рисунків некоректний
+The presentation has no sections. Add one with Home › Section.	У презентації немає розділів. Додайте розділ: Головна › Розділ.
+The presentation keeps its own file	Презентація зберігає власний файл
+The slide titles and bullet text as plain text	Заголовки слайдів і текст маркерів як простий текст
+The slide titles and bullet text for word processors	Заголовки слайдів і текст маркерів для текстових процесорів
+The spelling check is complete. No issues found.	Перевірку правопису завершено. Проблем не знайдено.
+The web build inserts album pictures from data passed to insert.photoAlbum	Веб-версія вставляє рисунки альбому з даних, передані в insert.photoAlbum
+Theme Colors	Кольори теми
+Theme Gallery	Галерея тем
+Themes	Теми
+Themes (whole presentation)	Теми (уся презентація)
+There are no unsaved changes.	Незбережених змін немає.
+There are no unsaved presentations to recover	Немає незбережених презентацій для відновлення
+Thesaurus	Тезаурус
+Thick Matte, Black	Товстий матовий, чорний
+Thick Thin	Товстий-тонкий
+Thin Thick	Тонкий-товстий
+This Document	Цей документ
+This presentation has never been saved.	Цю презентацію ще не збережено.
+This presentation has no custom shows (Slide Show ▸ Custom Slide Show).	У цій презентації немає користувацьких показів (Показ слайдів ▸ Користувацький показ слайдів).
+This presentation has unsaved changes. Revert goes back to the saved file.	У цій презентації є незбережені зміни. «Повернути» повертає до збереженого файлу.
+This slide has no animations	На цьому слайді немає анімацій
+Thought Bubble: Cloud	Виноска-думка: хмара
+Three a page leaves lines for notes	По три на сторінку із лініями для приміток
+Three pt	Три пт
+Through Black	Крізь чорне
+Through Black From Left	Крізь чорне зліва
+Through Black From Right	Крізь чорне справа
+Thumbs up	Великий палець вгору
+Tick at least one slide to insert	Позначте принаймні один слайд для вставлення
+Tight	Щільний
+Tile picture as texture	Мозаїка рисунка як текстура
+Time	Час
+Timer	Таймер
+Timing	Час виконання
+Timing bar {n}	Смуга часу {n}
+Title	Заголовок
+Title Only	Лише заголовок
+Title Slide	Титульний слайд
+Title and Content	Заголовок і вміст
+Title and Vertical Text	Заголовок і вертикальний текст
+Title column beside the text	Стовпець заголовка поруч із текстом
+Titled Matrix	Матриця з заголовком
+To	До
+To Bottom	Донизу
+To Bottom-Left	Донизу ліворуч
+To Bottom-Right	Донизу праворуч
+To Left	Ліворуч
+To Right	Праворуч
+To Top	Догори
+To Top-Left	Догори ліворуч
+To Top-Right	Догори праворуч
+To slide:	До слайда:
+Top	Зверху
+Top Border	Верхня межа
+Top Left	Зверху ліворуч
+Top Left Corner	Лівий верхній кут
+Top Right	Зверху праворуч
+Top bevel	Верхній скіс
+Top left	Угорі ліворуч
+Top right	Угорі праворуч
+Total Row	Рядок підсумків
+Transform	Перетворення
+Transition	Перехід
+Transition Gallery	Галерея переходів
+Transitions	Переходи
+Translate	Перекласти
+Translation needs a language model (not bundled)	Переклад потребує мовної моделі (не входить до комплекту)
+Translucent powder	Напівпрозорий порошок
+Transparency	Прозорість
+Transparent background	Прозорий фон
+Trapezoid	Трапеція
+Trapezoid List	Список трапецій
+Trapezoid: Uneven Sides	Трапеція: нерівні сторони
+Treemap	Деревовидна діаграма
+Trellis	Решітка
+Trend	Тренд
+Triangle	Трикутник
+Trigger	Тригер
+Trim	Обрізати
+Trim Media	Обрізати медіа
+Triple	Потрійна
+Turns	Повороти
+Two Content	Два фрагменти вмісту
+Two pt	Два пт
+Type	Тип
+Type Text	Ввести текст
+Type an equation in linear form (e.g. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).	Введіть рівняння в лінійному вигляді (наприклад, a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).
+Type and organise the diagram's text	Введіть і впорядкуйте текст схеми
+Type the text for the new text box	Введіть текст для нового текстового поля
+Type your text here	Введіть текст тут
+UPPERCASE	ВЕЛИКІ ЛІТЕРИ
+Uncover	Розкриття
+Underline	Підкреслений
+Undo	Скасувати
+Undo levels	Рівні скасування
+Ungroup	Розгрупувати
+Unlock	Розблокувати
+Unsaved presentations are kept so they can be recovered after a crash.	Незбережені презентації зберігаються, щоб їх можна було відновити після збою.
+Up	Угору
+Update	Оновити
+Update automatically	Оновлювати автоматично
+Update from\nSource	Оновити з\nджерела
+Update from Source	Оновити з джерела
+Upward diagonal	Діагональ вгору
+Use Destination Theme	Використати тему призначення
+Use Timings	Використовувати тривалість
+Use the desktop's	Системні
+Use timings, if present	Використовувати тривалість, якщо вона є
+User	Користувач
+Users	Користувачі
+Variant Gallery	Галерея варіантів
+Variants	Варіанти
+Version {version}	Версія {version}
+Version, links and licence.	Версія, посилання та ліцензія.
+Vertical (in):	Вертикально (дюйми):
+Vertical Box List	Вертикальний список блоків
+Vertical Bullet List	Вертикальний маркерований список
+Vertical Figure 8	Вертикальна вісімка
+Vertical In	Вертикально всередину
+Vertical Out	Вертикально назовні
+Vertical Picture List	Вертикальний список рисунків
+Vertical Process	Вертикальний процес
+Vertical Title and Text	Вертикальний заголовок і текст
+Vertical alignment	Вертикальне вирівнювання
+Very Loose	Дуже вільний
+Very Tight	Дуже щільний
+Very loose	Дуже вільний
+Very tight	Дуже щільний
+Video	Відео
+Video from File…	Відео з файлу…
+View	Перегляд
+Volume	Гучність
+Vortex	Вихор
+Warm matte	Теплий матовий
+Warning	Попередження
+Warp	Деформація
+Washout	Вицвіле
+Waterfall	Водоспад
+Wave	Хвиля
+Wave 1	Хвиля 1
+Wave 2	Хвиля 2
+Wave 4	Хвиля 4
+Wavy	Хвилястий
+Weave	Плетіння
+Web (150 ppi): good for web pages and projectors	Веб (150 ppi): добре для веб-сторінок і проекторів
+Web Page or File	Веб-сторінка або файл
+Wedge	Клин
+Weight	Товщина
+Wheel	Колесо
+White	Білий
+White Outline	Білий контур
+White on	Білий на
+Whole presentation	Уся презентація
+Wide	Широкі
+Wide downward diagonal	Широка діагональ вниз
+Wide upward diagonal	Широка діагональ вгору
+Widescreen (13.333x7.5 in)	Широкоформатний (13,333x7,5 дюйма)
+Widescreen (16:9)	Широкоформатний (16:9)
+Width	Ширина
+Width (in):	Ширина (дюйми):
+Width (pixels):	Ширина (пікселі):
+Width ({abbr}):	Ширина ({abbr}):
+Width:	Ширина:
+Width: 	Ширина:
+Width: enter {min} to {max} pixels	Ширина: введіть від {min} до {max} пікселів
+Wind	Вітер
+Window	Вікно
+Window controls	Кнопки вікна
+Window controls:	Кнопки вікна:
+Window title bar	Рядок заголовка вікна
+Wipe	Витирання
+With	Разом
+With Previous	Разом із попереднім
+With:	На:
+Words	Слова
+Wrap Text in Shape	Переносити текст у фігурі
+Wrap text in shape	Переносити текст у фігурі
+X Rotation	Поворот X
+Y Rotation	Поворот Y
+Yellow	Жовтий
+Your changes will be lost if you don't save them.	Ваші зміни буде втрачено, якщо ви їх не збережете.
+Your name (comments)	Ваше ім’я (коментарі)
+Your name (comments):	Ваше ім’я (коментарі):
+Z Rotation	Поворот Z
+Zenith	Зеніт
+Zig zag	Зигзаг
+Zoom	Масштаб
+Zoom In	Збільшити
+Zoom Out	Зменшити
+Zoom and Rotate	Масштаб і поворот
+Zoom level	Рівень масштабу
+Zoom on	Масштаб на
+Zoom to	Масштабувати до
+Zoom…	Масштаб…
+[No Sound]	[Без звуку]
+[Stop Previous Sound]	[Зупинити попередній звук]
+a GIF can have at most {n} slides	GIF може містити не більше {n} слайдів
+a GIF can have at most {n} slides; choose a range	GIF може містити не більше {n} слайдів; виберіть діапазон
+a dictionaries folder	папка словників
+a master needs at least one layout	зразку слайдів потрібен принаймні один макет
+a photo album holds at most 48 pictures or text boxes	фотоальбом може містити не більше 48 рисунків або текстових полів
+a shape in a group can't be merged; ungroup it first	фігуру в групі не можна об’єднати; спочатку розгрупуйте її
+a shape in a group can't have its points edited; ungroup it first	фігуру в групі не можна редагувати за точками; спочатку розгрупуйте її
+a template is not a blank presentation	шаблон не є порожньою презентацією
+a text box needs some text	текстове поле має містити текст
+add at least one picture or text box	додайте принаймні один рисунок або текстове поле
+already at the top level	уже на верхньому рівні
+an outline keeps at least two points	контур має містити принаймні дві точки
+animation preview plays the current slide	попередній перегляд анімації відтворює поточний слайд
+both shapes need connection sites (lines and groups have none)	обидві фігури мають мати точки з’єднання (лінії та групи їх не мають)
+can't be placed: the slide has no size	не можна розмістити: слайд не має розміру
+can't delete the last column	не можна видалити останній стовпець
+can't delete the last row	не можна видалити останній рядок
+can't merge those cells	ці комірки не можна об’єднати
+choose the slides (or sections) to zoom to	виберіть слайди (або розділи), до яких масштабувати
+command `{id}` is not available right now: {reason}	команда `{id}` зараз недоступна: {reason}
+copy applies to slides	копіювання застосовується до слайдів
+copy shapes first to paste them as a picture	спочатку скопіюйте фігури, щоб вставити їх як рисунок
+e.g. 1-3, 5	напр. 1-3, 5
+groups can be nested at most {n} deep	групи можна вкладати щонайбільше на {n} рівнів
+insert failed	вставити не вдалося
+invalid parameters for `{id}`: {reason}	некоректні параметри для `{id}`: {reason}
+key:Backspace	Backspace
+key:Delete	Del
+key:End	End
+key:Enter	Enter
+key:Escape	Esc
+key:Home	Home
+key:PageDown	PgDn
+key:PageUp	PgUp
+key:Space	Пробіл
+lowercase	нижній регістр
+name is empty	назва порожня
+need at least two points	потрібно принаймні дві точки
+no active presentation	немає активної презентації
+no animated GIF on this slide	на цьому слайді немає анімованого GIF
+no audio or video on this slide	на цьому слайді немає звуку чи відео
+no background found: select a picture whose edges show its background	фон не знайдено: виберіть рисунок, краї якого показують фон
+no border to erase there	там немає межі для стирання
+no comments	коментарів немає
+no frame could be decoded there	там не вдалося декодувати жодного кадру
+no handout master	немає зразка роздаткових матеріалів
+no master	немає зразка слайдів
+no matches	збігів немає
+no media	немає медіа
+no more comments	більше коментарів немає
+no notes master	немає зразка приміток
+no poster frame: {e}	немає кадру обкладинки: {e}
+no presentation	немає презентації
+no presentation is open	жодна презентація не відкрита
+no presentation open	жодна презентація не відкрита
+no recovery folder is set	папку відновлення не задано
+no section	немає розділу
+no segment ends at that point	жоден сегмент не закінчується в цій точці
+no shape	немає фігури
+no shapes selected	фігур не вибрано
+no slide	немає слайда
+no slide to mark	немає слайда для позначення
+no slide to preview	немає слайда для попереднього перегляду
+no slides	немає слайдів
+no slides to export (they are all hidden, or the presentation is empty)	немає слайдів для експорту (усі приховано або презентація порожня)
+no such animation	такої анімації немає
+no such cell	такої комірки немає
+no such comment	такого коментаря немає
+no such guide	такої направляючої немає
+no such layout	такого макета немає
+no such line	такої лінії немає
+no such master	такого зразка немає
+no such node	такого вузла немає
+no such path	такого шляху немає
+no such point	такої точки немає
+no such revision	такої зміни немає
+no such section	такого розділу немає
+no such segment	такого сегмента немає
+no such shape	такої фігури немає
+no such slide	такого слайда немає
+no table there	там немає таблиці
+no target shapes selected	цільові фігури не вибрано
+no text box	немає текстового поля
+no text insertion point	немає точки вставлення тексту
+not a Diagram graphic	не графічний елемент схеми
+not a chart	не діаграма
+not a font Lámina can read (or already added)	шрифт, який Lámina не може прочитати (або вже додано)
+not a freeform	не довільна форма
+not a media shape	не медіафігура
+not a table	не таблиця
+not a theme or PowerPoint file	не тема і не файл PowerPoint
+not an animated GIF	не анімований GIF
+not comparing	порівняння не виконується
+not editing text	текст не редагується
+not ink	не рукопис
+nothing above to demote under	немає вище, під чим понизити рівень
+nothing selected	нічого не вибрано
+nothing to draw	нічого малювати
+nothing to group	нічого групувати
+nothing to print: no presentation is open	нічого друкувати: жодна презентація не відкрита
+nothing to redo	немає дій для повторення
+nothing to regroup	нічого перегруповувати
+nothing to undo	немає дій для скасування
+only a segment of a closed outline can be deleted	можна видалити лише сегмент замкненого контуру
+only a shape with an outline has points to edit	точки для редагування має лише фігура з контуром
+only videos have poster frames	кадри обкладинки мають лише відео
+open Slide Master view	відкрийте режим зразка слайдів
+open View ▸ Handout Master first	спочатку відкрийте Вигляд ▸ Зразок роздаткових матеріалів
+open View ▸ Notes Master first	спочатку відкрийте Вигляд ▸ Зразок приміток
+open a presentation first	спочатку відкрийте презентацію
+open the presentation to compare first	спочатку відкрийте презентацію для порівняння
+pick animations with the Animation Painter first	спочатку виберіть анімації за допомогою копіювання анімації
+pick formatting with the Format Painter first	спочатку виберіть форматування за допомогою пензля з форматуванням
+picking a Diagram picture needs the desktop app	вибір рисунка для схеми поки що доступний лише в настільному застосунку
+picture options need a picture background	параметри рисунка потребують фону-рисунка
+place the insertion point in text first	спочатку помістіть точку вставлення в текст
+printing isn't available on the web: export a PDF with file.export and print it	друк у веб-версії недоступний: експортуйте PDF за допомогою file.export і надрукуйте його
+select a Diagram graphic	виберіть графічний елемент схеми
+select a layout in Slide Master view	виберіть макет у режимі зразка слайдів
+select a picture	виберіть рисунок
+select a picture, or pass all: true	виберіть рисунок або передайте all: true
+select a shape	виберіть фігуру
+select a shape with text	виберіть фігуру з текстом
+select a table	виберіть таблицю
+select a text box	виберіть текстове поле
+select a text box on the slide	виберіть текстове поле на слайді
+select an animated shape first	спочатку виберіть анімовану фігуру
+select one shape	виберіть одну фігуру
+select text or a shape	виберіть текст або фігуру
+select two or more objects	виберіть два або більше об’єкти
+select two or more objects on the slide	виберіть два або більше об’єкти на слайді
+select two or more shapes (not lines, groups, tables or charts)	виберіть дві або більше фігури (не лінії, групи, таблиці чи діаграми)
+shape {id} has no animations to copy	фігура {id} не має анімацій для копіювання
+size (pt)	розмір (пт)
+slide background fill applies to shapes and text boxes	заливка фону слайда застосовується до фігур і текстових полів
+slides use this layout	слайди використовують цей макет
+tOGGLE cASE	пЕРЕМКНУТИ рЕГІСТР
+text is longer than 400 characters	текст довший за 400 символів
+that cell isn't merged	ця комірка не об’єднана
+that photo album is no longer in this presentation	цього фотоальбому більше немає в презентації
+that range holds no numbers to chart	у цьому діапазоні немає чисел для діаграми
+that side of the point has no handle	у цієї сторони точки немає маркера
+that spot of the picture is already transparent	ця ділянка рисунка вже прозора
+the album is larger than 64 MB	альбом більший за 64 МБ
+the equation is longer than 2000 characters	рівняння довше за 2000 символів
+the graphic isn't at the top of the slide	графічний елемент не у верхній частині слайда
+the layout it was chosen for was deleted	макет, для якого це вибрано, видалено
+the line doesn't divide any cell	лінія не ділить жодної комірки
+the list is full	список заповнено
+the media data is missing	дані медіа відсутні
+the object is locked	об’єкт заблоковано
+the outline is closed already	контур уже замкнений
+the outline is open already	контур уже відкритий
+the pasted image is empty	вставлене зображення порожнє
+the pasted image is too large	вставлене зображення занадто велике
+the pasted image is {w}×{h} pixels; the limit is 16 megapixels	вставлене зображення має розмір {w}×{h} пікселів; ліміт — 16 мегапікселів
+the picture can't be read	рисунок не вдалося прочитати
+the picture was not inserted	рисунок не вставлено
+the picture's data is missing	дані рисунка відсутні
+the point is not on a selected picture	точка не на вибраному рисунку
+the point is outside the slide	точка за межами слайда
+the presentation has unsaved changes: save it first, or pass {"discard": true} to close it without saving	у презентації є незбережені зміни: спочатку збережіть її або передайте {"discard": true}, щоб закрити без збереження
+the presentation has used every object id and can hold no more	презентація використала всі ідентифікатори об’єктів і більше не може їх містити
+the presentation has {count} slides; “{part}” is outside them	у презентації {count} слайдів; “{part}” поза їх межами
+the processed picture couldn't be stored	оброблений рисунок не вдалося зберегти
+the selection is not in the text	виділення не в тексті
+the shape has no position	фігура не має положення
+the shape has no size of its own	фігура не має власного розміру
+the shape has no text	фігура не має тексту
+the shape is locked	фігуру заблоковано
+the shapes could not be drawn	фігури не вдалося намалювати
+the slide it was chosen for was deleted	слайд, для якого це вибрано, видалено
+the slide list is not shown while editing a master	список слайдів не відображається під час редагування зразка
+the slide master it was chosen for was deleted	зразок слайдів, для якого це вибрано, видалено
+the table is at its {n}-cell limit	таблиця досягла ліміту {n} комірок
+the table is larger than {n} cells; edit refused	таблиця більша за {n} комірок; редагування відмовлено
+the text being edited is gone	текст, що редагувався, зник
+the word isn't there	такого слова немає
+the workbook can't be read: {e}	книгу не вдалося прочитати: {e}
+the workbook has no worksheet	у книзі немає аркуша
+there are no slides to print: every slide in the range is hidden or the range is empty	немає слайдів для друку: усі слайди в діапазоні приховано або діапазон порожній
+there are no values in that range	у цьому діапазоні немає значень
+there was no slide to put it on	не було слайда, на який її можна поставити
+this album holds more than the editor can carry; editing it would delete the rest	цей альбом містить більше, ніж може обробити редактор; редагування видалить решту
+this format isn't available in that language	цей формат недоступний цією мовою
+this object doesn't hold text	цей об’єкт не містить тексту
+this picture's format can't be processed	формат цього рисунка не можна обробити
+this slide is not part of a photo album	цей слайд не є частиною фотоальбому
+too long	занадто довго
+too many guides	забагато направляючих
+transparency needs a solid or picture background	прозорість потребує суцільного фону або фону-рисунка
+unknown effect	невідомий ефект
+unknown layout	невідомий макет
+unknown style	невідомий стиль
+updates are handled by the browser: reload the page	оновлення виконує браузер: перезавантажте сторінку
+{a} and {b}	{a} і {b}
+{a}, {b} and {c}	{a}, {b} і {c}
+{a}, {b}, {c} and {n} more	{a}, {b}, {c} і ще {n}
+{cols}x{rows} Table	Таблиця {cols}x{rows}
+{count} presentations	презентацій: {count}
+{iw}×{ih} pixels is too large; compress the picture first	{iw}×{ih} пікселів — занадто багато; спочатку стисніть рисунок
+{label} hex	{label} (hex)
+{label} must be a number	{label} має бути числом
+{label} value	значення {label}
+{names} aren't installed on this computer. Text that uses them is shown in a similar font.	{names} не встановлено на цьому комп’ютері. Текст, який їх використовує, відображається схожим шрифтом.
+{names} isn't installed on this computer. Text that uses it is shown in a similar font.	{names} не встановлено на цьому комп’ютері. Текст, який його використовує, відображається схожим шрифтом.
+{name}  (dictionary)	{name}  (словник)
+{name} (Body)	{name} (основний текст)
+{name} (Headings)	{name} (заголовки)
+{name} ({n} slides)	{name} ({n} слайдів)
+{name} Slide Master	Зразок слайдів {name}
+{name} color	Колір {name}
+{name} has no audio	{name} не має звуку
+{name} has no slides to reuse	{name} не має слайдів для повторного використання
+{name} has no video	{name} не має відео
+{name} is in a group; ungroup it first to merge it	{name} у групі; спочатку розгрупуйте її, щоб об’єднати
+{name} is larger than 32 MB	{name} більший за 32 МБ
+{name} is not a picture	{name} не є рисунком
+{name} is not a sound file ({ct})	{name} не є звуковим файлом ({ct})
+{name} is not a supported audio file ({ct})	{name} не є підтримуваним аудіофайлом ({ct})
+{name} is not a supported video ({ct})	{name} не є підтримуваним відеофайлом ({ct})
+{name} is password-protected. Lámina can't open password-protected presentations yet.	{name} захищено паролем. Lámina поки що не може відкривати презентації, захищені паролем.
+{name} needs a colour like #RRGGBB.	{name} потребує колір на кшталт #RRGGBB.
+{name} options	Параметри: {name}
+{name} was inserted, but it can't be played ({codec} isn't supported yet)	{name} вставлено, але його не можна відтворити ({codec} поки що не підтримується)
+{name} was inserted, but it can't be played ({e})	{name} вставлено, але його не можна відтворити ({e})
+{name} was inserted, but its video can't be played ({codec} isn't supported yet); only the audio plays	{name} вставлено, але його відео не можна відтворити ({codec} поки що не підтримується); відтворюється лише звук
+{name} was not applied: the presentation it was chosen for is closed	{name} не застосовано: презентацію, для якої це вибрано, закрито
+{name} was not applied: {e}	{name} не застосовано: {e}
+{name}: Lámina can't open this kind of file	{name}: Lámina не може відкрити цей тип файлу
+{name}: not a presentation Lámina can read	{name}: не презентація, яку може прочитати Lámina
+{name}: reading the file stopped unexpectedly	{name}: читання файлу несподівано зупинилося
+{name}: the picture can't be read	{name}: рисунок не вдалося прочитати
+{n} Column	{n} стовпець
+{n} Columns	{n} стовпців
+{n} of {total}	{n} із {total}
+{n} pictures or media files in this presentation couldn't be read and are empty.	{n} рисунків або медіафайлів у цій презентації не вдалося прочитати, тому вони порожні.
+{n} slides at {w}×{h} is too large for a GIF; choose a smaller size or fewer slides	{n} слайдів розміром {w}×{h} занадто великі для GIF; виберіть менший розмір або менше слайдів
+{n} slides in this file couldn't be read and were left out.	{n} слайдів у цьому файлі не вдалося прочитати, тому їх пропущено.
+{n} slides per page	{n} слайдів на сторінці
+{path} was not loaded	{path} не завантажено
+{path} — this file can't be found	{path} — цей файл не знайдено
+{path}: not a regular file	{path}: не звичайний файл
+{r} pt glow	світіння {r} пт
+{r} pt soft edges	м’які краї {r} пт
+{style} - Accent {n}	{style} – акцент {n}
+{tab} (click to change)	{tab} (клацніть, щоб змінити)
+{when} · Resolved	{when} · Вирішено
+“{from}” isn't used explicitly.	“{from}” не використовується явно.
+“{name}” is not available yet.	“{name}” поки що недоступно.
+“{text}” isn't a valid slide range: use numbers and ranges such as 1-3, 5	“{text}” не є правильним діапазоном слайдів: використовуйте числа та діапазони, наприклад 1-3, 5
+■ Stop	■ Зупинити
+▶ Play All	▶ Відтворити все
+▶ Play From	▶ Відтворити з

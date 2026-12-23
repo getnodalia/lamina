@@ -52,7 +52,7 @@ pub(super) fn slide_master(app: &mut SlideApp, ui: &mut Ui) {
         let r = big_button(ui, Icon::Themes, "Themes", true);
         egui::Popup::menu(&r).show(|ui| {
             for th in lamina_model::theme::builtin_themes() {
-                if ui.button(&th.name).clicked() {
+                if ui.button(crate::i18n::t(&th.name)).clicked() {
                     run(app, "design.theme", json!({"name": th.name}));
                 }
             }
@@ -83,7 +83,7 @@ pub(super) fn notes_master(app: &mut SlideApp, ui: &mut Ui) {
             rows(ui, |ui| {
                 for (label, key, k) in col {
                     let mut on = shown(app, k);
-                    if ui.checkbox(&mut on, label).changed() {
+                    if ui.checkbox(&mut on, crate::i18n::t(label)).changed() {
                         run(app, "notes.placeholders", json!({ key: on }));
                     }
                 }
@@ -105,7 +105,13 @@ pub(super) fn handout_master(app: &mut SlideApp, ui: &mut Ui) {
         let r = big_button(ui, Icon::Layout, &crate::i18n::tf("Slides Per\nPage: {n}", &[("n", &app.ui.handout_per_page)]), true);
         egui::Popup::menu(&r).show(|ui| {
             for n in [1u8, 2, 3, 4, 6, 9] {
-                if ui.selectable_label(app.ui.handout_per_page == n, format!("{n} Slide{}", if n == 1 { "" } else { "s" })).clicked() {
+                if ui
+                    .selectable_label(
+                        app.ui.handout_per_page == n,
+                        if n == 1 { crate::i18n::t("1 Slide").to_string() } else { crate::i18n::tf("{n} Slides", &[("n", &n)]) },
+                    )
+                    .clicked()
+                {
                     app.ui.handout_per_page = n;
                 }
             }
@@ -124,7 +130,7 @@ pub(super) fn handout_master(app: &mut SlideApp, ui: &mut Ui) {
                 ("Page Number", "pageNumber", PhType::SlideNum),
             ] {
                 let mut on = shown(app, k);
-                if ui.checkbox(&mut on, label).changed() {
+                if ui.checkbox(&mut on, crate::i18n::t(label)).changed() {
                     run(app, "handout.placeholders", json!({ key: on }));
                 }
             }

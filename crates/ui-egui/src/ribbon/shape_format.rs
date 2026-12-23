@@ -58,7 +58,7 @@ fn warp_tile(ui: &mut Ui, preset: &str, label: &str, selected: bool) -> bool {
         ui.painter().rect_filled(rect, CornerRadius::same(3), t.hover);
     }
     paint_warp_icon(ui.painter(), rect.shrink(4.0), (!preset.is_empty()).then_some(preset), t.text);
-    resp.on_hover_text(label).clicked()
+    resp.on_hover_text(crate::i18n::t(label)).clicked()
 }
 
 /// The preset's guides, or two straight lines for No Transform.
@@ -255,7 +255,7 @@ fn smooth_corners_row(app: &mut SlideApp, ui: &mut egui::Ui) {
     ui.horizontal(|ui| {
         let label = ui.label(crate::i18n::t("Smooth Corners"));
         let mut pct = state.1;
-        let resp = ui.add_enabled(usable, egui::Slider::new(&mut pct, 0.0..=100.0).suffix("%").integer()).labelled_by(label.id);
+        let resp = ui.add_enabled(usable, nodalia_theme::slider::Slider::new(&mut pct, 0.0..=100.0).suffix("%").integer()).labelled_by(label.id);
         let resp = if usable { resp } else { resp.on_disabled_hover_text(crate::i18n::t("For rectangles and rounded rectangles")) };
         if resp.changed() {
             state.1 = pct;

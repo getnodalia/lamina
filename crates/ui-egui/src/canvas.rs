@@ -113,7 +113,7 @@ fn wheel_navigation(app: &mut SlideApp, ui: &mut Ui, carry_id: egui::Id, doc_uid
 
 fn empty_deck_prompt(app: &mut SlideApp, ui: &mut Ui, avail: Rect, t: &Tokens) {
     let resp = ui.allocate_rect(avail, Sense::click());
-    ui.painter().text(avail.center(), Align2::CENTER_CENTER, "Click to add first slide", theme::font(22.0), t.text_dim);
+    ui.painter().text(avail.center(), Align2::CENTER_CENTER, crate::i18n::t("Click to add first slide"), theme::font(22.0), t.text_dim);
     if resp.clicked() {
         let _ = app.run("slide.new", json!({"layout": "title"}));
     }
@@ -226,7 +226,7 @@ pub fn show(app: &mut SlideApp, ui: &mut Ui) {
     if (resp.hovered() || on_bar) && !zooming {
         if overflow != egui::Vec2::ZERO {
             offset -= wheel;
-        } else {
+        } else if app.ui.wheel_turns_slides {
             wheel_navigation(app, ui, carry_id, doc_uid);
         }
     }

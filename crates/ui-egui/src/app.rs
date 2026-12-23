@@ -2,9 +2,7 @@ use super::clock::{monotonic_secs, now_ms};
 use super::desktop_theme;
 use super::ime_hooks::ime_in_ui_pass_key;
 use super::services::{InboxEvent, Services};
-use super::state::{
-    FilePlace, FilePurpose, ImeDescriptorKey, ImeDestination, ImeTerminalStamp, LocatedPlace, RECENT_MAX, UiState, ViewMode, WindowControls,
-};
+use super::state::{FilePlace, FilePurpose, ImeDescriptorKey, ImeDestination, ImeTerminalStamp, LocatedPlace, UiState, ViewMode, WindowControls};
 #[cfg(not(target_arch = "wasm32"))]
 use super::updates_ui;
 use super::{
@@ -167,7 +165,7 @@ impl SlideApp {
     pub fn fresh_status(&mut self) -> Option<String> {
         let (msg, at) = self.status.clone()?;
         if now_ms() - at < STATUS_LINGER_MS {
-            Some(crate::i18n::t(&msg).to_string())
+            Some(crate::i18n::message(&msg))
         } else {
             self.status = None;
             None

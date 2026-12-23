@@ -11,6 +11,7 @@ default-run = "lamina"
 workspace = true
 
 [dependencies]
+nodalia-region.workspace = true
 nodalia-open = { workspace = true }
 lamina-engine = { workspace = true }
 lamina-ui-egui = { workspace = true }

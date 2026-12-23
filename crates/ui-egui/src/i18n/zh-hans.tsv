@@ -1,0 +1,2634 @@
+# Simplified Chinese (zh-hans) interface catalog. Format: english<TAB>translation, \n \t \\ are escapes.
+# Written from the meaning of the English source; product and technology names stay as they are.
+#
+   Height	高度
+   Width	宽度
+  Fixed date (empty = update automatically):	固定日期（留空则自动更新）：
+  Footer text:	页脚文字：
+  Format:	格式：
+ (Repaired)	（已修复）
+ (centre)	（居中）
+ (not checked)	（未选中）
+ (notes)	（备注）
+ above centre	居中上方
+ below centre	居中下方
+ left of centre	居中左侧
+ right of centre	居中右侧
+ — Edited	— 已编辑
+"Not Allowed" Symbol	“禁止”符号
+(missing)	（缺失）
+(no spelling suggestions)	（无拼写建议）
+(no title)	（无标题）
+(none)	（无）
++ Add	+ 添加
++ New Comment	+ 新建批注
++ New Slide	+ 新建幻灯片
++ Row	+ 行
++ Series	+ 系列
+1 Spoke	1 轮辐
+1 picture or media file in this presentation couldn't be read and is empty.	演示文稿中有 1 张图片或媒体文件无法读取，已留空。
+1 slide in this file couldn't be read and was left out.	此文件中有 1 张幻灯片无法读取，已被省略。
+100% Stacked Bar	百分比堆积条形图
+100% Stacked Column	百分比堆积柱形图
+2 Spokes	2 轮辐
+3 Spokes	3 轮辐
+3-D Format	三维格式
+3-D Rotation	三维旋转
+35mm Slides	35 毫米幻灯片
+4 Point Star	4 点星形
+4 Spokes	4 轮辐
+5 Point Star	5 点星形
+6 Point Star	6 点星形
+8 Point Star	8 点星形
+8 Spokes	8 轮辐
+A fixed copy that keeps its layout on any device	在任何设备上都能保持版式的固定副本
+A photo album holds at most 48 pictures or text boxes	相册最多只能容纳 48 张图片或文本框
+A3 Paper (297x420 mm)	A3 纸张（297×420 毫米）
+A4 Paper (210x297 mm)	A4 纸张（210×297 毫米）
+AI assistant	AI 助手
+ALL pictures black and white	所有图片均为黑白
+About	关于
+About this copy	关于此副本
+Accent 1	强调文字颜色 1
+Accent 2	强调文字颜色 2
+Accent 3	强调文字颜色 3
+Accent 4	强调文字颜色 4
+Accent 5	强调文字颜色 5
+Accent 6	强调文字颜色 6
+Accent Process	强调过程
+Accent color 1	强调色 1
+Accent color 1 Dark	强调色 1 深色
+Accent color 1 Light	强调色 1 浅色
+Accent color 2	强调色 2
+Accent color 2 Dark	强调色 2 深色
+Accent color 2 Light	强调色 2 浅色
+Accent color 3	强调色 3
+Accent color 3 Dark	强调色 3 深色
+Accent color 3 Light	强调色 3 浅色
+Accent color 4	强调色 4
+Accent color 4 Dark	强调色 4 深色
+Accent color 4 Light	强调色 4 浅色
+Accent color 5	强调色 5
+Accent color 5 Dark	强调色 5 深色
+Accent color 5 Light	强调色 5 浅色
+Accent color 6	强调色 6
+Accent color 6 Dark	强调色 6 深色
+Accent color 6 Light	强调色 6 浅色
+Accept	接受
+Accept\nAll	接受\n全部
+Accept All ({n})	全部接受（{n}）
+Accept Revision	接受修订
+Accessibility Checker	无障碍检查器
+Account	账户
+Across	横跨
+Action	操作
+Action Button: Custom	动作按钮：自定义
+Action Button: Document	动作按钮：文档
+Action Button: Get Information	动作按钮：获取信息
+Action Button: Go Back	动作按钮：后退
+Action Button: Go Back or Previous	动作按钮：后退或上一项
+Action Button: Go Forward or Next	动作按钮：前进或下一项
+Action Button: Go Home	动作按钮：主页
+Action Button: Go to Beginning	动作按钮：转到开头
+Action Button: Go to End	动作按钮：转到结尾
+Action Button: Help	动作按钮：帮助
+Action Button: Sound	动作按钮：声音
+Action Button: Video	动作按钮：视频
+Action Button: {kind}	动作按钮：{kind}
+Action Buttons	动作按钮
+Action Settings	动作设置
+Action Settings…	动作设置…
+Action on click	单击时的动作
+Action on mouse over	鼠标悬停时的动作
+Add	添加
+Add\nAnimation	添加\n动画
+Add Animation	添加动画
+Add Assistant	添加助手
+Add Font	添加字体
+Add Guide	添加参考线
+Add Horizontal Guide	添加水平参考线
+Add Pictures…	添加图片…
+Add Point	添加点
+Add Section	添加节
+Add Shape	添加形状
+Add Shape Above	在上方添加形状
+Add Shape After	在后面添加形状
+Add Shape Before	在前面添加形状
+Add Shape Below	在下方添加形状
+Add Vertical Guide	添加垂直参考线
+Add a category	添加类别
+Add a picture or a text box first	请先添加图片或文本框
+Add a tag	添加标记
+Add a title	添加标题
+Add a title with a picture or some text to get layout ideas.	添加图片或文字即可获得版式建议。
+Add an author	添加作者
+Add comments	添加批注
+Add to Dictionary	添加到词典
+Add to Quick Access Toolbar	添加到快速访问工具栏
+Address:	地址：
+Adjust Shape	调整形状
+Advanced	高级
+After	之后
+After Previous	在上一项之后
+After text	文本之后
+After:	段后：
+Airplane	飞机
+Album theme	相册主题
+Alert	警报
+Align	对齐
+Align Bottom	底对齐
+Align Cell Text	对齐单元格文本
+Align Center	居中对齐
+Align Left	左对齐
+Align Middle	垂直居中
+Align Right	右对齐
+Align Selected Objects	对齐所选对象
+Align Text	对齐文本
+Align Top	顶对齐
+Align text to the bottom of the cell	将文本对齐到单元格底部
+Align text to the center of the cell	将文本对齐到单元格中部
+Align text to the top of the cell	将文本对齐到单元格顶部
+Align to Slide	对齐到幻灯片
+Alignment	对齐方式
+Alignment:	对齐方式：
+All	全部
+All Borders	所有框线
+All caps	全部大写
+All slides	所有幻灯片
+All slides on	所有幻灯片上：
+All themes	所有主题
+Alt\nText	替代\n文字
+Alt Text	替换文字
+Alt text	替代文字
+Angle	角度
+Animated GIF (.gif)	动画 GIF (.gif)
+Animation\nPainter	动画\n刷
+Animation\nPane	动画\n窗格
+Animation Gallery	动画库
+Animation Painter	动画刷
+Animation Painter (double-click to keep it on)	动画刷（双击可保持开启）
+Animation Pane	动画窗格
+Animation Styles	动画样式
+Animations	动画
+Animations on Slide	幻灯片上的动画
+Appear	出现
+Applies to this presentation's theme colours.	应用于此演示文稿的主题颜色。
+Apply	应用
+Apply\nTo All	应用\n到全部
+Apply Animation	应用动画
+Apply Design Idea	应用设计创意
+Apply To All	应用到全部
+Apply only to this picture	仅应用于此图片
+Apply to All	应用到全部
+Apply to:	应用于：
+Arc	弧形
+Arch Down	下弯弧
+Arch Down Pour	下弧形倾注
+Arch Up	上弯弧
+Arch Up Pour	上弧形倾注
+Arcs	弧形
+Area	面积
+Arrange	排列
+Arrow	箭头
+Arrow at end	终点箭头
+Arrow at start	起点箭头
+Arrow down	下箭头
+Arrow left	左箭头
+Arrow right	右箭头
+Arrow up	上箭头
+Arrow: Bent	箭头：肘形
+Arrow: Bent-Up	箭头：上弯
+Arrow: Chevron	箭头：V 形
+Arrow: Circular	箭头：环形
+Arrow: Circular Counter-clockwise	箭头：逆时针环形
+Arrow: Circular Two-headed	箭头：双向环形
+Arrow: Curved Down	箭头：下弯曲
+Arrow: Curved Left	箭头：左弯曲
+Arrow: Curved Right	箭头：右弯曲
+Arrow: Curved Up	箭头：上弯曲
+Arrow: Down	箭头：下
+Arrow: Left	箭头：左
+Arrow: Left-Right	箭头：左右
+Arrow: Left-Right-Up	箭头：左右上
+Arrow: Left-Up	箭头：左上
+Arrow: Notched Right	箭头：缺口右箭头
+Arrow: Pentagon	箭头：五边形
+Arrow: Quad	箭头：四向
+Arrow: Right	箭头：右
+Arrow: Striped Right	箭头：条纹右箭头
+Arrow: Swoosh	箭头：迅捷
+Arrow: U-Turn	箭头：U 形转弯
+Arrow: Up	箭头：上
+Arrow: Up-Down	箭头：上下
+ArrowLeft	左方向键
+ArrowRight	右方向键
+Arrows	箭头
+Arrows at both ends	两端都有箭头
+Art deco	装饰艺术
+Artistic\nEffects	艺术效果
+Artistic Effects	艺术效果
+As One Object	作为一个对象
+As:	作为：
+Assistant	助手
+At	于
+Attachment	附件
+Audio from File…	文件中的音频…
+Author	作者
+AutoCorrect	自动更正
+AutoCorrect Options	自动更正选项
+AutoCorrect Options…	自动更正选项…
+AutoCorrect as you type	键入时自动更正
+Autofit	自动调整
+Automatic	自动
+Automatic bulleted and numbered lists	自动项目符号和编号列表
+Available formats:	可用格式：
+Award	奖项
+B4 (ISO) Paper (250x353 mm)	B4 (ISO) 纸张（250×353 毫米）
+B5 (ISO) Paper (176x250 mm)	B5 (ISO) 纸张（176×250 毫米）
+Back	返回
+Back 0.25 seconds	后退 0.25 秒
+Background	背景
+Background\nStyles	背景\n样式
+Backspace	Backspace
+Balanced	平衡
+Banded Columns	镶边列
+Banded Rows	镶边行
+Banner	横幅
+Bar chart	条形图
+Baseline	基线
+Basic Bending Process	基本弯曲流程
+Basic Block List	基本块列表
+Basic Chevron Process	基本 V 形流程
+Basic Cycle	基本循环
+Basic List	基本列表
+Basic Matrix	基本矩阵
+Basic Pie	基本饼图
+Basic Process	基本流程
+Basic Pyramid	基本棱锥图
+Basic Radial	基本射线图
+Basic Shapes	基本形状
+Basic Target	基本靶形
+Basic Timeline	基本时间线
+Basic Venn	基本维恩图
+Bean	豆形
+Before text	文本之前
+Begin arrow	起点箭头
+Begin size	起点箭头大小
+Bell	铃铛
+Berry	浆果
+Bevel	斜角
+Bevel Perspective	斜面透视
+Bevel Rectangle	斜角矩形
+Beveled Matte, White	白色哑光斜面
+Beveled Oval, Black	黑色斜面椭圆
+Black	黑色
+Black Pen	黑色画笔
+Black and White	黑白
+Black and White: 25%	黑白：25%
+Black and White: 50%	黑白：50%
+Black and White: 75%	黑白：75%
+Black on	黑色背景上
+Blank	空白
+Blank Presentation	空白演示文稿
+Blinds	百叶窗
+Block Arc	块状弧形
+Block Arrows	块状箭头
+Block Cycle	块循环
+Blue	蓝色
+Blue Pen	蓝色画笔
+Blueprint	蓝图
+Blur	模糊
+Body	正文
+Body font	正文字体
+Body sample  {font}	正文示例  {font}
+Body:	正文：
+Bold	加粗
+Bold Flash	加粗闪光
+Bolt	闪电
+Bookmark	书签
+Borders	边框
+Botanica	植物
+Both	两者
+Bottom	底部
+Bottom Border	下框线
+Bottom Left	左下
+Bottom Right	右下
+Bottom bevel	底部斜面
+Bottom left	左下
+Bottom right	右下
+Bottom shadow	底部阴影
+Bounce	弹跳
+Bounce Left	向左弹跳
+Bounce Right	向右弹跳
+Box	方框
+Box In	框入
+Box Out	框出
+Box and Whisker	盒形和须形图
+Brick Scene	砖块场景
+Briefcase	公文包
+Bright room	明亮房间
+Brightness	亮度
+Brightness {n}%	亮度 {n}%
+Bring\nForward	上移\n一层
+Bring Forward	上移一层
+Bring to Front	置于顶层
+Browse	浏览
+Browse for Themes needs the desktop app for now	目前浏览主题需要使用桌面应用
+Browse for Themes…	浏览主题…
+Browsed at a kiosk (full screen)	在展台上浏览（全屏）
+Browsed by an individual (window)	由个人浏览（窗口）
+Bubble	气泡
+Building	建筑
+Bullet	项目符号
+Bulleted	项目符号
+Bullets	项目符号
+Bullets and Numbering	项目符号和编号
+Bullets and Numbering…	项目符号和编号…
+Button	按钮
+Button Pour	按钮倾注
+By	按
+By Paragraph	按段落
+Calendar	日历
+Callout: Bent Line	标注：弯曲线
+Callout: Bent Line with Accent Bar	标注：带强调条的弯曲线
+Callout: Bent Line with Border and Accent Bar	标注：带边框和强调条的弯曲线
+Callout: Bent Line with No Border	标注：无边框的弯曲线
+Callout: Double Bent Line	标注：双弯曲线
+Callout: Double Bent Line with Accent Bar	标注：带强调条的双弯曲线
+Callout: Double Bent Line with Border and Accent Bar	标注：带边框和强调条的双弯曲线
+Callout: Double Bent Line with No Border	标注：无边框的双弯曲线
+Callout: Down Arrow	标注：下箭头
+Callout: Left Arrow	标注：左箭头
+Callout: Left-Right Arrow	标注：左右箭头
+Callout: Line	标注：线条
+Callout: Line with Accent Bar	标注：带强调条的线条
+Callout: Line with Border and Accent Bar	标注：带边框和强调条的线条
+Callout: Line with No Border	标注：无边框的线条
+Callout: Quad Arrow	标注：四向箭头
+Callout: Right Arrow	标注：右箭头
+Callout: Up Arrow	标注：上箭头
+Callout: Up-Down Arrow	标注：上下箭头
+Callouts	标注
+Cameo	浮雕
+Camera	相机
+Camera capture is not available yet	暂不支持相机捕获
+Can Down	圆柱体向下
+Can Up	圆柱体向上
+Cancel	取消
+Cap type	端点类型
+Capitalize Each Word	每个单词首字母大写
+Capitalize first letter of sentences	句首字母大写
+Capitalize names of days	星期名称首字母大写
+Caps	端点
+Captions under pictures	图片下方的题注
+Cartoon	卡通
+Cascade Down	向下级联
+Cascade Up	向上级联
+Categories	类别
+Cell Margins	单元格边距
+Center	居中
+Center Shadow Rectangle	居中阴影矩形
+Center Tab	居中制表位
+Centered	居中
+Centered shadow	居中阴影
+Centimeters	厘米
+Centred title over the text	标题居中于文字上方
+Change\nChart Type	更改\n图表类型
+Change Case	更改大小写
+Change Chart Type	更改图表类型
+Change Colors	更改颜色
+Change File Type	更改文件类型
+Change Layout	更改布局
+Change Picture	更改图片
+Change Picture…	更改图片…
+Change Shape	更改形状
+Change Spelling	更改拼写
+Change to:	更改为：
+Character Spacing	字符间距
+Character spacing must be a number	字符间距必须是数字
+Characters	字符
+Chart	图表
+Chart Data	图表数据
+Chart Design	图表设计
+Chart Elements	图表元素
+Chart Marker: Cross Lines	图表标记：交叉线
+Chart Marker: Plus Lines	图表标记：加号线
+Chart Marker: Star Lines	图表标记：星形线
+Chart cell	图表单元格
+Chart from Spreadsheet	从电子表格创建图表
+Chart from Spreadsheet…	从电子表格创建图表…
+Chart type:	图表类型：
+Charts	图表
+Chart…	图表…
+Check	检查
+Check\nAccessibility	检查\n辅助功能
+Check Accessibility	检查辅助功能
+Check Design	检查设计
+Check circle	勾号圆圈
+Check for Issues	检查问题
+Check for Updates…	检查更新…
+Check for updates…	检查更新…
+Checkerboard	棋盘
+Chevron	V 形
+Chilly	寒冷
+Choose a Diagram Graphic	选择图示图形
+Choose a body font.	请选择正文字体。
+Choose a font	选择字体
+Choose a heading font.	请选择标题字体。
+Choose a slide to show it, or press G to return.	选择一张幻灯片进行显示，或按 G 返回。
+Choose a spreadsheet file first.	请先选择电子表格文件。
+Choose where to save	选择保存位置
+Choose…	选择…
+Choosing a presentation to reuse needs the desktop app	选择要重用的演示文稿需要使用桌面应用
+Choosing a sound file needs the desktop app	选择声音文件需要使用桌面应用
+Chord	弦形
+Circle	圆形
+Circle In	圆形 向内
+Circle Out	圆形 向外
+Circle Pour	圆形倾注
+Clapperboard	场记板
+Classic	经典
+Clear	清除
+Clear All	全部清除
+Clear All Formatting	清除所有格式
+Clear material	清晰材质
+Clear the tab at {pos}"	清除位于 {pos}" 的制表位
+Clear thumbnail cache	清除缩略图缓存
+Click a colour in the picture to make it transparent	单击图片中的颜色使其透明
+Click a symbol to insert it at the insertion point.	单击符号即可将其插入到插入点处。
+Click icon to add chart	单击图标以添加图表
+Click icon to add diagram	单击图标以添加图示
+Click icon to add media	单击图标以添加媒体
+Click icon to add picture	单击图标以添加图片
+Click icon to add table	单击图标以添加表格
+Click the preview to zoom.	单击预览以缩放。
+Click the slide to take the colour under the pointer	单击幻灯片以获取指针下方的颜色
+Click the slide to zoom in. Esc cancels.	单击幻灯片以放大。按 Esc 取消。
+Click to add first slide	单击添加第一张幻灯片
+Click to add notes	单击添加备注
+Click to add subtitle	单击添加副标题
+Click to add text	单击以添加文字
+Click to add title	单击添加标题
+Click to change this one; Shift-click to change all	单击以更改此项；按住 Shift 并单击以更改全部
+Clipboard	剪贴板
+Clock	时钟
+Clockwise	顺时针
+Close	关闭
+Close\nMaster View	关闭\n母版视图
+Close Master View	关闭母版视图
+Close Path	闭合路径
+Close window	关闭窗口
+Cloud	云形
+Clustered Bar	簇状条形图
+Clustered Column	簇状柱形图
+Collapse	折叠
+Collapse the Ribbon	折叠功能区
+Collated	逐份打印
+Color At	取色位置
+Color Pulse	颜色脉冲
+Colorful	彩色
+Colorful Range - Accent Colors 2 to 3	彩色范围 - 强调文字颜色 2 至 3
+Colorful Range - Accent Colors 3 to 4	彩色范围 - 强调文字颜色 3 至 4
+Colorful Range - Accent Colors 4 to 5	彩色范围 - 强调文字颜色 4 至 5
+Colorful Range - Accent Colors 5 to 6	彩色范围 - 强调文字颜色 5 至 6
+Colors	颜色
+Column chart	柱形图
+Columns	分栏
+Columns…	分栏…
+Comb	梳齿
+Combo	组合
+Command Palette	命令面板
+Comment	批注
+Comments	批注
+Commit Composition	确认输入
+Communication	通信
+Community Links	社区链接
+Company	公司
+Compare	比较
+Compare needs the desktop app for now	目前比较需要使用桌面应用
+Compare this presentation with a revised copy from Review › Compare.	请在“审阅 › 比较”中将此演示文稿与修订副本进行比较。
+Compared with {name}	与 {name} 比较
+Compare…	比较…
+Comparison	比较
+Compass	指南针
+Complementary Color	互补色
+Compose Text	撰写文本
+Compound Frame, Black	复合框架，黑色
+Compound type	复合线型
+Compress	压缩
+Compress Pictures	压缩图片
+Compressed {n} picture(s): {before} KB → {after} KB	已压缩 {n} 张图片：{before} KB → {after} KB
+Compression options	压缩选项
+Connect Shapes	连接形状
+Connection Sites	连接点
+Connector: Curved	连接符：曲线
+Connector: Elbow	连接符：肘形
+Connector: Elbow (one bend)	连接符：肘形（单折弯）
+Content	内容
+Content with Caption	带题注的内容
+Continuous Block Process	连续块状流程
+Continuous Cycle	连续循环
+Contour	轮廓
+Contract	收缩
+Contrast	对比度
+Contrast {n}%	对比度 {n}%
+Contrasting	对比
+Convert	转换
+Convert to Diagram	转换为图示
+Convert to Shapes	转换为形状
+Convert to Text	转换为文本
+Convex	凸起
+Conveyor	传送带
+Cool slant	冷色倾斜
+Copied the path	已复制路径
+Copies:	份数：
+Copy	复制
+Copy path	复制路径
+Coral Reef	珊瑚礁
+Corner Point	角点
+Corner Tabs: Quarter Circles	角标：四分之一圆
+Corner Tabs: Squares	角标：方形
+Corner Tabs: Triangles	角标：三角形
+Correct TWo INitial CApitals	更正前两个字母连续大写
+Correct accidental use of cAPS LOCK key	纠正误按 cAPS LOCK 键的情况
+Corrections	更正
+Couldn't create a private print preview: {e}	无法创建私人打印预览：{e}
+Couldn't save AutoRecover information: {e}	无法保存自动恢复信息：{e}
+Couldn't save {name}: {e}	无法保存{name}：{e}
+Counterclockwise	逆时针
+Cover	封面
+Create	创建
+Create Handouts	创建讲义
+Create New Theme Colors	新建主题颜色
+Create New Theme Fonts	新建主题字体
+Create PDF	创建 PDF
+Create PDF Document	创建 PDF 文档
+Create a PDF Document	创建 PDF 文档
+Crescent Moon	月牙形
+Crisp	清晰
+Crop	裁剪
+Crop 10% each side	每边裁剪 10%
+Crop 20% each side	每边裁剪 20%
+Crop to Shape	裁剪为形状
+Cross	十字形
+Crush	挤压
+Cube	立方体
+Currency	货币
+Curtains	帷幕
+Curve	曲线
+Curve Down	向下弯曲
+Curve Up	向上弯曲
+Curved Segment	弧形线段
+Curved Square	弯曲方形
+Custom	自定义
+Custom\nShow	自定义\n放映
+Custom Path	自定义路径
+Custom Range	自定义范围
+Custom Show	自定义放映
+Custom Show 1	自定义放映 1
+Custom Shows	自定义放映
+Custom Show…	自定义放映…
+Custom Slide Show	自定义幻灯片放映
+Custom character:	自定义字符：
+Custom width	自定义宽度
+Customize Colors…	自定义颜色…
+Customize Fonts…	自定义字体…
+Customize Quick Access Toolbar	自定义快速访问工具栏
+Cut	剪切
+Cutout	剪纸
+Cycle	循环
+Cycle Matrix	循环矩阵
+Cylinder	圆柱体
+Dark	深色
+Dark\nMode	深色\n模式
+Dark Blue	深蓝
+Dark Mode	深色模式
+Dark Red	深红
+Dark Style 1	深色样式 1
+Dark downward diagonal	深色下对角线
+Dark horizontal	深色水平线
+Dark upward diagonal	深色上对角线
+Dark vertical	深色垂直线
+Darken	变暗
+Darker 10%	深色 10%
+Darker 15%	深色 15%
+Darker 25%	深色 25%
+Darker 35%	深色 35%
+Darker 5%	深色 5%
+Darker 50%	深色 50%
+Darker 75%	深色 75%
+Darker 90%	深色 90%
+Dash	短划线
+Dash Dot	短划线点
+Dashed downward diagonal	虚线下对角线
+Dashed horizontal	虚线水平线
+Dashed upward diagonal	虚线上对角线
+Dashed vertical	虚线垂直线
+Dashes	虚线
+Date	日期
+Date &\nTime	日期和\n时间
+Date & Time	日期和时间
+Date and Time	日期和时间
+Date and time	日期和时间
+Decagon	十边形
+Decaying Wave	衰减波形
+Decimal Tab	小数点对齐制表位
+Decorative Text	装饰文字
+Decorative Text style {n}	装饰文字样式 {n}
+Decrease Font Size	缩小字号
+Decrease List Level	降低列表级别
+Decrease {label}	减小{label}
+Default Printer	默认打印机
+Default tab stops (in):	默认制表位（英寸）：
+Deflate	收缩
+Deflate Bottom	底部收缩
+Deflate Inflate	收缩膨胀
+Deflate Inflate Deflate	收缩膨胀收缩
+Deflate Top	顶部收缩
+Delay	延迟
+Delay:	延迟：
+Delete	删除
+Delete Columns	删除列
+Delete Comment	删除批注
+Delete Guide	删除参考线
+Delete Layout	删除布局
+Delete Point	删除点
+Delete Repeated Word	删除重复的单词
+Delete Rows	删除行
+Delete Segment	删除线段
+Delete Slide	删除幻灯片
+Delete Surrounding Text	删除周围文本
+Delete Table	删除表格
+Delete Text	删除文本
+Delete cropped areas of pictures	删除图片的裁剪区域
+Demote	降级
+Depth	深度
+Desaturate	去色
+Deselect	取消选择
+Design	设计
+Design\nIdeas	设计\n创意
+Design Ideas	设计创意
+Diagonal Down Border	斜下框线
+Diagonal Down Right	右下对角线
+Diagonal Stripe	对角条纹
+Diagonal Up Border	斜上框线
+Diagonal Up Right	右上对角线
+Diagonal brick	对角砖纹
+Diagonal cross	对角交叉
+Diagram	图示
+Diagram Design	图示设计
+Diagram Styles	图示样式
+Diagram items	图示项
+Diagram text	图示文本
+Diamond	菱形
+Diamond In	菱形 向内
+Diamond Out	菱形 向外
+Diamonds From Bottom	菱形 自底部
+Diamonds From Left	菱形 自左侧
+Diamonds From Right	菱形 自右侧
+Diamonds From Top	菱形 自顶部
+Dictionary: {name}	词典：{name}
+Direction	方向
+Disappear	消失
+Discard Recovered Presentations	放弃已恢复的演示文稿
+Display	显示
+Display drawing guides on screen	在屏幕上显示绘图参考线
+Display grid on screen	在屏幕上显示网格
+Display theme	显示主题
+Display theme:	显示主题：
+Dissolve	溶解
+Dissolve In	溶解 进入
+Dissolve Out	溶解 退出
+Distance	距离
+Distance from ground	离地距离
+Distribute	分布
+Distribute Columns	平均分布各列
+Distribute Horizontally	水平分布
+Distribute Rows	平均分布各行
+Distribute Vertically	垂直分布
+Distributed	分散对齐
+Division Sign	除号
+Divot	凹坑
+Dk edge	深边缘
+Do not Autofit	不自动调整
+Do not check spelling or grammar	不检查拼写或语法
+Do you want to save the changes you made to {what}?	要保存对 {what} 所做的更改吗？
+Do you want to save the changes you made to “{name}”?	要存储对“{name}”所做的更改吗？
+Document	文档
+Dodecagon	十二边形
+Don't Save	不保存
+Don't show on title slide	不在标题幻灯片上显示
+Done	完成
+Donut	圆环
+Doors	门
+Dot	点
+Dotted	点线
+Dotted diamond	点状菱形
+Dotted grid	点状网格
+Double	双线
+Double Brace	双大括号
+Double Bracket	双中括号
+Double Frame, Black	双框架，黑色
+Double Left	双向左
+Double Right	双向右
+Double Wave	双波形
+Double Wave 1	双波形 1
+Doughnut	圆环图
+Down	向下
+Download	下载
+Download the file	下载文件
+Downward diagonal	下对角线
+Drape	帷幔
+Draw	绘图
+Draw Table	绘制表格
+Drop Shadow Rectangle	投影矩形
+Duplicate	复制
+Duplicate Selected Slides	复制所选幻灯片
+Duplicate Slide	复制幻灯片
+Duration	持续时间
+Duration handle {n}	持续时间控制点 {n}
+Duration:	持续时间：
+Dusk	黄昏
+Dynamic Content	动态内容
+E-mail (96 ppi): minimise document size for sharing	电子邮件（96 ppi）：尽量减小文档大小以便共享
+Each row is a series	每行为一个系列
+Edit	编辑
+Edit\nData	编辑\n数据
+Edit\nShape	编辑\n形状
+Edit Alt Text…	编辑替换文字…
+Edit Data	编辑数据
+Edit Diagram Text	编辑图示文本
+Edit Header & Footer	编辑页眉和页脚
+Edit Photo Album…	编辑相册…
+Edit Points	编辑顶点
+Edit Text	编辑文字
+Edit the data: first row = series names, first column = categories.	编辑数据：第一行为系列名称，第一列为类别。
+Editing	编辑
+Effect\nOptions	效果\n选项
+Effect Options	效果选项
+Effects	效果
+Email Address	电子邮件地址
+Email address:	电子邮件地址：
+Ember	余烬
+Emphasis	强调
+End	结束
+End\nReview	结束\n审阅
+End Review	结束审阅
+End Show	结束放映
+End arrow	终点箭头
+End of slide show	幻灯片放映结束
+End of slide show, click to exit.	幻灯片放映结束，单击即可退出。
+End size	终点箭头大小
+End trim (s):	结束修剪（秒）：
+English	English
+English (Australia)	英语（澳大利亚）
+English (Canada)	英语（加拿大）
+English (United Kingdom)	英语（英国）
+English (United States)	英语（美国）
+Enter	Enter
+Enter a scheme name.	请输入方案名称。
+Enter a zoom percent	请输入缩放百分比
+Entrance	进入
+Equals	等于号
+Equation	公式
+Equation Shapes	公式形状
+Erase	擦除
+Eraser	橡皮擦
+Escape	Esc
+Exactly	固定值
+Exciting	激动
+Exit	退出
+Exit Edit Points	退出编辑顶点
+Expand	展开
+Explosion: 14 Points	爆炸形：14 点
+Explosion: 8 Points	爆炸形：8 点
+Export	导出
+Export the presentation as:	将演示文稿导出为：
+Exported {path}	已导出 {path}
+Export…	导出…
+Extra Large (1920 px wide)	超大（宽 1920 像素）
+Eyedropper	吸管
+Eyedropper: click the slide (Esc cancels)	取色器：单击幻灯片（按 Esc 取消）
+Facet	切面
+Fade	淡出
+Fade Down	向下淡出
+Fade Left	向左淡出
+Fade Right	向右淡出
+Fade Up	向上淡出
+Fade in (s):	淡入（秒）：
+Fade out (s):	淡出（秒）：
+Fall Over	倾倒
+Ferris Wheel	摩天轮
+File	文件
+File (Alt+F)	文件 (Alt+F)
+File › {page} needs an open presentation	文件 › {page} 需要打开演示文稿
+Files	文件
+Fill	填充
+Fill & Line	填充与线条
+Fill Color	填充颜色
+Filled Radar	填充雷达图
+Film Grain	胶片颗粒
+Find	查找
+Find Next	查找下一个
+Find and Replace	查找和替换
+Find what could be hard to read before you share it.	在共享之前，查找可能难以阅读的内容。
+Find what:	查找内容：
+Find whole words only	全字匹配
+Find…	查找…
+First	第一个
+First Column	第一列
+First Slide	第一张幻灯片
+First line	首行
+First {n} slides	前 {n} 张幻灯片
+Fit	适应
+Fit slide to current window	使幻灯片适应当前窗口
+Fit to\nWindow	适应\n窗口
+Fit to Window	适应窗口
+Fit to slide	适应幻灯片
+Flag	旗帜
+Flash	闪光
+Flat	平面
+Flip	翻转
+Flip Horizontal	水平翻转
+Flip Vertical	垂直翻转
+Float In	浮入
+Float Out	浮出
+Flood	泛光
+Flowchart	流程图
+Flowchart: Alternate Process	流程图：可选过程
+Flowchart: Card	流程图：卡片
+Flowchart: Collate	流程图：整理
+Flowchart: Connector	流程图：连接符
+Flowchart: Data	流程图：数据
+Flowchart: Decision	流程图：判定
+Flowchart: Delay	流程图：延迟
+Flowchart: Direct Access Storage	流程图：直接访问存储器
+Flowchart: Display	流程图：显示
+Flowchart: Document	流程图：文档
+Flowchart: Extract	流程图：提取
+Flowchart: Internal Storage	流程图：内部存储
+Flowchart: Magnetic Disk	流程图：磁盘
+Flowchart: Manual Input	流程图：人工输入
+Flowchart: Manual Operation	流程图：人工操作
+Flowchart: Merge	流程图：合并
+Flowchart: Multidocument	流程图：多文档
+Flowchart: Off-page Connector	流程图：页外连接符
+Flowchart: Offline Storage	流程图：脱机存储
+Flowchart: Or	流程图：或
+Flowchart: Predefined Process	流程图：预定义过程
+Flowchart: Preparation	流程图：准备
+Flowchart: Process	流程图：过程
+Flowchart: Punched Tape	流程图：穿孔带
+Flowchart: Sequential Access Storage	流程图：顺序访问存储器
+Flowchart: Sort	流程图：排序
+Flowchart: Stored Data	流程图：存储数据
+Flowchart: Summing Junction	流程图：求和连接点
+Flowchart: Terminator	流程图：终结符
+Fly In	飞入
+Fly Out	飞出
+Fly Through	穿越
+Folded Corner	折角
+Folder	文件夹
+Follow Path	跟随路径
+Follow the layout	遵循版式
+Followed Hyperlink	已访问的超链接
+Font	字体
+Font Color	字体颜色
+Font Size	字号
+Font name	字体名称
+Font size	字号
+Font size must be a number	字号必须是数字
+Fonts	字体
+Fonts in Presentation	演示文稿中的字体
+Font…	字体…
+Football	橄榄球
+Footer	页脚
+Footers	页脚
+For rectangles and rounded rectangles	适用于矩形和圆角矩形
+Foreground	前景色
+Forest	森林绿
+Format	格式
+Format\nBackground	设置\n背景格式
+Format\nPane	设置格式\n窗格
+Format Background	设置背景格式
+Format Background…	设置背景格式…
+Format Painter	格式刷
+Format Painter (double-click to keep it on)	格式刷（双击可持续使用）
+Format Shape	设置形状格式
+Format Shape…	设置形状格式…
+Formatting State	格式状态
+Forward 0.25 seconds	前进 0.25 秒
+Fracture	碎裂
+Frame	框架
+Frame Slides	为幻灯片添加框架
+Frame shape	框架形状
+Framed picture beside the title	标题旁带框的图片
+Freeform	任意多边形
+Freeform: Scribble	任意多边形：涂鸦
+Freeform: Shape	任意多边形：形状
+Freezing	冰冻
+French (France)	法语（法国）
+Friendly	友好
+From	从
+From\nBeginning	从\n开头
+From\nCurrent Slide	从\n当前幻灯片
+From 	从
+From Bottom	自底部
+From Bottom-Left	自左下
+From Bottom-Right	自右下
+From Left	自左侧
+From Right	自右侧
+From Spreadsheet…	从电子表格…
+From Top	自顶部
+From Top-Left	自左上
+From Top-Right	自右上
+From bottom left	自左下
+From bottom right	自右下
+From center	自中心
+From slide:	起始幻灯片：
+From the top-left corner of the slide	从幻灯片左上角开始
+From top left	自左上
+From top right	自右上
+Full	完整
+Full Page Slides	整页幻灯片
+Full-bleed picture, title on a band	全幅图片，标题位于条带上
+Funnel	漏斗
+GIF encoding failed: {e}	GIF 编码失败：{e}
+Gallery	画廊
+Gazette	公报
+Gear	齿轮
+Gear: 6 Teeth	齿轮：6 齿
+Gear: 9 Teeth	齿轮：9 齿
+Geometric	几何
+German (Germany)	德语（德国）
+Get Text	获取文本
+Glitter	闪闪发光
+Globe	地球
+Glow	发光
+Glow Edges	发光边缘
+Go to	转到
+Go to Slide	转到幻灯片
+Go to slide {n}	转到幻灯片 {n}
+Gradient Range - Accent 1	渐变范围 - 强调文字颜色 1
+Gradient Range - Accent 2	渐变范围 - 强调文字颜色 2
+Gradient Range - Accent 3	渐变范围 - 强调文字颜色 3
+Gradient Range - Accent 4	渐变范围 - 强调文字颜色 4
+Gradient Range - Accent 5	渐变范围 - 强调文字颜色 5
+Gradient Range - Accent 6	渐变范围 - 强调文字颜色 6
+Gradient bar	渐变条
+Gradient fill	渐变填充
+Gradient stop {n}	渐变光圈 {n}
+Gradient stops	渐变光圈
+Gradient…	渐变…
+Grayscale	灰度
+Greek	希腊语
+Green	绿色
+Grid\nOptions	网格\n选项
+Grid Matrix	网格矩阵
+Grid Options	网格选项
+Grid Options…	网格选项…
+Grid and Guides	网格和参考线
+Grid spacing	栅格间距
+Gridlines	网格线
+Group	组合
+Group Objects	组合对象
+Grow & Turn	放大并旋转
+Grow/Shrink	放大/缩小
+Guides	参考线
+HD (330 ppi): good quality for high-definition displays	高清（330 ppi）：适用于高清显示器的高画质
+Half	半
+Half Circle Organization Chart	半圆组织结构图
+Half Frame	半框架
+Hand	抓手
+Handout\nMaster	讲义\n母版
+Handout Master	讲义母版
+Handout Placeholders	讲义占位符
+Handouts (1 slide per page)	讲义（每页 1 张幻灯片）
+Handouts (2 slides per page)	讲义（每页 2 张幻灯片）
+Handouts (3 slides per page)	讲义（每页 3 张幻灯片）
+Handouts (4 slides per page)	讲义（每页 4 张幻灯片）
+Handouts (6 slides per page)	讲义（每页 6 张幻灯片）
+Handouts (9 slides per page)	讲义（每页 9 张幻灯片）
+Hanging	悬挂
+Harbor	港湾
+Hard edge	硬边缘
+Hard-to-read text contrast (	难以阅读的文字对比度（
+Hard-to-read text contrast ({ratio}:1)	难以阅读的文字对比度（{ratio}:1）
+Harsh	强烈
+Header	页眉
+Header &\nFooter	页眉和\n页脚
+Header Row	标题行
+Header and Footer	页眉和页脚
+Header and Footer…	页眉和页脚…
+Heading and body fonts for this presentation.	此演示文稿的标题和正文字体。
+Heading font	标题字体
+Heading sample  {font}	标题示例  {font}
+Heading:	标题：
+Heart	心形
+Heartbeat	心跳
+Heavy	粗
+Height	高度
+Height (in):	高度（英寸）：
+Height ({abbr}):	高度（{abbr}）：
+Height:	高度：
+Help	帮助
+Heptagon	七边形
+Hexagon	六边形
+Hexagons From Bottom	六边形 自底部
+Hexagons From Left	六边形 自左侧
+Hexagons From Right	六边形 自右侧
+Hexagons From Top	六边形 自顶部
+Hidden	隐藏
+Hidden slides	隐藏的幻灯片
+Hide	隐藏
+Hide\nSlide	隐藏\n幻灯片
+Hide All	全部隐藏
+Hide Background Graphics	隐藏背景图形
+Hide During Show	放映时隐藏
+Hide Slide	隐藏幻灯片
+Hide background graphics	隐藏背景图形
+Hierarchy	层次结构
+High	高
+Highlight click	突出显示单击
+Highlighter	荧光笔
+Histogram	直方图
+Home	开始
+Honeycomb	蜂窝
+Horizontal (in):	水平（英寸）：
+Horizontal Bullet List	水平项目符号列表
+Horizontal Figure 8	水平 8 字形
+Horizontal Hierarchy	水平层次结构
+Horizontal In	水平 向内
+Horizontal Out	水平 向外
+Horizontal Picture List	水平图片列表
+Horizontal brick	水平砖纹
+Hourglass	沙漏
+How would you describe this object and its context to someone who is blind or has low vision?	如何向盲人或低视力用户描述此对象及其上下文？
+Humanist	人文
+Hyperlink	超链接
+Hyperlink to:	超链接到：
+Icon Gallery	图标库
+Icons	图标
+Idea	创意
+Ignore All	全部忽略
+In	进入
+In with Bounce	进入并弹跳
+Inches	英寸
+Include hidden slides	包括隐藏的幻灯片
+Includes work by other open-source authors (see NOTICE).	包含其他开源作者的作品（请参阅 NOTICE）。
+Increase Font Size	增大字号
+Increase List Level	提高列表级别
+Increase {label}	增大{label}
+Indent after text must be a number of inches	文字后的缩进必须为英寸数
+Indent before text must be a number of inches	文字前的缩进必须为英寸数
+Indentation	缩进
+Inflate	膨胀
+Inflate Bottom	底部膨胀
+Inflate Top	顶部膨胀
+Info	信息
+Ink to\nMath	墨迹转公式
+Ink to\nShape	墨迹转\n形状
+Ink to\nText	墨迹转\n文本
+Ink to Math (coming soon)	墨迹转数学公式（即将推出）
+Ink to Shape	墨迹转形状
+Ink to Shape: turn drawn lines, rectangles, ovals and triangles into shapes	墨迹转形状：将绘制的线条、矩形、椭圆和三角形转换为形状
+Ink to Text (coming soon)	墨迹转文本（即将推出）
+Inner	内部
+Inner shadow	内部阴影
+Insert	插入
+Insert\nAbove	在上方插入
+Insert\nBelow	在下方\n插入
+Insert\nLayout	插入\n版式
+Insert\nLeft	在左侧\n插入
+Insert\nPlaceholder	插入\n占位符
+Insert\nRight	在右侧\n插入
+Insert Above	在上方插入
+Insert Below	在下方插入
+Insert Hyperlink	插入超链接
+Insert Layout	插入版式
+Insert Left	在左侧插入
+Insert Picture	插入图片
+Insert Picture in Diagram	在图示中插入图片
+Insert Picture in Diagram…	在图示中插入图片…
+Insert Placeholder	插入占位符
+Insert Right	在右侧插入
+Insert Synonym	插入同义词
+Insert Table	插入表格
+Insert Table…	插入表格…
+Insert picture from file…	从文件插入图片…
+Insert slides from {name} after the current slide:	从 {name} 在当前幻灯片之后插入幻灯片：
+Inserted {n} slides	已插入 {n} 张幻灯片
+Insert…	插入…
+Inset	内嵌
+Inside Borders	内部框线
+Inside Horizontal Border	内部横框线
+Inside Vertical Border	内部竖框线
+Inspect Shape	检查形状
+Inspect Slide	检查幻灯片
+Inspect Slide Actions	检查幻灯片操作
+Intense Effect	强烈效果
+Interface language	界面语言
+Interface language:	界面语言：
+Interface size	界面大小
+Interface size:	界面大小：
+Inverted Chevron	倒 V 形
+Inverted Pyramid	倒金字塔
+Inverted Triangle	倒三角形
+Isometric bottom down	等轴 底部向下
+Isometric bottom up	等轴 底部向上
+Isometric left down	等轴 左侧向下
+Isometric left up	等轴 左侧向上
+Isometric right down	等轴 右侧向下
+Isometric right up	等轴 右侧向上
+Isometric top down	等轴 顶部向下
+Isometric top up	等轴 顶部向上
+Isosceles Triangle	等腰三角形
+It was opened as a repaired copy; save it under a new name to keep the original file.	此文件已作为修复后的副本打开；请另存为新名称以保留原始文件。
+Italian (Italy)	意大利语（意大利）
+Italic	斜体
+JPEG image (current slide)	JPEG 图片（当前幻灯片）
+Japanese	日语
+Join type	连接类型
+Justify	两端对齐
+Justify low	低位对齐
+Keep Mouse Cursor Visible	保持鼠标指针可见
+Keep Source Formatting	保留源格式
+Keep Text Only	只保留文本
+Keep mouse cursor visible	保持鼠标指针可见
+Keep source formatting	保留源格式
+Keeps the layout, fonts and pictures	保留版式、字体和图片
+Key	键
+Keyboard Shortcuts	键盘快捷键
+Keyboard shortcuts	键盘快捷键
+L-Shape	L 形
+Landscape	横向
+Landscape Orientation	横向
+Language	语言
+Language for All Text	所有文本的语言
+Language:	语言：
+Large	大
+Large (1280 px wide)	大（宽 1280 像素）
+Large checkerboard	大棋盘格
+Large confetti	大彩纸
+Large grid	大网格
+Last	最后
+Last Column	最后一列
+Last Slide	最后一张幻灯片
+Last Slide Viewed	上次查看的幻灯片
+Layout	布局
+Layout Placeholders	版式占位符
+Layouts	布局
+Learn\nMore	了解\n更多
+Leave the slide background out: only what is on the slide is drawn	不包含幻灯片背景：仅绘制幻灯片上的内容
+Ledger Paper (11x17 in)	账本纸（11×17 英寸）
+Left	左
+Left Border	左框线
+Left Brace	左大括号
+Left Bracket	左中括号
+Left Down	左下
+Left Tab	左对齐制表位
+Left Up	左上
+Legacy wireframe	旧版线框
+Less Brightness	降低亮度
+Less Contrast	降低对比度
+Letter	信函
+Letter (8.5 × 11 in)	信函（8.5×11 英寸）
+Letter Paper (8.5x11 in)	信纸（8.5×11 英寸）
+Licence: MIT OR Apache-2.0	许可证：MIT OR Apache-2.0
+Lift	提升
+Light	浅色
+Light Blue	浅蓝色
+Light Green	浅绿
+Light Style 1	浅色样式 1
+Light Style 2	浅色样式 2
+Light downward diagonal	浅色下对角线
+Light horizontal	浅色水平线
+Light upward diagonal	浅色上对角线
+Light vertical	浅色垂直线
+Lighten	变亮
+Lighter 10%	浅色 10%
+Lighter 15%	浅色 15%
+Lighter 25%	浅色 25%
+Lighter 35%	浅色 35%
+Lighter 40%	浅色 40%
+Lighter 5%	浅色 5%
+Lighter 50%	浅色 50%
+Lighter 60%	浅色 60%
+Lighter 75%	浅色 75%
+Lighter 80%	浅色 80%
+Lighter 90%	浅色 90%
+Lighting	照明
+Lightning Bolt	闪电
+Line	线条
+Line Color	线条颜色
+Line Drawing	线条画
+Line Spacing	行距
+Line Spacing Options…	行距选项…
+Line spacing	行距
+Line spacing must be a number	行距必须是数字
+Line with Markers	带数据标记的折线图
+Line: Rising	线条：上升
+Linear	线性
+Linear Venn	线性维恩图
+Lines	线条
+Link	链接
+Link…	链接…
+List	列表
+List Commands	列表命令
+List Printers	列出打印机
+List Slides to Reuse	列出可重用的幻灯片
+Location	位置
+Lock	锁定
+Lock aspect ratio	锁定纵横比
+Long Dash	长划线
+Long Dash Dot	长划线点
+Look up	查找
+Looking for printers…	正在查找打印机…
+Loop Until Next Sound	循环直到下一个声音
+Loop continuously until 'Esc'	连续循环，直到按下 'Esc'
+Loop de Loop	环形回旋
+Loop forever	无限循环
+Loop until Stopped	循环直到停止
+Loops	循环
+Loose	宽松
+Low	低
+Lámina can't export “{format}”	Lámina 无法导出“{format}”
+Lámina can't find “{text}”.	Lámina 找不到“{text}”。
+Lámina prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	Lámina 通过 PDF 进行打印：将下载文件，可在浏览器或 PDF 查看器中直接打印。
+Lámina prints through a PDF: it opens in your PDF viewer, where you choose the printer.	Lámina 通过 PDF 进行打印：将在 PDF 查看器中打开，您可在其中选择打印机。
+Mail	邮件
+Main menu	主菜单
+Map	地图
+Margins (pt)	边距（磅）
+Mark all text in the presentation as:	将演示文稿中的所有文本标记为：
+Mark as decorative	标记为装饰性
+Mark selected text as:	将所选文字标记为：
+Marks	标记
+Match case	区分大小写
+Match {n} of {total} on slide {slide}{where_}.	幻灯片 {slide}{where_} 中的匹配项 {n}（共 {total} 项）。
+Math	数学
+Matrix	矩阵
+Matte	哑光
+Maximize	最大化
+Maximize content (else ensure fit)	最大化内容（否则确保适合）
+Meadow	草地
+Measurement units	度量单位
+Measurement units:	度量单位：
+Media	媒体
+Media Info	媒体信息
+Media control	媒体控件
+Media position	媒体位置
+Medium	中
+Medium (960 px wide)	中（宽 960 像素）
+Medium Style 2	中等样式 2
+Medium Style 4	中等样式 4
+Megaphone	扩音器
+Mention	提及
+Merge\nCells	合并\n单元格
+Merge\nShapes	合并\n形状
+Merge Cells	合并单元格
+Merge Shapes	合并形状
+Message	信息
+Metal Frame	金属框架
+Metal Oval	金属椭圆
+Metal Rounded Rectangle	金属圆角矩形
+Middle	中间
+Minimize	最小化
+Minus	减号
+Minus Sign	减号
+Mirror	镜像
+Mirror type	镜像类型
+Missing alternative text	缺少替换文字
+Missing slide title	缺少幻灯片标题
+Miter	斜接
+Moderate Frame, Black	中等框架，黑色
+Moderate Frame, White	中等框架，白色
+Month names are listed for English, Spanish, French, German, Italian and Portuguese. Other languages list the numeric date and 24-hour time.	英语、西班牙语、法语、德语、意大利语和葡萄牙语列出月份名称。其他语言则列出数字日期和 24 小时制时间。
+Moon	月亮
+More Brightness	提高亮度
+More Colors… #	更多颜色… #
+More Columns…	更多栏…
+More Contrast	提高对比度
+More Picture Styles	更多图片样式
+More presentations	更多演示文稿
+More themes and templates	更多主题和模板
+Morning	早晨
+Morph	平滑
+Mosaic	马赛克
+Motion	动作
+Motion Paths	动作路径
+Mouse Click	鼠标单击
+Mouse Over	鼠标悬停
+Move	移动
+Move Down	下移
+Move Guide	移动参考线
+Move Handle	移动手柄
+Move Insertion Point	移动插入点
+Move Point	移动点
+Move Section	移动节
+Move Section Down	节下移
+Move Section Up	节上移
+Move Slide	移动幻灯片
+Move Up	上移
+Multidirectional Cycle	多向循环
+Multiple	多个
+Multiplication Sign	乘号
+Music	音乐
+Mute	静音
+Name	名称
+Name and Title Organization Chart	姓名和职务组织结构图
+Name:	名称：
+Narrow	窄
+Narrow horizontal	窄水平线
+Narrow vertical	窄垂直线
+Nested Target	嵌套靶形
+Neutral	中性
+Neutron	中子
+New	新建
+New\nComment	新建\n批注
+New\nSlide	新建\n幻灯片
+New\nWindow	新建窗口
+New Comment	新建批注
+New Photo Album…	新建相册…
+New Presentation	新建演示文稿
+New Slide	新建幻灯片
+New Slide (⇧⌘N)	新建幻灯片 (⇧⌘N)
+New Text Box	新建文本框
+New Window	新建窗口
+New Window needs a slide	新建窗口需要幻灯片
+New Window needs an open presentation	新建窗口需要打开演示文稿
+New show name:	新放映名称：
+Next	下一个
+Next Comment	下一条批注
+Next Page	下一页
+Next Slide	下一张幻灯片
+Next Window	下一个窗口
+Next ▶	下一个 ▶
+No Border	无框线
+No Color	无颜色
+No Fill	无填充
+No Glow	无发光
+No Outline	无轮廓
+No Recolor	无重新着色
+No Reflection	无映像
+No Shadow	无阴影
+No Soft Edges	无柔化边缘
+No Style, No Grid	无样式，无网格
+No Style, Table Grid	无样式，表格网格
+No Transform	无转换
+No accessibility issues found. People with disabilities should not have difficulty reading this document.	未发现辅助功能问题。残障人士应能轻松阅读此文档。
+No comments.	没有批注。
+No differences left.	没有剩余差异。
+No fill	无填充
+No glow	无发光
+No icons match.	没有匹配的图标。
+No line	无线条
+No notes.	没有备注。
+No pictures yet	尚无图片
+No presentation is open.	未打开演示文稿。
+No printer found: Lámina prints through a PDF, which opens in your PDF viewer.	未找到打印机：Lámina 通过 PDF 进行打印，将在 PDF 查看器中打开。
+No recent presentations match “{query}”.	没有与“{query}”匹配的最近演示文稿。
+No shadow	无阴影
+No slides.	没有幻灯片。
+No soft edges	无柔化边缘
+No sound: {err}	无声音：{err}
+No synonyms for "{word}".	没有“{word}”的同义词。
+No themes or templates match “{query}”.	没有与“{query}”匹配的主题或模板。
+No {lang} dictionary is installed, so only common misspellings are found. Put a Hunspell .aff/.dic pair in {folder}.	未安装 {lang} 词典，因此仅能检查常见拼写错误。请将 Hunspell .aff/.dic 文件对放入 {folder}。
+Nocturne	夜曲
+None	无
+Not Equal	不等于
+Not a copy of this presentation: slides are matched by position.	并非此演示文稿的副本：幻灯片按位置匹配。
+Not saved yet	尚未保存
+Notes	备注
+Notes\nMaster	备注\n母版
+Notes\nPage	备注\n页
+Notes Master	备注母版
+Notes Page	备注页
+Notes Pages	备注页
+Notes Placeholders	备注占位符
+Nothing to print: every slide in the range is hidden.	没有可打印的内容：所选范围内的幻灯片均已隐藏。
+Nudge	微移
+Number must be a whole number from 1 to 16	数字必须为 1 到 16 之间的整数
+Number of columns:	列数：
+Number of rows:	行数：
+Number:	编号：
+Numbered	编号
+Numbering	编号
+OK	确定
+Object Color	对象颜色
+Objects	对象
+Oblique bottom left	斜向 左下
+Oblique bottom right	斜向 右下
+Oblique top left	斜向 左上
+Oblique top right	斜向 右上
+Ocean	海洋
+Octagon	八边形
+Office Compatible	Office 兼容
+Offset X	X 偏移
+Offset Y	Y 偏移
+Offset bottom	下偏移
+Offset left	左偏移
+Offset of duplicates and pasted objects	复制和粘贴对象的偏移
+Offset right	右偏移
+Offset top	上偏移
+On Click	单击时
+On Click of {name}	{name} 的单击时
+On Click of… (none)	单击时…（无）
+On Mouse Click	鼠标单击时
+On-screen Show (16:10)	屏幕放映 (16:10)
+Open	打开
+Open Arrow	空心箭头
+Open Data	打开数据
+Open Dialog	打开对话框
+Open Path	开放路径
+Open Recovered Presentations	打开已恢复的演示文稿
+Open a presentation from a folder (Ctrl+O)	从文件夹打开演示文稿 (Ctrl+O)
+Open another window on this presentation	为此演示文稿打开另一个窗口
+Open as PDF Instead	改为以 PDF 打开
+Open file location	打开文件位置
+Opened the presentation as a PDF to print	已将演示文稿打开为 PDF 以便打印
+Opening {name}…	正在打开 {name}…
+Opens in PowerPoint and other presentation apps	可在 PowerPoint 和其他演示文稿应用中打开
+Opens on any device with a PDF viewer	可在任何带有 PDF 查看器的设备上打开
+Open…	打开…
+Options	选项
+Orange	橙色
+Orbit	轨道
+Order Objects	对象排序
+Ordinals (1st) with superscript	上标序数（1st）
+Organization Chart	组织结构图
+Orientation	方向
+Orientation:	方向：
+Origami	折纸
+Orthographic front	正交正视
+Other Sound…	其他声音…
+Out	退出
+Out with Bounce	退出并弹跳
+Outer	外部
+Outer shadow	外部阴影
+Outline	轮廓
+Outline\nView	大纲\n视图
+Outline (*.txt)	大纲 (*.txt)
+Outline (.txt)	大纲 (.txt)
+Outline View	大纲视图
+Outline/RTF (*.rtf)	大纲/RTF (*.rtf)
+Outline/RTF (.rtf)	大纲/RTF (.rtf)
+Outlined diamond	空心菱形
+Outside Borders	外侧框线
+Oval	椭圆
+Oval ends	椭圆形端点
+Overhead	头顶
+PDF document (.pdf)	PDF 文档 (.pdf)
+PNG images (all slides)	PNG 图片（所有幻灯片）
+PNG images (current slide)	PNG 图片（当前幻灯片）
+Page Curl	页面卷曲
+Page Number	页码
+Page Setup…	页面设置…
+PageDown	Page Down
+PageUp	Page Up
+Pan	平移
+Pane	窗格
+Paper	纸张
+Paper size	纸张大小
+Paragraph	段落
+Paragraph…	段落…
+Parallelogram	平行四边形
+Part of Nodalia	Nodalia 的一部分
+Part of Nodalia. Open source under MIT OR Apache-2.0.	Nodalia 的组成部分。以 MIT OR Apache-2.0 开源。
+Partial Circle	部分圆
+Particles In	粒子 进入
+Particles Out	粒子 退出
+Pass pictures to insert.photoAlbum	将图片传递给 insert.photoAlbum
+Paste	粘贴
+Paste (⌘V)	粘贴 (⌘V)
+Paste Formatting	粘贴格式
+Paste Special	选择性粘贴
+Paste Special…	选择性粘贴…
+Paste and Match Formatting	粘贴并匹配格式
+Paste or type an outline. Unindented lines become slide titles; tab-indented lines become bullets.	粘贴或键入大纲。未缩进的行将成为幻灯片标题；制表符缩进的行将成为项目符号。
+Path	路径
+Pattern	图案
+Pattern fill	图案填充
+Pause	暂停
+Pause animated GIF	暂停动画 GIF
+Peanut	花生
+Peek In	窥视 进入
+Peek Out	窥视 退出
+Peel Off	剥离
+Pen	画笔
+Pen Color	画笔颜色
+Pen Style	画笔样式
+Pen Weight	画笔粗细
+Pencil	铅笔
+Pencil Grayscale	铅笔灰度
+Pentagon	五边形
+People	人物
+Percent:	百分比：
+Perspective	透视
+Perspective Shadow, White	透视阴影，白色
+Perspective above	透视 上方
+Perspective above left facing	透视 上方 左向
+Perspective above right facing	透视 上方 右向
+Perspective below	透视 下方
+Perspective contrasting left facing	透视 对比 左向
+Perspective contrasting right facing	透视 对比 右向
+Perspective front	透视 正面
+Perspective heroic extreme left facing	透视 英雄式 极左向
+Perspective heroic extreme right facing	透视 英雄式 极右向
+Perspective heroic left facing	透视 英雄式 左向
+Perspective heroic right facing	透视 英雄式 右向
+Perspective left	透视 左侧
+Perspective relaxed	透视 放松
+Perspective relaxed moderately	透视 适度放松
+Perspective right	透视 右侧
+Perspective shadow	透视阴影
+Phone	电话
+Photo\nAlbum	照片\n相册
+Photo Album	相册
+Photo Album options	相册选项
+Photo Album…	相册…
+Photocopy	复印
+Pick a design for this slide. Ideas are generated on your device.	为此幻灯片选择设计。创意在您的设备上生成。
+Pick a graphic; type one item per line.	选择图形；每行输入一项。
+Picture	图片
+Picture (PNG)	图片 (PNG)
+Picture Accent Process	图片强调过程
+Picture Border	图片边框
+Picture Caption List	图片题注列表
+Picture Format	图片格式
+Picture Style Gallery	图片样式库
+Picture Styles	图片样式
+Picture from File…	来自文件的图片…
+Picture layout	图片版式
+Picture left, text right	左图右文
+Picture or texture fill	图片或纹理填充
+Picture right, text left	右图左文
+Picture source	图片来源
+Picture with Caption	带题注的图片
+Pictures	图片
+Pictures are already at or below that resolution	图片已处于该分辨率或低于该分辨率
+Pictures in album	相册中的图片
+Pie	饼图
+Pie chart	饼图
+Pin	固定
+Pixels	像素
+Placeholder colour	占位符颜色
+Places	位置
+Plaid	格子
+Plain	朴素
+Plan\nBuild\nLaunch	规划\n构建\n发布
+Plaque	饰牌
+Plastic	塑料
+Play	播放
+Play Across Slides	跨幻灯片播放
+Play Full Screen	全屏播放
+Play Narrations	播放旁白
+Play animated GIF	播放动画 GIF
+Play from\nCurrent Slide	从\n当前幻灯片开始播放
+Play from\nStart	从\n开头播放
+Play from Current Slide	从当前幻灯片开始播放
+Play from Start	从开头播放
+Play or pause media	播放或暂停媒体
+Play the shape's media	播放形状的媒体
+Play this slide's animations on the canvas	在画布上播放此幻灯片的动画
+Play this slide's transition	播放此幻灯片的切换效果
+Play/Pause	播放/暂停
+Play/Pause GIF	播放/暂停 GIF
+Playback	播放
+Plus	加号
+Plus In	加号 进入
+Plus Out	加号 退出
+Plus Sign	加号
+Point Type	点类型
+Points	点
+Polished	精致
+Portrait	纵向
+Portrait (9:16)	纵向 (9:16)
+Portrait Orientation	纵向
+Portuguese (Brazil)	葡萄牙语（巴西）
+Position	位置
+Position Objects	排列对象
+Position and Size	位置与大小
+Post	发布
+Poster Frame	海报帧
+Powder	粉末
+PowerPoint Presentation (*.pptx)	PowerPoint 演示文稿 (*.pptx)
+PowerPoint Presentation (.pptx)	PowerPoint 演示文稿 (.pptx)
+Preferences	首选项
+Preferences…	首选项…
+Present	演示
+Presentation	演示
+Presentations	演示文稿
+Presentations and slide shows, in pure Rust.	使用纯 Rust 编写的演示文稿和幻灯片放映。
+Presentations you open show up here. Use Open to browse for one.	您打开的演示文稿会显示在此处。使用“打开”浏览查找演示文稿。
+Presented by a speaker (full screen)	由演讲者演示（全屏）
+Presenter	演示者
+Presenter\nView	演示者\n视图
+Presenter View	演示者视图
+Preserve	保留
+Preset gradients	预设渐变
+Presets	预设
+Prestige	声望
+Preview	预览
+Preview Animations	预览动画
+Previewing animations	正在预览动画
+Previous	上一个
+Previous Comment	上一条批注
+Previous Page	上一页
+Previous Slide	上一张幻灯片
+Print	打印
+Print (220 ppi): excellent quality on most printers and screens	打印（220 ppi）：在大多数打印机和屏幕上均可获得极佳画质
+Print All Slides	打印所有幻灯片
+Print Current Slide	打印当前幻灯片
+Print Hidden Slides	打印隐藏的幻灯片
+Print layout	打印版式
+Print layout:	打印版式：
+Print on Both Sides (long edge)	双面打印（长边翻转）
+Print on Both Sides (short edge)	双面打印（短边翻转）
+Print on One Side	单面打印
+Print range	打印范围
+Print them for your audience	为观众打印
+Print to Printer	打印到打印机
+Printer	打印机
+Printer's Own Setting	打印机自身设置
+Print…	打印…
+Process	过程
+Product Information	产品信息
+Program:	程序：
+Promote	升级
+Proofing	校对
+Properties	属性
+Pulse	脉冲
+Punctuation	标点符号
+Purple	紫色
+Push	推入
+Put a picture in the selected node's picture placeholder	在所选节点的图片占位符中放入图片
+Pyramid	棱锥
+Quarter Wedge	四分之一楔形
+Quick\nStyles	快速\n样式
+Quick Access Toolbar	快速访问工具栏
+Quick Styles	快速样式
+Quit	退出
+Radar	雷达图
+Random	随机
+Random Bars	随机条纹
+Range, such as A1:D9 (optional):	范围，例如 A1:D9（可选）：
+Reading\nView	阅读\n视图
+Reading View	阅读视图
+Reading the file: {n} s	正在读取文件：{n} 秒
+Recent	最近
+Recolor	重新着色
+Recolor Gallery	重新着色库
+Record	录制
+Recording narration needs audio capture (coming soon)	录制旁白需要音频捕获（即将推出）
+Recover Unsaved Presentations	恢复未保存的演示文稿
+Recovered Presentations	已恢复的演示文稿
+Rectangle	矩形
+Rectangle: Diagonal Corners Rounded	矩形：对角圆角
+Rectangle: Diagonal Corners Snipped	矩形：对角剪角
+Rectangle: Rounded Corners	矩形：圆角
+Rectangle: Single Corner Rounded	矩形：单圆角
+Rectangle: Single Corner Snipped	矩形：单剪角
+Rectangle: Top Corners One Rounded and One Snipped	矩形：顶部一圆角一剪角
+Rectangle: Top Corners Rounded	矩形：顶部圆角
+Rectangle: Top Corners Snipped	矩形：顶部剪角
+Rectangles	矩形
+Red	红色
+Red Pen	红色画笔
+Redo	恢复
+Reflected Bevel, White	反射斜面，白色
+Reflected Rounded Rectangle	反射圆角矩形
+Reflection	映像
+Refresh	刷新
+Regroup	重新组合
+Regular	常规
+Regular Pentagon	正五边形
+Rehearse\nTimings	排练\n计时
+Reject	拒绝
+Reject All ({n})	全部拒绝（{n}）
+Reject Revision	拒绝修订
+Relationship	关系
+Relaxed inset	放松内嵌
+Remove	移除
+Remove\nBackground	删除\n背景
+Remove All Animations	删除所有动画
+Remove All Sections	删除所有节
+Remove Animation	删除动画
+Remove Background	删除背景
+Remove Less (tighter)	删除较少（更紧）
+Remove More (looser)	删除较多（更宽松）
+Remove Section	删除节
+Remove Section & Slides	删除节和幻灯片
+Remove Shape	删除形状
+Remove bullets and numbering	删除项目符号和编号
+Remove from Quick Access Toolbar	从快速访问工具栏删除
+Remove from Recent	从最近使用的项中删除
+Remove stop	移除色标
+Remove the picture style	删除图片样式
+Rename	重命名
+Rename Layout	重命名布局
+Rename Section	重命名节
+Rename Section…	重命名节…
+Rename Slide	重命名幻灯片
+Render Slide	渲染幻灯片
+Reopen	重新打开
+Reorder Animation	重新排序动画
+Reorder Objects	重新排序对象
+Repeated word	重复单词
+Replace	替换
+Replace All	全部替换
+Replace Font	替换字体
+Replace Fonts	替换字体
+Replace Fonts…	替换字体…
+Replace fractions (1/2) with fraction characters (½)	将分数 (1/2) 替换为分数字符 (½)
+Replace straight quotes with smart quotes	将直引号替换为弯引号
+Replace text as you type	键入时自动替换文本
+Replace with:	替换为：
+Replace:	替换为：
+Replaced {n} occurrence(s).	已替换 {n} 处。
+Replaced “{from}” with “{to}”.	已将“{from}”替换为“{to}”。
+Replace…	替换…
+Reply	答复
+Reply…	答复…
+Report a problem or suggest an idea	报告问题或提出建议
+Rescan Installed Fonts	重新扫描已安装的字体
+Reset	重置
+Reset 3-D	重置三维格式
+Reset Background	重置背景
+Reset Crop	重置裁剪
+Reset Effects	重置效果
+Reset Picture	重设图片
+Reset Slide	重置幻灯片
+Reset Slide Background	重置幻灯片背景
+Reset Style	重置样式
+Reset to Defaults	恢复默认值
+Resize shape to fit text	调整形状大小以适应文字
+Resolution	分辨率
+Resolve	解决
+Resolve Thread	解决批注串
+Restore	还原
+Resume	继续
+Reuse Slides	重用幻灯片
+Reuse Slides (Keep Source Formatting)…	重用幻灯片（保留源格式）…
+Reuse Slides needs the desktop app	重用幻灯片需要使用桌面应用
+Reuse Slides…	重用幻灯片…
+Reveal	显示
+Revert	还原
+Review	审阅
+Revisions	修订
+Rewind after Playing	播放后倒带
+Ribbon Tab	功能区选项卡
+Ribbon: Curved and Tilted Down	丝带形：弯曲且向下倾斜
+Ribbon: Curved and Tilted Up	丝带形：弯曲且向上倾斜
+Ribbon: Left-Right Fold	丝带形：左右折叠
+Ribbon: Tilted Down	丝带形：向下倾斜
+Ribbon: Tilted Up	丝带形：向上倾斜
+Riblet	肋条
+Right	右
+Right Border	右框线
+Right Brace	右大括号
+Right Bracket	右中括号
+Right Down	右下
+Right Tab	右对齐制表位
+Right Triangle	直角三角形
+Right Up	右上
+Right-click any ribbon button to add it.	右键单击任意功能区按钮即可将其添加。
+Right-to-Left Text Direction	从右向左文字方向
+Ring Inside	环形 向内
+Ring Outside	环形 向外
+Ripple	涟漪
+Rise Up	上升
+Rotate	旋转
+Rotate Left	向左旋转
+Rotate Left 90°	向左旋转 90°
+Rotate Right	向右旋转
+Rotate Right 90°	向右旋转 90°
+Rotate all text 270°	将所有文字旋转 270°
+Rotate all text 90°	将所有文字旋转 90°
+Rotate with shape	与形状一起旋转
+Rotated, White	旋转，白色
+Rotation	旋转
+Rotation (°):	旋转角度（°）：
+Rotation {rot}°, brightness {brightness}, contrast {contrast}	旋转 {rot}°，亮度 {brightness}，对比度 {contrast}
+Round	圆形
+Round Dot	圆点
+Rounded	圆角
+Rounded Diagonal Corner, White	圆角对角，白色
+Ruler	标尺
+Run program:	运行程序：
+S Curve 1	S 形曲线 1
+S Curve 2	S 形曲线 2
+Sample deck: Northern Lights	示例演示文稿：北极光
+Sandstone	砂岩
+Saturation	饱和度
+Saturation {n}%	饱和度 {n}%
+Save	保存
+Save As	另存为
+Save As…	另存为…
+Save AutoRecover Information	保存自动恢复信息
+Save AutoRecover information every	每隔以下时间保存自动恢复信息：
+Save as Template…	另存为模板…
+Save as type	保存类型
+Save to Data	保存到数据
+Save to the page	保存到页面
+Saved	已保存
+Saved {name}	已保存 {name}
+Saved {path}	已保存 {path}
+Saving a copy needs a file picker, which this window doesn't have.	保存副本需要文件选择器，此窗口没有该功能。
+Scale Height	缩放高度
+Scale Width	缩放宽度
+Scale X	水平缩放
+Scale Y	垂直缩放
+Scale height	缩放高度
+Scale height (%):	高度缩放比例（%）：
+Scale width	缩放宽度
+Scale width (%):	宽度缩放比例（%）：
+Scatter	散点
+Scheme name	方案名称
+ScreenTip:	屏幕提示：
+Screenshot	屏幕截图
+Screenshot (not available yet)	屏幕截图（暂不可用）
+Scribble	涂鸦
+Scroll ribbon left	向左滚动功能区
+Scroll ribbon right	向右滚动功能区
+Scroll: Horizontal	滚动：水平
+Scroll: Vertical	滚动：垂直
+Search	搜索
+Search commands	搜索命令
+Search commands  Ctrl+Shift+P	搜索命令  Ctrl+Shift+P
+Search commands  ⇧⌘P	搜索命令  ⇧⌘P
+Search commands…	搜索命令…
+Search for a file	搜索文件
+Search for a word	搜索单词
+Search for themes and templates	搜索主题和模板
+Search icons	搜索图标
+Search shortcuts	搜索快捷键
+Seconds per slide:	每张幻灯片的秒数：
+Seconds per slide: enter {min} to {max}	每张幻灯片的秒数：请输入 {min} 到 {max}
+Section	节
+Section Header	节标题
+Section Zoom	节缩放
+Seek	定位
+Segment Type	线段类型
+Segmented Cycle	分段循环
+Segmented Pyramid	分段棱锥
+Select	选择
+Select All	全选
+Select All Text	选择所有文本
+Select Cells	选择单元格
+Select None	全不选
+Select Objects	选择对象
+Select Paragraph	选择段落
+Select Slide Range	选择幻灯片范围
+Select Slides	选择幻灯片
+Select Text	选择文本
+Select Word	选择单词
+Select a Diagram graphic to edit its text.	选择图示图形以编辑其文本。
+Select a chart first.	请先选择一个图表。
+Select a picture to rotate it or change brightness and contrast	选择图片以旋转它或更改亮度和对比度
+Select a shape to format it.	选择形状以设置其格式。
+Select a word on the slide, or type one above.	选择幻灯片上的单词，或在上方键入一个单词。
+Select an object on the slide and add an animation from the Animations tab.	选择幻灯片上的对象，然后从“动画”选项卡中添加动画。
+Selected text	所选文字
+Selection	选择
+Selection\nPane	选择\n窗格
+Selection Pane…	选择窗格…
+Send\nBackward	下移\n一层
+Send Backward	下移一层
+Send to Back	置于底层
+Sent to the default printer	已发送到默认打印机
+Sent to {printer}	已发送到 {printer}
+Sentence case.	句首字母大写。
+Sepia	棕褐色
+Set	设置
+Set Text	设置文本
+Set Transparent Color	设置透明色
+Set Transparent Color: click the colour in the picture (Esc cancels)	设置透明色：单击图片中的颜色（按 Esc 取消）
+Set Up\nSlide Show	设置\n幻灯片放映
+Set Up Show…	设置放映…
+Set Up Slide Show	设置幻灯片放映
+Set Up Slide Show…	设置幻灯片放映…
+Set Zoom	设置缩放
+Set as Default Shape	设为默认形状
+Settings	设置
+Several slides on each page of a PDF	PDF 每页包含多张幻灯片
+Shading	底纹
+Shadow	阴影
+Shape	形状
+Shape\nStyles	形状\n样式
+Shape Effects	形状效果
+Shape Fill	形状填充
+Shape Format	形状格式
+Shape Gallery	形状库
+Shape Outline	形状轮廓
+Shape {n}	形状 {n}
+Shapes	形状
+Share	共享
+Sheet (optional):	工作表（可选）：
+Shingle	瓦片
+Show	显示
+Show\nComments	显示\n批注
+Show All	全部显示
+Show Media Controls	显示媒体控件
+Show Slide	显示幻灯片
+Show smart guides	显示智能参考线
+Show the Start screen when Lámina starts	Lámina 启动时显示开始屏幕
+Show thumbnails of recent files	显示最近文件的缩略图
+Show type	显示类型
+Show without animation	无动画放映
+Show without narration	无旁白放映
+Show/Hide	显示/隐藏
+Shred	碎纸
+Shrink & Turn	缩小并旋转
+Shrink text on overflow	溢出时缩小文字
+Sides	边数
+Simple Fill	简单填充
+Simple Frame, Black	简单框架，黑色
+Simple Frame, White	简单框架，白色
+Simple, white	简单，白色
+Sine Wave	正弦波
+Single	单线
+Single Left	单向左
+Single Right	单向右
+Sink Down	下沉
+Size	大小
+Size & Properties	大小和属性
+Size (% of text):	大小（占文字的百分比）：
+Size and Position	大小和位置
+Size and Position…	大小和位置…
+Size:	大小：
+Slant Down	下斜
+Slant Up	上斜
+Slate	石板
+Slide	幻灯片
+Slide\nMaster	幻灯片\n母版
+Slide\nNumber	幻灯片\n编号
+Slide\nSize	幻灯片\n大小
+Slide\nSorter	幻灯片\n浏览
+Slide Image	幻灯片图像
+Slide Master	幻灯片母版
+Slide Number	幻灯片编号
+Slide Show	幻灯片放映
+Slide Size	幻灯片大小
+Slide Sorter	幻灯片浏览
+Slide Zoom	幻灯片缩放
+Slide background fill	幻灯片背景填充
+Slide inserted after {slide}	已在 {slide} 之后插入幻灯片
+Slide number	幻灯片编号
+Slide text	幻灯片文本
+Slide timings recorded.	已记录幻灯片计时。
+Slide title	幻灯片标题
+Slide {n}	幻灯片 {n}
+Slide {n} changed	幻灯片 {n} 已更改
+Slide {n} deleted	已删除幻灯片 {n}
+Slide {n} of {total}	第 {n} 张幻灯片，共 {total} 张
+Slide {n}: {issue}{name}	幻灯片 {n}：{issue}{name}
+Slide {n}: “{word}”	幻灯片 {n}：“{word}”
+Slide {slide}   Total {total}	幻灯片 {slide}   总计 {total}
+Slides	幻灯片
+Slides (e.g. 1,3,5):	幻灯片（例如 1,3,5）：
+Slides Per\nPage: {n}	每页幻灯片\n数：{n}
+Slides from Outline	从大纲新建幻灯片
+Slides from Outline…	从大纲新建幻灯片…
+Slides per page	每页幻灯片数
+Slides sized for:	幻灯片大小适用于：
+Slides:	幻灯片：
+Slides: choose a range from 1 to {n}	幻灯片：请选择 1 到 {n} 之间的范围
+Slide…	幻灯片…
+Slope	斜率
+Small	小
+Small (640 px wide)	小（宽 640 像素）
+Small caps	小型大写字母
+Small checkerboard	小棋盘格
+Small confetti	小彩纸
+Small grid	小网格
+SmartArt Design	SmartArt 设计
+Smiley Face	笑脸
+Smooth Corners	平滑角
+Smooth Point	平滑点
+Smoothly	平滑
+Smoothly From Left	从左侧平滑
+Smoothly From Right	从右侧平滑
+Snap	贴紧
+Snap objects to grid	将对象贴紧到网格
+Snap objects to other objects	将对象贴紧到其他对象
+Snip Diagonal Corner, White	剪去对角，白色
+Soft	柔和
+Soft Edge Oval	柔化边缘椭圆
+Soft Edge Rectangle	柔化边缘矩形
+Soft Edges	柔化边缘
+Soft edge	柔化边缘
+Soft round	柔和圆形
+Softmetal	软金属
+Solid	实心
+Solid diamond	实心菱形
+Solid fill	纯色填充
+Solid line	实线
+Sound	声音
+Sound:	声音：
+Source code	源代码
+Source on GitHub	GitHub 上的源代码
+Space	空格
+Spacing	间距
+Spacing (in):	间距（英寸）：
+Spacing (pt):	间距（磅）：
+Spacing after	段后间距
+Spacing after must be a number	段后间距必须是数字
+Spacing before	段前间距
+Spacing before must be a number	段前间距必须是数字
+Spacing must be from 0 to 22 inches	间距必须在 0 到 22 英寸之间
+Spanish (Mexico)	西班牙语（墨西哥）
+Spanish (Spain)	西班牙语（西班牙）
+Special	特殊
+Special indent must be a number of inches	特殊缩进必须为英寸数
+Specify the company	指定公司
+Specify the subject	指定主题
+Speech Bubble: Oval	语音气泡：椭圆形
+Speech Bubble: Rectangle	语音气泡：矩形
+Speech Bubble: Rectangle with Corners Rounded	语音气泡：圆角矩形
+Spelling	拼写
+Spelling Dictionary	拼写词典
+Spelling is checked for languages marked (dictionary).	仅检查标有（词典）的语言的拼写。
+Sphere	球体
+Spin	旋转
+Spinner	旋转器
+Spiral Left	左螺旋
+Spiral Right	右螺旋
+Split	劈裂
+Split\nCells	拆分\n单元格
+Split Cells	拆分单元格
+Spreadsheet file:	电子表格文件：
+Spring	弹簧
+Square	正方形
+Square (1:1)	正方形 (1:1)
+Square Dot	方点
+Stacked	堆积
+Stacked Area	堆积面积图
+Stacked Bar	堆积条形图
+Stacked Column	堆积柱形图
+Stacked Line	堆积折线图
+Stacked Venn	堆积维恩图
+Stairs Down	下楼梯
+Standard (4:3)	标准 (4:3)
+Standard Colors	标准色
+Star	星形
+Star: 10 Points	星形：10 角
+Star: 12 Points	星形：12 角
+Star: 16 Points	星形：16 角
+Star: 24 Points	星形：24 角
+Star: 32 Points	星形：32 角
+Star: 4 Points	星形：4 角
+Star: 5 Points	星形：5 角
+Star: 6 Points	星形：6 角
+Star: 7 Points	星形：7 角
+Star: 8 Points	星形：8 角
+Stars and Banners	星与旗帜
+Start	开始
+Start After Previous	上一动画之后
+Start Automatically	自动开始
+Start On Click	单击时开始
+Start With Previous	与上一动画同时
+Start at:	起始编号：
+Start from Beginning	从头开始
+Start time (s):	开始时间（秒）：
+Start:	开始：
+Start: {start}s, End: {end}s	开始：{start} 秒，结束：{end} 秒
+Starter Templates	入门模板
+Stealth	隐形
+Stealth end	隐形结束
+Step Up Process	阶梯式上升过程
+Still opening {name}	仍在打开 {name}
+Stock	股价图
+Stop	停止
+Stop Editing Text	停止编辑文本
+Stop color	停止颜色
+Stopped opening {name}	已停止打开 {name}
+Straight Point	直线点
+Straight Segment	直线段
+Strikethrough	删除线
+Strips	条纹
+Strips In	条纹 进入
+Strips Out	条纹 退出
+Style {n}	样式 {n}
+Subject	主题
+Subscript	下标
+Subtle	微妙
+Subtle Effect	微妙效果
+Summary Zoom	摘要缩放
+Sun	太阳
+Sunburst	旭日
+Sunrise	日出
+Sunset	日落
+Superscript	上标
+Surface	曲面
+Swedish	瑞典语
+Switch	切换
+Swivel	转动
+Swoosh	迅捷
+Symbol	符号
+System	系统
+Tab	制表符
+Tab stop position (in):	制表位位置（英寸）：
+Tab stops:	制表位：
+Table	表格
+Table Design	表设计
+Table Eraser	表格擦除
+Table List	表格列表
+Table Style Options	表格样式选项
+Table Styles	表格样式
+Table…	表格…
+Tabs	制表位
+Tabs…	制表位…
+Tags	标签
+Target	目标
+Task Pane	任务窗格
+Teardrop	泪滴形
+Teeter	摇摆
+Templates	模板
+Terrazzo	水磨石
+Text	文本
+Text\nBox	文本\n框
+Text\nPane	文本\n窗格
+Text Box	文本框
+Text Box Margins	文本框边距
+Text Cycle	文本循环
+Text Direction	文字方向
+Text Effects	文本效果
+Text Fill	文本填充
+Text Highlight Color	文本突出显示颜色
+Text Options	文本选项
+Text Outline	文本轮廓
+Text Pane	文本窗格
+Text Shadow	文字阴影
+Text Transform	文字变换
+Text Transparency	文字透明度
+Text above, title at the foot	文字在上，标题在底部
+Text box:	文本框：
+Text boxes have no picture options	文本框没有图片选项
+Text color 2	文字颜色 2
+Text color 2 Dark	文字颜色 2 深色
+Text color 2 Light	文字颜色 2 浅色
+Text is longer than 400 characters	文字超过 400 个字符
+Text ruler	文本标尺
+Text/Background - Dark 1	文字/背景 - 深色 1
+Text/Background - Dark 2	文字/背景 - 深色 2
+Text/Background - Light 1	文字/背景 - 浅色 1
+Text/Background - Light 2	文字/背景 - 浅色 2
+Text: {text}	文本：{text}
+That file is empty	该文件为空
+That picture is larger than 32 MB	该图片大于 32 MB
+The Eyedropper takes colours from a slide	取色器从幻灯片获取颜色
+The current slide as a compressed picture	当前幻灯片的压缩图片
+The current slide as a picture	当前幻灯片的图片
+The picture list is invalid	图片列表无效
+The presentation has no sections. Add one with Home › Section.	此演示文稿没有节。请使用“开始 › 节”添加节。
+The presentation keeps its own file	演示文稿保留其自身的文件
+The slide titles and bullet text as plain text	幻灯片标题和项目符号文本（纯文本）
+The slide titles and bullet text for word processors	供文字处理软件使用的幻灯片标题和项目符号文本
+The spelling check is complete. No issues found.	拼写检查已完成，未发现问题。
+The web build inserts album pictures from data passed to insert.photoAlbum	网页版会根据传递给 insert.photoAlbum 的数据插入相册图片
+Theme Colors	主题颜色
+Theme Gallery	主题库
+Themes	主题
+Themes (whole presentation)	主题（整个演示文稿）
+There are no unsaved changes.	没有未保存的更改。
+There are no unsaved presentations to recover	没有可恢复的未保存演示文稿
+Thesaurus	同义词库
+Thick Matte, Black	厚哑光，黑色
+Thick Thin	粗细
+Thin Thick	细粗
+This Document	本文档
+This presentation has never been saved.	此演示文稿从未保存。
+This presentation has no custom shows (Slide Show ▸ Custom Slide Show).	此演示文稿没有自定义放映（幻灯片放映 ▸ 自定义幻灯片放映）。
+This presentation has unsaved changes. Revert goes back to the saved file.	此演示文稿有未保存的更改。“还原”将恢复为已保存的文件。
+This slide has no animations	此幻灯片没有动画
+Thought Bubble: Cloud	思想气泡：云形
+Three a page leaves lines for notes	每页三张并留出备注线
+Three pt	3 磅
+Through Black	穿过黑色
+Through Black From Left	穿过黑色 自左侧
+Through Black From Right	穿过黑色 自右侧
+Thumbs up	竖起大拇指
+Tick at least one slide to insert	请至少勾选一张要插入的幻灯片
+Tight	紧密
+Tile picture as texture	将图片平铺为纹理
+Time	时间
+Timer	计时器
+Timing	计时
+Timing bar {n}	计时条 {n}
+Title	标题
+Title Only	仅标题
+Title Slide	标题幻灯片
+Title and Content	标题和内容
+Title and Vertical Text	标题和竖排文字
+Title column beside the text	文字旁的标题列
+Titled Matrix	标题矩阵
+To	到
+To Bottom	到底部
+To Bottom-Left	到左下
+To Bottom-Right	到右下
+To Left	到左侧
+To Right	到右侧
+To Top	到顶部
+To Top-Left	到左上
+To Top-Right	到右上
+To slide:	目标幻灯片：
+Top	顶部
+Top Border	上框线
+Top Left	左上
+Top Left Corner	左上角
+Top Right	右上
+Top bevel	顶部斜面
+Top left	左上
+Top right	右上
+Total Row	汇总行
+Transform	变换
+Transition	过渡
+Transition Gallery	切换库
+Transitions	过渡
+Translate	翻译
+Translation needs a language model (not bundled)	翻译需要语言模型（未随附）
+Translucent powder	半透明粉末
+Transparency	透明度
+Transparent background	透明背景
+Trapezoid	梯形
+Trapezoid List	梯形列表
+Trapezoid: Uneven Sides	梯形：不等边
+Treemap	树状图
+Trellis	格架
+Trend	趋势
+Triangle	三角形
+Trigger	触发器
+Trim	修剪
+Trim Media	修剪媒体
+Triple	三线
+Turns	旋转
+Two Content	两个内容
+Two pt	2 磅
+Type	类型
+Type Text	键入文本
+Type an equation in linear form (e.g. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).	以线性形式输入公式（例如 a^2+b^2=c^2，x=(-b±√(b^2-4ac))/2a）。
+Type and organise the diagram's text	输入并整理图示文本
+Type the text for the new text box	为新文本框输入文字
+Type your text here	在此键入文字
+UPPERCASE	大写
+Uncover	揭开
+Underline	下划线
+Undo	撤消
+Undo levels	撤消级别
+Ungroup	取消组合
+Unlock	解锁
+Unsaved presentations are kept so they can be recovered after a crash.	保留未保存的演示文稿，以便在崩溃后恢复。
+Up	上
+Update	更新
+Update automatically	自动更新
+Update from\nSource	从源\n更新
+Update from Source	从源更新
+Upward diagonal	上对角线
+Use Destination Theme	使用目标主题
+Use Timings	使用计时
+Use the desktop's	使用桌面环境的
+Use timings, if present	如有计时，则使用计时
+User	用户
+Users	用户
+Variant Gallery	变体库
+Variants	变体
+Version {version}	版本 {version}
+Version, links and licence.	版本、链接和许可证。
+Vertical (in):	垂直（英寸）：
+Vertical Box List	垂直框列表
+Vertical Bullet List	垂直项目符号列表
+Vertical Figure 8	垂直 8 字形
+Vertical In	垂直 向内
+Vertical Out	垂直 向外
+Vertical Picture List	垂直图片列表
+Vertical Process	垂直过程
+Vertical Title and Text	垂直标题和文本
+Vertical alignment	垂直对齐方式
+Very Loose	非常宽松
+Very Tight	非常紧密
+Very loose	非常宽松
+Very tight	非常紧密
+Video	视频
+Video from File…	来自文件的视频…
+View	视图
+Volume	音量
+Vortex	漩涡
+Warm matte	暖色哑光
+Warning	警告
+Warp	变形
+Washout	褪色
+Waterfall	瀑布
+Wave	波形
+Wave 1	波形 1
+Wave 2	波形 2
+Wave 4	波形 4
+Wavy	波浪线
+Weave	编织
+Web (150 ppi): good for web pages and projectors	网页（150 ppi）：适用于网页和投影仪
+Web Page or File	网页或文件
+Wedge	楔形
+Weight	粗细
+Wheel	轮子
+White	白色
+White Outline	白色轮廓
+White on	白色背景上
+Whole presentation	整个演示文稿
+Wide	宽
+Wide downward diagonal	宽下对角线
+Wide upward diagonal	宽上对角线
+Widescreen (13.333x7.5 in)	宽屏（13.333×7.5 英寸）
+Widescreen (16:9)	宽屏 (16:9)
+Width	宽度
+Width (in):	宽度（英寸）：
+Width (pixels):	宽度（像素）：
+Width ({abbr}):	宽度（{abbr}）：
+Width:	宽度：
+Width: 	宽度：
+Width: enter {min} to {max} pixels	宽度：请输入 {min} 到 {max} 像素
+Wind	风
+Window	窗口
+Window controls	窗口控件
+Window controls:	窗口控制按钮:
+Window title bar	窗口标题栏
+Wipe	擦除
+With	与
+With Previous	与上一动画同时
+With:	替换为:
+Words	字词
+Wrap Text in Shape	在形状中环绕文字
+Wrap text in shape	在形状中环绕文字
+X Rotation	X 轴旋转
+Y Rotation	Y 轴旋转
+Yellow	黄色
+Your changes will be lost if you don't save them.	如果不保存，您的更改将会丢失。
+Your name (comments)	您的姓名（批注）
+Your name (comments):	您的姓名（批注）：
+Z Rotation	Z 轴旋转
+Zenith	天顶
+Zig zag	之字形
+Zoom	缩放
+Zoom In	放大
+Zoom Out	缩小
+Zoom and Rotate	缩放和旋转
+Zoom level	缩放级别
+Zoom on	缩放到
+Zoom to	缩放到
+Zoom…	缩放…
+[No Sound]	[无声音]
+[Stop Previous Sound]	[停止上一个声音]
+a GIF can have at most {n} slides	GIF 最多只能包含 {n} 张幻灯片
+a GIF can have at most {n} slides; choose a range	GIF 最多只能包含 {n} 张幻灯片；请选择范围
+a dictionaries folder	词典文件夹
+a master needs at least one layout	母版至少需要一个版式
+a photo album holds at most 48 pictures or text boxes	相册最多只能容纳 48 张图片或文本框
+a shape in a group can't be merged; ungroup it first	组合中的形状无法合并；请先取消组合
+a shape in a group can't have its points edited; ungroup it first	组合中的形状无法编辑顶点；请先取消组合
+a template is not a blank presentation	模板不是空白演示文稿
+a text box needs some text	文本框需要包含一些文字
+add at least one picture or text box	请至少添加一张图片或文本框
+already at the top level	已位于最顶层
+an outline keeps at least two points	轮廓至少需要保留两个点
+animation preview plays the current slide	动画预览将播放当前幻灯片
+both shapes need connection sites (lines and groups have none)	两个形状都需要连接点（线条和组合没有连接点）
+can't be placed: the slide has no size	无法放置：幻灯片没有大小
+can't delete the last column	无法删除最后一列
+can't delete the last row	无法删除最后一行
+can't merge those cells	无法合并这些单元格
+choose the slides (or sections) to zoom to	请选择要缩放到的幻灯片（或节）
+command `{id}` is not available right now: {reason}	命令 `{id}` 当前不可用：{reason}
+copy applies to slides	复制仅适用于幻灯片
+copy shapes first to paste them as a picture	请先复制形状，然后再将其粘贴为图片
+e.g. 1-3, 5	例如 1-3, 5
+groups can be nested at most {n} deep	组合最多只能嵌套 {n} 层
+insert failed	插入失败
+invalid parameters for `{id}`: {reason}	`{id}` 的参数无效：{reason}
+key:Backspace	Backspace
+key:Delete	Delete
+key:End	End
+key:Enter	Enter
+key:Escape	Esc
+key:Home	Home
+key:PageDown	Page Down
+key:PageUp	Page Up
+key:Space	空格
+lowercase	小写
+name is empty	名称为空
+need at least two points	至少需要两个点
+no active presentation	没有活动的演示文稿
+no animated GIF on this slide	此幻灯片上没有动画 GIF
+no audio or video on this slide	此幻灯片上没有音频或视频
+no background found: select a picture whose edges show its background	未找到背景：请选择边缘显示背景的图片
+no border to erase there	该处没有可擦除的边框
+no comments	没有批注
+no frame could be decoded there	无法在该处解码任何帧
+no handout master	没有讲义母版
+no master	没有母版
+no matches	没有匹配项
+no media	没有媒体
+no more comments	没有更多批注
+no notes master	没有备注母版
+no poster frame: {e}	没有海报帧：{e}
+no presentation	没有演示文稿
+no presentation is open	未打开演示文稿
+no presentation open	未打开演示文稿
+no recovery folder is set	未设置恢复文件夹
+no section	没有节
+no segment ends at that point	没有线段在该点结束
+no shape	没有形状
+no shapes selected	未选择形状
+no slide	没有幻灯片
+no slide to mark	没有可标记的幻灯片
+no slide to preview	没有可预览的幻灯片
+no slides	没有幻灯片
+no slides to export (they are all hidden, or the presentation is empty)	没有可导出的幻灯片（所有幻灯片均已隐藏，或演示文稿为空）
+no such animation	没有此动画
+no such cell	没有此单元格
+no such comment	没有此批注
+no such guide	没有此参考线
+no such layout	没有此版式
+no such line	没有此线条
+no such master	没有此母版
+no such node	没有此节点
+no such path	没有此路径
+no such point	没有此点
+no such revision	没有此修订
+no such section	没有此节
+no such segment	没有此线段
+no such shape	没有此形状
+no such slide	没有此幻灯片
+no table there	该处没有表格
+no target shapes selected	未选择目标形状
+no text box	没有文本框
+no text insertion point	没有文本插入点
+not a Diagram graphic	不是图示图形
+not a chart	不是图表
+not a font Lámina can read (or already added)	不是 Lámina 可读取的字体（或已添加）
+not a freeform	不是任意多边形
+not a media shape	不是媒体形状
+not a table	不是表格
+not a theme or PowerPoint file	不是主题或 PowerPoint 文件
+not an animated GIF	不是动画 GIF
+not comparing	未在比较
+not editing text	未在编辑文本
+not ink	不是墨迹
+nothing above to demote under	上方没有可降级的内容
+nothing selected	未选择任何内容
+nothing to draw	没有可绘制的内容
+nothing to group	没有可组合的内容
+nothing to print: no presentation is open	没有可打印的内容：未打开演示文稿
+nothing to redo	没有可重做的操作
+nothing to regroup	没有可重新组合的内容
+nothing to undo	没有可撤销的操作
+only a segment of a closed outline can be deleted	只能删除闭合轮廓的一段线段
+only a shape with an outline has points to edit	只有带轮廓的形状才有可编辑的顶点
+only videos have poster frames	只有视频具有海报帧
+open Slide Master view	请打开幻灯片母版视图
+open View ▸ Handout Master first	请先打开“视图 ▸ 讲义母版”
+open View ▸ Notes Master first	请先打开“视图 ▸ 备注母版”
+open a presentation first	请先打开演示文稿
+open the presentation to compare first	请先打开要比较的演示文稿
+pick animations with the Animation Painter first	请先使用动画刷选取动画
+pick formatting with the Format Painter first	请先使用格式刷选取格式
+picking a Diagram picture needs the desktop app	选取图示图片需要使用桌面应用
+picture options need a picture background	图片选项需要图片背景
+place the insertion point in text first	请先将插入点置于文本中
+printing isn't available on the web: export a PDF with file.export and print it	网页版不支持打印：请使用 file.export 导出 PDF 后再打印
+select a Diagram graphic	请选择图示图形
+select a layout in Slide Master view	请在幻灯片母版视图中选择版式
+select a picture	请选择图片
+select a picture, or pass all: true	请选择图片，或传递 all: true
+select a shape	请选择形状
+select a shape with text	请选择带文字的形状
+select a table	请选择表格
+select a text box	请选择文本框
+select a text box on the slide	请选择幻灯片上的文本框
+select an animated shape first	请先选择带动画的形状
+select one shape	请选择一个形状
+select text or a shape	请选择文本或形状
+select two or more objects	请选择两个或多个对象
+select two or more objects on the slide	请选择幻灯片上的两个或多个对象
+select two or more shapes (not lines, groups, tables or charts)	请选择两个或多个形状（不包括线条、组合、表格或图表）
+shape {id} has no animations to copy	形状 {id} 没有可复制的动画
+size (pt)	大小（磅）
+slide background fill applies to shapes and text boxes	幻灯片背景填充仅适用于形状和文本框
+slides use this layout	幻灯片使用此版式
+tOGGLE cASE	切换大小写
+text is longer than 400 characters	文字超过 400 个字符
+that cell isn't merged	该单元格未合并
+that photo album is no longer in this presentation	该相册已不在此演示文稿中
+that range holds no numbers to chart	该范围中没有可用于图表的数字
+that side of the point has no handle	该点的该侧没有控制柄
+that spot of the picture is already transparent	图片的该处已是透明的
+the album is larger than 64 MB	相册大于 64 MB
+the equation is longer than 2000 characters	公式超过 2000 个字符
+the graphic isn't at the top of the slide	图形不在幻灯片顶部
+the layout it was chosen for was deleted	为其选择的版式已被删除
+the line doesn't divide any cell	该线条未划分任何单元格
+the list is full	列表已满
+the media data is missing	缺少媒体数据
+the object is locked	对象已锁定
+the outline is closed already	轮廓已闭合
+the outline is open already	轮廓已打开
+the pasted image is empty	粘贴的图像为空
+the pasted image is too large	粘贴的图像太大
+the pasted image is {w}×{h} pixels; the limit is 16 megapixels	粘贴的图像为 {w}×{h} 像素；上限为 1600 万像素
+the picture can't be read	无法读取图片
+the picture was not inserted	未插入图片
+the picture's data is missing	缺少图片数据
+the point is not on a selected picture	该点不在所选图片上
+the point is outside the slide	该点位于幻灯片之外
+the presentation has unsaved changes: save it first, or pass {"discard": true} to close it without saving	演示文稿有未保存的更改：请先保存，或传递 {"discard": true} 以不保存直接关闭
+the presentation has used every object id and can hold no more	演示文稿已用尽所有对象 ID，无法容纳更多对象
+the presentation has {count} slides; “{part}” is outside them	演示文稿共有 {count} 张幻灯片；“{part}”超出范围
+the processed picture couldn't be stored	无法保存处理后的图片
+the selection is not in the text	所选内容不在文本中
+the shape has no position	形状没有位置
+the shape has no size of its own	形状没有自身大小
+the shape has no text	形状没有文字
+the shape is locked	形状已锁定
+the shapes could not be drawn	无法绘制形状
+the slide it was chosen for was deleted	为其选择的幻灯片已被删除
+the slide list is not shown while editing a master	编辑母版时不显示幻灯片列表
+the slide master it was chosen for was deleted	为其选择的幻灯片母版已被删除
+the table is at its {n}-cell limit	表格已达到 {n} 个单元格的上限
+the table is larger than {n} cells; edit refused	表格超过 {n} 个单元格；已拒绝编辑
+the text being edited is gone	正在编辑的文本已不存在
+the word isn't there	该单词不存在
+the workbook can't be read: {e}	无法读取工作簿：{e}
+the workbook has no worksheet	工作簿没有工作表
+there are no slides to print: every slide in the range is hidden or the range is empty	没有可打印的幻灯片：所选范围内的幻灯片均已隐藏或范围为空
+there are no values in that range	该范围内没有值
+there was no slide to put it on	没有可放置它的幻灯片
+this album holds more than the editor can carry; editing it would delete the rest	此相册包含的内容超出编辑器的承载能力；编辑它将删除其余内容
+this format isn't available in that language	该格式在此语言中不可用
+this object doesn't hold text	此对象不包含文本
+this picture's format can't be processed	无法处理此图片的格式
+this slide is not part of a photo album	此幻灯片不属于相册
+too long	太长
+too many guides	参考线过多
+transparency needs a solid or picture background	透明度需要纯色或图片背景
+unknown effect	未知效果
+unknown layout	未知版式
+unknown style	未知样式
+updates are handled by the browser: reload the page	更新由浏览器处理：请重新加载页面
+{a} and {b}	{a} 和 {b}
+{a}, {b} and {c}	{a}、{b} 和 {c}
+{a}, {b}, {c} and {n} more	{a}、{b}、{c} 等 {n} 项
+{cols}x{rows} Table	{cols}×{rows} 表格
+{count} presentations	{count} 个演示文稿
+{iw}×{ih} pixels is too large; compress the picture first	{iw}×{ih} 像素太大；请先压缩图片
+{label} hex	{label} 十六进制
+{label} must be a number	{label} 必须是数字
+{label} value	{label} 值
+{names} aren't installed on this computer. Text that uses them is shown in a similar font.	此计算机上未安装 {names}。使用这些字体的文本将以相似字体显示。
+{names} isn't installed on this computer. Text that uses it is shown in a similar font.	此计算机上未安装 {names}。使用该字体的文本将以相似字体显示。
+{name}  (dictionary)	{name}  （词典）
+{name} (Body)	{name}（正文）
+{name} (Headings)	{name}（标题）
+{name} ({n} slides)	{name}（{n} 张幻灯片）
+{name} Slide Master	{name} 幻灯片母版
+{name} color	{name} 颜色
+{name} has no audio	{name} 没有音频
+{name} has no slides to reuse	{name} 没有可重用的幻灯片
+{name} has no video	{name} 没有视频
+{name} is in a group; ungroup it first to merge it	{name} 位于组合中；请先取消组合再进行合并
+{name} is larger than 32 MB	{name} 大于 32 MB
+{name} is not a picture	{name} 不是图片
+{name} is not a sound file ({ct})	{name} 不是声音文件（{ct}）
+{name} is not a supported audio file ({ct})	{name} 不是受支持的音频文件（{ct}）
+{name} is not a supported video ({ct})	{name} 不是受支持的视频文件（{ct}）
+{name} is password-protected. Lámina can't open password-protected presentations yet.	{name} 受密码保护。Lámina 暂不支持打开受密码保护的演示文稿。
+{name} needs a colour like #RRGGBB.	{name} 需要类似 #RRGGBB 的颜色。
+{name} options	{name} 选项
+{name} was inserted, but it can't be played ({codec} isn't supported yet)	已插入 {name}，但无法播放（暂不支持 {codec}）
+{name} was inserted, but it can't be played ({e})	已插入 {name}，但无法播放（{e}）
+{name} was inserted, but its video can't be played ({codec} isn't supported yet); only the audio plays	已插入 {name}，但无法播放其视频（暂不支持 {codec}）；仅播放音频
+{name} was not applied: the presentation it was chosen for is closed	未应用 {name}：为其选择的演示文稿已关闭
+{name} was not applied: {e}	未应用 {name}：{e}
+{name}: Lámina can't open this kind of file	{name}：Lámina 无法打开此类文件
+{name}: not a presentation Lámina can read	{name}：不是 Lámina 可读取的演示文稿
+{name}: reading the file stopped unexpectedly	{name}：读取文件时意外中止
+{name}: the picture can't be read	{name}：无法读取图片
+{n} Column	{n} 列
+{n} Columns	{n} 列
+{n} of {total}	第 {n} 个，共 {total} 个
+{n} pictures or media files in this presentation couldn't be read and are empty.	此演示文稿中有 {n} 张图片或媒体文件无法读取，已留空。
+{n} slides at {w}×{h} is too large for a GIF; choose a smaller size or fewer slides	{n} 张 {w}×{h} 的幻灯片对于 GIF 来说太大；请选择较小的尺寸或减少幻灯片数量
+{n} slides in this file couldn't be read and were left out.	此文件中有 {n} 张幻灯片无法读取，已被省略。
+{n} slides per page	每页 {n} 张幻灯片
+{path} was not loaded	未加载 {path}
+{path} — this file can't be found	{path}：找不到此文件
+{path}: not a regular file	{path}：不是常规文件
+{r} pt glow	{r} 磅发光
+{r} pt soft edges	{r} 磅柔化边缘
+{style} - Accent {n}	{style} - 强调文字颜色 {n}
+{tab} (click to change)	{tab}（单击以更改）
+{when} · Resolved	{when} · 已解决
+“{from}” isn't used explicitly.	未显式使用“{from}”。
+“{name}” is not available yet.	“{name}”暂不可用。
+“{text}” isn't a valid slide range: use numbers and ranges such as 1-3, 5	“{text}”不是有效的幻灯片范围：请使用数字和范围，例如 1-3, 5
+■ Stop	■ 停止
+▶ Play All	▶ 全部播放
+▶ Play From	▶ 从此处播放

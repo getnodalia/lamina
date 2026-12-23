@@ -1,0 +1,2634 @@
+# Finnish (fi) interface catalog. Format: english<TAB>translation, \n \t \\ are escapes.
+# Written from the meaning of the English source; product and technology names stay as they are.
+#
+   Height	Korkeus
+   Width	Leveys
+  Fixed date (empty = update automatically):	Kiinteä päivämäärä (tyhjä = päivitä automaattisesti):
+  Footer text:	Alatunnisteen teksti:
+  Format:	Muoto:
+ (Repaired)	(Korjattu)
+ (centre)	(keskellä)
+ (not checked)	(ei valittu)
+ (notes)	(huomautukset)
+ above centre	ylhäällä keskellä
+ below centre	alhaalla keskellä
+ left of centre	vasemmalla keskellä
+ right of centre	oikealla keskellä
+ — Edited	— Muokattu
+"Not Allowed" Symbol	”Kielto”-symboli
+(missing)	(puuttuu)
+(no spelling suggestions)	(ei oikeinkirjoitusehdotuksia)
+(no title)	(ei otsikkoa)
+(none)	(ei mitään)
++ Add	+ Lisää
++ New Comment	+ Uusi kommentti
++ New Slide	+ Uusi dia
++ Row	+ Rivi
++ Series	+ Sarja
+1 Spoke	1 säde
+1 picture or media file in this presentation couldn't be read and is empty.	1 kuva tai mediatiedosto tässä esityksessä ei voitu lukea, ja se on tyhjä.
+1 slide in this file couldn't be read and was left out.	1 dia tässä tiedostossa ei voitu lukea, ja se jätettiin pois.
+100% Stacked Bar	100 % pinottu palkki
+100% Stacked Column	100 % pinottu pylväs
+2 Spokes	2 sädettä
+3 Spokes	3 sädettä
+3-D Format	3-D-muotoilu
+3-D Rotation	3-D-kierto
+35mm Slides	35 mm:n diat
+4 Point Star	4-kulmainen tähti
+4 Spokes	4 sädettä
+5 Point Star	5-kärkinen tähti
+6 Point Star	6-kärkinen tähti
+8 Point Star	8-kärkinen tähti
+8 Spokes	8 sädettä
+A fixed copy that keeps its layout on any device	Kiinteä kopio, joka säilyttää asettelunsa millä tahansa laitteella
+A photo album holds at most 48 pictures or text boxes	Valokuva-albumiin mahtuu enintään 48 kuvaa tai tekstiruutua
+A3 Paper (297x420 mm)	A3-paperi (297x420 mm)
+A4 Paper (210x297 mm)	A4-paperi (210x297 mm)
+AI assistant	Tekoälyavustaja
+ALL pictures black and white	KAIKKI kuvat mustavalkoisina
+About	Tietoja
+About this copy	Tietoja tästä kopiosta
+Accent 1	Korostus 1
+Accent 2	Korostus 2
+Accent 3	Korostus 3
+Accent 4	Korostus 4
+Accent 5	Korostus 5
+Accent 6	Korostus 6
+Accent Process	Korostusprosessi
+Accent color 1	Korostusväri 1
+Accent color 1 Dark	Korostusväri 1 tumma
+Accent color 1 Light	Korostusväri 1 vaalea
+Accent color 2	Korostusväri 2
+Accent color 2 Dark	Korostusväri 2 tumma
+Accent color 2 Light	Korostusväri 2 vaalea
+Accent color 3	Korostusväri 3
+Accent color 3 Dark	Korostusväri 3 tumma
+Accent color 3 Light	Korostusväri 3 vaalea
+Accent color 4	Korostusväri 4
+Accent color 4 Dark	Korostusväri 4 tumma
+Accent color 4 Light	Korostusväri 4 vaalea
+Accent color 5	Korostusväri 5
+Accent color 5 Dark	Korostusväri 5 tumma
+Accent color 5 Light	Korostusväri 5 vaalea
+Accent color 6	Korostusväri 6
+Accent color 6 Dark	Korostusväri 6 tumma
+Accent color 6 Light	Korostusväri 6 vaalea
+Accept	Hyväksy
+Accept\nAll	Hyväksy\nkaikki
+Accept All ({n})	Hyväksy kaikki ({n})
+Accept Revision	Hyväksy muutos
+Accessibility Checker	Saavutettavuuden tarkistus
+Account	Tili
+Across	Poikki
+Action	Toiminto
+Action Button: Custom	Toimintopainike: Mukautettu
+Action Button: Document	Toimintopainike: Asiakirja
+Action Button: Get Information	Toimintopainike: Hae tietoja
+Action Button: Go Back	Toimintopainike: Takaisin
+Action Button: Go Back or Previous	Toimintopainike: Takaisin tai edellinen
+Action Button: Go Forward or Next	Toimintopainike: Eteenpäin tai seuraava
+Action Button: Go Home	Toimintopainike: Etusivulle
+Action Button: Go to Beginning	Toimintopainike: Alkuun
+Action Button: Go to End	Toimintopainike: Loppuun
+Action Button: Help	Toimintopainike: Ohje
+Action Button: Sound	Toimintopainike: Ääni
+Action Button: Video	Toimintopainike: Video
+Action Button: {kind}	Toimintopainike: {kind}
+Action Buttons	Toimintopainikkeet
+Action Settings	Toimintoasetukset
+Action Settings…	Toimintoasetukset…
+Action on click	Toiminto napsautettaessa
+Action on mouse over	Toiminto osoittimen siirtyessä kohteen päälle
+Add	Lisää
+Add\nAnimation	Lisää\nanimaatio
+Add Animation	Lisää animaatio
+Add Assistant	Lisää avustaja
+Add Font	Lisää fontti
+Add Guide	Lisää apuviiva
+Add Horizontal Guide	Lisää vaakasuuntainen apuviiva
+Add Pictures…	Lisää kuvia…
+Add Point	Lisää piste
+Add Section	Lisää osa
+Add Shape	Lisää muoto
+Add Shape Above	Lisää muoto yläpuolelle
+Add Shape After	Lisää muoto jälkeen
+Add Shape Before	Lisää muoto ennen
+Add Shape Below	Lisää muoto alapuolelle
+Add Vertical Guide	Lisää pystysuuntainen apuviiva
+Add a category	Lisää luokka
+Add a picture or a text box first	Lisää ensin kuva tai tekstiruutu
+Add a tag	Lisää tunniste
+Add a title	Lisää otsikko
+Add a title with a picture or some text to get layout ideas.	Lisää otsikko sekä kuva tai tekstiä, niin saat asettelu-ideoita.
+Add an author	Lisää tekijä
+Add comments	Lisää kommentteja
+Add to Dictionary	Lisää sanakirjaan
+Add to Quick Access Toolbar	Lisää pikatyökalupalkkiin
+Address:	Osoite:
+Adjust Shape	Säädä muotoa
+Advanced	Lisäasetukset
+After	Jälkeen
+After Previous	Edellisen jälkeen
+After text	Tekstin jälkeen
+After:	Jälkeen:
+Airplane	Lentokone
+Album theme	Albumin teema
+Alert	Hälytys
+Align	Tasaa
+Align Bottom	Tasaa alas
+Align Cell Text	Tasaa solun teksti
+Align Center	Keskitä
+Align Left	Tasaa vasemmalle
+Align Middle	Keskitä pystysuunnassa
+Align Right	Tasaa oikealle
+Align Selected Objects	Tasaa valitut objektit
+Align Text	Tasaa teksti
+Align Top	Tasaa ylös
+Align text to the bottom of the cell	Tasaa teksti solun alareunaan
+Align text to the center of the cell	Tasaa teksti solun keskelle
+Align text to the top of the cell	Tasaa teksti solun yläreunaan
+Align to Slide	Tasaa diaan
+Alignment	Tasaus
+Alignment:	Tasaus:
+All	Kaikki
+All Borders	Kaikki reunat
+All caps	Kaikki isot kirjaimet
+All slides	Kaikki diat
+All slides on	Kaikki diat päällä
+All themes	Kaikki teemat
+Alt\nText	Vaihtoehtoinen\nteksti
+Alt Text	Vaihtoehtoinen teksti
+Alt text	Vaihtoehtoinen teksti
+Angle	Kulma
+Animated GIF (.gif)	Animoitu GIF (.gif)
+Animation\nPainter	Animaation\nkopiointi
+Animation\nPane	Animaatio\nruutu
+Animation Gallery	Animaatiogalleria
+Animation Painter	Animaation kopiointi
+Animation Painter (double-click to keep it on)	Animaation kopiointi (kaksoisnapsauta pitääksesi käytössä)
+Animation Pane	Animaatioruutu
+Animation Styles	Animaatiotyylit
+Animations	Animaatiot
+Animations on Slide	Dian animaatiot
+Appear	Ilmestyminen
+Applies to this presentation's theme colours.	Koskee tämän esityksen teemavärejä.
+Apply	Käytä
+Apply\nTo All	Käytä\nkaikkiin
+Apply Animation	Käytä animaatiota
+Apply Design Idea	Käytä suunnitteluideaa
+Apply To All	Käytä kaikkiin
+Apply only to this picture	Käytä vain tähän kuvaan
+Apply to All	Käytä kaikkiin
+Apply to:	Käytä kohteeseen:
+Arc	Kaari
+Arch Down	Kaari alas
+Arch Down Pour	Kaari alas, valuva
+Arch Up	Kaari ylös
+Arch Up Pour	Kaari ylös, valuva
+Arcs	Kaaret
+Area	Pinta-ala
+Arrange	Järjestä
+Arrow	Nuoli
+Arrow at end	Nuoli lopussa
+Arrow at start	Nuoli alussa
+Arrow down	Nuoli alas
+Arrow left	Nuoli vasemmalle
+Arrow right	Nuoli oikealle
+Arrow up	Nuoli ylös
+Arrow: Bent	Nuoli: taivutettu
+Arrow: Bent-Up	Nuoli: taivutettu ylös
+Arrow: Chevron	Nuoli: Chevron
+Arrow: Circular	Nuoli: ympyränkaari
+Arrow: Circular Counter-clockwise	Nuoli: ympyränkaari vastapäivään
+Arrow: Circular Two-headed	Nuoli: ympyränkaari kaksipäinen
+Arrow: Curved Down	Nuoli: kaareva alas
+Arrow: Curved Left	Nuoli: kaareva vasemmalle
+Arrow: Curved Right	Nuoli: kaareva oikealle
+Arrow: Curved Up	Nuoli: kaareva ylös
+Arrow: Down	Nuoli: alas
+Arrow: Left	Nuoli: vasemmalle
+Arrow: Left-Right	Nuoli: vasemmalle-oikealle
+Arrow: Left-Right-Up	Nuoli: vasemmalle-oikealle-ylös
+Arrow: Left-Up	Nuoli: vasemmalle-ylös
+Arrow: Notched Right	Nuoli: lovettu oikealle
+Arrow: Pentagon	Nuoli: viisikulmio
+Arrow: Quad	Nuoli: nelisuuntainen
+Arrow: Right	Nuoli: oikealle
+Arrow: Striped Right	Nuoli: raidallinen oikealle
+Arrow: Swoosh	Nuoli: Swoosh
+Arrow: U-Turn	Nuoli: U-käännös
+Arrow: Up	Nuoli: ylös
+Arrow: Up-Down	Nuoli: ylös-alas
+ArrowLeft	Vasen nuoli
+ArrowRight	Oikea nuoli
+Arrows	Nuolet
+Arrows at both ends	Nuolet molemmissa päissä
+Art deco	Art deco
+Artistic\nEffects	Taiteelliset\ntehosteet
+Artistic Effects	Taiteelliset tehosteet
+As One Object	Yhtenä objektina
+As:	Muodossa:
+Assistant	Avustaja
+At	Kohdassa
+Attachment	Liite
+Audio from File…	Ääni tiedostosta…
+Author	Tekijä
+AutoCorrect	Automaattinen korjaus
+AutoCorrect Options	Automaattisen korjauksen asetukset
+AutoCorrect Options…	Automaattisen korjauksen asetukset…
+AutoCorrect as you type	Automaattinen korjaus kirjoitettaessa
+Autofit	Automaattinen sovitus
+Automatic	Automaattinen
+Automatic bulleted and numbered lists	Automaattiset luettelomerkit ja numeroidut luettelot
+Available formats:	Käytettävissä olevat muodot:
+Award	Palkinto
+B4 (ISO) Paper (250x353 mm)	B4 (ISO) -paperi (250x353 mm)
+B5 (ISO) Paper (176x250 mm)	B5 (ISO) -paperi (176x250 mm)
+Back	Takaisin
+Back 0.25 seconds	Takaisin 0,25 sekuntia
+Background	Tausta
+Background\nStyles	Taustan\ntyylit
+Backspace	Askelpalautin
+Balanced	Tasapainoinen
+Banded Columns	Raidalliset sarakkeet
+Banded Rows	Raidalliset rivit
+Banner	Banner
+Bar chart	Palkkikaavio
+Baseline	Perusviiva
+Basic Bending Process	Perus taipuva prosessi
+Basic Block List	Perus lohkoluettelo
+Basic Chevron Process	Perus Chevron-prosessi
+Basic Cycle	Perussykli
+Basic List	Perusluettelo
+Basic Matrix	Perusmatriisi
+Basic Pie	Perusympyrä
+Basic Process	Perusprosessi
+Basic Pyramid	Perus pyramidi
+Basic Radial	Perus säteittäinen
+Basic Shapes	Perusmuodot
+Basic Target	Perus kohde
+Basic Timeline	Perus aikajana
+Basic Venn	Perus Venn
+Bean	Papu
+Before text	Ennen tekstiä
+Begin arrow	Alkunuoli
+Begin size	Alun koko
+Bell	Kello
+Berry	Marja
+Bevel	Viiste
+Bevel Perspective	Viisteen perspektiivi
+Bevel Rectangle	Viistetty suorakulmio
+Beveled Matte, White	Viistetty mattapinta, valkoinen
+Beveled Oval, Black	Viistetty soikio, musta
+Black	Musta
+Black Pen	Musta kynä
+Black and White	Mustavalkoinen
+Black and White: 25%	Mustavalkoinen: 25 %
+Black and White: 50%	Mustavalkoinen: 50 %
+Black and White: 75%	Mustavalkoinen: 75 %
+Black on	Musta, päällä
+Blank	Tyhjä
+Blank Presentation	Tyhjä esitys
+Blinds	Sälekaihtimet
+Block Arc	Lohkokaari
+Block Arrows	Lohkonuolet
+Block Cycle	Lohkosykli
+Blue	Sininen
+Blue Pen	Sininen kynä
+Blueprint	Sinikopio
+Blur	Sumennus
+Body	Leipäteksti
+Body font	Leipätekstin fontti
+Body sample  {font}	Leipätekstin näyte  {font}
+Body:	Leipäteksti:
+Bold	Lihavoitu
+Bold Flash	Lihavoitu salama
+Bolt	Ukkosnuoli
+Bookmark	Kirjanmerkki
+Borders	Reunat
+Botanica	Botanica
+Both	Molemmat
+Bottom	Alareuna
+Bottom Border	Alareuna
+Bottom Left	Vasen alakulma
+Bottom Right	Oikea alakulma
+Bottom bevel	Alaviiste
+Bottom left	Vasen alakulma
+Bottom right	Oikea alakulma
+Bottom shadow	Alavarjo
+Bounce	Pomppu
+Bounce Left	Pomppu vasemmalle
+Bounce Right	Pomppu oikealle
+Box	Laatikko
+Box In	Laatikkoon
+Box Out	Laatikosta
+Box and Whisker	Laatikko ja jana
+Brick Scene	Tiilikohtaus
+Briefcase	Salkku
+Bright room	Kirkas huone
+Brightness	Kirkkaus
+Brightness {n}%	Kirkkaus {n} %
+Bring\nForward	Tuo\neteen
+Bring Forward	Tuo eteen
+Bring to Front	Tuo etualalle
+Browse	Selaa
+Browse for Themes needs the desktop app for now	Teemojen selaaminen vaatii toistaiseksi työpöytäsovelluksen
+Browse for Themes…	Selaa teemoja…
+Browsed at a kiosk (full screen)	Selataan infopisteessä (koko näyttö)
+Browsed by an individual (window)	Yksittäinen henkilö selaa (ikkuna)
+Bubble	Puhekupla
+Building	Rakennus
+Bullet	Luettelomerkki
+Bulleted	Luettelomerkitty
+Bullets	Luettelomerkit
+Bullets and Numbering	Luettelomerkit ja numerointi
+Bullets and Numbering…	Luettelomerkit ja numerointi…
+Button	Painike
+Button Pour	Painike, valuva
+By	Mukaan
+By Paragraph	Kappaleittain
+Calendar	Kalenteri
+Callout: Bent Line	Selite: taivutettu viiva
+Callout: Bent Line with Accent Bar	Selite: taivutettu viiva, korostuspalkki
+Callout: Bent Line with Border and Accent Bar	Selite: taivutettu viiva, reunus ja korostuspalkki
+Callout: Bent Line with No Border	Selite: taivutettu viiva, ei reunusta
+Callout: Double Bent Line	Selite: kaksinkertainen taivutettu viiva
+Callout: Double Bent Line with Accent Bar	Selite: kaksinkertainen taivutettu viiva, korostuspalkki
+Callout: Double Bent Line with Border and Accent Bar	Selite: kaksinkertainen taivutettu viiva, reunus ja korostuspalkki
+Callout: Double Bent Line with No Border	Selite: kaksinkertainen taivutettu viiva, ei reunusta
+Callout: Down Arrow	Selite: alanuoli
+Callout: Left Arrow	Selite: vasennuoli
+Callout: Left-Right Arrow	Selite: vasen-oikea nuoli
+Callout: Line	Selite: viiva
+Callout: Line with Accent Bar	Selite: viiva, korostuspalkki
+Callout: Line with Border and Accent Bar	Selite: viiva, reunus ja korostuspalkki
+Callout: Line with No Border	Selite: viiva, ei reunusta
+Callout: Quad Arrow	Selite: nelinuoli
+Callout: Right Arrow	Selite: oikeanuoli
+Callout: Up Arrow	Selite: ylänuoli
+Callout: Up-Down Arrow	Selite: ylä-alanuoli
+Callouts	Selitteet
+Cameo	Kameo
+Camera	Kamera
+Camera capture is not available yet	Kameran kuvaus ei ole vielä käytettävissä
+Can Down	Sylinteri alas
+Can Up	Sylinteri ylös
+Cancel	Peruuta
+Cap type	Päätetyyppi
+Capitalize Each Word	Kirjoita jokainen sana isolla
+Capitalize first letter of sentences	Kirjoita lauseen ensimmäinen kirjain isolla
+Capitalize names of days	Kirjoita viikonpäivät isolla
+Caps	Päätystyylit
+Captions under pictures	Kuvatekstit kuvien alla
+Cartoon	Sarjakuva
+Cascade Down	Portaittain alas
+Cascade Up	Portaittain ylös
+Categories	Luokat
+Cell Margins	Solun reunukset
+Center	Keskitä
+Center Shadow Rectangle	Suorakulmio, keskivarjo
+Center Tab	Keskitetty sarkain
+Centered	Keskitetty
+Centered shadow	Keskitetty varjo
+Centimeters	Senttimetrit
+Centred title over the text	Keskitetty otsikko tekstin yläpuolella
+Change\nChart Type	Vaihda\nkaaviotyyppi
+Change Case	Vaihda kirjainkoko
+Change Chart Type	Vaihda kaaviotyyppi
+Change Colors	Vaihda värit
+Change File Type	Vaihda tiedostotyyppi
+Change Layout	Vaihda asettelu
+Change Picture	Vaihda kuva
+Change Picture…	Vaihda kuva…
+Change Shape	Vaihda muoto
+Change Spelling	Vaihda oikeinkirjoitus
+Change to:	Vaihda muotoon:
+Character Spacing	Merkkiväli
+Character spacing must be a number	Merkkivälin on oltava luku
+Characters	Merkit
+Chart	Kaavio
+Chart Data	Kaavion tiedot
+Chart Design	Kaavion suunnittelu
+Chart Elements	Kaavion osat
+Chart Marker: Cross Lines	Kaavion merkki: ristiviivat
+Chart Marker: Plus Lines	Kaavion merkki: plus-viivat
+Chart Marker: Star Lines	Kaavion merkki: tähtiviivat
+Chart cell	Kaavion solu
+Chart from Spreadsheet	Kaavio taulukkolaskennasta
+Chart from Spreadsheet…	Kaavio taulukkolaskennasta…
+Chart type:	Kaaviotyyppi:
+Charts	Kaaviot
+Chart…	Kaavio…
+Check	Tarkista
+Check\nAccessibility	Tarkista\nsaavutettavuus
+Check Accessibility	Tarkista saavutettavuus
+Check Design	Tarkista suunnittelu
+Check circle	Valintaympyrä
+Check for Issues	Tarkista ongelmat
+Check for Updates…	Tarkista päivitykset…
+Check for updates…	Tarkista päivitykset…
+Checkerboard	Ruutukuvio
+Chevron	Kulmanuoli
+Chilly	Viileä
+Choose a Diagram Graphic	Valitse SmartArt-kuvio
+Choose a body font.	Valitse leipätekstin fontti.
+Choose a font	Valitse fontti
+Choose a heading font.	Valitse otsikon fontti.
+Choose a slide to show it, or press G to return.	Valitse dia näyttääksesi sen tai palaa painamalla G.
+Choose a spreadsheet file first.	Valitse ensin taulukkolaskentatiedosto.
+Choose where to save	Valitse tallennuspaikka
+Choose…	Valitse…
+Choosing a presentation to reuse needs the desktop app	Esityksen valitseminen uudelleenkäyttöön vaatii työpöytäsovelluksen
+Choosing a sound file needs the desktop app	Äänitiedoston valitseminen vaatii työpöytäsovelluksen
+Chord	Jänne
+Circle	Ympyrä
+Circle In	Ympyrään
+Circle Out	Ympyrästä
+Circle Pour	Ympyrä, valuva
+Clapperboard	Klappi
+Classic	Klassinen
+Clear	Tyhjennä
+Clear All	Tyhjennä kaikki
+Clear All Formatting	Tyhjennä kaikki muotoilu
+Clear material	Kirkas materiaali
+Clear the tab at {pos}"	Tyhjennä sarkain kohdasta {pos}"
+Clear thumbnail cache	Tyhjennä pikkukuvien välimuisti
+Click a colour in the picture to make it transparent	Napsauta kuvassa olevaa väriä tehdäksesi siitä läpinäkyvän
+Click a symbol to insert it at the insertion point.	Napsauta merkkiä lisätäksesi sen kohdistimen kohtaan.
+Click icon to add chart	Napsauta kuvaketta lisätäksesi kaavion
+Click icon to add diagram	Napsauta kuvaketta lisätäksesi SmartArt-kuvion
+Click icon to add media	Napsauta kuvaketta lisätäksesi median
+Click icon to add picture	Napsauta kuvaketta lisätäksesi kuvan
+Click icon to add table	Napsauta kuvaketta lisätäksesi taulukon
+Click the preview to zoom.	Napsauta esikatselua zoomataksesi.
+Click the slide to take the colour under the pointer	Napsauta diaa ottaaksesi osoittimen alla olevan värin
+Click the slide to zoom in. Esc cancels.	Napsauta diaa zoomataksesi lähemmäs. Esc peruuttaa.
+Click to add first slide	Napsauta lisätäksesi ensimmäisen dian
+Click to add notes	Napsauta lisätäksesi huomautuksia
+Click to add subtitle	Napsauta lisätäksesi alaotsikon
+Click to add text	Lisää teksti napsauttamalla
+Click to add title	Napsauta lisätäksesi otsikon
+Click to change this one; Shift-click to change all	Napsauta vaihtaaksesi tämän; Vaihto-napsauta vaihtaaksesi kaikki
+Clipboard	Leikepöytä
+Clock	Kello
+Clockwise	Myötäpäivään
+Close	Sulje
+Close\nMaster View	Sulje\nmallinäkymä
+Close Master View	Sulje mallinäkymä
+Close Path	Sulje polku
+Close window	Sulje ikkuna
+Cloud	Pilvi
+Clustered Bar	Ryhmitelty palkki
+Clustered Column	Ryhmitelty pylväs
+Collapse	Tiivistä
+Collapse the Ribbon	Tiivistä nauha
+Collated	Lajiteltu
+Color At	Väri kohdassa
+Color Pulse	Väripulssi
+Colorful	Värikäs
+Colorful Range - Accent Colors 2 to 3	Värikäs alue – korostusvärit 2–3
+Colorful Range - Accent Colors 3 to 4	Värikäs alue – korostusvärit 3–4
+Colorful Range - Accent Colors 4 to 5	Värikäs alue – korostusvärit 4–5
+Colorful Range - Accent Colors 5 to 6	Värikäs alue – korostusvärit 5–6
+Colors	Värit
+Column chart	Pylväskaavio
+Columns	Sarakkeet
+Columns…	Sarakkeet…
+Comb	Kampa
+Combo	Yhdistelmä
+Command Palette	Komentopaletti
+Comment	Kommentti
+Comments	Kommentit
+Commit Composition	Vahvista sävellys
+Communication	Viestintä
+Community Links	Yhteisölinkit
+Company	Yritys
+Compare	Vertaa
+Compare needs the desktop app for now	Vertailu vaatii toistaiseksi työpöytäsovelluksen
+Compare this presentation with a revised copy from Review › Compare.	Vertaa tätä esitystä tarkistettuun kopioon kohdasta Tarkistus › Vertaa.
+Compared with {name}	Verrattu: {name}
+Compare…	Vertaa…
+Comparison	Vertailu
+Compass	Kompassi
+Complementary Color	Komplementtiväri
+Compose Text	Kirjoita teksti
+Compound Frame, Black	Yhdistelmäkehys, musta
+Compound type	Yhdistelmätyyppi
+Compress	Pakkaa
+Compress Pictures	Pakkaa kuvat
+Compressed {n} picture(s): {before} KB → {after} KB	Pakattu {n} kuva: {before} KB → {after} KB
+Compression options	Pakkausasetukset
+Connect Shapes	Yhdistä muodot
+Connection Sites	Liitoskohdat
+Connector: Curved	Yhdysviiva: kaareva
+Connector: Elbow	Yhdysviiva: kulmikas
+Connector: Elbow (one bend)	Yhdysviiva: kulmikas (yksi taive)
+Content	Sisältö
+Content with Caption	Sisältö ja kuvateksti
+Continuous Block Process	Jatkuva lohkoprosessi
+Continuous Cycle	Jatkuva sykli
+Contour	Ääriviiva
+Contract	Supista
+Contrast	Kontrasti
+Contrast {n}%	Kontrasti {n} %
+Contrasting	Kontrastinen
+Convert	Muunna
+Convert to Diagram	Muunna SmartArt-kuvioksi
+Convert to Shapes	Muunna muodoiksi
+Convert to Text	Muunna tekstiksi
+Convex	Kupera
+Conveyor	Kuljetin
+Cool slant	Viileä vinous
+Copied the path	Polku kopioitu
+Copies:	Kopiot:
+Copy	Kopioi
+Copy path	Kopioi polku
+Coral Reef	Korallliriutta
+Corner Point	Kulmapiste
+Corner Tabs: Quarter Circles	Kulmasarkaimet: neljännesympyrät
+Corner Tabs: Squares	Kulmasarkaimet: neliöt
+Corner Tabs: Triangles	Kulmasarkaimet: kolmiot
+Correct TWo INitial CApitals	Korjaa KAksi ALkukirjainta
+Correct accidental use of cAPS LOCK key	Korjaa Caps Lock -näppäimen vahingossa tapahtunut käyttö
+Corrections	Korjaukset
+Couldn't create a private print preview: {e}	Yksityistä tulostuksen esikatselua ei voitu luoda: {e}
+Couldn't save AutoRecover information: {e}	Automaattisen palautuksen tietoja ei voitu tallentaa: {e}
+Couldn't save {name}: {e}	Tiedoston {name} tallennus epäonnistui: {e}
+Counterclockwise	Vastapäivään
+Cover	Kansi
+Create	Luo
+Create Handouts	Luo monisteet
+Create New Theme Colors	Luo uudet teemavärit
+Create New Theme Fonts	Luo uudet teemafontit
+Create PDF	Luo PDF
+Create PDF Document	Luo PDF-asiakirja
+Create a PDF Document	Luo PDF-asiakirja
+Crescent Moon	Sirppi
+Crisp	Selkeä
+Crop	Rajaa
+Crop 10% each side	Rajaa 10 % kummaltakin puolelta
+Crop 20% each side	Rajaa 20 % kummaltakin puolelta
+Crop to Shape	Rajaa muotoon
+Cross	Risti
+Crush	Murskaus
+Cube	Kuutio
+Currency	Valuutta
+Curtains	Verhot
+Curve	Käyrä
+Curve Down	Kaari alas
+Curve Up	Kaari ylös
+Curved Segment	Kaareva osa
+Curved Square	Kaareva neliö
+Custom	Mukautettu
+Custom\nShow	Mukautettu\nesitys
+Custom Path	Mukautettu polku
+Custom Range	Mukautettu alue
+Custom Show	Mukautettu esitys
+Custom Show 1	Mukautettu esitys 1
+Custom Shows	Mukautetut esitykset
+Custom Show…	Mukautettu esitys…
+Custom Slide Show	Mukautettu diaesitys
+Custom character:	Mukautettu merkki:
+Custom width	Mukautettu leveys
+Customize Colors…	Mukauta värejä…
+Customize Fonts…	Mukauta fontteja…
+Customize Quick Access Toolbar	Mukauta pikatyökalupalkkia
+Cut	Leikkaa
+Cutout	Leikkaus
+Cycle	Sykli
+Cycle Matrix	Sykli-matriisi
+Cylinder	Sylinteri
+Dark	Tumma
+Dark\nMode	Tumma\ntila
+Dark Blue	Tummansininen
+Dark Mode	Tumma tila
+Dark Red	Tummanpunainen
+Dark Style 1	Tumma tyyli 1
+Dark downward diagonal	Tumma alaspäin vino
+Dark horizontal	Tumma vaakasuora
+Dark upward diagonal	Tumma ylöspäin vino
+Dark vertical	Tumma pystysuora
+Darken	Tummenna
+Darker 10%	Tummempi 10 %
+Darker 15%	Tummempi 15 %
+Darker 25%	Tummempi 25 %
+Darker 35%	Tummempi 35 %
+Darker 5%	Tummempi 5 %
+Darker 50%	Tummempi 50 %
+Darker 75%	Tummempi 75 %
+Darker 90%	Tummempi 90 %
+Dash	Katkoviiva
+Dash Dot	Katkoviiva-piste
+Dashed downward diagonal	Katkoviivoitettu alaspäin vino
+Dashed horizontal	Katkoviivoitettu vaakasuora
+Dashed upward diagonal	Katkoviivoitettu ylöspäin vino
+Dashed vertical	Katkoviivoitettu pystysuora
+Dashes	Katkoviivat
+Date	Päivämäärä
+Date &\nTime	Päivämäärä ja\nkellonaika
+Date & Time	Päivämäärä ja kellonaika
+Date and Time	Päivämäärä ja aika
+Date and time	Päivämäärä ja kellonaika
+Decagon	Kymmenkulmio
+Decaying Wave	Vaimeneva aalto
+Decimal Tab	Desimaalisarkain
+Decorative Text	Koristeteksti
+Decorative Text style {n}	Koristetekstin tyyli {n}
+Decrease Font Size	Pienennä fonttikokoa
+Decrease List Level	Pienennä luettelotasoa
+Decrease {label}	Pienennä {label}
+Default Printer	Oletustulostin
+Default tab stops (in):	Oletussarkaimet (tuumaa):
+Deflate	Litistys
+Deflate Bottom	Litistys alas
+Deflate Inflate	Litistys, pullistus
+Deflate Inflate Deflate	Litistys, pullistus, litistys
+Deflate Top	Litistys ylös
+Delay	Viive
+Delay:	Viive:
+Delete	Poista
+Delete Columns	Poista sarakkeet
+Delete Comment	Poista kommentti
+Delete Guide	Poista apuviiva
+Delete Layout	Poista asettelu
+Delete Point	Poista piste
+Delete Repeated Word	Poista toistuva sana
+Delete Rows	Poista rivit
+Delete Segment	Poista osa
+Delete Slide	Poista dia
+Delete Surrounding Text	Poista ympäröivä teksti
+Delete Table	Poista taulukko
+Delete Text	Poista teksti
+Delete cropped areas of pictures	Poista kuvien rajatut alueet
+Demote	Alenna tasoa
+Depth	Syvyys
+Desaturate	Poista värikylläisyys
+Deselect	Poista valinta
+Design	Suunnittelu
+Design\nIdeas	Suunnittelu\nideat
+Design Ideas	Suunnitteluideat
+Diagonal Down Border	Vino alas -reunus
+Diagonal Down Right	Vino alas oikealle
+Diagonal Stripe	Vino raita
+Diagonal Up Border	Vino ylös -reunus
+Diagonal Up Right	Vino ylös oikealle
+Diagonal brick	Vino tiili
+Diagonal cross	Vino risti
+Diagram	SmartArt-kuvio
+Diagram Design	SmartArt-kuvion suunnittelu
+Diagram Styles	SmartArt-tyylit
+Diagram items	SmartArt-kohteet
+Diagram text	SmartArt-kuvion teksti
+Diamond	Timantti
+Diamond In	Timanttiin
+Diamond Out	Timantista
+Diamonds From Bottom	Timantit alhaalta
+Diamonds From Left	Timantit vasemmalta
+Diamonds From Right	Timantit oikealta
+Diamonds From Top	Timantit ylhäältä
+Dictionary: {name}	Sanakirja: {name}
+Direction	Suunta
+Disappear	Katoaminen
+Discard Recovered Presentations	Hylkää palautetut esitykset
+Display	Näyttö
+Display drawing guides on screen	Näytä piirtoapuviivat näytöllä
+Display grid on screen	Näytä ruudukko näytöllä
+Display theme	Näytön teema
+Display theme:	Näyttöteema:
+Dissolve	Liukeneminen
+Dissolve In	Liukeneminen sisään
+Dissolve Out	Liukeneminen ulos
+Distance	Etäisyys
+Distance from ground	Etäisyys maasta
+Distribute	Jaa tasaisesti
+Distribute Columns	Jaa sarakkeet tasavälein
+Distribute Horizontally	Jaa tasavälein vaakasuunnassa
+Distribute Rows	Jaa rivit tasavälein
+Distribute Vertically	Jaa tasavälein pystysuunnassa
+Distributed	Jaettu tasavälein
+Division Sign	Jakomerkki
+Divot	Kuoppa
+Dk edge	Tumma reuna
+Do not Autofit	Älä sovita automaattisesti
+Do not check spelling or grammar	Älä tarkista oikeinkirjoitusta tai kielioppia
+Do you want to save the changes you made to {what}?	Haluatko tallentaa {what}-tiedostoon tekemäsi muutokset?
+Do you want to save the changes you made to “{name}”?	Haluatko tallentaa asiakirjaan ”{name}” tekemäsi muutokset?
+Document	Asiakirja
+Dodecagon	Kaksitoistakulmio
+Don't Save	Älä tallenna
+Don't show on title slide	Älä näytä nimisivulla
+Done	Valmis
+Donut	Donitsi
+Doors	Ovet
+Dot	Piste
+Dotted	Pisteviiva
+Dotted diamond	Pisteitetty timantti
+Dotted grid	Pisteytetty ruudukko
+Double	Kaksinkertainen
+Double Brace	Kaksoiskaari
+Double Bracket	Kaksoishakasulku
+Double Frame, Black	Kaksoiskehys, musta
+Double Left	Kaksinkertainen vasemmalle
+Double Right	Kaksinkertainen oikealle
+Double Wave	Kaksoisaalto
+Double Wave 1	Kaksoisaalto 1
+Doughnut	Donitsi
+Down	Alas
+Download	Lataa
+Download the file	Lataa tiedosto
+Downward diagonal	Alaspäin vino
+Drape	Verho
+Draw	Piirrä
+Draw Table	Piirrä taulukko
+Drop Shadow Rectangle	Suorakulmio, pudotusvarjo
+Duplicate	Monista
+Duplicate Selected Slides	Monista valitut diat
+Duplicate Slide	Monista dia
+Duration	Kesto
+Duration handle {n}	Keston kahva {n}
+Duration:	Kesto:
+Dusk	Hämärä
+Dynamic Content	Dynaaminen sisältö
+E-mail (96 ppi): minimise document size for sharing	Sähköposti (96 ppi): pienennä asiakirjan koko jakamista varten
+Each row is a series	Jokainen rivi on sarja
+Edit	Muokkaa
+Edit\nData	Muokkaa\ntietoja
+Edit\nShape	Muokkaa\nmuotoa
+Edit Alt Text…	Muokkaa vaihtoehtoista tekstiä…
+Edit Data	Muokkaa tietoja
+Edit Diagram Text	Muokkaa SmartArt-kuvion tekstiä
+Edit Header & Footer	Muokkaa ylä- ja alatunnistetta
+Edit Photo Album…	Muokkaa valokuva-albumia…
+Edit Points	Muokkaa pisteitä
+Edit Text	Muokkaa tekstiä
+Edit the data: first row = series names, first column = categories.	Muokkaa tietoja: ensimmäinen rivi = sarjojen nimet, ensimmäinen sarake = luokat.
+Editing	Muokkaus
+Effect\nOptions	Tehosteen\nasetukset
+Effect Options	Tehosteen asetukset
+Effects	Tehosteet
+Email Address	Sähköpostiosoite
+Email address:	Sähköpostiosoite:
+Ember	Ember
+Emphasis	Korostus
+End	Loppu
+End\nReview	Lopeta\ntarkistus
+End Review	Lopeta tarkistus
+End Show	Lopeta esitys
+End arrow	Loppunuoli
+End of slide show	Diaesityksen loppu
+End of slide show, click to exit.	Diaesityksen loppu, poistu napsauttamalla.
+End size	Lopun koko
+End trim (s):	Lopun leikkaus (s):
+English	English
+English (Australia)	Englanti (Australia)
+English (Canada)	Englanti (Kanada)
+English (United Kingdom)	Englanti (Yhdistynyt kuningaskunta)
+English (United States)	Englanti (Yhdysvallat)
+Enter	Enter
+Enter a scheme name.	Anna järjestelmän nimi.
+Enter a zoom percent	Anna zoomausprosentti
+Entrance	Saapuminen
+Equals	Yhtä suuri kuin
+Equation	Yhtälö
+Equation Shapes	Yhtälömuodot
+Erase	Pyyhi
+Eraser	Pyyhekumi
+Escape	Esc
+Exactly	Tarkalleen
+Exciting	Jännittävä
+Exit	Poistu
+Exit Edit Points	Poistu pisteiden muokkauksesta
+Expand	Laajenna
+Explosion: 14 Points	Räjähdys: 14 kärkeä
+Explosion: 8 Points	Räjähdys: 8 kärkeä
+Export	Vie
+Export the presentation as:	Vie esitys muodossa:
+Exported {path}	Viety: {path}
+Export…	Vie…
+Extra Large (1920 px wide)	Erittäin suuri (1920 px leveä)
+Eyedropper	Pipetti
+Eyedropper: click the slide (Esc cancels)	Väripipetti: napsauta diaa (Esc peruuttaa)
+Facet	Fasetti
+Fade	Häivytys
+Fade Down	Häivytys alas
+Fade Left	Häivytys vasemmalle
+Fade Right	Häivytys oikealle
+Fade Up	Häivytys ylös
+Fade in (s):	Häivytys sisään (s):
+Fade out (s):	Häivytys ulos (s):
+Fall Over	Kaatuminen
+Ferris Wheel	Maailmanpyörä
+File	Tiedosto
+File (Alt+F)	Tiedosto (Alt+F)
+File › {page} needs an open presentation	Tiedosto › {page} vaatii avoimen esityksen
+Files	Tiedostot
+Fill	Täyttö
+Fill & Line	Täyttö ja viiva
+Fill Color	Täyttöväri
+Filled Radar	Täytetty tutkakaavio
+Film Grain	Filmin rae
+Find	Etsi
+Find Next	Etsi seuraava
+Find and Replace	Etsi ja korvaa
+Find what could be hard to read before you share it.	Selvitä, mikä voi olla vaikeaa lukea ennen jakamista.
+Find what:	Etsi:
+Find whole words only	Etsi vain kokonaisia sanoja
+Find…	Etsi…
+First	Ensimmäinen
+First Column	Ensimmäinen sarake
+First Slide	Ensimmäinen dia
+First line	Ensimmäinen rivi
+First {n} slides	Ensimmäiset {n} diaa
+Fit	Sovita
+Fit slide to current window	Sovita dia nykyiseen ikkunaan
+Fit to\nWindow	Sovita\nikkunaan
+Fit to Window	Sovita ikkunaan
+Fit to slide	Sovita diaan
+Flag	Lippu
+Flash	Salama
+Flat	Tasainen
+Flip	Käännä
+Flip Horizontal	Käännä vaakasuoraan
+Flip Vertical	Käännä pystysuoraan
+Float In	Leijuu sisään
+Float Out	Leijuu ulos
+Flood	Tulva
+Flowchart	Vuokaavio
+Flowchart: Alternate Process	Vuokaavio: vaihtoehtoinen prosessi
+Flowchart: Card	Vuokaavio: kortti
+Flowchart: Collate	Vuokaavio: lajittelu
+Flowchart: Connector	Vuokaavio: liitin
+Flowchart: Data	Vuokaavio: data
+Flowchart: Decision	Vuokaavio: päätös
+Flowchart: Delay	Vuokaavio: viive
+Flowchart: Direct Access Storage	Vuokaavio: suora käyttötallennus
+Flowchart: Display	Vuokaavio: näyttö
+Flowchart: Document	Vuokaavio: asiakirja
+Flowchart: Extract	Vuokaavio: poiminta
+Flowchart: Internal Storage	Vuokaavio: sisäinen tallennus
+Flowchart: Magnetic Disk	Vuokaavio: magneettilevy
+Flowchart: Manual Input	Vuokaavio: manuaalinen syöttö
+Flowchart: Manual Operation	Vuokaavio: manuaalinen toiminto
+Flowchart: Merge	Vuokaavio: yhdistäminen
+Flowchart: Multidocument	Vuokaavio: monidokumentti
+Flowchart: Off-page Connector	Vuokaavio: sivunulkoinen liitin
+Flowchart: Offline Storage	Vuokaavio: offline-tallennus
+Flowchart: Or	Vuokaavio: tai
+Flowchart: Predefined Process	Vuokaavio: valmis prosessi
+Flowchart: Preparation	Vuokaavio: valmistelu
+Flowchart: Process	Vuokaavio: prosessi
+Flowchart: Punched Tape	Vuokaavio: reikänauha
+Flowchart: Sequential Access Storage	Vuokaavio: peräkkäinen tallennus
+Flowchart: Sort	Vuokaavio: lajittelu
+Flowchart: Stored Data	Vuokaavio: tallennettu data
+Flowchart: Summing Junction	Vuokaavio: summauspiste
+Flowchart: Terminator	Vuokaavio: pääte
+Fly In	Lennä sisään
+Fly Out	Lennä ulos
+Fly Through	Lennä läpi
+Folded Corner	Taitettu kulma
+Folder	Kansio
+Follow Path	Seuraa polkua
+Follow the layout	Seuraa asettelua
+Followed Hyperlink	Käytetty hyperlinkki
+Font	Fontti
+Font Color	Fontin väri
+Font Size	Fonttikoko
+Font name	Fontin nimi
+Font size	Fonttikoko
+Font size must be a number	Fontin koon on oltava luku
+Fonts	Fontit
+Fonts in Presentation	Esityksen fontit
+Font…	Fontti…
+Football	Jalkapallo
+Footer	Alatunniste
+Footers	Alatunnisteet
+For rectangles and rounded rectangles	Suorakulmioille ja pyöristetyille suorakulmioille
+Foreground	Edustaväri
+Forest	Metsä
+Format	Muoto
+Format\nBackground	Muotoile\ntausta
+Format\nPane	Muotoilu-\nruutu
+Format Background	Muotoile tausta
+Format Background…	Muotoile tausta…
+Format Painter	Muotoilusivellin
+Format Painter (double-click to keep it on)	Muotoilusivellin (kaksoisnapsauta pitääksesi käytössä)
+Format Shape	Muotoile muoto
+Format Shape…	Muotoile muoto…
+Formatting State	Muotoilun tila
+Forward 0.25 seconds	Eteenpäin 0,25 sekuntia
+Fracture	Murtuma
+Frame	Kehys
+Frame Slides	Kehystä diat
+Frame shape	Kehyksen muoto
+Framed picture beside the title	Kehystetty kuva otsikon vieressä
+Freeform	Vapaamuotoinen
+Freeform: Scribble	Vapaamuoto: rapsutus
+Freeform: Shape	Vapaamuoto: muoto
+Freezing	Jäätyminen
+French (France)	Ranska (Ranska)
+Friendly	Ystävällinen
+From	Alkaen
+From\nBeginning	Alusta\nalkaen
+From\nCurrent Slide	Nykyisestä\ndiasta
+From 	Alkaen
+From Bottom	Alhaalta
+From Bottom-Left	Alhaalta vasemmalta
+From Bottom-Right	Alhaalta oikealta
+From Left	Vasemmalta
+From Right	Oikealta
+From Spreadsheet…	Taulukkolaskennasta…
+From Top	Ylhäältä
+From Top-Left	Ylhäältä vasemmalta
+From Top-Right	Ylhäältä oikealta
+From bottom left	Alhaalta vasemmalta
+From bottom right	Alhaalta oikealta
+From center	Keskeltä
+From slide:	Diasta:
+From the top-left corner of the slide	Dian vasemmasta yläkulmasta
+From top left	Ylhäältä vasemmalta
+From top right	Ylhäältä oikealta
+Full	Täysi
+Full Page Slides	Koko sivun diat
+Full-bleed picture, title on a band	Koko reunoihin ulottuva kuva, otsikko nauhalla
+Funnel	Suppilo
+GIF encoding failed: {e}	GIF-koodaus epäonnistui: {e}
+Gallery	Galleria
+Gazette	Gazette
+Gear	Vaihde
+Gear: 6 Teeth	Vaihde: 6 hammasta
+Gear: 9 Teeth	Vaihde: 9 hammasta
+Geometric	Geometrinen
+German (Germany)	Saksa (Saksa)
+Get Text	Hae teksti
+Glitter	Kiilto
+Globe	Maapallo
+Glow	Hehku
+Glow Edges	Hehkuvat reunat
+Go to	Siirry
+Go to Slide	Siirry diaan
+Go to slide {n}	Siirry diaan {n}
+Gradient Range - Accent 1	Väriskaala – korostus 1
+Gradient Range - Accent 2	Väriskaala – korostus 2
+Gradient Range - Accent 3	Väriskaala – korostus 3
+Gradient Range - Accent 4	Väriskaala – korostus 4
+Gradient Range - Accent 5	Väriskaala – korostus 5
+Gradient Range - Accent 6	Väriskaala – korostus 6
+Gradient bar	Liukuvärin palkki
+Gradient fill	Liukuväritäyttö
+Gradient stop {n}	Liukuvärin pysäytys {n}
+Gradient stops	Liukuvärin pisteet
+Gradient…	Liukuväri…
+Grayscale	Harmaasävy
+Greek	Kreikka
+Green	Vihreä
+Grid\nOptions	Ruudukon\nasetukset
+Grid Matrix	Ruudukkomatriisi
+Grid Options	Ruudukon asetukset
+Grid Options…	Ruudukon asetukset…
+Grid and Guides	Ruudukko ja apuviivat
+Grid spacing	Ruudukon väli
+Gridlines	Ruudukkoviivat
+Group	Ryhmitä
+Group Objects	Ryhmitä objektit
+Grow & Turn	Kasvata ja käännä
+Grow/Shrink	Kasvata/pienennä
+Guides	Apuviivat
+HD (330 ppi): good quality for high-definition displays	HD (330 ppi): hyvä laatu korkean resoluution näytöille
+Half	Puoli
+Half Circle Organization Chart	Puoliympyrän organisaatiokaavio
+Half Frame	Puolikehys
+Hand	Käsi
+Handout\nMaster	Monisteen\nmalli
+Handout Master	Monisteen malli
+Handout Placeholders	Monisteen paikanvaraajat
+Handouts (1 slide per page)	Monisteet (1 dia sivulla)
+Handouts (2 slides per page)	Monisteet (2 diaa sivulla)
+Handouts (3 slides per page)	Monisteet (3 diaa sivulla)
+Handouts (4 slides per page)	Monisteet (4 diaa sivulla)
+Handouts (6 slides per page)	Monisteet (6 diaa sivulla)
+Handouts (9 slides per page)	Monisteet (9 diaa sivulla)
+Hanging	Riippuva
+Harbor	Harbor
+Hard edge	Terävä reuna
+Hard-to-read text contrast (	Lukemisen vaikeuttava tekstin kontrasti (
+Hard-to-read text contrast ({ratio}:1)	Lukemisen vaikeuttava tekstin kontrasti ({ratio}:1)
+Harsh	Karkea
+Header	Ylätunniste
+Header &\nFooter	Ylä- ja\nalatunniste
+Header Row	Otsikkorivi
+Header and Footer	Ylä- ja alatunniste
+Header and Footer…	Ylä- ja alatunniste…
+Heading and body fonts for this presentation.	Tämän esityksen otsikon ja leipätekstin fontit.
+Heading font	Otsikon fontti
+Heading sample  {font}	Otsikon näyte  {font}
+Heading:	Otsikko:
+Heart	Sydän
+Heartbeat	Sydämenlyönti
+Heavy	Paksu
+Height	Korkeus
+Height (in):	Korkeus (tuumaa):
+Height ({abbr}):	Korkeus ({abbr}):
+Height:	Korkeus:
+Help	Ohje
+Heptagon	Seitsemänkulmio
+Hexagon	Kuusikulmio
+Hexagons From Bottom	Kuusikulmiot alhaalta
+Hexagons From Left	Kuusikulmiot vasemmalta
+Hexagons From Right	Kuusikulmiot oikealta
+Hexagons From Top	Kuusikulmiot ylhäältä
+Hidden	Piilotettu
+Hidden slides	Piilotetut diat
+Hide	Piilota
+Hide\nSlide	Piilota\ndia
+Hide All	Piilota kaikki
+Hide Background Graphics	Piilota taustakuvat
+Hide During Show	Piilota esityksen aikana
+Hide Slide	Piilota dia
+Hide background graphics	Piilota taustagrafiikka
+Hierarchy	Hierarkia
+High	Korkea
+Highlight click	Korostuksen napsautus
+Highlighter	Korostuskynä
+Histogram	Histogrammi
+Home	Aloitus
+Honeycomb	Hunajakenno
+Horizontal (in):	Vaakasuora (tuumaa):
+Horizontal Bullet List	Vaakasuora luettelo
+Horizontal Figure 8	Vaakasuora kahdeksikko
+Horizontal Hierarchy	Vaakasuora hierarkia
+Horizontal In	Vaakasuora sisään
+Horizontal Out	Vaakasuora ulos
+Horizontal Picture List	Vaakasuora kuvaluettelo
+Horizontal brick	Vaakasuora tiili
+Hourglass	Tiimalasi
+How would you describe this object and its context to someone who is blind or has low vision?	Miten kuvailisit tätä objektia ja sen yhteyttä henkilölle, joka on sokea tai näkee huonosti?
+Humanist	Humanistinen
+Hyperlink	Hyperlinkki
+Hyperlink to:	Hyperlinkki kohteeseen:
+Icon Gallery	Kuvakegalleria
+Icons	Kuvakkeet
+Idea	Idea
+Ignore All	Ohita kaikki
+In	Sisään
+In with Bounce	Sisään pomppien
+Inches	Tuumat
+Include hidden slides	Sisällytä piilotetut diat
+Includes work by other open-source authors (see NOTICE).	Sisältää muiden avoimen lähdekoodin tekijöiden työtä (katso NOTICE).
+Increase Font Size	Suurenna fonttikokoa
+Increase List Level	Suurenna luettelotasoa
+Increase {label}	Suurenna {label}
+Indent after text must be a number of inches	Sisennyksen tekstin jälkeen on oltava tuumien määrä
+Indent before text must be a number of inches	Sisennyksen tekstin ennen on oltava tuumien määrä
+Indentation	Sisennys
+Inflate	Pullista
+Inflate Bottom	Pullista alas
+Inflate Top	Pullista ylös
+Info	Tiedot
+Ink to\nMath	Muste\nkaavaksi
+Ink to\nShape	Muste\nmuodoksi
+Ink to\nText	Muste\ntekstiksi
+Ink to Math (coming soon)	Muste kaavaksi (tulossa pian)
+Ink to Shape	Muste muodoksi
+Ink to Shape: turn drawn lines, rectangles, ovals and triangles into shapes	Muste muodoksi: muuntaa piirretyt viivat, suorakulmiot, soikiot ja kolmiot muodoiksi
+Ink to Text (coming soon)	Muste tekstiksi (tulossa pian)
+Inner	Sisempi
+Inner shadow	Sisävarjo
+Insert	Lisää
+Insert\nAbove	Lisää\nylle
+Insert\nBelow	Lisää\nalle
+Insert\nLayout	Lisää\nasettelu
+Insert\nLeft	Lisää\nvasemmalle
+Insert\nPlaceholder	Lisää\npaikanvaraaja
+Insert\nRight	Lisää\noikealle
+Insert Above	Lisää yläpuolelle
+Insert Below	Lisää alapuolelle
+Insert Hyperlink	Lisää hyperlinkki
+Insert Layout	Lisää asettelu
+Insert Left	Lisää vasemmalle
+Insert Picture	Lisää kuva
+Insert Picture in Diagram	Lisää kuva SmartArt-kuvioon
+Insert Picture in Diagram…	Lisää kuva SmartArt-kuvioon…
+Insert Placeholder	Lisää paikanvaraaja
+Insert Right	Lisää oikealle
+Insert Synonym	Lisää synonyymi
+Insert Table	Lisää taulukko
+Insert Table…	Lisää taulukko…
+Insert picture from file…	Lisää kuva tiedostosta…
+Insert slides from {name} after the current slide:	Lisää dioja tiedostosta {name} nykyisen dian jälkeen:
+Inserted {n} slides	Lisätty {n} diaa
+Insert…	Lisää…
+Inset	Sisennys
+Inside Borders	Sisäreunat
+Inside Horizontal Border	Sisäinen vaakareuna
+Inside Vertical Border	Sisäinen pystyreuna
+Inspect Shape	Tarkista muoto
+Inspect Slide	Tarkista dia
+Inspect Slide Actions	Tarkista diatoiminnot
+Intense Effect	Voimakas tehoste
+Interface language	Käyttöliittymän kieli
+Interface language:	Käyttöliittymän kieli:
+Interface size	Käyttöliittymän koko
+Interface size:	Käyttöliittymän koko:
+Inverted Chevron	Käännetty chevron
+Inverted Pyramid	Käännetty pyramidi
+Inverted Triangle	Käännetty kolmio
+Isometric bottom down	Isometrinen alas alhaalta
+Isometric bottom up	Isometrinen ylös alhaalta
+Isometric left down	Isometrinen alas vasemmalta
+Isometric left up	Isometrinen ylös vasemmalta
+Isometric right down	Isometrinen alas oikealta
+Isometric right up	Isometrinen ylös oikealta
+Isometric top down	Isometrinen alas ylhäältä
+Isometric top up	Isometrinen ylös ylhäältä
+Isosceles Triangle	Tasakylkinen kolmio
+It was opened as a repaired copy; save it under a new name to keep the original file.	Se avattiin korjattuna kopiona. Tallenna se uudella nimellä, jotta alkuperäinen tiedosto säilyy.
+Italian (Italy)	Italia (Italia)
+Italic	Kursivoitu
+JPEG image (current slide)	JPEG-kuva (nykyinen dia)
+Japanese	Japani
+Join type	Liitostyyppi
+Justify	Tasaa molemmat reunat
+Justify low	Tasaa matalalla
+Keep Mouse Cursor Visible	Pidä hiiren osoitin näkyvissä
+Keep Source Formatting	Säilytä lähdemuotoilu
+Keep Text Only	Säilytä vain teksti
+Keep mouse cursor visible	Pidä hiiren osoitin näkyvissä
+Keep source formatting	Säilytä lähdemuotoilu
+Keeps the layout, fonts and pictures	Säilyttää asettelun, fontit ja kuvat
+Key	Avain
+Keyboard Shortcuts	Pikanäppäimet
+Keyboard shortcuts	Pikanäppäimet
+L-Shape	L-muoto
+Landscape	Vaaka
+Landscape Orientation	Vaakasuuntainen sivu
+Language	Kieli
+Language for All Text	Kaikkien tekstien kieli
+Language:	Kieli:
+Large	Suuri
+Large (1280 px wide)	Suuri (1280 px leveä)
+Large checkerboard	Suuri ruutukuvio
+Large confetti	Suuret konfetit
+Large grid	Suuri ruudukko
+Last	Viimeisin
+Last Column	Viimeinen sarake
+Last Slide	Viimeinen dia
+Last Slide Viewed	Viimeksi katsottu dia
+Layout	Asettelu
+Layout Placeholders	Asettelun paikanvaraajat
+Layouts	Asettelut
+Learn\nMore	Lue\nlisää
+Leave the slide background out: only what is on the slide is drawn	Jätä dian tausta pois: piirretään vain diassa oleva sisältö
+Ledger Paper (11x17 in)	Ledger-paperi (11x17 tuumaa)
+Left	Vasen
+Left Border	Vasen reuna
+Left Brace	Vasen aaltosulje
+Left Bracket	Vasen hakasulje
+Left Down	Vasemmalle alas
+Left Tab	Vasen sarkain
+Left Up	Vasemmalle ylös
+Legacy wireframe	Vanha rautalankamalli
+Less Brightness	Vähemmän kirkkautta
+Less Contrast	Vähemmän kontrastia
+Letter	Letter
+Letter (8.5 × 11 in)	Letter (8,5 × 11 tuumaa)
+Letter Paper (8.5x11 in)	Letter-paperi (8,5x11 tuumaa)
+Licence: MIT OR Apache-2.0	Lisenssi: MIT OR Apache-2.0
+Lift	Nosto
+Light	Vaalea
+Light Blue	Vaaleansininen
+Light Green	Vaaleanvihreä
+Light Style 1	Vaalea tyyli 1
+Light Style 2	Vaalea tyyli 2
+Light downward diagonal	Vaalea alaspäin vino
+Light horizontal	Vaalea vaakasuora
+Light upward diagonal	Vaalea ylöspäin vino
+Light vertical	Vaalea pystysuora
+Lighten	Vaalenna
+Lighter 10%	Vaaleampi 10 %
+Lighter 15%	Vaaleampi 15 %
+Lighter 25%	Vaaleampi 25 %
+Lighter 35%	Vaaleampi 35 %
+Lighter 40%	Vaaleampi 40 %
+Lighter 5%	Vaaleampi 5 %
+Lighter 50%	Vaaleampi 50 %
+Lighter 60%	Vaaleampi 60 %
+Lighter 75%	Vaaleampi 75 %
+Lighter 80%	Vaaleampi 80 %
+Lighter 90%	Vaaleampi 90 %
+Lighting	Valaistus
+Lightning Bolt	Salama
+Line	Viiva
+Line Color	Viivan väri
+Line Drawing	Viivapiirros
+Line Spacing	Riviväli
+Line Spacing Options…	Rivivälin asetukset…
+Line spacing	Riviväli
+Line spacing must be a number	Rivivälin on oltava luku
+Line with Markers	Viiva merkeillä
+Line: Rising	Viiva: nouseva
+Linear	Lineaarinen
+Linear Venn	Lineaarinen Venn
+Lines	Viivat
+Link	Linkki
+Link…	Linkki…
+List	Luettelo
+List Commands	Luettelokomennot
+List Printers	Tulosta tulostimet
+List Slides to Reuse	Luettelo uudelleenkäytettävistä dioista
+Location	Sijainti
+Lock	Lukitse
+Lock aspect ratio	Lukitse kuvasuhde
+Long Dash	Pitkä viiva
+Long Dash Dot	Pitkä viiva-piste
+Look up	Hae
+Looking for printers…	Etsitään tulostimia…
+Loop Until Next Sound	Toista seuraavaan ääneen asti
+Loop continuously until 'Esc'	Toista jatkuvasti, kunnes painetaan ”Esc”
+Loop de Loop	Silmukka
+Loop forever	Toista ikuisesti
+Loop until Stopped	Toista kunnes pysäytetään
+Loops	Silmukat
+Loose	Löysä
+Low	Matala
+Lámina can't export “{format}”	Lámina ei voi viedä muodossa ”{format}”
+Lámina can't find “{text}”.	Lámina ei löydä kohdetta ”{text}”.
+Lámina prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	Lámina tulostaa PDF-tiedoston kautta: tiedosto ladataan, ja sen voi tulostaa selaimesta tai PDF-katselimesta.
+Lámina prints through a PDF: it opens in your PDF viewer, where you choose the printer.	Lámina tulostaa PDF-tiedoston kautta: tiedosto avautuu PDF-katselimeen, jossa valitset tulostimen.
+Mail	Sähköposti
+Main menu	Päävalikko
+Map	Kartta
+Margins (pt)	Marginaalit (pt)
+Mark all text in the presentation as:	Merkitse kaikki esityksen tekstit:
+Mark as decorative	Merkitse koristeelliseksi
+Mark selected text as:	Merkitse valittu teksti:
+Marks	Merkit
+Match case	Huomioi kirjainkoko
+Match {n} of {total} on slide {slide}{where_}.	Osuma {n} / {total} diassa {slide}{where_}.
+Math	Kaavat
+Matrix	Matriisi
+Matte	Mattapinta
+Maximize	Suurenna
+Maximize content (else ensure fit)	Suurenna sisältö (muuten varmista sovitus)
+Meadow	Niitty
+Measurement units	Mittayksiköt
+Measurement units:	Mittayksiköt:
+Media	Media
+Media Info	Median tiedot
+Media control	Median ohjaus
+Media position	Median sijainti
+Medium	Keskikokoinen
+Medium (960 px wide)	Keskikokoinen (960 px leveä)
+Medium Style 2	Keskitehoinen tyyli 2
+Medium Style 4	Keskitehoinen tyyli 4
+Megaphone	Megafoni
+Mention	Maininta
+Merge\nCells	Yhdistä\nsolut
+Merge\nShapes	Yhdistä\nmuodot
+Merge Cells	Yhdistä solut
+Merge Shapes	Yhdistä muodot
+Message	Viesti
+Metal Frame	Metallikehys
+Metal Oval	Metallisoikio
+Metal Rounded Rectangle	Metallinen pyöristetty suorakulmio
+Middle	Keskellä
+Minimize	Pienennä
+Minus	Miinus
+Minus Sign	Miinusmerkki
+Mirror	Peili
+Mirror type	Peilin tyyppi
+Missing alternative text	Vaihtoehtoinen teksti puuttuu
+Missing slide title	Diasta puuttuu otsikko
+Miter	Viisto
+Moderate Frame, Black	Kohtalainen kehys, musta
+Moderate Frame, White	Kohtalainen kehys, valkoinen
+Month names are listed for English, Spanish, French, German, Italian and Portuguese. Other languages list the numeric date and 24-hour time.	Kuukausien nimet ovat englanniksi, espanjaksi, ranskaksi, saksaksi, italiaksi ja portugaliksi. Muilla kielillä näytetään numeerinen päivämäärä ja 24-tuntinen kellonaika.
+Moon	Kuu
+More Brightness	Enemmän kirkkautta
+More Colors… #	Lisää värejä… #
+More Columns…	Lisää sarakkeita…
+More Contrast	Enemmän kontrastia
+More Picture Styles	Lisää kuvatyylejä
+More presentations	Lisää esityksiä
+More themes and templates	Lisää teemoja ja malleja
+Morning	Aamu
+Morph	Morph
+Mosaic	Mosaiikki
+Motion	Liike
+Motion Paths	Liikeradat
+Mouse Click	Hiiren napsautus
+Mouse Over	Hiiren osoitin
+Move	Siirrä
+Move Down	Siirrä alas
+Move Guide	Siirrä apuviivaa
+Move Handle	Siirrä kahva
+Move Insertion Point	Siirrä lisäyskohtaa
+Move Point	Siirrä pistettä
+Move Section	Siirrä osa
+Move Section Down	Siirrä osa alas
+Move Section Up	Siirrä osa ylös
+Move Slide	Siirrä dia
+Move Up	Siirrä ylös
+Multidirectional Cycle	Monisuuntainen sykli
+Multiple	Useita
+Multiplication Sign	Kertomerkki
+Music	Musiikki
+Mute	Mykistä
+Name	Nimi
+Name and Title Organization Chart	Nimi ja titteli -organisaatiokaavio
+Name:	Nimi:
+Narrow	Kapea
+Narrow horizontal	Kapea vaakasuora
+Narrow vertical	Kapea pystysuora
+Nested Target	Sisäkkäinen kohde
+Neutral	Neutraali
+Neutron	Neutroni
+New	Uusi
+New\nComment	Uusi\nkommentti
+New\nSlide	Uusi\ndia
+New\nWindow	Uusi\nikkuna
+New Comment	Uusi kommentti
+New Photo Album…	Uusi valokuva-albumi…
+New Presentation	Uusi esitys
+New Slide	Uusi dia
+New Slide (⇧⌘N)	Uusi dia (⇧⌘N)
+New Text Box	Uusi tekstiruutu
+New Window	Uusi ikkuna
+New Window needs a slide	Uusi ikkuna vaatii dian
+New Window needs an open presentation	Uusi ikkuna vaatii avoimen esityksen
+New show name:	Uuden esityksen nimi:
+Next	Seuraava
+Next Comment	Seuraava kommentti
+Next Page	Seuraava sivu
+Next Slide	Seuraava dia
+Next Window	Seuraava ikkuna
+Next ▶	Seuraava ▶
+No Border	Ei reunusta
+No Color	Ei väriä
+No Fill	Ei täyttöä
+No Glow	Ei hehkua
+No Outline	Ei ääriviivaa
+No Recolor	Ei väritystä uudelleen
+No Reflection	Ei heijastusta
+No Shadow	Ei varjoa
+No Soft Edges	Ei pehmeitä reunoja
+No Style, No Grid	Ei tyyliä, ei ruudukkoa
+No Style, Table Grid	Ei tyyliä, taulukon ruudukko
+No Transform	Ei muunnosta
+No accessibility issues found. People with disabilities should not have difficulty reading this document.	Saavutettavuusongelmia ei löytynyt. Vammaiset henkilöt eivät todennäköisesti kohtaa vaikeuksia tämän asiakirjan lukemisessa.
+No comments.	Ei kommentteja.
+No differences left.	Eroja ei ole jäljellä.
+No fill	Ei täyttöä
+No glow	Ei hehkua
+No icons match.	Yhtään kuvaketta ei vastaa hakua.
+No line	Ei viivaa
+No notes.	Ei huomautuksia.
+No pictures yet	Ei kuvia vielä
+No presentation is open.	Esitystä ei ole avattu.
+No printer found: Lámina prints through a PDF, which opens in your PDF viewer.	Tulostinta ei löytynyt: Lámina tulostaa PDF-tiedoston kautta, joka avautuu PDF-katselimeen.
+No recent presentations match “{query}”.	Ei viimeaikaisia esityksiä, jotka vastaavat hakua ”{query}”.
+No shadow	Ei varjoa
+No slides.	Ei dioja.
+No soft edges	Ei pehmeitä reunoja
+No sound: {err}	Ei ääntä: {err}
+No synonyms for "{word}".	Ei synonyymejä sanalle ”{word}”.
+No themes or templates match “{query}”.	Hakua ”{query}” vastaavia teemoja tai malleja ei ole.
+No {lang} dictionary is installed, so only common misspellings are found. Put a Hunspell .aff/.dic pair in {folder}.	Kielen {lang} sanakirjaa ei ole asennettu, joten löydetään vain yleisimmät kirjoitusvirheet. Aseta Hunspell-tiedostoparit .aff/.dic kansioon {folder}.
+Nocturne	Nocturne
+None	Ei mitään
+Not Equal	Ei yhtä suuri kuin
+Not a copy of this presentation: slides are matched by position.	Ei tämän esityksen kopio: diat vastataan sijainnin mukaan.
+Not saved yet	Ei vielä tallennettu
+Notes	Muistiinpanot
+Notes\nMaster	Huomautusten\nmalli
+Notes\nPage	Huomautus-\nsivu
+Notes Master	Huomautusten malli
+Notes Page	Huomautussivu
+Notes Pages	Huomautussivut
+Notes Placeholders	Huomautusten paikanvaraajat
+Nothing to print: every slide in the range is hidden.	Ei tulostettavaa: kaikki valitun alueen diat on piilotettu.
+Nudge	Työnnä
+Number must be a whole number from 1 to 16	Numeron on oltava kokonaisluku väliltä 1–16
+Number of columns:	Sarakkeiden määrä:
+Number of rows:	Rivien määrä:
+Number:	Määrä:
+Numbered	Numeroitu
+Numbering	Numerointi
+OK	OK
+Object Color	Objektin väri
+Objects	Objektit
+Oblique bottom left	Vinosti vasen alareuna
+Oblique bottom right	Vinosti oikea alareuna
+Oblique top left	Vinosti vasen yläreuna
+Oblique top right	Vinosti oikea yläreuna
+Ocean	Ocean
+Octagon	Kahdeksankulmio
+Office Compatible	Office-yhteensopiva
+Offset X	Siirtymä X
+Offset Y	Siirtymä Y
+Offset bottom	Siirtymä alareuna
+Offset left	Siirtymä vasen
+Offset of duplicates and pasted objects	Kaksoiskappaleiden ja liitettyjen objektien siirtymä
+Offset right	Siirtymä oikea
+Offset top	Siirtymä yläreuna
+On Click	Napsautettaessa
+On Click of {name}	Napsautettaessa kohteeseen {name}
+On Click of… (none)	Napsautettaessa kohteeseen… (ei mitään)
+On Mouse Click	Hiiren napsautuksella
+On-screen Show (16:10)	Näyttösovellus (16:10)
+Open	Avaa
+Open Arrow	Avoin nuoli
+Open Data	Avaa data
+Open Dialog	Avaa valintaikkuna
+Open Path	Avaa polku
+Open Recovered Presentations	Avaa palautetut esitykset
+Open a presentation from a folder (Ctrl+O)	Avaa esitys kansiosta (Ctrl+O)
+Open another window on this presentation	Avaa toinen ikkuna tähän esitykseen
+Open as PDF Instead	Avaa sen sijaan PDF-tiedostona
+Open file location	Avaa tiedoston sijainti
+Opened the presentation as a PDF to print	Avattiin esitys tulostettavaksi PDF-tiedostona
+Opening {name}…	Avataan {name}…
+Opens in PowerPoint and other presentation apps	Avautuu PowerPointissa ja muissa esitysohjelmissa
+Opens on any device with a PDF viewer	Avautuu millä tahansa laitteella, jossa on PDF-katselin
+Open…	Avaa…
+Options	Asetukset
+Orange	Oranssi
+Orbit	Kiertorata
+Order Objects	Järjestä objektit
+Ordinals (1st) with superscript	Järjestysluvut (1.) yläindeksinä
+Organization Chart	Organisaatiokaavio
+Orientation	Suunta
+Orientation:	Suunta:
+Origami	Origami
+Orthographic front	Ortografinen edestä
+Other Sound…	Muu ääni…
+Out	Ulos
+Out with Bounce	Ulos pomppien
+Outer	Ulkoinen
+Outer shadow	Ulkovarjo
+Outline	Ääriviiva
+Outline\nView	Jäsennys-\nnäkymä
+Outline (*.txt)	Jäsennys (*.txt)
+Outline (.txt)	Jäsennys (.txt)
+Outline View	Jäsennysnäkymä
+Outline/RTF (*.rtf)	Jäsennys/RTF (*.rtf)
+Outline/RTF (.rtf)	Jäsennys/RTF (.rtf)
+Outlined diamond	Ääriviivoitettu timantti
+Outside Borders	Ulkoreunat
+Oval	Soikio
+Oval ends	Soikeat päät
+Overhead	Yläkuva
+PDF document (.pdf)	PDF-asiakirja (.pdf)
+PNG images (all slides)	PNG-kuvat (kaikki diat)
+PNG images (current slide)	PNG-kuvat (nykyinen dia)
+Page Curl	Sivun kääntö
+Page Number	Sivunumero
+Page Setup…	Sivun asetukset…
+PageDown	Page Down
+PageUp	Page Up
+Pan	Panoroi
+Pane	Ruutu
+Paper	Paperi
+Paper size	Paperikoko
+Paragraph	Kappale
+Paragraph…	Kappale…
+Parallelogram	Suunnikas
+Part of Nodalia	Osa Nodaliaa
+Part of Nodalia. Open source under MIT OR Apache-2.0.	Osa Nodaliaa. Avoin lähdekoodi lisenssillä MIT OR Apache-2.0.
+Partial Circle	Osittainen ympyrä
+Particles In	Hiukkaset sisään
+Particles Out	Hiukkaset ulos
+Pass pictures to insert.photoAlbum	Välitä kuvat lisäykseen insert.photoAlbum
+Paste	Liitä
+Paste (⌘V)	Liitä (⌘V)
+Paste Formatting	Liitä muotoilu
+Paste Special	Liitä määräten
+Paste Special…	Liitä erikoisliitäntä…
+Paste and Match Formatting	Liitä ja yhdistä muotoilu
+Paste or type an outline. Unindented lines become slide titles; tab-indented lines become bullets.	Liitä tai kirjoita jäsennys. Sisentämättömistä riveistä tulee dian otsikoita, sarkaimella sisennetyistä riveistä luettelomerkkejä.
+Path	Polku
+Pattern	Kuvio
+Pattern fill	Kuvioitu täyttö
+Pause	Tauko
+Pause animated GIF	Keskeytä animoitu GIF
+Peanut	Maapähkinä
+Peek In	Kurkistus sisään
+Peek Out	Kurkistus ulos
+Peel Off	Kuoritaan irti
+Pen	Kynä
+Pen Color	Kynän väri
+Pen Style	Kynän tyyli
+Pen Weight	Kynän paksuus
+Pencil	Lyijykynä
+Pencil Grayscale	Harmaasävykynä
+Pentagon	Viisikulmio
+People	Ihmiset
+Percent:	Prosentti:
+Perspective	Perspektiivi
+Perspective Shadow, White	Perspektiivivarjo, valkoinen
+Perspective above	Perspektiivi ylhäältä
+Perspective above left facing	Perspektiivi ylhäältä vasemmalle katsova
+Perspective above right facing	Perspektiivi ylhäältä oikealle katsova
+Perspective below	Perspektiivi alhaalta
+Perspective contrasting left facing	Vastakkainen perspektiivi vasemmalle katsova
+Perspective contrasting right facing	Vastakkainen perspektiivi oikealle katsova
+Perspective front	Perspektiivi edestä
+Perspective heroic extreme left facing	Sankarillinen äärimmäinen perspektiivi vasemmalle katsova
+Perspective heroic extreme right facing	Sankarillinen äärimmäinen perspektiivi oikealle katsova
+Perspective heroic left facing	Sankarillinen perspektiivi vasemmalle katsova
+Perspective heroic right facing	Sankarillinen perspektiivi oikealle katsova
+Perspective left	Perspektiivi vasemmalle
+Perspective relaxed	Rento perspektiivi
+Perspective relaxed moderately	Rento perspektiivi hieman
+Perspective right	Perspektiivi oikealle
+Perspective shadow	Perspektiivivarjo
+Phone	Puhelin
+Photo\nAlbum	Valokuva-\nalbumi
+Photo Album	Valokuva-albumi
+Photo Album options	Valokuva-albumin asetukset
+Photo Album…	Valokuva-albumi…
+Photocopy	Valokopio
+Pick a design for this slide. Ideas are generated on your device.	Valitse malli tälle dialle. Ideat luodaan laitteellasi.
+Pick a graphic; type one item per line.	Valitse grafiikka; kirjoita yksi kohde riviä kohden.
+Picture	Kuva
+Picture (PNG)	Kuva (PNG)
+Picture Accent Process	Kuvan korostusprosessi
+Picture Border	Kuvan reunus
+Picture Caption List	Kuvatekstiluettelo
+Picture Format	Kuvan muotoilu
+Picture Style Gallery	Kuvatyylien galleria
+Picture Styles	Kuvatyylit
+Picture from File…	Kuva tiedostosta…
+Picture layout	Kuvan asettelu
+Picture left, text right	Kuva vasemmalla, teksti oikealla
+Picture or texture fill	Kuvatäyttö tai tekstuuri
+Picture right, text left	Kuva oikealla, teksti vasemmalla
+Picture source	Kuvan lähde
+Picture with Caption	Kuva kuvatekstillä
+Pictures	Kuvat
+Pictures are already at or below that resolution	Kuvat ovat jo tätä tarkkuutta tai sen alla
+Pictures in album	Kuvat albumissa
+Pie	Piirakka
+Pie chart	Piirakkakaavio
+Pin	Nasta
+Pixels	Pikselit
+Placeholder colour	Paikanvaraajan väri
+Places	Paikat
+Plaid	Ruudullinen
+Plain	Yksinkertainen
+Plan\nBuild\nLaunch	Suunnittele\nRakenna\nJulkaise
+Plaque	Laatta
+Plastic	Muovi
+Play	Toista
+Play Across Slides	Toista diojen yli
+Play Full Screen	Toista koko näytöllä
+Play Narrations	Toista selostukset
+Play animated GIF	Toista animoitu GIF
+Play from\nCurrent Slide	Toista nykyisestä\ndiasta
+Play from\nStart	Toista\nalusta
+Play from Current Slide	Toista nykyisestä diasta
+Play from Start	Toista alusta
+Play or pause media	Toista tai keskeytä media
+Play the shape's media	Toista muodon media
+Play this slide's animations on the canvas	Toista tämän dian animaatiot piirtoalueella
+Play this slide's transition	Toista tämän dian siirtymä
+Play/Pause	Toista/keskeytä
+Play/Pause GIF	Toista/keskeytä GIF
+Playback	Toisto
+Plus	Plus
+Plus In	Plus sisään
+Plus Out	Plus ulos
+Plus Sign	Plus-merkki
+Point Type	Pisteen tyyppi
+Points	Pisteet
+Polished	Kiillotettu
+Portrait	Pysty
+Portrait (9:16)	Pystysuora (9:16)
+Portrait Orientation	Pystysuuntainen sivu
+Portuguese (Brazil)	Portugali (Brasilia)
+Position	Sijainti
+Position Objects	Aseta objektit
+Position and Size	Sijainti ja koko
+Post	Lähetä
+Poster Frame	Julistekehys
+Powder	Puuteri
+PowerPoint Presentation (*.pptx)	PowerPoint-esitys (*.pptx)
+PowerPoint Presentation (.pptx)	PowerPoint-esitys (.pptx)
+Preferences	Asetukset
+Preferences…	Asetukset…
+Present	Esitä
+Presentation	Esitys
+Presentations	Esitykset
+Presentations and slide shows, in pure Rust.	Esitykset ja diaesitykset puhtaalla Rust-kielellä.
+Presentations you open show up here. Use Open to browse for one.	Avaamasi esitykset näkyvät tässä. Selaa esityksiä valitsemalla Avaa.
+Presented by a speaker (full screen)	Esittäjän esittämä (koko näyttö)
+Presenter	Esittäjä
+Presenter\nView	Esittäjän\nnäkymä
+Presenter View	Esittäjän näkymä
+Preserve	Säilytä
+Preset gradients	Valmiit liukuvärit
+Presets	Esiasetukset
+Prestige	Prestiisi
+Preview	Esikatselu
+Preview Animations	Esikatsele animaatiot
+Previewing animations	Animaatioiden esikatselu
+Previous	Edellinen
+Previous Comment	Edellinen kommentti
+Previous Page	Edellinen sivu
+Previous Slide	Edellinen dia
+Print	Tulosta
+Print (220 ppi): excellent quality on most printers and screens	Tulosta (220 ppi): erinomainen laatu useimmille tulostimille ja näytöille
+Print All Slides	Tulosta kaikki diat
+Print Current Slide	Tulosta nykyinen dia
+Print Hidden Slides	Tulosta piilotetut diat
+Print layout	Tulostusasettelu
+Print layout:	Tulostusasettelu:
+Print on Both Sides (long edge)	Tulosta molemmille puolille (pitkä reuna)
+Print on Both Sides (short edge)	Tulosta molemmille puolille (lyhyt reuna)
+Print on One Side	Tulosta yhdelle puolelle
+Print range	Tulostusalue
+Print them for your audience	Tulosta yleisöä varten
+Print to Printer	Tulosta tulostimeen
+Printer	Tulostin
+Printer's Own Setting	Tulostimen oma asetus
+Print…	Tulosta…
+Process	Prosessi
+Product Information	Tuotetiedot
+Program:	Ohjelma:
+Promote	Ylennä
+Proofing	Kielentarkistus
+Properties	Ominaisuudet
+Pulse	Pulssi
+Punctuation	Välimerkit
+Purple	Violetti
+Push	Työntö
+Put a picture in the selected node's picture placeholder	Aseta kuva valitun solmun kuvan paikanvaraajaan
+Pyramid	Pyramidi
+Quarter Wedge	Neljännessektori
+Quick\nStyles	Pika\ntyylit
+Quick Access Toolbar	Pikatyökalupalkki
+Quick Styles	Pikatyylit
+Quit	Lopeta
+Radar	Tutka
+Random	Satunnainen
+Random Bars	Satunnaiset palkit
+Range, such as A1:D9 (optional):	Alue, esim. A1:D9 (valinnainen):
+Reading\nView	Lukemis\nnäkymä
+Reading View	Lukunäkymä
+Reading the file: {n} s	Tiedostoa luetaan: {n} s
+Recent	Viimeisimmät
+Recolor	Väritä uudelleen
+Recolor Gallery	Värien uudelleenvärityksen galleria
+Record	Tallenna
+Recording narration needs audio capture (coming soon)	Selostuksen tallennus vaatii äänen kaappauksen (tulossa pian)
+Recover Unsaved Presentations	Palauta tallentamattomat esitykset
+Recovered Presentations	Palautetut esitykset
+Rectangle	Suorakulmio
+Rectangle: Diagonal Corners Rounded	Suorakulmio: vinot kulmat pyöristetty
+Rectangle: Diagonal Corners Snipped	Suorakulmio: vinot kulmat leikattu
+Rectangle: Rounded Corners	Suorakulmio: pyöristetyt kulmat
+Rectangle: Single Corner Rounded	Suorakulmio: yksi kulma pyöristetty
+Rectangle: Single Corner Snipped	Suorakulmio: yksi kulma leikattu
+Rectangle: Top Corners One Rounded and One Snipped	Suorakulmio: yläkulmat, yksi pyöristetty ja yksi leikattu
+Rectangle: Top Corners Rounded	Suorakulmio: yläkulmat pyöristetty
+Rectangle: Top Corners Snipped	Suorakulmio: yläkulmat leikattu
+Rectangles	Suorakulmiot
+Red	Punainen
+Red Pen	Punainen kynä
+Redo	Tee uudelleen
+Reflected Bevel, White	Heijastava viiste, valkoinen
+Reflected Rounded Rectangle	Heijastava pyöristetty suorakulmio
+Reflection	Heijastus
+Refresh	Päivitä
+Regroup	Ryhmitä uudelleen
+Regular	Normaali
+Regular Pentagon	Säännöllinen viisikulmio
+Rehearse\nTimings	Harjoittele\najoituksia
+Reject	Hylkää
+Reject All ({n})	Hylkää kaikki ({n})
+Reject Revision	Hylkää muutos
+Relationship	Suhde
+Relaxed inset	Rento sisennys
+Remove	Poista
+Remove\nBackground	Poista\ntausta
+Remove All Animations	Poista kaikki animaatiot
+Remove All Sections	Poista kaikki osat
+Remove Animation	Poista animaatio
+Remove Background	Poista tausta
+Remove Less (tighter)	Poista vähemmän (tiukempi)
+Remove More (looser)	Poista enemmän (löysempi)
+Remove Section	Poista osa
+Remove Section & Slides	Poista osa ja diat
+Remove Shape	Poista muoto
+Remove bullets and numbering	Poista luettelomerkit ja numerointi
+Remove from Quick Access Toolbar	Poista pikatyökalupalkista
+Remove from Recent	Poista viimeisimmistä
+Remove stop	Poista liukuvärin piste
+Remove the picture style	Poista kuvatyyli
+Rename	Nimeä uudelleen
+Rename Layout	Nimeä asettelu uudelleen
+Rename Section	Nimeä osa uudelleen
+Rename Section…	Nimeä osa uudelleen…
+Rename Slide	Nimeä dia uudelleen
+Render Slide	Renderöi dia
+Reopen	Avaa uudelleen
+Reorder Animation	Järjestä animaatio uudelleen
+Reorder Objects	Järjestä objektit uudelleen
+Repeated word	Toistuva sana
+Replace	Korvaa
+Replace All	Korvaa kaikki
+Replace Font	Korvaa fontti
+Replace Fonts	Korvaa fontit
+Replace Fonts…	Korvaa fontit…
+Replace fractions (1/2) with fraction characters (½)	Korvaa murtoluvut (1/2) murtolukumerkeillä (½)
+Replace straight quotes with smart quotes	Korvaa suorat lainausmerkit typografisilla
+Replace text as you type	Korvaa teksti kirjoitettaessa
+Replace with:	Korvaa:
+Replace:	Korvaa:
+Replaced {n} occurrence(s).	Korvattu {n} kohta.
+Replaced “{from}” with “{to}”.	Korvattu ”{from}” kohdalla ”{to}”.
+Replace…	Korvaa…
+Reply	Vastaa
+Reply…	Vastaa…
+Report a problem or suggest an idea	Ilmoita ongelmasta tai ehdota ideaa
+Rescan Installed Fonts	Tarkista asennetut fontit uudelleen
+Reset	Nollaa
+Reset 3-D	Nollaa 3-D
+Reset Background	Nollaa tausta
+Reset Crop	Nollaa rajaus
+Reset Effects	Nollaa tehosteet
+Reset Picture	Nollaa kuva
+Reset Slide	Nollaa dia
+Reset Slide Background	Nollaa diataustat
+Reset Style	Nollaa tyyli
+Reset to Defaults	Palauta oletukset
+Resize shape to fit text	Muuta muoto tekstin mukaan
+Resolution	Resoluutio
+Resolve	Ratkaise
+Resolve Thread	Ratkaise ketju
+Restore	Palauta
+Resume	Jatka
+Reuse Slides	Käytä uudelleen dioja
+Reuse Slides (Keep Source Formatting)…	Käytä uudelleen dioja (säilytä lähdemuotoilu)…
+Reuse Slides needs the desktop app	Dioja uudelleen käyttäminen vaatii työpöytäsovelluksen
+Reuse Slides…	Käytä uudelleen dioja…
+Reveal	Paljasta
+Revert	Palauta
+Review	Tarkistus
+Revisions	Muutokset
+Rewind after Playing	Kelaa toiston jälkeen
+Ribbon Tab	Nauhan välilehti
+Ribbon: Curved and Tilted Down	Nauha: kaareva ja kallistettu alas
+Ribbon: Curved and Tilted Up	Nauha: kaareva ja kallistettu ylös
+Ribbon: Left-Right Fold	Nauha: vasen-oikea taitos
+Ribbon: Tilted Down	Nauha: kallistettu alas
+Ribbon: Tilted Up	Nauha: kallistettu ylös
+Riblet	Riblet
+Right	Oikea
+Right Border	Oikea reuna
+Right Brace	Oikea aaltosulje
+Right Bracket	Oikea hakasulje
+Right Down	Oikea alas
+Right Tab	Oikea sarkain
+Right Triangle	Suorakulmainen kolmio
+Right Up	Oikea ylös
+Right-click any ribbon button to add it.	Napsauta mitä tahansa nauhan painiketta kiinnittääksesi sen.
+Right-to-Left Text Direction	Oikealta vasemmalle -tekstisuunta
+Ring Inside	Rengas sisään
+Ring Outside	Rengas ulos
+Ripple	Väreily
+Rise Up	Nousu ylös
+Rotate	Kierrä
+Rotate Left	Kierrä vasemmalle
+Rotate Left 90°	Kierrä vasemmalle 90°
+Rotate Right	Kierrä oikealle
+Rotate Right 90°	Kierrä oikealle 90°
+Rotate all text 270°	Kierrä kaikki teksti 270°
+Rotate all text 90°	Kierrä kaikki teksti 90°
+Rotate with shape	Kierrä muodon mukana
+Rotated, White	Kierretty, valkoinen
+Rotation	Kierto
+Rotation (°):	Kierto (°):
+Rotation {rot}°, brightness {brightness}, contrast {contrast}	Kierto {rot}°, kirkkaus {brightness}, kontrasti {contrast}
+Round	Pyöreä
+Round Dot	Pyöreä piste
+Rounded	Pyöristetty
+Rounded Diagonal Corner, White	Pyöristetty vino kulma, valkoinen
+Ruler	Viivain
+Run program:	Suorita ohjelma:
+S Curve 1	S-käyrä 1
+S Curve 2	S-käyrä 2
+Sample deck: Northern Lights	Esimerkkiesitys: Revontulet
+Sandstone	Hiekkakivi
+Saturation	Kylläisyys
+Saturation {n}%	Kylläisyys {n} %
+Save	Tallenna
+Save As	Tallenna nimellä
+Save As…	Tallenna nimellä…
+Save AutoRecover Information	Tallenna automaattisen palautuksen tiedot
+Save AutoRecover information every	Tallenna automaattisen palautuksen tiedot joka
+Save as Template…	Tallenna mallipohjana…
+Save as type	Tallennusmuoto
+Save to Data	Tallenna dataan
+Save to the page	Tallenna sivulle
+Saved	Tallennettu
+Saved {name}	Tallennettu: {name}
+Saved {path}	Tallennettu {path}
+Saving a copy needs a file picker, which this window doesn't have.	Kopion tallentaminen vaatii tiedostovalitsimen, jota tässä ikkunassa ei ole.
+Scale Height	Skaalaa korkeus
+Scale Width	Skaalaa leveys
+Scale X	Skaalaus X
+Scale Y	Skaalaus Y
+Scale height	Skaalaa korkeus
+Scale height (%):	Skaalaa korkeus (%):
+Scale width	Skaalaa leveys
+Scale width (%):	Skaalaa leveys (%):
+Scatter	Sironta
+Scheme name	Järjestelmän nimi
+ScreenTip:	Näyttövihje:
+Screenshot	Kuvakaappaus
+Screenshot (not available yet)	Kuvakaappaus (ei vielä käytettävissä)
+Scribble	Raapustus
+Scroll ribbon left	Vieritä nauhaa vasemmalle
+Scroll ribbon right	Vieritä nauhaa oikealle
+Scroll: Horizontal	Vieritys: vaakasuora
+Scroll: Vertical	Vieritys: pystysuora
+Search	Haku
+Search commands	Hae komentoja
+Search commands  Ctrl+Shift+P	Hae komentoja  Ctrl+Shift+P
+Search commands  ⇧⌘P	Hae komentoja  ⇧⌘P
+Search commands…	Hae komentoja…
+Search for a file	Hae tiedosto
+Search for a word	Hae sana
+Search for themes and templates	Hae teemoja ja malleja
+Search icons	Hae kuvakkeita
+Search shortcuts	Etsi pikanäppäimiä
+Seconds per slide:	Sekuntia diaa kohden:
+Seconds per slide: enter {min} to {max}	Sekuntia diaa kohden: anna arvo väliltä {min} – {max}
+Section	Osa
+Section Header	Osan otsikko
+Section Zoom	Osan zoomaus
+Seek	Hae kohtaan
+Segment Type	Segmentin tyyppi
+Segmented Cycle	Segmentoitu sykli
+Segmented Pyramid	Segmentoitu pyramidi
+Select	Valitse
+Select All	Valitse kaikki
+Select All Text	Valitse koko teksti
+Select Cells	Valitse solut
+Select None	Älä valitse mitään
+Select Objects	Valitse objektit
+Select Paragraph	Valitse kappale
+Select Slide Range	Valitse diavalikoima
+Select Slides	Valitse diat
+Select Text	Valitse teksti
+Select Word	Valitse sana
+Select a Diagram graphic to edit its text.	Valitse SmartArt-kuvio muokataksesi sen tekstiä.
+Select a chart first.	Valitse ensin kaavio.
+Select a picture to rotate it or change brightness and contrast	Valitse kuva kiertääksesi sitä tai muuttaaksesi kirkkautta ja kontrastia
+Select a shape to format it.	Valitse muoto muotoillaksesi sen.
+Select a word on the slide, or type one above.	Valitse sana dialta tai kirjoita yksi yläpuolelle.
+Select an object on the slide and add an animation from the Animations tab.	Valitse dian objekti ja lisää animaatio Animaatiot-välilehdeltä.
+Selected text	Valittu teksti
+Selection	Valinta
+Selection\nPane	Valinta\nruutu
+Selection Pane…	Valintaruutu…
+Send\nBackward	Vie\ntaakse
+Send Backward	Vie taakse
+Send to Back	Vie taustalle
+Sent to the default printer	Lähetetty oletustulostimeen
+Sent to {printer}	Lähetetty: {printer}
+Sentence case.	Lauseen muoto.
+Sepia	Seepia
+Set	Aseta
+Set Text	Aseta teksti
+Set Transparent Color	Aseta läpinäkyvä väri
+Set Transparent Color: click the colour in the picture (Esc cancels)	Aseta läpinäkyvä väri: napsauta kuvassa olevaa väriä (Esc peruuttaa)
+Set Up\nSlide Show	Määritä\ndiaesitys
+Set Up Show…	Määritä esitys…
+Set Up Slide Show	Määritä diaesitys
+Set Up Slide Show…	Määritä diaesitys…
+Set Zoom	Aseta zoomaus
+Set as Default Shape	Aseta oletusmuodoksi
+Settings	Asetukset
+Several slides on each page of a PDF	Useita dioja kullakin PDF-sivulla
+Shading	Varjostus
+Shadow	Varjo
+Shape	Muoto
+Shape\nStyles	Muodon\ntyylit
+Shape Effects	Muototehosteet
+Shape Fill	Muodon täyttö
+Shape Format	Muodon muotoilu
+Shape Gallery	Muotogalleria
+Shape Outline	Muodon ulkoreunus
+Shape {n}	Muoto {n}
+Shapes	Muodot
+Share	Jaa
+Sheet (optional):	Taulukko (valinnainen):
+Shingle	Kattotiili
+Show	Näytä
+Show\nComments	Näytä\nkommentit
+Show All	Näytä kaikki
+Show Media Controls	Näytä median ohjaimet
+Show Slide	Näytä dia
+Show smart guides	Näytä älykkäät ohjaimet
+Show the Start screen when Lámina starts	Näytä aloitusnäkymä Lámina käynnistyessä
+Show thumbnails of recent files	Näytä viimeisimpien tiedostojen esikatselukuvat
+Show type	Näytä tyyppi
+Show without animation	Näytä ilman animaatiota
+Show without narration	Näytä ilman selostusta
+Show/Hide	Näytä/piilota
+Shred	Murskaus
+Shrink & Turn	Kutista ja käännä
+Shrink text on overflow	Kutista teksti ylivuodossa
+Sides	Sivut
+Simple Fill	Yksinkertainen täyttö
+Simple Frame, Black	Yksinkertainen kehys, musta
+Simple Frame, White	Yksinkertainen kehys, valkoinen
+Simple, white	Yksinkertainen, valkoinen
+Sine Wave	Siniaalto
+Single	Yksi
+Single Left	Yksi vasemmalle
+Single Right	Yksi oikealle
+Sink Down	Vajoa alas
+Size	Koko
+Size & Properties	Koko ja ominaisuudet
+Size (% of text):	Koko (% tekstistä):
+Size and Position	Koko ja sijainti
+Size and Position…	Koko ja sijainti…
+Size:	Koko:
+Slant Down	Vino alas
+Slant Up	Vino ylös
+Slate	Liuske
+Slide	Dia
+Slide\nMaster	Dian\nmalli
+Slide\nNumber	Dian\nnumero
+Slide\nSize	Dian\nkoko
+Slide\nSorter	Dian\nlajittelu
+Slide Image	Dian kuva
+Slide Master	Diamalli
+Slide Number	Dian numero
+Slide Show	Diaesitys
+Slide Size	Dian koko
+Slide Sorter	Diojen lajittelu
+Slide Zoom	Diazoomaus
+Slide background fill	Dian taustatäyttö
+Slide inserted after {slide}	Dia lisätty {slide} jälkeen
+Slide number	Dian numero
+Slide text	Dian teksti
+Slide timings recorded.	Dian ajoitukset tallennettu.
+Slide title	Dian otsikko
+Slide {n}	Dia {n}
+Slide {n} changed	Dia {n} muutettu
+Slide {n} deleted	Dia {n} poistettu
+Slide {n} of {total}	Dia {n} / {total}
+Slide {n}: {issue}{name}	Dia {n}: {issue}{name}
+Slide {n}: “{word}”	Dia {n}: ”{word}”
+Slide {slide}   Total {total}	Dia {slide}   Yhteensä {total}
+Slides	Diat
+Slides (e.g. 1,3,5):	Diat (esim. 1,3,5):
+Slides Per\nPage: {n}	Diaa\nsivulla: {n}
+Slides from Outline	Diat jäsennyksestä
+Slides from Outline…	Diat jäsennyksestä…
+Slides per page	Diaa sivulla
+Slides sized for:	Diat mitoitettu kohteelle:
+Slides:	Diat:
+Slides: choose a range from 1 to {n}	Diat: valitse alue väliltä 1–{n}
+Slide…	Dia…
+Slope	Kaltevuus
+Small	Pieni
+Small (640 px wide)	Pieni (640 px leveä)
+Small caps	Kapiteelit
+Small checkerboard	Pieni ruutukuvio
+Small confetti	Pienet konfetit
+Small grid	Pieni ruudukko
+SmartArt Design	SmartArt-suunnittelu
+Smiley Face	Hymiö
+Smooth Corners	Pehmeät kulmat
+Smooth Point	Sujuva piste
+Smoothly	Sujuvasti
+Smoothly From Left	Sujuvasti vasemmalta
+Smoothly From Right	Sujuvasti oikealta
+Snap	Kohdistus
+Snap objects to grid	Kohdista objektit ruudukkoon
+Snap objects to other objects	Kohdista objektit muihin objekteihin
+Snip Diagonal Corner, White	Leikattu vino kulma, valkoinen
+Soft	Pehmeä
+Soft Edge Oval	Pehmeäreunainen soikio
+Soft Edge Rectangle	Pehmeäreunainen suorakulmio
+Soft Edges	Pehmeät reunat
+Soft edge	Pehmeä reuna
+Soft round	Pehmeä pyöreä
+Softmetal	Pehmeä metalli
+Solid	Yhtenäinen
+Solid diamond	Täytetty timantti
+Solid fill	Yhtenäinen täyttö
+Solid line	Yhtenäinen viiva
+Sound	Ääni
+Sound:	Ääni:
+Source code	Lähdekoodi
+Source on GitHub	Lähdekoodi GitHubissa
+Space	Välilyönti
+Spacing	Välistys
+Spacing (in):	Väli (tuumaa):
+Spacing (pt):	Väli (pt):
+Spacing after	Väli jälkeen
+Spacing after must be a number	Välin jälkeen on oltava luku
+Spacing before	Väli ennen
+Spacing before must be a number	Välin ennen on oltava luku
+Spacing must be from 0 to 22 inches	Välin on oltava väliltä 0–22 tuumaa
+Spanish (Mexico)	Espanja (Meksiko)
+Spanish (Spain)	Espanja (Espanja)
+Special	Erikoinen
+Special indent must be a number of inches	Erikoisen sisennyksen on oltava tuumien määrä
+Specify the company	Määritä yritys
+Specify the subject	Määritä aihe
+Speech Bubble: Oval	Puhekupla: soikio
+Speech Bubble: Rectangle	Puhekupla: suorakulmio
+Speech Bubble: Rectangle with Corners Rounded	Puhekupla: suorakulmio, pyöristetyt kulmat
+Spelling	Oikeinkirjoitus
+Spelling Dictionary	Oikeinkirjoitussanakirja
+Spelling is checked for languages marked (dictionary).	Oikeinkirjoitus tarkistetaan kielille, jotka on merkitty (sanakirja).
+Sphere	Pallo
+Spin	Pyöritys
+Spinner	Pyörivä
+Spiral Left	Kierre vasemmalle
+Spiral Right	Kierre oikealle
+Split	Jaa
+Split\nCells	Jaa\nsolut
+Split Cells	Jaa solut
+Spreadsheet file:	Taulukkotiedosto:
+Spring	Jousi
+Square	Neliö
+Square (1:1)	Neliö (1:1)
+Square Dot	Neliön piste
+Stacked	Pinottu
+Stacked Area	Pinottu alue
+Stacked Bar	Pinottu palkki
+Stacked Column	Pinottu pylväs
+Stacked Line	Pinottu viiva
+Stacked Venn	Pinottu Venn
+Stairs Down	Portaat alas
+Standard (4:3)	Vakio (4:3)
+Standard Colors	Peruusvärit
+Star	Tähti
+Star: 10 Points	Tähti: 10 kärkeä
+Star: 12 Points	Tähti: 12 kärkeä
+Star: 16 Points	Tähti: 16 kärkeä
+Star: 24 Points	Tähti: 24 kärkeä
+Star: 32 Points	Tähti: 32 kärkeä
+Star: 4 Points	Tähti: 4 kärkeä
+Star: 5 Points	Tähti: 5 kärkeä
+Star: 6 Points	Tähti: 6 kärkeä
+Star: 7 Points	Tähti: 7 kärkeä
+Star: 8 Points	Tähti: 8 kärkeä
+Stars and Banners	Tähdet ja bannerit
+Start	Alku
+Start After Previous	Alkaa edellisen jälkeen
+Start Automatically	Käynnistyy automaattisesti
+Start On Click	Alkaa napsautettaessa
+Start With Previous	Alkaa edellisen kanssa
+Start at:	Aloita luvusta:
+Start from Beginning	Aloita alusta
+Start time (s):	Aloitusaika (s):
+Start:	Alku:
+Start: {start}s, End: {end}s	Alku: {start} s, loppu: {end} s
+Starter Templates	Aloitusmallit
+Stealth	Salainen
+Stealth end	Salainen loppu
+Step Up Process	Askel ylös -prosessi
+Still opening {name}	Avataan yhä {name}
+Stock	Osakekurssi
+Stop	Pysäytä
+Stop Editing Text	Lopeta tekstin muokkaus
+Stop color	Pysäytä väri
+Stopped opening {name}	Lopetettiin {name} avaaminen
+Straight Point	Suora piste
+Straight Segment	Suora osa
+Strikethrough	Yliviivaus
+Strips	Raidat
+Strips In	Raidat sisään
+Strips Out	Raidat ulos
+Style {n}	Tyyli {n}
+Subject	Kohde
+Subscript	Alaindeksi
+Subtle	Hillitty
+Subtle Effect	Hillitty tehoste
+Summary Zoom	Yhteenvetozoomaus
+Sun	Aurinko
+Sunburst	Auringonsäteet
+Sunrise	Auringonnousu
+Sunset	Auringonlasku
+Superscript	Yläindeksi
+Surface	Pinta
+Swedish	Ruotsi
+Switch	Vaihda
+Swivel	Kiertyvä
+Swoosh	Swoosh
+Symbol	Symboli
+System	Järjestelmä
+Tab	Sarkain
+Tab stop position (in):	Sarkaimen paikka (tuumaa):
+Tab stops:	Sarkaimet:
+Table	Taulukko
+Table Design	Taulukkosuunnittelu
+Table Eraser	Taulukon pyyhekumi
+Table List	Taulukkoluettelo
+Table Style Options	Taulukkotyylin asetukset
+Table Styles	Taulukkotyylit
+Table…	Taulukko…
+Tabs	Sarkaimet
+Tabs…	Sarkaimet…
+Tags	Tunnisteet
+Target	Kohde
+Task Pane	Tehtäväruutu
+Teardrop	Pisara
+Teeter	Keinu
+Templates	Mallipohjat
+Terrazzo	Terratsso
+Text	Teksti
+Text\nBox	Teksti\nruutu
+Text\nPane	Teksti\nruutu
+Text Box	Tekstiruutu
+Text Box Margins	Tekstiruudun marginaalit
+Text Cycle	Tekstikierros
+Text Direction	Tekstin suunta
+Text Effects	Tekstitehosteet
+Text Fill	Tekstin täyttö
+Text Highlight Color	Tekstin korostusväri
+Text Options	Tekstin asetukset
+Text Outline	Tekstin ääriviiva
+Text Pane	Tekstiruutu
+Text Shadow	Tekstin varjo
+Text Transform	Tekstin muunnos
+Text Transparency	Tekstin läpinäkyvyys
+Text above, title at the foot	Teksti yläpuolella, otsikko alareunassa
+Text box:	Tekstiruutu:
+Text boxes have no picture options	Tekstiruuduissa ei ole kuvavaihtoehtoja
+Text color 2	Tekstin väri 2
+Text color 2 Dark	Tekstin väri 2 tumma
+Text color 2 Light	Tekstin väri 2 vaalea
+Text is longer than 400 characters	Teksti on pidempi kuin 400 merkkiä
+Text ruler	Tekstiviivain
+Text/Background - Dark 1	Teksti/tausta – tumma 1
+Text/Background - Dark 2	Teksti/tausta – tumma 2
+Text/Background - Light 1	Teksti/tausta – vaalea 1
+Text/Background - Light 2	Teksti/tausta – vaalea 2
+Text: {text}	Teksti: {text}
+That file is empty	Tiedosto on tyhjä
+That picture is larger than 32 MB	Tuo kuva on suurempi kuin 32 Mt
+The Eyedropper takes colours from a slide	Väripipetti ottaa värit diasta
+The current slide as a compressed picture	Nykyinen dia pakattuna kuvana
+The current slide as a picture	Nykyinen dia kuvana
+The picture list is invalid	Kuvaluettelo on virheellinen
+The presentation has no sections. Add one with Home › Section.	Esityksessä ei ole osia. Lisää osa kohdasta Aloitus › Osa.
+The presentation keeps its own file	Esitys säilyttää oman tiedostonsa
+The slide titles and bullet text as plain text	Dian otsikot ja luettelotekstit pelkkänä tekstinä
+The slide titles and bullet text for word processors	Dian otsikot ja luettelotekstit tekstinkäsittelyohjelmille
+The spelling check is complete. No issues found.	Oikeinkirjoituksen tarkistus on valmis. Ongelmia ei löytynyt.
+The web build inserts album pictures from data passed to insert.photoAlbum	Verkkoversio lisää albumin kuvat insert.photoAlbum-komennolle annetuista tiedoista
+Theme Colors	Teemavärit
+Theme Gallery	Teemagalleria
+Themes	Teemat
+Themes (whole presentation)	Teemat (koko esitys)
+There are no unsaved changes.	Tallentamattomia muutoksia ei ole.
+There are no unsaved presentations to recover	Palautettavia tallentamattomia esityksiä ei ole
+Thesaurus	Synonyymisanakirja
+Thick Matte, Black	Paksu mattapinta, musta
+Thick Thin	Paksu ohut
+Thin Thick	Ohut paksu
+This Document	Tämä asiakirja
+This presentation has never been saved.	Tätä esitystä ei ole koskaan tallennettu.
+This presentation has no custom shows (Slide Show ▸ Custom Slide Show).	Tässä esityksessä ei ole mukautettuja esityksiä (Diaesitys ▸ Mukautettu diaesitys).
+This presentation has unsaved changes. Revert goes back to the saved file.	Esityksessä on tallentamattomia muutoksia. Palauta palaa tallennettuun tiedostoon.
+This slide has no animations	Tässä diassa ei ole animaatioita
+Thought Bubble: Cloud	Ajatuskupla: pilvi
+Three a page leaves lines for notes	Kolme sivulla, muistiinpanorivit mukana
+Three pt	3 pt
+Through Black	Läpi mustaksi
+Through Black From Left	Läpi mustaksi vasemmalta
+Through Black From Right	Läpi mustaksi oikealta
+Thumbs up	Peukku ylös
+Tick at least one slide to insert	Valitse vähintään yksi dia lisättäväksi
+Tight	Tiukka
+Tile picture as texture	Kuva laatoitettuna tekstuurina
+Time	Aika
+Timer	Ajastin
+Timing	Ajoitus
+Timing bar {n}	Ajoitusrivi {n}
+Title	Otsikko
+Title Only	Vain otsikko
+Title Slide	Nimidia
+Title and Content	Otsikko ja sisältö
+Title and Vertical Text	Otsikko ja pystysuora teksti
+Title column beside the text	Otsikkosarake tekstin vieressä
+Titled Matrix	Otsikoitu matriisi
+To	Kohteeseen
+To Bottom	Alas
+To Bottom-Left	Alas vasemmalle
+To Bottom-Right	Alas oikealle
+To Left	Vasemmalle
+To Right	Oikealle
+To Top	Ylös
+To Top-Left	Ylös vasemmalle
+To Top-Right	Ylös oikealle
+To slide:	Diaan:
+Top	Ylä
+Top Border	Yläreuna
+Top Left	Vasen yläkulma
+Top Left Corner	Vasen yläkulma
+Top Right	Oikea yläkulma
+Top bevel	Yläviiste
+Top left	Vasen yläkulma
+Top right	Oikea yläkulma
+Total Row	Yhteensä-rivi
+Transform	Muunna
+Transition	Siirtymä
+Transition Gallery	Siirtymägalleria
+Transitions	Siirtymät
+Translate	Käännä
+Translation needs a language model (not bundled)	Käännös vaatii kielimallin (ei mukana)
+Translucent powder	Läpikuultava puuteri
+Transparency	Läpinäkyvyys
+Transparent background	Läpinäkyvä tausta
+Trapezoid	Puolisuunnikas
+Trapezoid List	Puolisuunnikasluettelo
+Trapezoid: Uneven Sides	Puolisuunnikas: epätasaiset sivut
+Treemap	Puukartta
+Trellis	Hila
+Trend	Trendi
+Triangle	Kolmio
+Trigger	Laukaisin
+Trim	Leikkaa
+Trim Media	Leikkaa media
+Triple	Kolminkertainen
+Turns	Kääntyy
+Two Content	Kaksi sisältöä
+Two pt	2 pt
+Type	Teksti
+Type Text	Kirjoita teksti
+Type an equation in linear form (e.g. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).	Kirjoita yhtälö lineaarisessa muodossa (esim. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).
+Type and organise the diagram's text	Kirjoita ja järjestä SmartArt-kuvion teksti
+Type the text for the new text box	Kirjoita uuden tekstiruudun teksti
+Type your text here	Kirjoita teksti tähän
+UPPERCASE	ISOT KIRJAIMET
+Uncover	Paljastuu
+Underline	Alleviivaus
+Undo	Kumoa
+Undo levels	Kumoamistasot
+Ungroup	Pura ryhmitys
+Unlock	Avaa lukitus
+Unsaved presentations are kept so they can be recovered after a crash.	Tallentamattomat esitykset säilytetään, jotta ne voidaan palauttaa kaatumisen jälkeen.
+Up	Ylös
+Update	Päivitä
+Update automatically	Päivitä automaattisesti
+Update from\nSource	Päivitä\nlähteestä
+Update from Source	Päivitä lähteestä
+Upward diagonal	Ylöspäin vino
+Use Destination Theme	Käytä kohteen teemaa
+Use Timings	Käytä ajoituksia
+Use the desktop's	Käytä työpöydän
+Use timings, if present	Käytä ajoituksia, jos niitä on
+User	Käyttäjä
+Users	Käyttäjät
+Variant Gallery	Muunnelmagalleria
+Variants	Muunnelmat
+Version {version}	Versio {version}
+Version, links and licence.	Versio, linkit ja lisenssi.
+Vertical (in):	Pystysuora (tuumaa):
+Vertical Box List	Pystysuora laatikkoluettelo
+Vertical Bullet List	Pystysuora luettelo
+Vertical Figure 8	Pystysuora kahdeksikko
+Vertical In	Pystysuora sisään
+Vertical Out	Pystysuora ulos
+Vertical Picture List	Pystysuora kuvaluettelo
+Vertical Process	Pystysuora prosessi
+Vertical Title and Text	Pystysuora otsikko ja teksti
+Vertical alignment	Pystysuuntainen tasaus
+Very Loose	Hyvin löysä
+Very Tight	Hyvin tiukka
+Very loose	Hyvin löysä
+Very tight	Hyvin tiukka
+Video	Video
+Video from File…	Video tiedostosta…
+View	Näytä
+Volume	Tilavuus
+Vortex	Pyörre
+Warm matte	Lämmin mattapinta
+Warning	Varoitus
+Warp	Vääristymä
+Washout	Haalistuminen
+Waterfall	Vesiputous
+Wave	Aalto
+Wave 1	Aalto 1
+Wave 2	Aalto 2
+Wave 4	Aalto 4
+Wavy	Aaltoileva
+Weave	Kudelma
+Web (150 ppi): good for web pages and projectors	Web (150 ppi): hyvä verkkosivuille ja projektoreille
+Web Page or File	Verkkosivu tai tiedosto
+Wedge	Kiila
+Weight	Paksuus
+Wheel	Pyörä
+White	Valkoinen
+White Outline	Valkoinen ääriviiva
+White on	Valkoinen päällä
+Whole presentation	Koko esitys
+Wide	Leveä
+Wide downward diagonal	Leveä alaspäin vino
+Wide upward diagonal	Leveä ylöspäin vino
+Widescreen (13.333x7.5 in)	Laajakuva (13,333 x 7,5 tuumaa)
+Widescreen (16:9)	Laajakuva (16:9)
+Width	Leveys
+Width (in):	Leveys (tuumaa):
+Width (pixels):	Leveys (pikseliä):
+Width ({abbr}):	Leveys ({abbr}):
+Width:	Leveys:
+Width: 	Leveys:
+Width: enter {min} to {max} pixels	Leveys: anna {min} – {max} pikseliä
+Wind	Tuuli
+Window	Ikkuna
+Window controls	Ikkunan ohjaimet
+Window controls:	Ikkunan ohjaimet:
+Window title bar	Ikkunan otsikkopalkki
+Wipe	Pyyhkäisy
+With	Kanssa
+With Previous	Edellisen kanssa
+With:	Kanssa:
+Words	Sanat
+Wrap Text in Shape	Rivitä teksti muotoon
+Wrap text in shape	Rivitä teksti muotoon
+X Rotation	X-kierto
+Y Rotation	Y-kierto
+Yellow	Keltainen
+Your changes will be lost if you don't save them.	Muutokset menetetään, jos niitä ei tallenneta.
+Your name (comments)	Nimesi (kommentit)
+Your name (comments):	Nimesi (kommentit):
+Z Rotation	Z-kierto
+Zenith	Zenit
+Zig zag	Siksak
+Zoom	Zoomaus
+Zoom In	Lähennä
+Zoom Out	Loitonna
+Zoom and Rotate	Zoomaa ja kierrä
+Zoom level	Zoomaustaso
+Zoom on	Zoomaa kohteeseen
+Zoom to	Zoomaa kohteeseen
+Zoom…	Zoomaus…
+[No Sound]	[Ei ääntä]
+[Stop Previous Sound]	[Pysäytä edellinen ääni]
+a GIF can have at most {n} slides	GIF-kuvassa voi olla enintään {n} diaa
+a GIF can have at most {n} slides; choose a range	GIF-kuvassa voi olla enintään {n} diaa; valitse alue
+a dictionaries folder	sanakirjakansio
+a master needs at least one layout	mallidiassa on oltava vähintään yksi asettelu
+a photo album holds at most 48 pictures or text boxes	valokuva-albumiin mahtuu enintään 48 kuvaa tai tekstiruutua
+a shape in a group can't be merged; ungroup it first	ryhmän muotoa ei voi yhdistää; pura ryhmitys ensin
+a shape in a group can't have its points edited; ungroup it first	ryhmän muodon pisteitä ei voi muokata; pura ryhmitys ensin
+a template is not a blank presentation	malli ei ole tyhjä esitys
+a text box needs some text	tekstiruutuun tarvitaan tekstiä
+add at least one picture or text box	lisää vähintään yksi kuva tai tekstiruutu
+already at the top level	jo ylimmällä tasolla
+an outline keeps at least two points	jäsennyksessä on oltava vähintään kaksi pistettä
+animation preview plays the current slide	animaation esikatselu toistaa nykyisen dian
+both shapes need connection sites (lines and groups have none)	molemmissa muodoissa on oltava liitoskohdat (viivoilla ja ryhmillä niitä ei ole)
+can't be placed: the slide has no size	ei voi sijoittaa: dialla ei ole kokoa
+can't delete the last column	viimeistä saraketta ei voi poistaa
+can't delete the last row	viimeistä riviä ei voi poistaa
+can't merge those cells	näitä soluja ei voi yhdistää
+choose the slides (or sections) to zoom to	valitse diat (tai osat), joihin zoomataan
+command `{id}` is not available right now: {reason}	komento `{id}` ei ole käytettävissä juuri nyt: {reason}
+copy applies to slides	kopiointi koskee dioja
+copy shapes first to paste them as a picture	kopioi ensin muodot, jotta ne voi liittää kuvana
+e.g. 1-3, 5	esim. 1-3, 5
+groups can be nested at most {n} deep	ryhmiä voi sisäkkäistää enintään {n} tason syvyyteen
+insert failed	lisääminen epäonnistui
+invalid parameters for `{id}`: {reason}	virheelliset parametrit komennolle `{id}`: {reason}
+key:Backspace	Backspace
+key:Delete	Delete
+key:End	End
+key:Enter	Enter
+key:Escape	Esc
+key:Home	Home
+key:PageDown	Page Down
+key:PageUp	Page Up
+key:Space	Välilyönti
+lowercase	pienet kirjaimet
+name is empty	nimi on tyhjä
+need at least two points	tarvitaan vähintään kaksi pistettä
+no active presentation	ei aktiivista esitystä
+no animated GIF on this slide	tässä diassa ei ole animoitua GIF-kuvaa
+no audio or video on this slide	tässä diassa ei ole ääntä tai videota
+no background found: select a picture whose edges show its background	taustaa ei löytynyt: valitse kuva, jonka reunoissa näkyy tausta
+no border to erase there	siellä ei ole reunaa poistettavaksi
+no comments	ei kommentteja
+no frame could be decoded there	siinä kohdassa ei voitu purkaa yhtään kuvaruutua
+no handout master	monisteen mallia ei ole
+no master	mallia ei ole
+no matches	ei osumia
+no media	ei mediaa
+no more comments	ei enempää kommentteja
+no notes master	huomautusten mallia ei ole
+no poster frame: {e}	ei esikatselukuvaa: {e}
+no presentation	ei esitystä
+no presentation is open	esitystä ei ole avattu
+no presentation open	esitystä ei ole avattu
+no recovery folder is set	palautuskansiota ei ole määritetty
+no section	ei osaa
+no segment ends at that point	mikään osa ei pääty tähän kohtaan
+no shape	ei muotoa
+no shapes selected	muotoja ei ole valittu
+no slide	ei diaa
+no slide to mark	ei diaa merkittäväksi
+no slide to preview	ei diaa esikatseltavaksi
+no slides	ei dioja
+no slides to export (they are all hidden, or the presentation is empty)	ei vietäviä dioja (kaikki on piilotettu tai esitys on tyhjä)
+no such animation	animaatiota ei ole
+no such cell	solua ei ole
+no such comment	kommenttia ei ole
+no such guide	apuviivaa ei ole
+no such layout	asettelua ei ole
+no such line	viivaa ei ole
+no such master	mallia ei ole
+no such node	solmua ei ole
+no such path	polkua ei ole
+no such point	pistettä ei ole
+no such revision	muutosta ei ole
+no such section	osaa ei ole
+no such segment	osaa ei ole
+no such shape	muotoa ei ole
+no such slide	diaa ei ole
+no table there	siinä ei ole taulukkoa
+no target shapes selected	kohdemuotoja ei ole valittu
+no text box	tekstiruutua ei ole
+no text insertion point	tekstin lisäyskohtaa ei ole
+not a Diagram graphic	ei SmartArt-kuvio
+not a chart	ei kaavio
+not a font Lámina can read (or already added)	ei fontti, jota Lámina voi lukea (tai joka on jo lisätty)
+not a freeform	ei vapaamuoto
+not a media shape	ei mediamuoto
+not a table	ei taulukko
+not a theme or PowerPoint file	ei teema eikä PowerPoint-tiedosto
+not an animated GIF	ei animoitua GIF-kuvaa
+not comparing	ei vertailussa
+not editing text	ei muokata tekstiä
+not ink	ei muste
+nothing above to demote under	yläpuolella ei ole mitään, jonka alle siirtää
+nothing selected	ei mitään valittu
+nothing to draw	ei piirrettävää
+nothing to group	ryhmitettävää ei ole
+nothing to print: no presentation is open	ei tulostettavaa: esitystä ei ole avattu
+nothing to redo	ei uudelleen tehtävää
+nothing to regroup	uudelleen ryhmitettävää ei ole
+nothing to undo	ei kumottavaa
+only a segment of a closed outline can be deleted	suljetusta jäsennyksestä voi poistaa vain osan
+only a shape with an outline has points to edit	vain ääriviivallisella muodolla on muokattavia pisteitä
+only videos have poster frames	vain videoilla on esikatselukuvat
+open Slide Master view	avaa diamallinäkymä
+open View ▸ Handout Master first	avaa ensin Näytä ▸ Monisteen malli
+open View ▸ Notes Master first	avaa ensin Näytä ▸ Huomautusten malli
+open a presentation first	avaa ensin esitys
+open the presentation to compare first	avaa ensin vertailtava esitys
+pick animations with the Animation Painter first	valitse ensin animaatiot animaation kopioinnilla
+pick formatting with the Format Painter first	valitse ensin muotoilu muotoilusivellintä käyttäen
+picking a Diagram picture needs the desktop app	SmartArt-kuvan valitseminen vaatii työpöytäsovelluksen
+picture options need a picture background	kuvan asetukset vaativat kuvan taustan
+place the insertion point in text first	aseta ensin lisäyskohta tekstiin
+printing isn't available on the web: export a PDF with file.export and print it	tulostus ei ole käytettävissä verkossa: vie PDF komennolla file.export ja tulosta se
+select a Diagram graphic	valitse SmartArt-kuvio
+select a layout in Slide Master view	valitse asettelu diamallinäkymässä
+select a picture	valitse kuva
+select a picture, or pass all: true	valitse kuva tai anna all: true
+select a shape	valitse muoto
+select a shape with text	valitse muoto, jossa on teksti
+select a table	valitse taulukko
+select a text box	valitse tekstiruutu
+select a text box on the slide	valitse tekstiruutu diasta
+select an animated shape first	valitse ensin animoitu muoto
+select one shape	valitse yksi muoto
+select text or a shape	valitse teksti tai muoto
+select two or more objects	valitse kaksi tai useampi objekti
+select two or more objects on the slide	valitse diasta kaksi tai useampi objekti
+select two or more shapes (not lines, groups, tables or charts)	valitse kaksi tai useampi muoto (ei viivoja, ryhmiä, taulukoita tai kaavioita)
+shape {id} has no animations to copy	muodolla {id} ei ole animaatioita kopioitavaksi
+size (pt)	koko (pt)
+slide background fill applies to shapes and text boxes	dian taustatäyttö koskee muotoja ja tekstiruutuja
+slides use this layout	diat käyttävät tätä asettelua
+tOGGLE cASE	vAIHDA kIRJAINTEN kOKO
+text is longer than 400 characters	teksti on pidempi kuin 400 merkkiä
+that cell isn't merged	tämä solu ei ole yhdistetty
+that photo album is no longer in this presentation	tätä valokuva-albumia ei ole enää tässä esityksessä
+that range holds no numbers to chart	tällä alueella ei ole lukuja kaavioon
+that side of the point has no handle	pisteen tuolla puolella ei ole kahvaa
+that spot of the picture is already transparent	kuvan tämä kohta on jo läpinäkyvä
+the album is larger than 64 MB	albumi on suurempi kuin 64 Mt
+the equation is longer than 2000 characters	yhtälö on pidempi kuin 2000 merkkiä
+the graphic isn't at the top of the slide	kuvio ei ole dian yläreunassa
+the layout it was chosen for was deleted	asettelu, jolle se valittiin, poistettiin
+the line doesn't divide any cell	viiva ei jaa yhtäkään solua
+the list is full	luettelo on täynnä
+the media data is missing	median tiedot puuttuvat
+the object is locked	objekti on lukittu
+the outline is closed already	jäsennys on jo suljettu
+the outline is open already	jäsennys on jo auki
+the pasted image is empty	liitetty kuva on tyhjä
+the pasted image is too large	liitetty kuva on liian suuri
+the pasted image is {w}×{h} pixels; the limit is 16 megapixels	liitetty kuva on {w}×{h} pikseliä; raja on 16 megapikseliä
+the picture can't be read	kuvaa ei voi lukea
+the picture was not inserted	kuvaa ei lisätty
+the picture's data is missing	kuvan tiedot puuttuvat
+the point is not on a selected picture	piste ei ole valitussa kuvassa
+the point is outside the slide	piste on dian ulkopuolella
+the presentation has unsaved changes: save it first, or pass {"discard": true} to close it without saving	esityksessä on tallentamattomia muutoksia: tallenna se ensin tai anna {"discard": true} sulkeaksesi sen tallentamatta
+the presentation has used every object id and can hold no more	esitys on käyttänyt kaikki objektitunnukset, eikä se voi sisältää enempää
+the presentation has {count} slides; “{part}” is outside them	esityksessä on {count} diaa; ”{part}” on niiden ulkopuolella
+the processed picture couldn't be stored	käsiteltyä kuvaa ei voitu tallentaa
+the selection is not in the text	valinta ei ole tekstissä
+the shape has no position	muodolla ei ole sijaintia
+the shape has no size of its own	muodolla ei ole omaa kokoa
+the shape has no text	muodossa ei ole tekstiä
+the shape is locked	muoto on lukittu
+the shapes could not be drawn	muotoja ei voitu piirtää
+the slide it was chosen for was deleted	dia, jolle se valittiin, poistettiin
+the slide list is not shown while editing a master	dialuetteloa ei näytetä mallia muokatessa
+the slide master it was chosen for was deleted	diamalli, jolle se valittiin, poistettiin
+the table is at its {n}-cell limit	taulukko on {n} solun rajassa
+the table is larger than {n} cells; edit refused	taulukko on suurempi kuin {n} solua; muokkaus evätty
+the text being edited is gone	muokattava teksti on poistunut
+the word isn't there	sanaa ei ole siinä
+the workbook can't be read: {e}	laskentataulukkoa ei voi lukea: {e}
+the workbook has no worksheet	laskentataulukossa ei ole työarkkia
+there are no slides to print: every slide in the range is hidden or the range is empty	ei dioja tulostettavaksi: kaikki alueen diat on piilotettu tai alue on tyhjä
+there are no values in that range	alueella ei ole arvoja
+there was no slide to put it on	ei ollut diaa, jolle sen olisi voinut lisätä
+this album holds more than the editor can carry; editing it would delete the rest	tämä albumi sisältää enemmän kuin editori kestää; muokkaaminen poistaisi loput
+this format isn't available in that language	tämä muoto ei ole käytettävissä tällä kielellä
+this object doesn't hold text	tämä objekti ei sisällä tekstiä
+this picture's format can't be processed	tämän kuvan muotoa ei voi käsitellä
+this slide is not part of a photo album	tämä dia ei kuulu valokuva-albumiin
+too long	liian pitkä
+too many guides	liian monta apuviivaa
+transparency needs a solid or picture background	läpinäkyvyys vaatii yhtenäisen tai kuvatauston
+unknown effect	tuntematon tehoste
+unknown layout	tuntematon asettelu
+unknown style	tuntematon tyyli
+updates are handled by the browser: reload the page	päivitykset hoitaa selain: lataa sivu uudelleen
+{a} and {b}	{a} ja {b}
+{a}, {b} and {c}	{a}, {b} ja {c}
+{a}, {b}, {c} and {n} more	{a}, {b}, {c} ja {n} muuta
+{cols}x{rows} Table	{cols}x{rows} taulukko
+{count} presentations	{count} esitystä
+{iw}×{ih} pixels is too large; compress the picture first	{iw}×{ih} pikseliä on liian suuri; pakkaa kuva ensin
+{label} hex	{label} hex
+{label} must be a number	{label} on oltava luku
+{label} value	{label}-arvo
+{names} aren't installed on this computer. Text that uses them is shown in a similar font.	{names} ei ole asennettu tähän tietokoneeseen. Niitä käyttävä teksti näytetään samankaltaisella fontilla.
+{names} isn't installed on this computer. Text that uses it is shown in a similar font.	{names} ei ole asennettu tähän tietokoneeseen. Sitä käyttävä teksti näytetään samankaltaisella fontilla.
+{name}  (dictionary)	{name}  (sanakirja)
+{name} (Body)	{name} (leipäteksti)
+{name} (Headings)	{name} (otsikot)
+{name} ({n} slides)	{name} ({n} diaa)
+{name} Slide Master	{name} diamalli
+{name} color	{name}-väri
+{name} has no audio	{name}-kohteessa ei ole ääntä
+{name} has no slides to reuse	{name}-esityksessä ei ole dioja uudelleenkäytettäväksi
+{name} has no video	{name}-kohteessa ei ole videota
+{name} is in a group; ungroup it first to merge it	{name} on ryhmässä; pura ryhmitys ensin, jotta sen voi yhdistää
+{name} is larger than 32 MB	{name} on suurempi kuin 32 Mt
+{name} is not a picture	{name} ei ole kuva
+{name} is not a sound file ({ct})	{name} ei ole äänitiedosto ({ct})
+{name} is not a supported audio file ({ct})	{name} ei ole tuettu äänitiedosto ({ct})
+{name} is not a supported video ({ct})	{name} ei ole tuettu videotiedosto ({ct})
+{name} is password-protected. Lámina can't open password-protected presentations yet.	{name} on salasanalla suojattu. Lámina ei vielä avaa salasanasuojattuja esityksiä.
+{name} needs a colour like #RRGGBB.	{name} tarvitsee värin muodossa #RRGGBB.
+{name} options	{name}: asetukset
+{name} was inserted, but it can't be played ({codec} isn't supported yet)	{name} lisättiin, mutta sitä ei voi toistaa ({codec} ei ole vielä tuettu)
+{name} was inserted, but it can't be played ({e})	{name} lisättiin, mutta sitä ei voi toistaa ({e})
+{name} was inserted, but its video can't be played ({codec} isn't supported yet); only the audio plays	{name} lisättiin, mutta sen videota ei voi toistaa ({codec} ei ole vielä tuettu); toistuu vain ääni
+{name} was not applied: the presentation it was chosen for is closed	{name} ei otettu käyttöön: esitys, jolle se valittiin, on suljettu
+{name} was not applied: {e}	{name} ei otettu käyttöön: {e}
+{name}: Lámina can't open this kind of file	{name}: Lámina ei voi avata tämäntyyppistä tiedostoa
+{name}: not a presentation Lámina can read	{name}: ei esitys, jonka Lámina osaa lukea
+{name}: reading the file stopped unexpectedly	{name}: tiedoston lukeminen keskeytyi odottamatta
+{name}: the picture can't be read	{name}: kuvaa ei voi lukea
+{n} Column	{n} sarake
+{n} Columns	{n} saraketta
+{n} of {total}	{n} / {total}
+{n} pictures or media files in this presentation couldn't be read and are empty.	{n} kuvaa tai mediatiedostoa tässä esityksessä ei voitu lukea, ja ne ovat tyhjiä.
+{n} slides at {w}×{h} is too large for a GIF; choose a smaller size or fewer slides	{n} diaa kokoa {w}×{h} on liian suuri GIF-kuvaksi; valitse pienempi koko tai vähemmän dioja
+{n} slides in this file couldn't be read and were left out.	{n} diaa tässä tiedostossa ei voitu lukea, ja ne jätettiin pois.
+{n} slides per page	{n} diaa sivulla
+{path} was not loaded	{path} ei latautunut
+{path} — this file can't be found	{path} — tätä tiedostoa ei löydy
+{path}: not a regular file	{path}: ei tavallinen tiedosto
+{r} pt glow	{r} pt hehku
+{r} pt soft edges	{r} pt pehmeät reunat
+{style} - Accent {n}	{style} - korostus {n}
+{tab} (click to change)	{tab} (vaihda napsauttamalla)
+{when} · Resolved	{when} · Ratkaistu
+“{from}” isn't used explicitly.	”{from}” ei ole käytössä erikseen.
+“{name}” is not available yet.	”{name}” ei ole vielä käytettävissä.
+“{text}” isn't a valid slide range: use numbers and ranges such as 1-3, 5	”{text}” ei ole kelvollinen diavalikoima: käytä lukuja ja alueita, kuten 1-3, 5
+■ Stop	■ Pysäytä
+▶ Play All	▶ Toista kaikki
+▶ Play From	▶ Toista alkaen
