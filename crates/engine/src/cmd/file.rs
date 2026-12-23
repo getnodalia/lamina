@@ -506,6 +506,7 @@ pub fn mark_saved(s: &mut Session, path: Option<String>) -> Result<()> {
     }
     st.revision += 1;
     let uid = st.uid;
+    s.settle_recovery();
     if let Some(dir) = &s.recovery_dir {
         crate::recovery::discard(dir, uid);
     }
@@ -608,9 +609,15 @@ fn color_at(s: &mut Session, p: &Value) -> Result<Value> {
 }
 
 fn export(s: &mut Session, p: &Value) -> Result<Value> {
+    let st = s.doc()?;
+    export_presentation(&st.doc, st.selection.slide, p)
+}
+
+/// `file.export` with params `p` of a presentation whose current slide is `current`. It touches no
+/// session, so the app runs it on another thread with a copy of the presentation.
+pub fn export_presentation(doc: &Presentation, current: usize, p: &Value) -> Result<Value> {
     let path = str_param(p, "path").ok_or_else(|| bad("file.export", "missing `path`"))?.to_string();
     let format = str_param(p, "format").unwrap_or(format_for_path(&path)).to_string();
-    let st = s.doc()?;
     let scale = finite_scale(f64_or(p, "scale", 2.0));
     let transparent = bool_or(p, "transparentBackground", false);
     if transparent && format != "png" {
@@ -620,18 +627,18 @@ fn export(s: &mut Session, p: &Value) -> Result<Value> {
         "png" | "jpeg" | "jpg" => {
             let slides: Vec<usize> = match opt_usize_param(p, "slide", "file.export")? {
                 Some(i) => vec![i],
-                None if bool_or(p, "all", false) => (0..st.doc.slides.len()).collect(),
-                None => vec![st.selection.slide],
+                None if bool_or(p, "all", false) => (0..doc.slides.len()).collect(),
+                None => vec![current],
             };
             // Every slide checked before any file is written, so a bad index leaves nothing behind.
-            if let Some(i) = slides.iter().find(|i| **i >= st.doc.slides.len()) {
+            if let Some(i) = slides.iter().find(|i| **i >= doc.slides.len()) {
                 return Err(bad("file.export", format!("no slide {i}")));
             }
-            let scale = image_scale(&st.doc, scale);
+            let scale = image_scale(doc, scale);
             let mut written = vec![];
             for (k, i) in slides.iter().enumerate() {
                 let img = lamina_render::render_slide(
-                    &st.doc,
+                    doc,
                     *i,
                     &lamina_render::RenderOpts { scale, transparent_background: transparent, ..Default::default() },
                 );
@@ -652,7 +659,7 @@ fn export(s: &mut Session, p: &Value) -> Result<Value> {
             Ok(json!({"files": written}))
         }
         "pdf" => {
-            let bytes = pdf_bytes(&st.doc, p)?;
+            let bytes = pdf_bytes(doc, p)?;
             write_file(&path, &bytes)?;
             Ok(json!({"path": path, "bytes": bytes.len()}))
         }
@@ -660,9 +667,9 @@ fn export(s: &mut Session, p: &Value) -> Result<Value> {
             // `slides` may be a range, as for PDF ("1-3,5").
             let mut gp = p.clone();
             if let Some(text) = p.get("slides").and_then(Value::as_str) {
-                gp["slides"] = json!(parse_slide_range(text, st.doc.slides.len())?);
+                gp["slides"] = json!(parse_slide_range(text, doc.slides.len())?);
             }
-            let out = crate::gif_export::encode(&st.doc, &crate::gif_export::GifOptions::from_params(&gp)?)?;
+            let out = crate::gif_export::encode(doc, &crate::gif_export::GifOptions::from_params(&gp)?)?;
             write_file(&path, &out.bytes)?;
             Ok(json!({
                 "path": path,
@@ -674,7 +681,7 @@ fn export(s: &mut Session, p: &Value) -> Result<Value> {
             }))
         }
         "pptx" | "potx" | "ppsx" | "lamina" | "outline" | "txt" | "rtf" => {
-            let bytes = save_bytes(&st.doc, &format)?;
+            let bytes = save_bytes(doc, &format)?;
             write_file(&path, &bytes)?;
             Ok(json!({"path": path, "bytes": bytes.len()}))
         }
@@ -766,11 +773,13 @@ fn recovery_dir(s: &Session) -> Result<std::path::PathBuf> {
 
 fn recovery_save(s: &mut Session, _p: &Value) -> Result<Value> {
     let dir = recovery_dir(s)?;
+    s.settle_recovery();
     Ok(json!({"written": crate::recovery::save(s, &dir)?}))
 }
 
 fn recovery_list(s: &mut Session, _p: &Value) -> Result<Value> {
     let dir = recovery_dir(s)?;
+    s.settle_recovery();
     Ok(Value::Array(
         crate::recovery::list(&dir)
             .into_iter()
@@ -786,11 +795,13 @@ fn recovery_list(s: &mut Session, _p: &Value) -> Result<Value> {
 
 fn recovery_open(s: &mut Session, _p: &Value) -> Result<Value> {
     let dir = recovery_dir(s)?;
+    s.settle_recovery();
     Ok(json!({"opened": crate::recovery::open(s, &dir)?}))
 }
 
 fn recovery_discard(s: &mut Session, p: &Value) -> Result<Value> {
     let dir = recovery_dir(s)?;
+    s.settle_recovery();
     match p.get("uid").and_then(Value::as_u64) {
         Some(uid) => crate::recovery::discard(&dir, uid),
         None => {

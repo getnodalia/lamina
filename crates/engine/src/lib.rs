@@ -502,6 +502,7 @@ pub struct Session {
     depth: u32,
     /// Crash-recovery folder (the app sets it; saving or closing a presentation removes its entry).
     pub recovery_dir: Option<std::path::PathBuf>,
+    pub(crate) recovery: recovery::Background,
     /// Media playback state, written by the UI host every frame (empty without a host).
     pub media_status: std::collections::HashMap<ShapeId, MediaStatus>,
     /// Animated GIF pictures paused with `media.gifPlay` (the others play).
@@ -544,6 +545,7 @@ impl Session {
             anim_painter: None,
             depth: 0,
             recovery_dir: None,
+            recovery: recovery::Background::default(),
             media_status: Default::default(),
             gif_paused: Default::default(),
             mac_keys: cfg!(target_os = "macos"),
@@ -612,6 +614,7 @@ impl Session {
         let was = self.active().map(|d| d.uid);
         if i < self.docs.len() {
             let d = self.docs.remove(i);
+            self.settle_recovery();
             if let Some(dir) = &self.recovery_dir {
                 recovery::discard(dir, d.uid);
             }

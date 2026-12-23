@@ -212,13 +212,7 @@ impl SlideApp {
             if let (Some(o), Some(x)) = (params.as_object_mut(), extra.as_object()) {
                 o.extend(x.clone());
             }
-            return match self.run("file.export", params) {
-                Ok(_) => {
-                    self.set_status(crate::i18n::tf("Exported {path}", &[("path", &path)]));
-                    true
-                }
-                Err(_) => false,
-            };
+            return self.start_export(params, None);
         }
         let Some(doc) = self.session.active().map(|d| d.doc.clone()) else { return false };
         let bytes = match format {
@@ -281,17 +275,7 @@ impl SlideApp {
             o.insert("path".into(), json!(path));
             o.insert("format".into(), json!("pdf"));
         }
-        match self.run("file.export", params) {
-            Ok(_) => {
-                self.open_url(&format!("file:///{}", path.replace('\\', "/").trim_start_matches('/')));
-                self.set_status("Opened the presentation as a PDF to print");
-                true
-            }
-            Err(_) => {
-                self.print_previews.discard(&preview_path);
-                false
-            }
-        }
+        self.start_export(params, Some(preview_path))
     }
 
     /// File › Print to a printer of the system's spooler: copies, sides and colour as the Print

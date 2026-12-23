@@ -338,6 +338,9 @@ Detail in [localization-parity.md](localization-parity.md).
 
 ## Performance
 
+- **Heavy decks (0.20.0).** Exports and AutoRecover write in the background. A real 105 MB deck takes
+  8-12 s to export as PDF on 4 cores without a GPU, with the window alive. Still in the foreground: saving
+  in Lámina's own format (up to 2 s on that deck) and preparing a direct print. 3–5 h.
 - **Baseline measured, not compared.** `cargo xtask bench` (and `lamina-cli bench FILE`) times
   open, per-slide render, save, PPTX round trip and PDF export, and peak memory, against a saved
   baseline; show frame rate isn't measured and there are no PowerPoint numbers to set beside it.

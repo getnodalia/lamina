@@ -41,6 +41,18 @@ impl SlideApp {
     }
 
     /// AutoRecover on a monotonic deadline, even when nothing is painted.
+    /// AutoRecover on its own thread: a deck full of photos takes seconds to write.
+    #[cfg(not(target_arch = "wasm32"))]
+    fn save_recovery(&mut self, ctx: &egui::Context) -> lamina_engine::Result<()> {
+        let ctx = ctx.clone();
+        self.session.save_recovery_in_background(move || ctx.request_repaint())
+    }
+
+    #[cfg(target_arch = "wasm32")]
+    fn save_recovery(&mut self, _ctx: &egui::Context) -> lamina_engine::Result<()> {
+        self.session.execute("file.recovery.save", &serde_json::json!({})).map(|_| ())
+    }
+
     pub(super) fn autosave_if_due(&mut self, ctx: &egui::Context) {
         if self.session.recovery_dir.is_none() {
             return;
@@ -50,7 +62,7 @@ impl SlideApp {
         if now - self.last_recovery > every {
             self.last_recovery = now;
             if self.session.documents().iter().any(|d| d.is_dirty())
-                && let Err(e) = self.session.execute("file.recovery.save", &json!({}))
+                && let Err(e) = self.save_recovery(ctx)
             {
                 self.set_status(crate::i18n::tf("Couldn't save AutoRecover information: {e}", &[("e", &e)]));
             }
