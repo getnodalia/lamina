@@ -201,7 +201,7 @@ impl SlideApp {
             "lamina" => ("lamina", "lamina", false),
             "gif" => ("gif", "gif", false),
             other => {
-                self.set_status(format!("Lámina can't export “{other}”"));
+                self.set_status(crate::i18n::tf("Lámina can't export “{format}”", &[("format", &other)]));
                 return false;
             }
         };

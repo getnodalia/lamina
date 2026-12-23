@@ -2,7 +2,7 @@
 //! pane, a File page, a dialog) is drawn in English and in Spanish; a label that reads the same
 //! in both while the Spanish table has a row for it was drawn without going through `t()`.
 
-use std::collections::BTreeSet;
+use std::collections::{BTreeMap, BTreeSet};
 
 use egui_kittest::Harness;
 use egui_kittest::kittest::NodeT as _;
@@ -200,6 +200,7 @@ const SAME_IN_SPANISH: &[&str] = &[
     "Resize panel",
     "Title 1",
     "Vertical",
+    "X",
     "Zoom",
     "Zoom options",
 ];
@@ -251,5 +252,181 @@ fn untranslated_report() {
             let note = if Language::Es.tr(&label) != label.as_str() { " (has a Spanish row)" } else { "" };
             println!("   {label:?}{note}");
         }
+    }
+}
+
+/// A new two-slide deck drawn in `language`, with `setup` applied.
+fn harness(language: Language, setup: &dyn Fn(&mut SlideApp)) -> Harness<'static, SlideApp> {
+    let mut s = Session::with_new();
+    s.execute("slide.new", &json!({"layout": "blank"})).unwrap();
+    let mut app = SlideApp::new(s, Services::default());
+    app.ui.language = Some(language);
+    setup(&mut app);
+    let mut h = Harness::builder().with_size(egui::vec2(1400.0, 900.0)).with_accessibility_check(false).build_ui_state(
+        |ui, app: &mut SlideApp| {
+            app.logic(ui.ctx());
+            app.ui(ui);
+        },
+        app,
+    );
+    h.run_steps(4);
+    h
+}
+
+/// How many times each text is on screen: a menu's Cut is news even with a Cut in the ribbon.
+fn counts(h: &Harness<'_, SlideApp>) -> BTreeMap<String, usize> {
+    let mut out = BTreeMap::new();
+    for node in h.root().children_recursive() {
+        let n = node.accesskit_node();
+        for text in [n.label(), n.value()].into_iter().flatten() {
+            *out.entry(text.trim().to_owned()).or_default() += 1;
+        }
+    }
+    out.remove("");
+    out
+}
+
+/// The texts on screen now that were not there `before`, or not as many times.
+fn added(h: &Harness<'_, SlideApp>, before: &BTreeMap<String, usize>) -> BTreeSet<String> {
+    counts(h).into_iter().filter(|(text, n)| before.get(text).is_none_or(|b| n > b)).map(|(text, _)| text).collect()
+}
+
+/// What a right-click at `at` adds to the screen.
+fn right_click_menu(language: Language, setup: &dyn Fn(&mut SlideApp), at: egui::Pos2) -> BTreeSet<String> {
+    let mut h = harness(language, setup);
+    let before = counts(&h);
+    h.event(egui::Event::PointerMoved(at));
+    h.run_steps(1);
+    for pressed in [true, false] {
+        h.event(egui::Event::PointerButton { pos: at, button: egui::PointerButton::Secondary, pressed, modifiers: egui::Modifiers::NONE });
+        h.run_steps(2);
+    }
+    added(&h, &before)
+}
+
+/// The menus behind the right button never open on the surfaces above, so Cut, Copy and Paste
+/// once stayed in English there. Every one of them reads in Spanish.
+#[test]
+fn right_click_menus_read_in_spanish() {
+    const SHAPE: &str = "Hello";
+    let shape = |app: &mut SlideApp| {
+        app.session.execute("shape.insert", &json!({"preset": "rect", "rect": [0.0, 0.0, 960.0, 540.0], "text": SHAPE})).unwrap();
+    };
+    let editing = move |app: &mut SlideApp| {
+        shape(app);
+        app.session.execute("text.edit", &json!({})).unwrap();
+    };
+    let canvas = egui::pos2(760.0, 500.0);
+    let thumbnail = egui::pos2(110.0, 260.0);
+    let menus: [(&str, &dyn Fn(&mut SlideApp), egui::Pos2, &str); 4] = [
+        ("empty slide", &|_: &mut SlideApp| {}, canvas, "Cortar"),
+        ("shape", &shape, canvas, "Cortar"),
+        ("text being edited", &editing, canvas, "Viñetas"),
+        ("slide thumbnail", &|_: &mut SlideApp| {}, thumbnail, "Nueva diapositiva"),
+    ];
+    for (name, setup, at, expected) in menus {
+        let en = right_click_menu(Language::En, setup, at);
+        let es = right_click_menu(Language::Es, setup, at);
+        assert!(es.contains(expected), "{name}: the menu opened with {expected:?}: {es:?}");
+        let same: Vec<&String> = en.intersection(&es).filter(|l| !SAME_IN_SPANISH.contains(&l.as_str()) && l.as_str() != SHAPE).collect();
+        assert!(same.is_empty(), "{name}: drawn in English on a Spanish interface: {same:?}");
+    }
+}
+
+/// The galleries draw names that live in the engine and the shared drawing library, so a new
+/// shape, effect or layout there needs its Spanish here.
+#[test]
+fn every_gallery_name_has_spanish() {
+    use lamina_engine::cmd::{artistic, picture_style, recolor, smartart};
+    let mut names: Vec<String> = Vec::new();
+    let mut add = |labels: &mut dyn Iterator<Item = &str>| names.extend(labels.map(str::to_owned));
+    add(&mut lamina_geom::preset::CATALOG.iter().map(|p| p.label));
+    add(&mut lamina_geom::warp::CATALOG.iter().map(|p| p.label));
+    add(&mut lamina_engine::tools::FREEFORM_TOOLS.iter().map(|(_, l)| *l));
+    add(&mut lamina_engine::icons::icons().iter().flat_map(|i| [i.label, i.category]));
+    add(&mut smartart::LAYOUTS.iter().chain(&smartart::STYLES).chain(&smartart::COLORS).map(|(_, l)| *l));
+    add(&mut picture_style::STYLES.iter().chain(artistic::EFFECTS).map(|(_, l)| *l));
+    add(&mut recolor::presets().iter().map(|(_, l)| l.as_str()));
+    add(&mut lamina_model::defaults::SLIDE_SIZES.iter().map(|(l, _, _)| *l));
+    add(&mut lamina_color::STANDARD_COLORS.iter().map(|(_, l)| *l));
+    let missing: Vec<&String> = names.iter().filter(|n| Language::Es.tr(n) == n.as_str() && !SAME_IN_SPANISH.contains(&n.as_str())).collect();
+    assert!(missing.is_empty(), "no Spanish for {missing:?}");
+}
+
+/// The enabled buttons of the ribbon, in reading order.
+fn ribbon_buttons(h: &Harness<'_, SlideApp>) -> usize {
+    ribbon_button_nodes(h).count()
+}
+
+fn ribbon_button_nodes<'h>(h: &'h Harness<'_, SlideApp>) -> impl Iterator<Item = egui_kittest::Node<'h>> {
+    const RIBBON_BOTTOM: f32 = 190.0;
+    const TABS_BOTTOM: f32 = 70.0;
+    h.root().children_recursive().filter(|n| {
+        let node = n.accesskit_node();
+        node.role() == egui::accesskit::Role::Button
+            && !node.is_disabled()
+            && node.bounding_box().is_some()
+            && n.rect().min.y > TABS_BOTTOM
+            && n.rect().max.y < RIBBON_BOTTOM
+    })
+}
+
+/// What clicking the ribbon's `i`-th button adds to the screen: a menu, a gallery or a dialog.
+fn behind_button(language: Language, setup: &dyn Fn(&mut SlideApp), i: usize) -> (String, BTreeSet<String>) {
+    let mut h = harness(language, setup);
+    let before = counts(&h);
+    let name = {
+        let Some(node) = ribbon_button_nodes(&h).nth(i) else { return Default::default() };
+        node.click();
+        node.accesskit_node().label().unwrap_or_default()
+    };
+    h.run_steps(3);
+    (name, added(&h, &before))
+}
+
+/// Prints what every ribbon button opens that still reads in English:
+/// `cargo test -p lamina-ui-egui --lib -- --ignored --nocapture ribbon_menus_report`.
+#[test]
+#[ignore = "a report, not a check"]
+fn ribbon_menus_report() {
+    let shape = "shape.insert";
+    let tabs = crate::ribbon::TABS.iter().copied().map(|tab| (tab, shape));
+    let contextual = [
+        ("Shape Format", shape),
+        ("Table Design", "insert.table"),
+        ("Layout", "insert.table"),
+        ("Diagram Design", "smartArt.insert"),
+        ("Picture Format", shape),
+    ];
+    let workers: Vec<_> = tabs
+        .chain(contextual)
+        .map(|(tab, insert)| {
+            std::thread::spawn(move || {
+                let setup = move |app: &mut SlideApp| {
+                    let params = match insert {
+                        "shape.insert" => json!({"preset": "rect", "rect": [100.0, 100.0, 300.0, 120.0], "text": "Hello"}),
+                        "insert.table" => json!({"rows": 2, "cols": 2}),
+                        _ => json!({"kind": "process"}),
+                    };
+                    app.session.execute(insert, &params).unwrap();
+                    app.ui.tab = tab.to_string();
+                };
+                for i in 0..ribbon_buttons(&harness(Language::En, &setup)) {
+                    let both = std::panic::catch_unwind(|| (behind_button(Language::En, &setup, i), behind_button(Language::Es, &setup, i)));
+                    let Ok(((name, en), (_, es))) = both else {
+                        println!("== {tab} / {i}: not drawn");
+                        continue;
+                    };
+                    let words = |l: &str| l.chars().filter(char::is_ascii_alphabetic).count() > 2;
+                    let same: Vec<&String> = en.intersection(&es).filter(|l| !SAME_IN_SPANISH.contains(&l.as_str()) && words(l)).collect();
+                    if !same.is_empty() {
+                        println!("== {tab} / {name}: {same:?}");
+                    }
+                }
+            })
+        })
+        .collect();
+    for worker in workers {
+        worker.join().unwrap();
     }
 }

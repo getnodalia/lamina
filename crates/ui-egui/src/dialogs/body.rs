@@ -68,7 +68,7 @@ pub(super) fn body(app: &mut SlideApp, ui: &mut Ui, d: &mut Dialog) -> bool {
         "themeFonts" => theme_fonts_dialog(app, ui, d),
         "dateTime" => date_time_dialog(app, ui, d),
         _ => {
-            ui.label(format!("“{}” is not available yet.", d.id));
+            ui.label(crate::i18n::tf("“{name}” is not available yet.", &[("name", &d.id)]));
             let (ok, cancel) = buttons(ui, "OK");
             ok || cancel
         }
@@ -107,7 +107,7 @@ fn dlg_slide_size(app: &mut SlideApp, ui: &mut Ui, d: &mut Dialog) -> bool {
         .selected_text(crate::i18n::t(if preset.is_empty() { "Custom" } else { &preset }))
         .show_ui(ui, |ui| {
             for (label, w, h) in lamina_model::defaults::SLIDE_SIZES {
-                if ui.selectable_label(preset == *label, *label).clicked() {
+                if ui.selectable_label(preset == *label, crate::i18n::t(label)).clicked() {
                     d.fields.insert("preset".into(), label.to_string());
                     put_slide_dim(d, "w", *w, ppu);
                     put_slide_dim(d, "h", *h, ppu);
@@ -671,7 +671,8 @@ fn dlg_reuse_slides(app: &mut SlideApp, ui: &mut Ui, d: &mut Dialog) -> bool {
     egui::ScrollArea::vertical().max_height(260.0).show(ui, |ui| {
         for (i, title) in &slides {
             let mut on = !off(d, *i);
-            let label = if title.trim().is_empty() { format!("{}  (no title)", i + 1) } else { format!("{}  {}", i + 1, title.trim()) };
+            let label =
+                if title.trim().is_empty() { format!("{}  {}", i + 1, crate::i18n::t("(no title)")) } else { format!("{}  {}", i + 1, title.trim()) };
             if ui.checkbox(&mut on, label).changed() {
                 if on {
                     d.fields.remove(&format!("off{i}"));
@@ -786,7 +787,7 @@ fn dlg_export(app: &mut SlideApp, ui: &mut Ui, d: &mut Dialog) -> bool {
     }
     let gif_params = if fmt == "gif" { gif_options(app, ui, d) } else { Ok(Value::Null) };
     if let Err(e) = &gif_params {
-        ui.label(egui::RichText::new(e).color(Tokens::get(ui.ctx()).text_dim));
+        ui.label(egui::RichText::new(crate::i18n::t(e)).color(Tokens::get(ui.ctx()).text_dim));
     }
     let pdf_params = {
         let (layout, per) = match pdf_layout.as_str() {
@@ -1171,7 +1172,7 @@ fn dlg_custom_show(app: &mut SlideApp, ui: &mut Ui, d: &mut Dialog) -> bool {
     let mut started = false;
     for s in &shows {
         ui.horizontal(|ui| {
-            ui.label(format!("{} ({} slides)", s.name, s.slides.len()));
+            ui.label(crate::i18n::tf("{name} ({n} slides)", &[("name", &s.name), ("n", &s.slides.len())]));
             if ui.small_button(crate::i18n::t("Show")).clicked() {
                 run(app, "show.start", json!({"custom": s.name}));
                 started = true;

@@ -44,7 +44,7 @@ fn theme_color_payload(d: &mut Dialog) -> Result<Value, String> {
     for slot in SchemeSlot::THEME {
         let raw = d.get(slot.xml_name(), "");
         let Some(rgb) = lamina_color::Rgba::from_hex(raw.trim()) else {
-            return Err(format!("{} needs a colour like #RRGGBB.", slot.label()));
+            return Err(crate::i18n::tf("{name} needs a colour like #RRGGBB.", &[("name", &crate::i18n::t(slot.label()))]));
         };
         colors.insert(slot.xml_name().into(), Value::String(format!("#{}", rgb.hex())));
     }
