@@ -111,20 +111,17 @@ fn small_icon_button(ui: &mut Ui, icon: Icon, label: &str, enabled: bool) -> egu
     let t = Tokens::get(ui.ctx());
     let (rect, resp) = ui.allocate_exact_size(vec2(24.0, 22.0), if enabled { Sense::click() } else { Sense::hover() });
     resp.widget_info(|| WidgetInfo::labeled(Role::Button, enabled, label));
-    if enabled && resp.hovered() {
-        ui.painter().rect_filled(rect, CornerRadius::same(4), t.hover);
-    }
-    ui.painter().rect_stroke(rect, CornerRadius::same(4), Stroke::new(1.0, t.border), egui::StrokeKind::Inside);
+    ui.painter().rect_filled(rect, CornerRadius::same(6), if enabled && resp.hovered() { t.hover } else { t.text_field });
     icons::paint(ui.painter(), rect.shrink(4.0), icon, t.text, !enabled);
     resp.on_hover_text(label)
 }
 
-fn toolbar(app: &mut SlideApp, ui: &mut Ui, t: &Tokens, has_sel: bool) {
+fn toolbar(app: &mut SlideApp, ui: &mut Ui, has_sel: bool) {
     ui.horizontal(|ui| {
-        if ui.add(egui::Button::new(crate::i18n::t("Show All")).stroke(Stroke::new(1.0, t.border))).clicked() {
+        if ui.add(egui::Button::new(crate::i18n::t("Show All"))).clicked() {
             run(app, "selection.showAll", json!({}));
         }
-        if ui.add(egui::Button::new(crate::i18n::t("Hide All")).stroke(Stroke::new(1.0, t.border))).clicked() {
+        if ui.add(egui::Button::new(crate::i18n::t("Hide All"))).clicked() {
             run(app, "selection.hideAll", json!({}));
         }
         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
@@ -174,7 +171,7 @@ pub fn show(app: &mut SlideApp, ui: &mut Ui) {
     let selected: Vec<u32> = st.selection.shapes.iter().map(|i| i.0).collect();
     let has_sel = !selected.is_empty();
 
-    toolbar(app, ui, &t, has_sel);
+    toolbar(app, ui, has_sel);
     ui.add_space(6.0);
 
     // The list has the keyboard while one of its rows has focus.
@@ -189,10 +186,10 @@ pub fn show(app: &mut SlideApp, ui: &mut Ui) {
         resp.widget_info(|| WidgetInfo::selected(Role::Button, true, sel, &row.name));
         let painter = ui.painter_at(r);
         if sel {
-            painter.rect_filled(r, CornerRadius::same(3), t.selected);
-            painter.rect_stroke(r.shrink(0.5), CornerRadius::same(3), Stroke::new(1.0, t.text_faint), egui::StrokeKind::Inside);
+            // A tint of the accent strong enough to tell the row without an outline.
+            painter.rect_filled(r, CornerRadius::same(6), t.accent.gamma_multiply(0.18));
         } else if resp.hovered() {
-            painter.rect_filled(r, CornerRadius::same(3), t.hover);
+            painter.rect_filled(r, CornerRadius::same(6), t.hover);
         }
         let x0 = r.min.x + 4.0 + INDENT * row.depth as f32;
         // Group chevron.

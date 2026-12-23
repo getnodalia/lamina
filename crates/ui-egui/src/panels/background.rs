@@ -1,4 +1,4 @@
-use super::{Fill, SlideApp, Ui, Value, cref_param, json, run, scheme, theme, vec2, widgets};
+use super::{Fill, SlideApp, Ui, Value, cref_param, json, kind_dropdown, run, scheme, theme, widgets};
 
 pub(super) fn background(app: &mut SlideApp, ui: &mut Ui) {
     let sc = scheme(app);
@@ -17,41 +17,39 @@ pub(super) fn background(app: &mut SlideApp, ui: &mut Ui) {
     // What "Apply to All" re-applies: the current slide's background as command params.
     let mut current: Option<Value> = None;
     ui.label(egui::RichText::new(crate::i18n::t("Fill")).font(theme::bold(13.0)));
-    for (l, k) in [
+    let kinds = [
         ("Solid fill", "solid"),
         ("Gradient fill", "gradient"),
         ("Picture or texture fill", "picture"),
         ("Pattern fill", "pattern"),
         ("Follow the layout", "auto"),
-    ] {
-        if ui.radio(kind == k, crate::i18n::t(l)).clicked() && kind != k {
-            match k {
-                "solid" => run(app, "design.background", json!({"color": "bg1"})),
-                "gradient" => {
-                    let mut g = crate::fillui::default_gradient(lamina_model::ColorRef::scheme(lamina_color::SchemeSlot::Bg2), 90.0);
-                    g.rotate_with_shape = false;
-                    run(app, "design.background", json!({"gradient": crate::fillui::gradient_json(&g)}));
-                }
-                "picture" => {
-                    if let Some(pick) = app.services.pick_open.as_mut()
-                        && let Some(path) = pick("picture")
-                        && let Some(Ok(bytes)) = app.services.read.as_ref().map(|r| r(&path))
-                    {
-                        let _ = app.run("design.background", json!({"picture": lamina_engine::cmd::base64_encode(&bytes)}));
-                    }
-                }
-                "pattern" => run(app, "design.background", json!({"pattern": {"preset": "pct20", "fg": "accent1", "bg": "bg1"}})),
-                _ => run(app, "design.background", json!({"reset": true})),
+    ];
+    match kind_dropdown(ui, "Fill", kind, &kinds) {
+        Some("solid") => run(app, "design.background", json!({"color": "bg1"})),
+        Some("gradient") => {
+            let mut g = crate::fillui::default_gradient(lamina_model::ColorRef::scheme(lamina_color::SchemeSlot::Bg2), 90.0);
+            g.rotate_with_shape = false;
+            run(app, "design.background", json!({"gradient": crate::fillui::gradient_json(&g)}));
+        }
+        Some("picture") => {
+            if let Some(pick) = app.services.pick_open.as_mut()
+                && let Some(path) = pick("picture")
+                && let Some(Ok(bytes)) = app.services.read.as_ref().map(|r| r(&path))
+            {
+                let _ = app.run("design.background", json!({"picture": lamina_engine::cmd::base64_encode(&bytes)}));
             }
         }
+        Some("pattern") => run(app, "design.background", json!({"pattern": {"preset": "pct20", "fg": "accent1", "bg": "bg1"}})),
+        Some(_) => run(app, "design.background", json!({"reset": true})),
+        None => {}
     }
     ui.add_space(4.0);
     match &fill {
         Some(Fill::Solid { color }) => {
             current = Some(json!({"color": cref_param(color)}));
             ui.horizontal(|ui| {
-                ui.label(crate::i18n::t("Color"));
-                let r = widgets::drop_button(ui, "Color", vec2(70.0, 20.0), true);
+                widgets::row_label(ui, "Color");
+                let r = widgets::color_drop_button(ui, "Color", Some(theme::to_color32(color.resolve(&sc, None))));
                 widgets::color_popup(&r).show(|ui| {
                     if let Some(Some(c)) = widgets::color_grid(ui, &sc, None) {
                         run(app, "design.background", json!({"color": cref_param(&c)}));
@@ -131,7 +129,7 @@ fn picture_background_options(app: &mut SlideApp, ui: &mut Ui, pf: &lamina_model
         ("Scale Y", "bg-sy", *sy * 100.0, "%", 0.01),
     ] {
         ui.horizontal(|ui| {
-            ui.add_sized(vec2(72.0, 20.0), egui::Label::new(crate::i18n::t(label)));
+            widgets::row_label(ui, label);
             if let Some(v) = widgets::spinner(ui, id, label, value, if scale < 1.0 { 5.0 } else { 1.0 }, suffix, 64.0) {
                 let key = match id {
                     "bg-ox" => "offsetX",
@@ -155,24 +153,25 @@ fn picture_background_options(app: &mut SlideApp, ui: &mut Ui, pf: &lamina_model
         _ => "Top Left",
     };
     ui.horizontal(|ui| {
-        let field = ui.add_sized(vec2(72.0, 20.0), egui::Label::new(crate::i18n::t("Alignment")));
-        let combo = nodalia_ui::ComboBox::from_id_salt("bg-align").selected_text(crate::i18n::t(align_name)).width(140.0).show_ui(ui, |ui| {
-            for (k, l) in [
-                ("tl", "Top Left"),
-                ("t", "Top"),
-                ("tr", "Top Right"),
-                ("l", "Left"),
-                ("ctr", "Center"),
-                ("r", "Right"),
-                ("bl", "Bottom Left"),
-                ("b", "Bottom"),
-                ("br", "Bottom Right"),
-            ] {
-                if ui.selectable_label(align == k, crate::i18n::t(l)).clicked() {
-                    run(app, "design.background", json!({"pictureProps": {"align": k}}));
+        let field = widgets::row_label(ui, "Alignment");
+        let combo =
+            nodalia_ui::ComboBox::from_id_salt("bg-align").selected_text(crate::i18n::t(align_name)).width(ui.available_width()).show_ui(ui, |ui| {
+                for (k, l) in [
+                    ("tl", "Top Left"),
+                    ("t", "Top"),
+                    ("tr", "Top Right"),
+                    ("l", "Left"),
+                    ("ctr", "Center"),
+                    ("r", "Right"),
+                    ("bl", "Bottom Left"),
+                    ("b", "Bottom"),
+                    ("br", "Bottom Right"),
+                ] {
+                    if ui.selectable_label(align == k, crate::i18n::t(l)).clicked() {
+                        run(app, "design.background", json!({"pictureProps": {"align": k}}));
+                    }
                 }
-            }
-        });
+            });
         let _ = combo.response.labelled_by(field.id);
     });
     let mirror_name = match flip.as_str() {
@@ -182,14 +181,17 @@ fn picture_background_options(app: &mut SlideApp, ui: &mut Ui, pf: &lamina_model
         _ => "None",
     };
     ui.horizontal(|ui| {
-        let field = ui.add_sized(vec2(72.0, 20.0), egui::Label::new(crate::i18n::t("Mirror")));
-        let combo = nodalia_ui::ComboBox::from_id_salt("bg-mirror").selected_text(crate::i18n::t(mirror_name)).width(140.0).show_ui(ui, |ui| {
-            for (k, l) in [("none", "None"), ("x", "Horizontal"), ("y", "Vertical"), ("xy", "Both")] {
-                if ui.selectable_label(flip == k, crate::i18n::t(l)).clicked() {
-                    run(app, "design.background", json!({"pictureProps": {"mirror": k}}));
+        let field = widgets::row_label(ui, "Mirror");
+        let combo = nodalia_ui::ComboBox::from_id_salt("bg-mirror").selected_text(crate::i18n::t(mirror_name)).width(ui.available_width()).show_ui(
+            ui,
+            |ui| {
+                for (k, l) in [("none", "None"), ("x", "Horizontal"), ("y", "Vertical"), ("xy", "Both")] {
+                    if ui.selectable_label(flip == k, crate::i18n::t(l)).clicked() {
+                        run(app, "design.background", json!({"pictureProps": {"mirror": k}}));
+                    }
                 }
-            }
-        });
+            },
+        );
         let _ = combo.response.labelled_by(field.id);
     });
 }

@@ -652,6 +652,30 @@ pub fn section(ui: &mut Ui, title: &str, open: bool) -> bool {
     if resp.clicked() { !open } else { open }
 }
 
+/// The name at the start of a pane's row: every row's control starts at the same place, and a name
+/// too long for its column is cut with an ellipsis.
+pub fn row_label(ui: &mut Ui, label: &str) -> Response {
+    let layout = egui::Layout::left_to_right(egui::Align::Center);
+    ui.allocate_ui_with_layout(vec2(100.0, 22.0), layout, |ui| {
+        ui.set_min_width(100.0);
+        ui.add(egui::Label::new(crate::i18n::t(label)).truncate())
+    })
+    .inner
+}
+
+/// A drop-down button that shows the colour it changes, named `label` for screen readers. With no
+/// one colour to show it says `label`.
+pub fn color_drop_button(ui: &mut Ui, label: &str, shown: Option<Color32>) -> Response {
+    let Some(color) = shown else {
+        return drop_button(ui, label, vec2(70.0, 22.0), true);
+    };
+    let r = drop_button(ui, "", vec2(58.0, 22.0), true);
+    let swatch = Rect::from_min_size(r.rect.min + vec2(6.0, 4.0), vec2(32.0, r.rect.height() - 8.0));
+    ui.painter().rect_filled(swatch, CornerRadius::same(3), color);
+    r.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, true, crate::i18n::t(label)));
+    r
+}
+
 /// A button with an optional label and a painted dropdown chevron (the UI font has no ▾).
 pub fn drop_button(ui: &mut Ui, label: &str, size: egui::Vec2, enabled: bool) -> egui::Response {
     let label = crate::i18n::t(label);
