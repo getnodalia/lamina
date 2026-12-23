@@ -20,6 +20,7 @@ pub mod control;
 pub mod desktop_theme;
 pub mod dialogs;
 pub mod doc_window;
+mod exporting;
 pub mod eyedropper;
 pub mod i18n;
 pub mod icons;
@@ -244,6 +245,8 @@ pub struct SlideApp {
     pub status: Option<(String, f64)>,
     /// A presentation being read in the background, with its progress window ([`opening`]).
     pub opening: Option<opening::Opening>,
+    /// Copies being written on their own threads.
+    pub(crate) exporting: Vec<exporting::Exporting>,
     /// A brief notice over the bottom of the window (missing fonts on opening a file).
     pub toast: Option<toast::Toast>,
     /// Documents (by uid) whose missing fonts have been mentioned.

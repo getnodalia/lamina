@@ -2359,6 +2359,7 @@ With:	修正後の文字列:
 Words	単語数
 Wrap Text in Shape	図形内で文字を折り返す
 Wrap text in shape	図形内で文字を折り返す
+Writing {name} stopped unexpectedly	{name} の書き込みが予期せず停止しました
 X Rotation	X 軸回転
 Y Rotation	Y 軸回転
 Yellow	イエロー

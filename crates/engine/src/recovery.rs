@@ -16,8 +16,9 @@
 
 use std::fs::File;
 use std::path::{Path, PathBuf};
-use std::sync::{Mutex, OnceLock};
+use std::sync::{Arc, Mutex, OnceLock};
 
+use lamina_model::Presentation;
 use serde_json::{Value, json};
 
 use crate::{DocState, EngineError, Result, Session};
@@ -140,22 +141,108 @@ pub fn discard(dir: &Path, uid: u64) {
 /// Write entries for the unsaved presentations (and drop those of saved ones). Returns how many
 /// were written.
 pub fn save(s: &Session, dir: &Path) -> Result<usize> {
+    let entries = unsaved(s, dir)?;
+    entries.iter().try_for_each(|e| e.write(dir))?;
+    Ok(entries.len())
+}
+
+/// The state of an unsaved presentation, to write to its recovery entry on any thread.
+struct Entry {
+    uid: u64,
+    doc: Arc<Presentation>,
+    path: Option<String>,
+    title: String,
+}
+
+impl Entry {
+    fn write(&self, dir: &Path) -> Result<()> {
+        let (doc, meta) = files(dir, self.uid);
+        let bytes = lamina_format::save(&self.doc).map_err(|e| EngineError::Other(e.to_string()))?;
+        write_atomic(&doc, &bytes)?;
+        let m = json!({"path": self.path, "title": self.title, "saved": now_secs(), "owner": instance_id()});
+        write_atomic(&meta, m.to_string().as_bytes())
+    }
+}
+
+/// The unsaved presentations of `s`; the entries of saved ones are dropped.
+fn unsaved(s: &Session, dir: &Path) -> Result<Vec<Entry>> {
     std::fs::create_dir_all(dir).map_err(|e| EngineError::Other(format!("{}: {e}", dir.display())))?;
     claim_dir(dir);
-    let mut n = 0;
+    let mut entries = vec![];
     for d in s.documents() {
-        if !d.is_dirty() {
+        if d.is_dirty() {
+            entries.push(Entry { uid: d.uid, doc: d.doc.clone(), path: d.path.clone(), title: d.title() });
+        } else {
             discard(dir, d.uid);
-            continue;
         }
-        let (doc, meta) = files(dir, d.uid);
-        let bytes = lamina_format::save(&d.doc).map_err(|e| EngineError::Other(e.to_string()))?;
-        write_atomic(&doc, &bytes)?;
-        let m = json!({"path": d.path, "title": d.title(), "saved": now_secs(), "owner": instance_id()});
-        write_atomic(&meta, m.to_string().as_bytes())?;
-        n += 1;
     }
-    Ok(n)
+    Ok(entries)
+}
+
+impl Session {
+    /// Before an entry is read or dropped: none is being written any more.
+    pub(crate) fn settle_recovery(&mut self) {
+        if let Err(e) = self.finish_recovery() {
+            log::warn!("AutoRecover: {e}");
+        }
+    }
+}
+
+/// Recovery entries being written on another thread, so a big presentation never holds up the
+/// window. Whatever saves, closes or lists presentations waits for them first
+/// ([`Session::finish_recovery`]): an entry never appears after its presentation was saved.
+#[derive(Default)]
+pub(crate) struct Background {
+    #[cfg(not(target_arch = "wasm32"))]
+    worker: Option<std::thread::JoinHandle<Result<()>>>,
+    /// The states last written: a presentation nobody touched since isn't written again.
+    written: Vec<(u64, std::sync::Weak<Presentation>)>,
+}
+
+#[cfg(not(target_arch = "wasm32"))]
+impl Session {
+    /// Starts writing the entries of the presentations changed since the last call and calls `wake`
+    /// when they are written. The error is the one the previous round ended with, if it did.
+    pub fn save_recovery_in_background(&mut self, wake: impl FnOnce() + Send + 'static) -> Result<()> {
+        let Some(dir) = self.recovery_dir.clone() else { return Ok(()) };
+        if self.recovery.worker.as_ref().is_some_and(|w| !w.is_finished()) {
+            return Ok(());
+        }
+        let last = self.finish_recovery();
+        let mut entries = unsaved(self, &dir)?;
+        let states: Vec<_> = entries.iter().map(|e| (e.uid, Arc::downgrade(&e.doc))).collect();
+        let unchanged = |e: &Entry| self.recovery.written.iter().any(|(uid, was)| *uid == e.uid && std::ptr::eq(was.as_ptr(), Arc::as_ptr(&e.doc)));
+        entries.retain(|e| !(unchanged(e) && files(&dir, e.uid).1.exists()));
+        if entries.is_empty() {
+            return last;
+        }
+        let worker = std::thread::Builder::new().name("lamina-recovery".into()).stack_size(16 << 20).spawn(move || {
+            let written = std::panic::catch_unwind(std::panic::AssertUnwindSafe(|| entries.iter().try_for_each(|e| e.write(&dir))));
+            wake();
+            written.unwrap_or_else(|_| Err(EngineError::Internal("file.recovery.save".into(), "panic".into())))
+        });
+        self.recovery.worker = Some(worker.map_err(|e| EngineError::Other(e.to_string()))?);
+        self.recovery.written = states;
+        last
+    }
+
+    /// Waits for the recovery entries being written, and answers how that went.
+    pub fn finish_recovery(&mut self) -> Result<()> {
+        let Some(worker) = self.recovery.worker.take() else { return Ok(()) };
+        let done = worker.join().unwrap_or_else(|_| Err(EngineError::Internal("file.recovery.save".into(), "panic".into())));
+        if done.is_err() {
+            self.recovery.written.clear();
+        }
+        done
+    }
+}
+
+#[cfg(target_arch = "wasm32")]
+impl Session {
+    /// The web build has no recovery folder.
+    pub fn finish_recovery(&mut self) -> Result<()> {
+        Ok(())
+    }
 }
 
 /// Entries in `dir`: (uid, metadata).
@@ -394,5 +481,46 @@ mod tests {
         // the rest that wait for the next start.
         assert_eq!(list(&dir).len(), MAX_REOPEN + 5, "the rest wait for the next start");
         let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    fn wait_for(s: &mut Session) {
+        s.finish_recovery().unwrap();
+    }
+
+    /// AutoRecover writes on its own thread the state it started from, once per state, and an
+    /// entry never outlives the save of its presentation.
+    #[cfg(not(target_arch = "wasm32"))]
+    #[test]
+    fn background_entries_follow_the_presentation() {
+        let dir = temp("background");
+        let mut s = Session::with_new();
+        s.recovery_dir = Some(dir.clone());
+        s.execute("slide.new", &json!({})).unwrap();
+        let uid = s.active().unwrap().uid;
+        let (entry, _) = files(&dir, uid);
+        let (tx, rx) = std::sync::mpsc::channel();
+        s.save_recovery_in_background(move || tx.send(()).unwrap()).unwrap();
+        rx.recv_timeout(std::time::Duration::from_secs(60)).unwrap();
+        wait_for(&mut s);
+        assert_eq!(lamina_format::load(&std::fs::read(&entry).unwrap()).unwrap().slides.len(), 2);
+
+        // Nobody touched it since: it isn't written again.
+        s.save_recovery_in_background(|| panic!("written again")).unwrap();
+        assert!(s.recovery.worker.is_none());
+
+        // Saved while its entry is being written: the entry goes.
+        s.execute("slide.new", &json!({})).unwrap();
+        s.save_recovery_in_background(|| ()).unwrap();
+        let file = dir.join("deck.lamina");
+        s.execute("file.save", &json!({"path": file})).unwrap();
+        wait_for(&mut s);
+        assert!(!entry.exists());
+
+        // Undo to a state that had an entry before: it is unsaved again, so it gets one again.
+        s.execute("edit.undo", &json!({})).unwrap();
+        s.save_recovery_in_background(|| ()).unwrap();
+        wait_for(&mut s);
+        assert!(entry.exists());
+        std::fs::remove_dir_all(&dir).ok();
     }
 }

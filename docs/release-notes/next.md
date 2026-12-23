@@ -6,6 +6,7 @@ La próxima versión de Lámina habla 30 idiomas y traduce los menús contextual
 
 ### Novedades
 
+- **Exportar en segundo plano.** PDF, imágenes y el resto de formatos, y la copia de autorrecuperación, se escriben mientras sigues trabajando. Una presentación de 105 MB tarda unos 10 segundos en salir a PDF y antes la ventana no respondía en ese tiempo.
 - **Preferencias › Vista.** Reglas, cuadrícula, guías y notas bajo la diapositiva, y si la rueda del ratón pasa de diapositiva cuando la diapositiva cabe entera en la ventana.
 - **Preferencias › Presentación.** Usar la vista del moderador con una segunda pantalla, mantener visible el cursor y terminar con una diapositiva negra; sin ella, la presentación se cierra tras la última diapositiva.
 - **Diapositivas de las presentaciones nuevas.** En General se elige panorámica (16:9) o estándar (4:3).
@@ -46,6 +47,7 @@ La próxima versión de Lámina habla 30 idiomas y traduce los menús contextual
 
 ### What's new
 
+- **Export in the background.** PDF, pictures and the other formats, and the AutoRecover copy, are written while you keep working. A 105 MB presentation takes about 10 seconds to become a PDF, and the window used to stop responding meanwhile.
 - **New sliders.** The status bar zoom, the format and background panes and the smooth corners are now a softly filled capsule. The value fills with the app's colour up to a round white thumb, which grows a little under the pointer, while dragging and with the keyboard. They work as before.
 - **Borderless scroll bars.** A thin line that widens when the pointer comes near, with no track or outline.
 - **Our own icons.** The ribbon and the menus use 269 drawings made by Nodalia for the Office suite. They are solid, rounded pieces with the same gap between them, and each piece has the colour of what it stands for.
