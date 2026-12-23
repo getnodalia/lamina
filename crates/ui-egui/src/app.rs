@@ -408,9 +408,10 @@ impl SlideApp {
         self.ui_end(&ctx);
     }
 
-    /// Whether the title bar draws Nodalia's window controls (and the window has no system frame).
+    /// Whether the title bar draws the window controls (and the window has no system frame): always
+    /// on Windows, by preference on Linux.
     pub fn draws_window_controls(&self) -> bool {
-        self.client_frame && self.ui.window_controls == WindowControls::Nodalia
+        self.client_frame && (nodalia_caption::WANTED || self.ui.window_controls == WindowControls::Nodalia)
     }
 
     /// Asks the window for the system frame when the preference wants the desktop's controls,
