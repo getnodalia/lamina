@@ -11,6 +11,7 @@ rust-version = "1.95"
 repository = "https://github.com/getnodalia/lamina"
 
 [workspace.dependencies]
+nodalia-region = { git = "https://github.com/getnodalia/nodalia-design", rev = "52cb30424ba9668129deaf54a210c6ba4ea83802" }
 # OPC part-name primitives; relationship admission stays app-local.
 nodalia-opc = { git = "https://github.com/getnodalia/foundation", rev = "6538375ff4f9dc07267164c1135744edaa9a7bae", version = "0.1.0" }
 # Compound File Binary directory reads (password-protected deck detection).
@@ -134,18 +135,18 @@ debug = 0
 
 [patch.crates-io]
 krilla = { git = "https://github.com/getnodalia/foundation", rev = "46d6d9970a609c064cb7f632477d4cf68c7e4eb0", version = "=0.8.2" }
-ecolor = { git = "https://github.com/getnodalia/nodalia-ui", rev = "3d30ea12fb3d5168fb85093ca5ebc742848f526a" }
-emath = { git = "https://github.com/getnodalia/nodalia-ui", rev = "3d30ea12fb3d5168fb85093ca5ebc742848f526a" }
-epaint = { git = "https://github.com/getnodalia/nodalia-ui", rev = "3d30ea12fb3d5168fb85093ca5ebc742848f526a" }
-epaint_default_fonts = { git = "https://github.com/getnodalia/nodalia-ui", rev = "3d30ea12fb3d5168fb85093ca5ebc742848f526a" }
-egui = { git = "https://github.com/getnodalia/nodalia-ui", rev = "3d30ea12fb3d5168fb85093ca5ebc742848f526a" }
-egui-winit = { git = "https://github.com/getnodalia/nodalia-ui", rev = "3d30ea12fb3d5168fb85093ca5ebc742848f526a" }
-egui-wgpu = { git = "https://github.com/getnodalia/nodalia-ui", rev = "3d30ea12fb3d5168fb85093ca5ebc742848f526a" }
-egui_glow = { git = "https://github.com/getnodalia/nodalia-ui", rev = "3d30ea12fb3d5168fb85093ca5ebc742848f526a" }
-egui_extras = { git = "https://github.com/getnodalia/nodalia-ui", rev = "3d30ea12fb3d5168fb85093ca5ebc742848f526a" }
-egui_kittest = { git = "https://github.com/getnodalia/nodalia-ui", rev = "3d30ea12fb3d5168fb85093ca5ebc742848f526a" }
-egui_system_font_provider = { git = "https://github.com/getnodalia/nodalia-ui", rev = "3d30ea12fb3d5168fb85093ca5ebc742848f526a" }
-eframe = { git = "https://github.com/getnodalia/nodalia-ui", rev = "3d30ea12fb3d5168fb85093ca5ebc742848f526a" }
-egui_demo_lib = { git = "https://github.com/getnodalia/nodalia-ui", rev = "3d30ea12fb3d5168fb85093ca5ebc742848f526a" }
-egui_inspection = { git = "https://github.com/getnodalia/nodalia-ui", rev = "3d30ea12fb3d5168fb85093ca5ebc742848f526a" }
-winit = { git = "https://github.com/getnodalia/foundation", rev = "a517b3846ee8457d84ee4975110bfda6797c44dc" }
+ecolor = { git = "https://github.com/getnodalia/nodalia-ui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
+emath = { git = "https://github.com/getnodalia/nodalia-ui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
+epaint = { git = "https://github.com/getnodalia/nodalia-ui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
+epaint_default_fonts = { git = "https://github.com/getnodalia/nodalia-ui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
+egui = { git = "https://github.com/getnodalia/nodalia-ui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
+egui-winit = { git = "https://github.com/getnodalia/nodalia-ui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
+egui-wgpu = { git = "https://github.com/getnodalia/nodalia-ui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
+egui_glow = { git = "https://github.com/getnodalia/nodalia-ui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
+egui_extras = { git = "https://github.com/getnodalia/nodalia-ui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
+egui_kittest = { git = "https://github.com/getnodalia/nodalia-ui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
+egui_system_font_provider = { git = "https://github.com/getnodalia/nodalia-ui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
+eframe = { git = "https://github.com/getnodalia/nodalia-ui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
+egui_demo_lib = { git = "https://github.com/getnodalia/nodalia-ui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
+egui_inspection = { git = "https://github.com/getnodalia/nodalia-ui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
+winit = { git = "https://github.com/getnodalia/nodalia-ui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }

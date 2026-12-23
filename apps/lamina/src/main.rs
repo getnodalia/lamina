@@ -312,6 +312,8 @@ fn main() -> eframe::Result {
         "Lámina",
         options,
         Box::new(move |cc| {
+            // Number fields and sliders follow the system's decimal mark.
+            cc.egui_ctx.options_mut(|o| o.decimal_separator = nodalia_region::system().decimal);
             lamina_ui_egui::install_ime_pass_hooks(&cc.egui_ctx);
             lamina_ui_egui::i18n::use_system_proofing_language();
             let mut app = SlideApp::new(Session::new(), services(native_wayland));

@@ -143,18 +143,13 @@ fn general_pane(app: &mut SlideApp, ui: &mut egui::Ui, d: &mut Dialog, lang: cra
                 app.ui.window_controls = if value == "nodalia" { crate::WindowControls::Nodalia } else { crate::WindowControls::System };
             }
         }
-        let options = [("auto", lang.tr("Automatic")), ("en", "English"), ("es", "Español")];
-        let current = match app.ui.language {
-            None => "auto",
-            Some(crate::i18n::Language::En) => "en",
-            Some(crate::i18n::Language::Es) => "es",
-        };
+        // Each language under its own name, whatever language the interface is in.
+        let languages = crate::i18n::Language::for_picker();
+        let mut options = vec![("auto", lang.tr("Automatic"))];
+        options.extend(languages.iter().map(|l| (l.code(), l.name())));
+        let current = app.ui.language.map_or("auto", crate::i18n::Language::code);
         if let Some(value) = office_prefs::dropdown_row(ui, look, lang.tr("Interface language"), "language", current, &options) {
-            app.ui.language = match value.as_str() {
-                "en" => Some(crate::i18n::Language::En),
-                "es" => Some(crate::i18n::Language::Es),
-                _ => None,
-            };
+            app.ui.language = languages.iter().copied().find(|l| l.code() == value);
         }
         let sizes = [("75", "75%"), ("90", "90%"), ("100", lang.tr("Automatic")), ("110", "110%"), ("125", "125%"), ("150", "150%"), ("175", "175%")];
         let current = format!("{}", (app.ui.ui_scale * 100.0).round() as i32);

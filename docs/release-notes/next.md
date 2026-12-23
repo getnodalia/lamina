@@ -1,6 +1,6 @@
-La próxima versión de Lámina traduce al español los menús contextuales y todo lo que aún aparecía en inglés.
+La próxima versión de Lámina habla 30 idiomas y traduce los menús contextuales y todo lo que aún aparecía en inglés.
 
-*The next release of Lámina puts the right-click menus, and everything else that still showed in English, into Spanish.*
+*The next release of Lámina speaks 30 languages and translates the right-click menus and everything else that still showed in English.*
 
 ## Español
 
@@ -10,6 +10,7 @@ La próxima versión de Lámina traduce al español los menús contextuales y to
 - **Preferencias › Presentación.** Usar la vista del moderador con una segunda pantalla, mantener visible el cursor y terminar con una diapositiva negra; sin ella, la presentación se cierra tras la última diapositiva.
 - **Diapositivas de las presentaciones nuevas.** En General se elige panorámica (16:9) o estándar (4:3).
 - **Lista de recientes.** En Guardar se elige cuántas presentaciones se recuerdan, de 5 a 50, y se puede vaciar la lista. Cancelar la recupera.
+- **30 idiomas.** Se eligen en Preferencias › General; «Automático» sigue el idioma del sistema. Las 28 traducciones nuevas son borradores de IA sin revisión de hablantes nativos. En árabe y hebreo la ventana todavía no se invierte.
 
 ### Correcciones
 
@@ -29,12 +30,13 @@ La próxima versión de Lámina traduce al español los menús contextuales y to
 
 ## English
 
-### What's new
+### New
 
 - **Preferences › View.** Rulers, gridlines, guides and the notes below the slide, and whether the mouse wheel turns slides when the whole slide fits in the window.
 - **Preferences › Slide Show.** Use Presenter View with a second screen, keep the mouse cursor visible, and end with a black slide; without it the show closes after the last slide.
 - **Slides of new presentations.** General offers widescreen (16:9) or standard (4:3).
 - **The recent list.** Save sets how many presentations are remembered, 5 to 50, and can clear the list. Cancel brings it back.
+- **30 languages.** Pick one in Preferences › General; "Automatic" follows the system language. The 28 new translations are AI drafts that no native speaker has reviewed. The window layout is not mirrored yet in Arabic and Hebrew.
 
 ### Fixes
 

@@ -1,11 +1,14 @@
 # Localization parity with PowerPoint
 
-> **Last reviewed:** 2026-10-14 · **Last updated:** 2026-10-24 · **Change:** minor (opt-in native LXGW WenKai Lite fallback and interface CJK tests; local implementation only, managed validation pending; previous: minor, IME composition underlined in table cells; previous: minor, IME composition and CJK interface text, #101; previous: major, created) · **Target:** Microsoft PowerPoint for Mac 16.113 (Microsoft 365)
+> **Last reviewed:** 2026-12-22 · **Changes:** revision history below · **Target:** Microsoft PowerPoint for Mac 16.113 (Microsoft 365)
 
-Lámina's interface is English only today: strings are literals in the UI and engine code, with
-no catalog and no language switch. Requests: #15 (follow the system language), #30 and PR #34
-(Ukrainian, open). Dimension score: **~8% ready** (estimated: English complete, slide-text script
-support partly there), **55–90 h** to parity plus native-speaker review.
+Since 0.19.0 the interface can be drawn in 30 languages: English, Spanish and 28 catalogs in
+`crates/ui-egui/src/i18n/<code>.tsv`, picked in Preferences › General or followed from the system.
+The 28 new catalogs are machine drafts that no native speaker has reviewed. `catalog_tests` checks
+their placeholders and that each misses less than 2% of the Spanish table. Still English outside
+Spanish: the update window, the AI assistant's prompts and the starter templates' text. Arabic and
+Hebrew are not mirrored. Date and time samples have month names for English, Spanish, French,
+German, Italian and Portuguese only.
 
 ## How the numbers are measured
 
@@ -19,6 +22,8 @@ support partly there), **55–90 h** to parity plus native-speaker review.
   el, en, en_GB, es, es_MX, fi, fr, fr_CA, he, hu, id, it, ja, ko, nl, no, pl, pt (Brazil), pt_PT,
   ru, sk, sv, th, tr, zh_CN, zh_TW (26 languages). PowerPoint for **Mac** has no Hindi or Vietnamese
   UI; PowerPoint for Windows has both.
+
+> The table below was measured before 0.19.0 and its UI-string columns are out of date.
 
 ## The twelve key languages
 
@@ -60,6 +65,7 @@ of every text in the file and the default for new text (`format.languageAll`).
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-22 | major | 0.19.0: 28 draft catalogs and a language picker with 30 languages. Awaiting native review. |
 | 2026-11-19 | trivial | Spanish interface audit: dialogs, ribbon galleries, panes, status bar and the Backstage Info, Save As and Print pages draw Spanish through `i18n::t`/`tf`. Not yet translated: the date and time samples of the Date & Time dialog (English only in `lamina_text`), accessibility-checker messages from the engine, and the docking label "Resize panel" of the egui panels. Scores unchanged. |
 | 2026-11-19 | minor | 0.2.0: Date & Time names in Spanish, French, German, Italian and Portuguese (`lamina_text::datetime`), the dialog starts in the interface language, Header and Footer writes its date in it, and the accessibility checker's messages are translated. Still English: the screen-reader label "Resize panel" of the egui panel dividers (hard-coded in the shared egui). Scores unchanged. |
 | 2026-11-25 | trivial | 0.2.1: a kittest walker (`translated_interface_tests`) draws every ribbon tab, view, pane, Backstage page and dialog in English and in Spanish and fails when a label is the same in both although the table has a row, or has no row at all. It found and fixed the Format Shape pane (size, position, margins, text box, effect presets, 3-D presets), the Tabs, Bullets and Theme Colors dialogs, table style names, the spinners' accessible names and the ribbon menus' raw buttons. Scores unchanged. |

@@ -106,6 +106,9 @@ fn main() {
                 if spanish {
                     app.ui.language = Some(lamina_ui_egui::i18n::Language::Es);
                 }
+                if let Some(code) = std::env::var("LAMINA_LANG").ok().map(|c| lamina_ui_egui::i18n::Language::from_locale(&c)) {
+                    app.ui.language = Some(code);
+                }
                 if let Some(page) = file_page
                     && let Err(e) = app.run("app.backstage", serde_json::json!({ "page": page }))
                 {
