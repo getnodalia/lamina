@@ -680,29 +680,24 @@ fn the_shows_pen_follows_a_tablet_pen_and_its_eraser_end() {
     h.run_steps(2);
     h.state_mut().run("show.start", json!({})).unwrap();
     h.run_steps(3);
-    h.state_mut().show.as_mut().unwrap().set_pen(true);
+    let show = h.state_mut().show.as_mut().unwrap();
+    // Headless, Presenter View is drawn inside the audience window, on top of the slide.
+    show.presenter = false;
+    show.set_pen(true);
     h.run_steps(2);
     let pen = |tool, pressure: f32| Event::Pen(Some(Pen { tool, in_contact: pressure > 0.0, pressure: Some(pressure), ..Default::default() }));
     let button = |pos, pressed| Event::PointerButton { pos, button: PointerButton::Primary, pressed, modifiers: Modifiers::NONE };
+    // Each batch in one frame: `Harness::event` would give each event a frame of its own.
+    let frame = |h: &mut egui_kittest::Harness<'static, crate::SlideApp>, events: Vec<Event>| {
+        h.input_mut().events.extend(events);
+        h.run_steps(1);
+    };
     let stroke = |h: &mut egui_kittest::Harness<'static, crate::SlideApp>, tool, from: Pos2, to: Pos2, points: usize| {
-        for e in [pen(tool, 0.0), Event::PointerMoved(from)] {
-            h.event(e);
-        }
-        h.run_steps(1);
-        for e in [pen(tool, 0.5), button(from, true)] {
-            h.event(e);
-        }
-        h.run_steps(1);
-        for k in 1..=points {
-            let t = k as f32 / points as f32;
-            h.event(pen(tool, 0.5 + t / 2.0));
-            h.event(Event::PointerMoved(from.lerp(to, t)));
-        }
-        h.run_steps(1);
-        for e in [pen(tool, 0.0), button(to, false)] {
-            h.event(e);
-        }
-        h.run_steps(1);
+        frame(h, vec![pen(tool, 0.0), Event::PointerMoved(from)]);
+        frame(h, vec![pen(tool, 0.5), button(from, true)]);
+        let at = |k: usize| k as f32 / points as f32;
+        frame(h, (1..=points).flat_map(|k| [pen(tool, 0.5 + at(k) / 2.0), Event::PointerMoved(from.lerp(to, at(k)))]).collect());
+        frame(h, vec![pen(tool, 0.0), button(to, false)]);
     };
     stroke(&mut h, PenTool::Tip, pos2(400.0, 300.0), pos2(800.0, 300.0), 20);
     stroke(&mut h, PenTool::Tip, pos2(400.0, 500.0), pos2(400.0, 500.0), 0);

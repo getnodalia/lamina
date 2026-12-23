@@ -23,8 +23,9 @@ fn harness() -> Harness {
     h
 }
 
+/// `events` in one frame: `Harness::event` would give each a frame of its own.
 fn frame(h: &mut Harness, events: impl IntoIterator<Item = Event>) {
-    events.into_iter().for_each(|e| h.event(e));
+    h.input_mut().events.extend(events);
     h.run_steps(1);
 }
 

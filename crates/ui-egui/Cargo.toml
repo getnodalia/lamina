@@ -27,6 +27,7 @@ log = { workspace = true }
 web-time = { workspace = true }
 
 # Nodalia Design: tokens, icons and window controls (pure Rust, builds for wasm too).
+nodalia-caption = { workspace = true }
 nodalia-theme = { workspace = true }
 nodalia-typography = { workspace = true }
 
