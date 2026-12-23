@@ -1,6 +1,5 @@
 use super::{
-    FilePlace, FilePurpose, FileTarget, InboxEvent, LocatedPlace, PendingFile, RECENT_MAX, SlideApp, Target, UiRequest, Value, ViewMode, dialogs,
-    json, media,
+    FilePlace, FilePurpose, FileTarget, InboxEvent, LocatedPlace, PendingFile, SlideApp, Target, UiRequest, Value, ViewMode, dialogs, json, media,
 };
 
 #[derive(Default)]
@@ -355,7 +354,7 @@ impl SlideApp {
         self.recent_checked.remove(path);
         self.ui.recent.retain(|p| p != path);
         self.ui.recent.insert(0, path.to_string());
-        self.ui.recent.truncate(RECENT_MAX);
+        self.ui.recent.truncate(self.ui.recent_limit);
         self.ui.view = ViewMode::Normal;
     }
 

@@ -361,6 +361,8 @@ pub struct Prefs {
     /// The unit the rulers, the Format pane and the size dialogs show (Preferences); the deck
     /// itself always stores points.
     pub units: lamina_geom::Unit,
+    /// New presentations are standard (4:3) instead of widescreen (16:9).
+    pub new_standard: bool,
 }
 
 impl Default for Prefs {
@@ -385,11 +387,17 @@ impl Default for Prefs {
             undo_limit: 500,
             recovery_minutes: 1.0,
             units: lamina_geom::Unit::Inches,
+            new_standard: false,
         }
     }
 }
 
 impl Prefs {
+    /// The slide size a new presentation has when nobody asks for another one.
+    pub fn new_slide_size(&self) -> lamina_geom::Size {
+        if self.new_standard { lamina_model::defaults::STANDARD } else { lamina_model::defaults::WIDE }
+    }
+
     /// The preferences with every value in a range the editor can use: `prefs.json` is a file
     /// on disk, and a hand-edited or damaged one (a zero grid, a huge paste offset or undo
     /// limit) must not break editing or exhaust memory. Out-of-range numbers take their

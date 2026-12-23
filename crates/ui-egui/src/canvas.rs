@@ -226,7 +226,7 @@ pub fn show(app: &mut SlideApp, ui: &mut Ui) {
     if (resp.hovered() || on_bar) && !zooming {
         if overflow != egui::Vec2::ZERO {
             offset -= wheel;
-        } else {
+        } else if app.ui.wheel_turns_slides {
             wheel_navigation(app, ui, carry_id, doc_uid);
         }
     }

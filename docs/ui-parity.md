@@ -63,7 +63,7 @@ menu colours taken from the theme tokens (menu `chrome`, page `card`).
 | Export | Create PDF/XPS Document, Create a Video, Create an Animated GIF, Package Presentation for CD, Create Handouts, Change File Type | Create PDF Document, Create Handouts (a PDF), Change File Type (PNG with an optional transparent background, #784). No video, GIF or CD package |
 | Close | Closes; asks Save / Don't Save / Cancel about unsaved changes | Same (`file.close` after the prompt); Ctrl+W asks too |
 | Account | User information, sign-in, Office Background and Office Theme, product information, About | About: product information, project links, contributor/model credits and appearance (light/dark, `view.dark`). No Account entry |
-| Options | Opens the PowerPoint Options dialog | Opens Preferences |
+| Options | Opens the PowerPoint Options dialog | Opens Preferences: General (theme, interface size, slides of new presentations), View (rulers, gridlines, guides, notes, wheel), Editing, Proofing, Slide Show (Presenter View, cursor, black end slide), Save (recovery, length of the recent list), AI assistant, Advanced |
 
 ## Panes and dialogs
 

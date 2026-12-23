@@ -154,6 +154,7 @@ app's JSON control channel (`lamina --control PORT`).
 
 | Date | What landed |
 |---|---|
+| 2026-12-22 | Unreleased: Preferences gain View and Slide Show panes, the shape of new slides and the length of the recent list. Scores unchanged |
 | 2026-12-22 | 0.19.1: the right-click menus, the gallery names and the error messages follow the interface language (Spanish); tests open the menus and check every gallery name |
 | 2026-12-22 | 0.19.3: the buttons of the task panes (Format, Animation, Comments, Selection and the rest) are fills without an outline, and the selected row of the Selection Pane is tinted instead of framed (`pane_buttons_have_a_fill_and_no_outline`); the kinds of fill, line and dash are dropdowns with all eleven dash presets, and the Color button shows the effective colour (`fill_line_and_dash_are_drop_downs`). Scores unchanged. Checked with light and dark screenshots on Linux only |
 | 2026-12-21 | 0.19.0: ribbon icons redrawn in colour and shared by command across Letra, Celdas and Lámina (`commands_shared_by_the_office_apps_use_the_suite_icons`); pens drawn in their colour; borderless active buttons; the shared zoom slider. Scores unchanged. Checked with light and dark screenshots on Linux only |
