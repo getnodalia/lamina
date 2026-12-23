@@ -1,5 +1,5 @@
 use super::effect_presets;
-use super::{Fill, Icon, ShapeKind, SlideApp, Tokens, Ui, color_button, cref_param, json, run, scheme, theme, vec2, widgets};
+use super::{Fill, Icon, ShapeKind, SlideApp, Tokens, Ui, color_button, cref_param, json, kind_dropdown, run, scheme, theme, vec2, widgets};
 
 /// Percent transparency (0 = opaque) of a solid fill, the same number `shape.fill`'s
 /// `transparency` parameter writes as an alpha transform. Anything else (no fill, a
@@ -54,7 +54,7 @@ fn effects_tab(app: &mut SlideApp, ui: &mut Ui, sh: &lamina_model::Shape) {
     }
     let shadow = fx.inner_shadow.as_ref().or(fx.outer_shadow.as_ref());
     if let Some(sw) = shadow {
-        color_button(app, ui, "Color", None, |c| ("shape.effects".into(), json!({"shadowProps": {"color": c.as_ref().map(cref_param)}})));
+        color_button(app, ui, "Color", None, None, |c| ("shape.effects".into(), json!({"shadowProps": {"color": c.as_ref().map(cref_param)}})));
         fx_slider(
             app,
             ui,
@@ -106,7 +106,7 @@ fn effects_tab(app: &mut SlideApp, ui: &mut Ui, sh: &lamina_model::Shape) {
     }
     fx_slider(app, ui, ("glow", sh.id.0, "r"), "Size", radius, 0.0..=150.0, " pt", "glowProps", "radius", 1.0);
     if let Some(g) = &fx.glow {
-        color_button(app, ui, "Color", None, |c| ("shape.effects".into(), json!({"glowProps": {"color": c.as_ref().map(cref_param)}})));
+        color_button(app, ui, "Color", None, None, |c| ("shape.effects".into(), json!({"glowProps": {"color": c.as_ref().map(cref_param)}})));
         fx_slider(
             app,
             ui,
@@ -178,7 +178,7 @@ fn size_tab(app: &mut SlideApp, ui: &mut Ui, sh: &lamina_model::Shape, x: lamina
     let mut fields = |ui: &mut Ui, label: &str, id: &str, v: f64, key: &str, cmd: &str, angle: bool| {
         let (unit, suffix) = if angle { (1.0, "°") } else { (len.points_per_unit(), len.suffix()) };
         ui.horizontal(|ui| {
-            ui.add_sized(vec2(90.0, 20.0), egui::Label::new(crate::i18n::t(label)));
+            widgets::row_label(ui, label);
             if let Some(nv) = widgets::spinner(ui, id, label, v / unit, 0.1, suffix, 70.0) {
                 let mut p = json!({key: nv * unit});
                 if cmd == "shape.resize" && locked {
@@ -195,7 +195,7 @@ fn size_tab(app: &mut SlideApp, ui: &mut Ui, sh: &lamina_model::Shape, x: lamina
     for (label, id, cur, base, key) in [("Scale Height", "fsh", x.h, base_h, "h"), ("Scale Width", "fsw", x.w, base_w, "w")] {
         ui.add_enabled_ui(single, |ui| {
             ui.horizontal(|ui| {
-                ui.add_sized(vec2(90.0, 20.0), egui::Label::new(crate::i18n::t(label)));
+                widgets::row_label(ui, label);
                 let pct = if base > 0.0 { cur / base * 100.0 } else { 100.0 };
                 if let Some(nv) = widgets::spinner(ui, id, label, pct, 1.0, "%", 70.0)
                     && nv > 0.0
@@ -216,7 +216,7 @@ fn size_tab(app: &mut SlideApp, ui: &mut Ui, sh: &lamina_model::Shape, x: lamina
     ui.label(egui::RichText::new(crate::i18n::t("Position")).font(theme::bold(13.0)));
     ui.add_enabled_ui(single, |ui| {
         ui.horizontal(|ui| {
-            ui.add_sized(vec2(90.0, 20.0), egui::Label::new(crate::i18n::t("From")));
+            widgets::row_label(ui, "From");
             let combo = nodalia_ui::ComboBox::from_id_salt("fmt-origin")
                 .selected_text(crate::i18n::t(if center { "Center" } else { "Top Left Corner" }))
                 .show_ui(ui, |ui| {
@@ -235,7 +235,7 @@ fn size_tab(app: &mut SlideApp, ui: &mut Ui, sh: &lamina_model::Shape, x: lamina
     let (px, py) = (x.x + dx, x.y + dy);
     let mut pos = |ui: &mut Ui, label: &str, id: &str, v: f64, off: f64, key: &str| {
         ui.horizontal(|ui| {
-            ui.add_sized(vec2(90.0, 20.0), egui::Label::new(crate::i18n::t(label)));
+            widgets::row_label(ui, label);
             if let Some(nv) = widgets::spinner(ui, id, label, v / len.points_per_unit(), 0.1, len.suffix(), 70.0) {
                 run(app, "shape.move", json!({key: nv * len.points_per_unit() - off}));
             }
@@ -274,7 +274,7 @@ pub(super) fn format_shape(app: &mut SlideApp, ui: &mut Ui) {
         "size" => size_tab(app, ui, &sh, x, single, uid),
         "text" => {
             ui.label(egui::RichText::new(crate::i18n::t("Text Fill")).font(theme::bold(13.0)));
-            color_button(app, ui, "Color", None, |c| match c {
+            color_button(app, ui, "Color", None, None, |c| match c {
                 Some(c) => ("format.color".into(), json!({"color": cref_param(&c)})),
                 None => ("format.color".into(), json!({"color": "tx1"})),
             });
@@ -354,6 +354,7 @@ pub(super) fn format_shape(app: &mut SlideApp, ui: &mut Ui) {
         _ => {
             // Fill & Line.
             ui.label(egui::RichText::new(crate::i18n::t("Fill")).font(theme::bold(13.0)));
+            let colors = shown_colors(app, &sh);
             let members_background = members_have_background_fill(&sh);
             let kind = match &sh.fill {
                 _ if members_background => "background",
@@ -366,8 +367,7 @@ pub(super) fn format_shape(app: &mut SlideApp, ui: &mut Ui) {
                 Some(Fill::Background) => "background",
                 _ => "auto",
             };
-            let background_ok = selection_takes_background_fill(app);
-            for (l, k) in [
+            let mut kinds = vec![
                 ("No fill", "none"),
                 ("Solid fill", "solid"),
                 ("Gradient fill", "gradient"),
@@ -375,31 +375,25 @@ pub(super) fn format_shape(app: &mut SlideApp, ui: &mut Ui) {
                 ("Pattern fill", "pattern"),
                 ("Slide background fill", "background"),
                 ("Automatic", "auto"),
-            ] {
-                if k == "background" && !background_ok {
-                    continue;
+            ];
+            kinds.retain(|(_, k)| *k != "background" || selection_takes_background_fill(app));
+            match kind_dropdown(ui, "Fill", kind, &kinds) {
+                Some("none") => run(app, "shape.fill", json!({"none": true})),
+                Some("solid") => run(app, "shape.fill", json!({"color": "accent1"})),
+                Some("gradient") => {
+                    run(app, "shape.fill", json!({"gradient": {"stops": [[0, "accent1"], [1, {"scheme": "accent1", "lumMod": 50000}]], "angle": 90}}))
                 }
-                if ui.radio(kind == k, crate::i18n::t(l)).clicked() {
-                    match k {
-                        "none" => run(app, "shape.fill", json!({"none": true})),
-                        "solid" => run(app, "shape.fill", json!({"color": "accent1"})),
-                        "gradient" => run(
-                            app,
-                            "shape.fill",
-                            json!({"gradient": {"stops": [[0, "accent1"], [1, {"scheme": "accent1", "lumMod": 50000}]], "angle": 90}}),
-                        ),
-                        "pattern" => run(app, "shape.fill", json!({"pattern": {"preset": "pct25", "fg": "accent1", "bg": "bg1"}})),
-                        "picture" => pick_fill_picture(app),
-                        "background" => run(app, "shape.fill", json!({"background": true})),
-                        _ => run(app, "shape.fill", json!({"reset": true})),
-                    }
-                }
+                Some("pattern") => run(app, "shape.fill", json!({"pattern": {"preset": "pct25", "fg": "accent1", "bg": "bg1"}})),
+                Some("picture") => pick_fill_picture(app),
+                Some("background") => run(app, "shape.fill", json!({"background": true})),
+                Some(_) => run(app, "shape.fill", json!({"reset": true})),
+                None => {}
             }
             // The Color button sets a solid fill, so it shows only for a solid or automatic fill. A
             // gradient takes its colors from its stops, and a pattern takes them from its Foreground
             // and Background menus below.
             if matches!(kind, "solid" | "auto") {
-                color_button(app, ui, "Color", Some("No Fill"), |c| match c {
+                color_button(app, ui, "Color", Some("No Fill"), colors.0, |c| match c {
                     Some(c) => ("shape.fill".into(), json!({"color": cref_param(&c)})),
                     None => ("shape.fill".into(), json!({"none": true})),
                 });
@@ -411,7 +405,7 @@ pub(super) fn format_shape(app: &mut SlideApp, ui: &mut Ui) {
                 if !transparency {
                     return;
                 }
-                let label = ui.label(crate::i18n::t("Transparency"));
+                let label = widgets::row_label(ui, "Transparency");
                 // Seed from this shape. A shared temp defaulted to 0, so a shape that was
                 // already 40% transparent showed as opaque, and leaving the slider wrote 0.
                 let seed = match &sh.fill {
@@ -454,53 +448,84 @@ pub(super) fn format_shape(app: &mut SlideApp, ui: &mut Ui) {
             }
             ui.add_space(8.0);
             ui.label(egui::RichText::new(crate::i18n::t("Line")).font(theme::bold(13.0)));
-            let none = matches!(sh.line.as_ref().and_then(|l| l.fill.as_ref()), Some(Fill::None));
-            if ui.radio(none, crate::i18n::t("No line")).clicked() {
-                run(app, "shape.line", json!({"none": true}));
+            let kind = match sh.line.as_ref() {
+                None => "auto",
+                Some(l) if matches!(l.fill, Some(Fill::None)) => "none",
+                Some(_) => "solid",
+            };
+            match kind_dropdown(ui, "Line", kind, &[("No line", "none"), ("Solid line", "solid"), ("Automatic", "auto")]) {
+                Some("none") => run(app, "shape.line", json!({"none": true})),
+                Some("solid") => run(app, "shape.line", json!({"color": "tx1", "width": 1})),
+                Some(_) => run(app, "shape.line", json!({"reset": true})),
+                None => {}
             }
-            if ui.radio(!none && sh.line.is_some(), crate::i18n::t("Solid line")).clicked() {
-                run(app, "shape.line", json!({"color": "tx1", "width": 1}));
-            }
-            if ui.radio(sh.line.is_none(), crate::i18n::t("Automatic")).clicked() {
-                run(app, "shape.line", json!({"reset": true}));
-            }
-            color_button(app, ui, "Color", Some("No Outline"), |c| match c {
+            color_button(app, ui, "Color", Some("No Outline"), colors.1, |c| match c {
                 Some(c) => ("shape.line".into(), json!({"color": cref_param(&c)})),
                 None => ("shape.line".into(), json!({"none": true})),
             });
             ui.horizontal(|ui| {
-                ui.label(crate::i18n::t("Width"));
+                widgets::row_label(ui, "Width");
                 let w = sh.line.as_ref().and_then(|l| l.width).unwrap_or(0.75);
                 if let Some(v) = widgets::spinner(ui, "lw", "Width", w, 0.25, " pt", 60.0) {
                     run(app, "shape.line", json!({"width": v.max(0.0)}));
                 }
             });
-            ui.horizontal_wrapped(|ui| {
-                ui.label(crate::i18n::t("Dash"));
-                for (l, d) in [("—", "solid"), ("···", "sysDot"), ("- -", "dash"), ("-·-", "dashDot"), ("— —", "lgDash")] {
-                    if ui.small_button(crate::i18n::t(l)).clicked() {
-                        run(app, "shape.line", json!({"dash": d}));
-                    }
-                }
-            });
+            let dash = match sh.line.as_ref().and_then(|l| l.dash.as_ref()) {
+                None => "solid",
+                Some(lamina_model::style::Dash::Preset { name }) => name.as_str(),
+                Some(lamina_model::style::Dash::Custom { .. }) => "Custom",
+            };
+            line_choice(app, ui, "Dash type", "dash", dash, &DASHES);
             line_details(app, ui, &sh);
         }
     }
 }
 
+/// The solid colours `sh` is filled and outlined with, whether its own or its style's.
+fn shown_colors(app: &SlideApp, sh: &lamina_model::Shape) -> (Option<egui::Color32>, Option<egui::Color32>) {
+    use lamina_model::resolve;
+    let Some(st) = app.session.active() else { return (None, None) };
+    let Some(ctx) = st.current_slide().and_then(|slide| resolve::Ctx::for_slide(&st.doc, slide)) else { return (None, None) };
+    let solid = |fill: Option<Fill>, placeholder| match fill {
+        Some(Fill::Solid { color }) => Some(theme::to_color32(ctx.color(&color, placeholder))),
+        _ => None,
+    };
+    let (fill, fill_ph) = resolve::fill(&ctx, sh);
+    let (line, line_ph) = resolve::line(&ctx, sh);
+    (solid(fill, fill_ph), solid(line.fill, line_ph))
+}
+
+/// The dash types PowerPoint's Line page lists, then the three older presets a file can carry.
+const DASHES: [(&str, &str); 11] = [
+    ("Solid", "solid"),
+    ("Round Dot", "sysDot"),
+    ("Square Dot", "sysDash"),
+    ("Dash", "dash"),
+    ("Dash Dot", "dashDot"),
+    ("Long Dash", "lgDash"),
+    ("Long Dash Dot", "lgDashDot"),
+    ("Long Dash Dot Dot", "lgDashDotDot"),
+    ("Dot", "dot"),
+    ("Short Dash Dot", "sysDashDot"),
+    ("Short Dash Dot Dot", "sysDashDotDot"),
+];
+
 /// A labelled drop-down on the Format Shape pane: picks one of `items` (label, value) and runs
 /// `shape.line` with `{key: value}`.
 fn line_choice(app: &mut SlideApp, ui: &mut Ui, label: &str, key: &str, current: &str, items: &[(&str, &str)]) {
     ui.horizontal(|ui| {
-        let field = ui.add_sized(vec2(90.0, 20.0), egui::Label::new(crate::i18n::t(label)));
+        let field = widgets::row_label(ui, label);
         let shown = items.iter().find(|(_, v)| *v == current).map_or(current, |(l, _)| *l);
-        let combo = nodalia_ui::ComboBox::from_id_salt(("fmt-line", key)).selected_text(crate::i18n::t(shown)).width(120.0).show_ui(ui, |ui| {
-            for (l, v) in items {
-                if ui.selectable_label(*v == current, crate::i18n::t(l)).clicked() {
-                    run(app, "shape.line", json!({key: v}));
+        let combo = nodalia_ui::ComboBox::from_id_salt(("fmt-line", key)).selected_text(crate::i18n::t(shown)).width(ui.available_width()).show_ui(
+            ui,
+            |ui| {
+                for (l, v) in items {
+                    if ui.selectable_label(*v == current, crate::i18n::t(l)).clicked() {
+                        run(app, "shape.line", json!({key: v}));
+                    }
                 }
-            }
-        });
+            },
+        );
         let _ = combo.response.labelled_by(field.id);
     });
 }
@@ -565,7 +590,7 @@ fn fx_slider(
     scale: f64,
 ) {
     ui.horizontal(|ui| {
-        let label = ui.add_sized(vec2(90.0, 20.0), egui::Label::new(crate::i18n::t(label)));
+        let label = widgets::row_label(ui, label);
         // Hold the value while dragging; otherwise follow the shape.
         let sid = ui.scope_id().with(id);
         let mut v: f64 = ui.data_mut(|d| d.get_temp(sid)).unwrap_or(value);
@@ -611,7 +636,7 @@ fn pick_fill_picture(app: &mut SlideApp) {
 fn pic_drag(app: &mut SlideApp, ui: &mut Ui, label: &str, value: f64, suffix: &str, key: &str, scale: f64) {
     let label = crate::i18n::t(label);
     ui.horizontal(|ui| {
-        let field = ui.add_sized(vec2(90.0, 20.0), egui::Label::new(crate::i18n::t(label)));
+        let field = widgets::row_label(ui, label);
         let mut v = value;
         let r = ui.add(egui::DragValue::new(&mut v).suffix(suffix).max_decimals(1)).labelled_by(field.id);
         if r.drag_stopped() || r.lost_focus() || (r.changed() && !r.dragged()) {
@@ -624,7 +649,7 @@ fn pic_drag(app: &mut SlideApp, ui: &mut Ui, label: &str, value: f64, suffix: &s
 fn picture_fill_options(app: &mut SlideApp, ui: &mut Ui, id: u32, pf: &lamina_model::style::PictureFill) {
     use lamina_model::style::PictureMode;
     ui.horizontal(|ui| {
-        ui.label(crate::i18n::t("Picture source"));
+        widgets::row_label(ui, "Picture source");
         if ui.button(crate::i18n::t("Insert…")).clicked() {
             pick_fill_picture(app);
         }
@@ -653,15 +678,16 @@ fn picture_fill_options(app: &mut SlideApp, ui: &mut Ui, id: u32, pf: &lamina_mo
             let mirrors = [("none", "None"), ("x", "Horizontal"), ("y", "Vertical"), ("xy", "Both")];
             for (label, key, opts, cur) in [("Alignment", "align", &aligns[..], align), ("Mirror type", "mirror", &mirrors[..], flip)] {
                 ui.horizontal(|ui| {
-                    let field = ui.add_sized(vec2(90.0, 20.0), egui::Label::new(crate::i18n::t(label)));
+                    let field = widgets::row_label(ui, label);
                     let shown = crate::i18n::t(opts.iter().find(|(k, _)| k == cur).map_or(opts[0].1, |(_, l)| *l));
-                    let combo = nodalia_ui::ComboBox::from_id_salt(("picfill", id, key)).selected_text(shown).show_ui(ui, |ui| {
-                        for (k, l) in opts {
-                            if ui.selectable_label(*k == cur.as_str(), crate::i18n::t(l)).clicked() {
-                                run(app, "shape.fill", json!({"pictureProps": {key: k}}));
+                    let combo =
+                        nodalia_ui::ComboBox::from_id_salt(("picfill", id, key)).selected_text(shown).width(ui.available_width()).show_ui(ui, |ui| {
+                            for (k, l) in opts {
+                                if ui.selectable_label(*k == cur.as_str(), crate::i18n::t(l)).clicked() {
+                                    run(app, "shape.fill", json!({"pictureProps": {key: k}}));
+                                }
                             }
-                        }
-                    });
+                        });
                     let _ = combo.response.labelled_by(field.id);
                 });
             }
@@ -669,7 +695,7 @@ fn picture_fill_options(app: &mut SlideApp, ui: &mut Ui, id: u32, pf: &lamina_mo
         PictureMode::Stretch { fill_rect } => {
             for (i, label) in ["Offset left", "Offset top", "Offset right", "Offset bottom"].into_iter().enumerate() {
                 ui.horizontal(|ui| {
-                    let field = ui.add_sized(vec2(90.0, 20.0), egui::Label::new(crate::i18n::t(label)));
+                    let field = widgets::row_label(ui, label);
                     let mut v = fill_rect[i] * 100.0;
                     let r = ui.add(egui::DragValue::new(&mut v).suffix("%").max_decimals(0)).labelled_by(field.id);
                     if r.drag_stopped() || r.lost_focus() || (r.changed() && !r.dragged()) {
@@ -711,14 +737,15 @@ fn preset_label(name: &str) -> String {
 fn three_d_combo(app: &mut SlideApp, ui: &mut Ui, id: u32, label: &str, key: &str, cur: &str, options: &[&str]) {
     let label = crate::i18n::t(label);
     ui.horizontal(|ui| {
-        let field = ui.add_sized(vec2(90.0, 20.0), egui::Label::new(crate::i18n::t(label)));
-        let combo = nodalia_ui::ComboBox::from_id_salt(("3d", id, key)).selected_text(preset_label(cur)).width(170.0).show_ui(ui, |ui| {
-            for o in options {
-                if ui.selectable_label(*o == cur, preset_label(o)).clicked() {
-                    run(app, "shape.effects", json!({"threeD": {key: o}}));
+        let field = widgets::row_label(ui, label);
+        let combo =
+            nodalia_ui::ComboBox::from_id_salt(("3d", id, key)).selected_text(preset_label(cur)).width(ui.available_width()).show_ui(ui, |ui| {
+                for o in options {
+                    if ui.selectable_label(*o == cur, preset_label(o)).clicked() {
+                        run(app, "shape.effects", json!({"threeD": {key: o}}));
+                    }
                 }
-            }
-        });
+            });
         let _ = combo.response.labelled_by(field.id);
     });
 }
@@ -727,7 +754,7 @@ fn three_d_combo(app: &mut SlideApp, ui: &mut Ui, id: u32, label: &str, key: &st
 fn three_d_drag(app: &mut SlideApp, ui: &mut Ui, label: &str, value: f64, suffix: &str, key: &str) {
     let label = crate::i18n::t(label);
     ui.horizontal(|ui| {
-        let field = ui.add_sized(vec2(90.0, 20.0), egui::Label::new(crate::i18n::t(label)));
+        let field = widgets::row_label(ui, label);
         let mut v = value;
         let r = ui.add(egui::DragValue::new(&mut v).suffix(suffix).max_decimals(1)).labelled_by(field.id);
         if r.drag_stopped() || r.lost_focus() || (r.changed() && !r.dragged()) {
