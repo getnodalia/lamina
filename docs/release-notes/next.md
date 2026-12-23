@@ -10,6 +10,11 @@ La próxima versión de Lámina traduce al español los menús contextuales y to
 - **Galerías en español.** Los nombres de las formas, los iconos, los diagramas, los estilos y efectos de imagen, las transformaciones de texto, los colores y los tamaños de diapositiva.
 - **Mensajes en español.** Los avisos de por qué algo no se puede hacer («selecciona una imagen», «no hay nada que deshacer»), los de apertura de archivos y los de fuentes que faltan.
 
+### Novedades
+
+- **Deslizadores nuevos.** El zoom de la barra de estado, los paneles de formato y fondo y las esquinas suaves son ahora una cápsula de relleno suave. El valor se llena con el color de la aplicación hasta un pulgar blanco y redondo, que crece un poco al acercar el puntero, al arrastrar y al usar el teclado. Se manejan igual que antes.
+- **Barras de desplazamiento sin bordes.** Son una línea fina que se ensancha al acercar el puntero, sin carril ni contorno.
+
 ## English
 
 ### Fixes
@@ -17,6 +22,11 @@ La próxima versión de Lámina traduce al español los menús contextuales y to
 - **Right-click menus in Spanish.** Cut, Copy, Paste, Bullets, Numbering, Lock and Hide Slide showed in English when right-clicking the slide, a shape or a thumbnail on a Spanish interface.
 - **Galleries in Spanish.** The names of shapes, icons, diagrams, picture styles and effects, text transforms, colours and slide sizes.
 - **Messages in Spanish.** Why something cannot be done ("select a picture", "nothing to undo"), opening files and missing fonts.
+
+### What's new
+
+- **New sliders.** The status bar zoom, the format and background panes and the smooth corners are now a softly filled capsule. The value fills with the app's colour up to a round white thumb, which grows a little under the pointer, while dragging and with the keyboard. They work as before.
+- **Borderless scroll bars.** A thin line that widens when the pointer comes near, with no track or outline.
 
 ## Descargas · Downloads
 
