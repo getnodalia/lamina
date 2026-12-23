@@ -1,0 +1,2634 @@
+# Turkish (tr) interface catalog. Format: english<TAB>translation, \n \t \\ are escapes.
+# Written from the meaning of the English source; product and technology names stay as they are.
+#
+   Height	Yükseklik
+   Width	Genişlik
+  Fixed date (empty = update automatically):	Sabit tarih (boşsa otomatik güncellenir):
+  Footer text:	Altbilgi metni:
+  Format:	Biçim:
+ (Repaired)	(Onarıldı)
+ (centre)	(ortada)
+ (not checked)	(denetlenmedi)
+ (notes)	(notlar)
+ above centre	ortanın üstü
+ below centre	ortanın altı
+ left of centre	ortanın solu
+ right of centre	ortanın sağı
+ — Edited	— Düzenlendi
+"Not Allowed" Symbol	"İzin Verilmiyor" Simgesi
+(missing)	(eksik)
+(no spelling suggestions)	(yazım önerisi yok)
+(no title)	(başlık yok)
+(none)	(yok)
++ Add	+ Ekle
++ New Comment	+ Yeni Yorum
++ New Slide	+ Yeni Slayt
++ Row	+ Satır
++ Series	+ Seri
+1 Spoke	1 Kol
+1 picture or media file in this presentation couldn't be read and is empty.	Bu sunumdaki 1 resim veya medya dosyası okunamadı ve boş.
+1 slide in this file couldn't be read and was left out.	Bu dosyadaki 1 slayt okunamadığı için dışarıda bırakıldı.
+100% Stacked Bar	%100 Yığılmış Çubuk
+100% Stacked Column	%100 Yığılmış Sütun
+2 Spokes	2 Kol
+3 Spokes	3 Kol
+3-D Format	3-B Biçim
+3-D Rotation	3-B Döndürme
+35mm Slides	35 mm Slaytlar
+4 Point Star	4 Köşeli Yıldız
+4 Spokes	4 Kol
+5 Point Star	5 Köşeli Yıldız
+6 Point Star	6 Köşeli Yıldız
+8 Point Star	8 Köşeli Yıldız
+8 Spokes	8 Kol
+A fixed copy that keeps its layout on any device	Her cihazda düzenini koruyan sabit bir kopya
+A photo album holds at most 48 pictures or text boxes	Bir fotoğraf albümü en fazla 48 resim veya metin kutusu içerebilir
+A3 Paper (297x420 mm)	A3 Kağıt (297x420 mm)
+A4 Paper (210x297 mm)	A4 Kağıt (210x297 mm)
+AI assistant	Yapay zekâ asistanı
+ALL pictures black and white	TÜM resimleri siyah beyaz
+About	Hakkında
+About this copy	Bu kopya hakkında
+Accent 1	Vurgu 1
+Accent 2	Vurgu 2
+Accent 3	Vurgu 3
+Accent 4	Vurgu 4
+Accent 5	Vurgu 5
+Accent 6	Vurgu 6
+Accent Process	Vurgu İşlemi
+Accent color 1	Vurgu rengi 1
+Accent color 1 Dark	Vurgu rengi 1 Koyu
+Accent color 1 Light	Vurgu rengi 1 Açık
+Accent color 2	Vurgu rengi 2
+Accent color 2 Dark	Vurgu rengi 2 Koyu
+Accent color 2 Light	Vurgu rengi 2 Açık
+Accent color 3	Vurgu rengi 3
+Accent color 3 Dark	Vurgu rengi 3 Koyu
+Accent color 3 Light	Vurgu rengi 3 Açık
+Accent color 4	Vurgu rengi 4
+Accent color 4 Dark	Vurgu rengi 4 Koyu
+Accent color 4 Light	Vurgu rengi 4 Açık
+Accent color 5	Vurgu rengi 5
+Accent color 5 Dark	Vurgu rengi 5 Koyu
+Accent color 5 Light	Vurgu rengi 5 Açık
+Accent color 6	Vurgu rengi 6
+Accent color 6 Dark	Vurgu rengi 6 Koyu
+Accent color 6 Light	Vurgu rengi 6 Açık
+Accept	Kabul Et
+Accept\nAll	Tümünü\nKabul Et
+Accept All ({n})	Tümünü Kabul Et ({n})
+Accept Revision	Düzeltmeyi Kabul Et
+Accessibility Checker	Erişilebilirlik Denetleyicisi
+Account	Hesap
+Across	Yatay
+Action	Eylem
+Action Button: Custom	Eylem Düğmesi: Özel
+Action Button: Document	Eylem Düğmesi: Belge
+Action Button: Get Information	Eylem Düğmesi: Bilgi Al
+Action Button: Go Back	Eylem Düğmesi: Geri Dön
+Action Button: Go Back or Previous	Eylem Düğmesi: Geri veya Önceki
+Action Button: Go Forward or Next	Eylem Düğmesi: İleri veya Sonraki
+Action Button: Go Home	Eylem Düğmesi: Başa Dön
+Action Button: Go to Beginning	Eylem Düğmesi: Başa Git
+Action Button: Go to End	Eylem Düğmesi: Sona Git
+Action Button: Help	Eylem Düğmesi: Yardım
+Action Button: Sound	Eylem Düğmesi: Ses
+Action Button: Video	Eylem Düğmesi: Video
+Action Button: {kind}	Eylem Düğmesi: {kind}
+Action Buttons	Eylem Düğmeleri
+Action Settings	Eylem Ayarları
+Action Settings…	Eylem Ayarları…
+Action on click	Tıklamada eylem
+Action on mouse over	Fare üzerine gelince eylem
+Add	Ekle
+Add\nAnimation	Animasyon\nEkle
+Add Animation	Animasyon Ekle
+Add Assistant	Asistan Ekle
+Add Font	Yazı Tipi Ekle
+Add Guide	Kılavuz Ekle
+Add Horizontal Guide	Yatay Kılavuz Ekle
+Add Pictures…	Resim Ekle…
+Add Point	Nokta Ekle
+Add Section	Bölüm Ekle
+Add Shape	Şekil Ekle
+Add Shape Above	Yukarıya Şekil Ekle
+Add Shape After	Sonrasına Şekil Ekle
+Add Shape Before	Öncesine Şekil Ekle
+Add Shape Below	Aşağıya Şekil Ekle
+Add Vertical Guide	Dikey Kılavuz Ekle
+Add a category	Kategori ekle
+Add a picture or a text box first	Önce bir resim veya metin kutusu ekleyin
+Add a tag	Etiket ekleyin
+Add a title	Başlık ekleyin
+Add a title with a picture or some text to get layout ideas.	Düzen fikirleri almak için resim veya metin içeren bir başlık ekleyin.
+Add an author	Yazar ekleyin
+Add comments	Yorum ekle
+Add to Dictionary	Sözlüğe Ekle
+Add to Quick Access Toolbar	Hızlı Erişim Araç Çubuğuna Ekle
+Address:	Adres:
+Adjust Shape	Şekli Ayarla
+Advanced	Gelişmiş
+After	Sonra
+After Previous	Önceki Efektten Sonra
+After text	Metinden sonra
+After:	Sonra:
+Airplane	Uçak
+Album theme	Albüm teması
+Alert	Uyarı
+Align	Hizala
+Align Bottom	Alta Hizala
+Align Cell Text	Hücre Metnini Hizala
+Align Center	Ortaya Hizala
+Align Left	Sola Hizala
+Align Middle	Ortadan Hizala
+Align Right	Sağa Hizala
+Align Selected Objects	Seçili Nesneleri Hizala
+Align Text	Metni Hizala
+Align Top	Üste Hizala
+Align text to the bottom of the cell	Metni hücrenin altına hizalar
+Align text to the center of the cell	Metni hücrenin ortasına hizalar
+Align text to the top of the cell	Metni hücrenin üstüne hizalar
+Align to Slide	Slayta Hizala
+Alignment	Hizalama
+Alignment:	Hizalama:
+All	Tümü
+All Borders	Tüm Kenarlıklar
+All caps	Tümü büyük harf
+All slides	Tüm slaytlar
+All slides on	Tüm slaytlar açık
+All themes	Tüm temalar
+Alt\nText	Alternatif\nMetin
+Alt Text	Alternatif Metin
+Alt text	Alternatif metin
+Angle	Açı
+Animated GIF (.gif)	Animasyonlu GIF (.gif)
+Animation\nPainter	Animasyon\nBoyacısı
+Animation\nPane	Animasyon\nBölmesi
+Animation Gallery	Animasyon Galerisi
+Animation Painter	Animasyon Boyacısı
+Animation Painter (double-click to keep it on)	Animasyon Boyacısı (açık tutmak için çift tıklayın)
+Animation Pane	Animasyon Bölmesi
+Animation Styles	Animasyon Stilleri
+Animations	Animasyonlar
+Animations on Slide	Slayttaki Animasyonlar
+Appear	Görünme
+Applies to this presentation's theme colours.	Bu sunumun tema renklerine uygulanır.
+Apply	Uygula
+Apply\nTo All	Tümüne\nUygula
+Apply Animation	Animasyon Uygula
+Apply Design Idea	Tasarım Fikrini Uygula
+Apply To All	Tümüne Uygula
+Apply only to this picture	Yalnızca bu resme uygula
+Apply to All	Tümüne Uygula
+Apply to:	Uygulama:
+Arc	Yay
+Arch Down	Aşağı Kemer
+Arch Down Pour	Aşağı Kemer Dökülme
+Arch Up	Yukarı Kemer
+Arch Up Pour	Yukarı Kemer Dökülme
+Arcs	Yaylar
+Area	Alan
+Arrange	Düzenle
+Arrow	Ok
+Arrow at end	Sonda ok
+Arrow at start	Başta ok
+Arrow down	Aşağı ok
+Arrow left	Sol ok
+Arrow right	Sağ ok
+Arrow up	Yukarı ok
+Arrow: Bent	Ok: Bükülmüş
+Arrow: Bent-Up	Ok: Yukarı Bükülmüş
+Arrow: Chevron	Ok: Şevron
+Arrow: Circular	Ok: Dairesel
+Arrow: Circular Counter-clockwise	Ok: Dairesel Saat Yönünün Tersi
+Arrow: Circular Two-headed	Ok: Dairesel Çift Uçlu
+Arrow: Curved Down	Ok: Eğri Aşağı
+Arrow: Curved Left	Ok: Eğri Sol
+Arrow: Curved Right	Ok: Eğri Sağ
+Arrow: Curved Up	Ok: Eğri Yukarı
+Arrow: Down	Ok: Aşağı
+Arrow: Left	Ok: Sol
+Arrow: Left-Right	Ok: Sol-Sağ
+Arrow: Left-Right-Up	Ok: Sol-Sağ-Yukarı
+Arrow: Left-Up	Ok: Sol-Yukarı
+Arrow: Notched Right	Ok: Çentikli Sağ
+Arrow: Pentagon	Ok: Beşgen
+Arrow: Quad	Ok: Dörtlü
+Arrow: Right	Ok: Sağ
+Arrow: Striped Right	Ok: Çizgili Sağ
+Arrow: Swoosh	Ok: Swoosh
+Arrow: U-Turn	Ok: U Dönüşü
+Arrow: Up	Ok: Yukarı
+Arrow: Up-Down	Ok: Yukarı-Aşağı
+ArrowLeft	Sol ok
+ArrowRight	Sağ ok
+Arrows	Oklar
+Arrows at both ends	İki uçta ok
+Art deco	Art deco
+Artistic\nEffects	Sanatsal\nEfektler
+Artistic Effects	Sanatsal Efektler
+As One Object	Tek Nesne Olarak
+As:	Olarak:
+Assistant	Asistan
+At	Şu tarihte:
+Attachment	Ek
+Audio from File…	Dosyadan Ses…
+Author	Yazar
+AutoCorrect	Otomatik Düzelt
+AutoCorrect Options	Otomatik Düzeltme Seçenekleri
+AutoCorrect Options…	Otomatik Düzeltme Seçenekleri…
+AutoCorrect as you type	Yazarken otomatik düzelt
+Autofit	Otomatik Sığdır
+Automatic	Otomatik
+Automatic bulleted and numbered lists	Otomatik madde işaretli ve numaralı listeler
+Available formats:	Kullanılabilir biçimler:
+Award	Ödül
+B4 (ISO) Paper (250x353 mm)	B4 (ISO) Kağıt (250x353 mm)
+B5 (ISO) Paper (176x250 mm)	B5 (ISO) Kağıt (176x250 mm)
+Back	Geri
+Back 0.25 seconds	0,25 saniye geri
+Background	Arka plan
+Background\nStyles	Arka Plan\nStilleri
+Backspace	Backspace
+Balanced	Dengeli
+Banded Columns	Şeritli Sütunlar
+Banded Rows	Şeritli Satırlar
+Banner	Afiş
+Bar chart	Çubuk grafik
+Baseline	Taban çizgisi
+Basic Bending Process	Temel Bükülme İşlemi
+Basic Block List	Temel Blok Listesi
+Basic Chevron Process	Temel Şevron İşlemi
+Basic Cycle	Temel Döngü
+Basic List	Temel Liste
+Basic Matrix	Temel Matris
+Basic Pie	Temel Pasta
+Basic Process	Temel Süreç
+Basic Pyramid	Temel Piramit
+Basic Radial	Temel Radyal
+Basic Shapes	Temel Şekiller
+Basic Target	Temel Hedef
+Basic Timeline	Temel Zaman Çizelgesi
+Basic Venn	Temel Venn
+Bean	Fasulye
+Before text	Metinden önce
+Begin arrow	Başlangıç oku
+Begin size	Başlangıç boyutu
+Bell	Zil
+Berry	Meyve
+Bevel	Eğim
+Bevel Perspective	Pah Perspektifi
+Bevel Rectangle	Pahlı Dikdörtgen
+Beveled Matte, White	Pahlı Mat, Beyaz
+Beveled Oval, Black	Pahlı Oval, Siyah
+Black	Siyah
+Black Pen	Siyah Kalem
+Black and White	Siyah ve Beyaz
+Black and White: 25%	Siyah ve Beyaz: %25
+Black and White: 50%	Siyah ve Beyaz: %50
+Black and White: 75%	Siyah ve Beyaz: %75
+Black on	Siyah açık
+Blank	Boş
+Blank Presentation	Boş Sunum
+Blinds	Panjurlar
+Block Arc	Blok Yay
+Block Arrows	Blok Oklar
+Block Cycle	Blok Döngüsü
+Blue	Mavi
+Blue Pen	Mavi Kalem
+Blueprint	Mavi Kopya
+Blur	Bulanıklaştır
+Body	Gövde
+Body font	Gövde yazı tipi
+Body sample  {font}	Gövde örneği  {font}
+Body:	Gövde:
+Bold	Kalın
+Bold Flash	Kalın Flaş
+Bolt	Şimşek
+Bookmark	Yer İşareti
+Borders	Kenarlıklar
+Botanica	Botanica
+Both	İkisi de
+Bottom	Alt
+Bottom Border	Alt Kenarlık
+Bottom Left	Sol Alt
+Bottom Right	Sağ Alt
+Bottom bevel	Alt pah
+Bottom left	Sol alt
+Bottom right	Sağ alt
+Bottom shadow	Alt gölge
+Bounce	Zıplama
+Bounce Left	Sola Zıplama
+Bounce Right	Sağa Zıplama
+Box	Kutu
+Box In	Kutu İçine
+Box Out	Kutu Dışına
+Box and Whisker	Kutu ve Bıyık
+Brick Scene	Tuğla Sahne
+Briefcase	Evrak Çantası
+Bright room	Aydınlık oda
+Brightness	Parlaklık
+Brightness {n}%	Parlaklık %{n}
+Bring\nForward	Öne\nGetir
+Bring Forward	Öne Getir
+Bring to Front	En Öne Getir
+Browse	Gözat
+Browse for Themes needs the desktop app for now	Temalara göz atmak şimdilik masaüstü uygulamasını gerektirir
+Browse for Themes…	Temalara Göz At…
+Browsed at a kiosk (full screen)	Kiosk'ta gösterildi (tam ekran)
+Browsed by an individual (window)	Bireysel olarak gösterildi (pencere)
+Bubble	Balon
+Building	Bina
+Bullet	Madde İşareti
+Bulleted	Madde işaretli
+Bullets	Madde İşaretleri
+Bullets and Numbering	Madde İşaretleri ve Numaralandırma
+Bullets and Numbering…	Madde İşaretleri ve Numaralandırma…
+Button	Düğme
+Button Pour	Düğme Dökülme
+By	Göre
+By Paragraph	Paragrafa Göre
+Calendar	Takvim
+Callout: Bent Line	Açıklama: Bükülmüş Çizgi
+Callout: Bent Line with Accent Bar	Açıklama: Vurgu Çubuklu Bükülmüş Çizgi
+Callout: Bent Line with Border and Accent Bar	Açıklama: Kenarlıklı ve Vurgu Çubuklu Bükülmüş Çizgi
+Callout: Bent Line with No Border	Açıklama: Kenarlıksız Bükülmüş Çizgi
+Callout: Double Bent Line	Açıklama: Çift Bükülmüş Çizgi
+Callout: Double Bent Line with Accent Bar	Açıklama: Vurgu Çubuklu Çift Bükülmüş Çizgi
+Callout: Double Bent Line with Border and Accent Bar	Açıklama: Kenarlıklı ve Vurgu Çubuklu Çift Bükülmüş Çizgi
+Callout: Double Bent Line with No Border	Açıklama: Kenarlıksız Çift Bükülmüş Çizgi
+Callout: Down Arrow	Açıklama: Aşağı Ok
+Callout: Left Arrow	Açıklama: Sol Ok
+Callout: Left-Right Arrow	Açıklama: Sol-Sağ Ok
+Callout: Line	Açıklama: Çizgi
+Callout: Line with Accent Bar	Açıklama: Vurgu Çubuklu Çizgi
+Callout: Line with Border and Accent Bar	Açıklama: Kenarlıklı ve Vurgu Çubuklu Çizgi
+Callout: Line with No Border	Açıklama: Kenarlıksız Çizgi
+Callout: Quad Arrow	Açıklama: Dörtlü Ok
+Callout: Right Arrow	Açıklama: Sağ Ok
+Callout: Up Arrow	Açıklama: Yukarı Ok
+Callout: Up-Down Arrow	Açıklama: Yukarı-Aşağı Ok
+Callouts	Açıklamalar
+Cameo	Kamo
+Camera	Kamera
+Camera capture is not available yet	Kamera yakalama henüz kullanılamıyor
+Can Down	Teneke Aşağı
+Can Up	Teneke Yukarı
+Cancel	İptal
+Cap type	Uç türü
+Capitalize Each Word	Her Sözcüğün İlk Harfini Büyüt
+Capitalize first letter of sentences	Cümlelerin ilk harfini büyük yap
+Capitalize names of days	Gün adlarını büyük harfle başlat
+Caps	Uçlar
+Captions under pictures	Resimlerin altında başlıklar
+Cartoon	Karikatür
+Cascade Down	Aşağı Basamaklı
+Cascade Up	Yukarı Basamaklı
+Categories	Kategoriler
+Cell Margins	Hücre Kenar Boşlukları
+Center	Ortala
+Center Shadow Rectangle	Ortada Gölgeli Dikdörtgen
+Center Tab	Ortalanmış Sekme
+Centered	Ortalanmış
+Centered shadow	Ortalanmış gölge
+Centimeters	Santimetre
+Centred title over the text	Metnin üstünde ortalanmış başlık
+Change\nChart Type	Grafik Türünü\nDeğiştir
+Change Case	Büyük/Küçük Harf Değiştir
+Change Chart Type	Grafik Türünü Değiştir
+Change Colors	Renkleri Değiştir
+Change File Type	Dosya Türünü Değiştir
+Change Layout	Düzeni Değiştir
+Change Picture	Resmi Değiştir
+Change Picture…	Resmi Değiştir…
+Change Shape	Şekli Değiştir
+Change Spelling	Yazımı Değiştir
+Change to:	Şuna değiştir:
+Character Spacing	Karakter Aralığı
+Character spacing must be a number	Karakter aralığı bir sayı olmalıdır
+Characters	Karakterler
+Chart	Grafik
+Chart Data	Grafik Verileri
+Chart Design	Grafik Tasarımı
+Chart Elements	Grafik Öğeleri
+Chart Marker: Cross Lines	Grafik İşaretçisi: Çapraz Çizgiler
+Chart Marker: Plus Lines	Grafik İşaretçisi: Artı Çizgiler
+Chart Marker: Star Lines	Grafik İşaretçisi: Yıldız Çizgiler
+Chart cell	Grafik hücresi
+Chart from Spreadsheet	Çalışma Sayfasından Grafik
+Chart from Spreadsheet…	Çalışma Sayfasından Grafik…
+Chart type:	Grafik türü:
+Charts	Grafikler
+Chart…	Grafik…
+Check	Onay
+Check\nAccessibility	Erişilebilirliği\nDenetle
+Check Accessibility	Erişilebilirliği Denetle
+Check Design	Tasarımı Denetle
+Check circle	Onay dairesi
+Check for Issues	Sorunları Denetle
+Check for Updates…	Güncellemeleri Denetle…
+Check for updates…	Güncellemeleri denetle…
+Checkerboard	Dama tahtası
+Chevron	Şevron
+Chilly	Serin
+Choose a Diagram Graphic	Bir Diyagram Grafiği Seçin
+Choose a body font.	Bir gövde yazı tipi seçin.
+Choose a font	Bir yazı tipi seçin
+Choose a heading font.	Bir başlık yazı tipi seçin.
+Choose a slide to show it, or press G to return.	Göstermek için bir slayt seçin veya dönmek için G'ye basın.
+Choose a spreadsheet file first.	Önce bir çalışma sayfası dosyası seçin.
+Choose where to save	Kaydetme konumunu seçin
+Choose…	Seç…
+Choosing a presentation to reuse needs the desktop app	Yeniden kullanılacak bir sunum seçmek masaüstü uygulamasını gerektirir
+Choosing a sound file needs the desktop app	Bir ses dosyası seçmek masaüstü uygulamasını gerektirir
+Chord	Kiriş
+Circle	Daire
+Circle In	Daire İçine
+Circle Out	Daire Dışına
+Circle Pour	Daire Dökülme
+Clapperboard	Klaket
+Classic	Klasik
+Clear	Temizle
+Clear All	Tümünü Temizle
+Clear All Formatting	Tüm Biçimlendirmeyi Temizle
+Clear material	Şeffaf malzeme
+Clear the tab at {pos}"	{pos} konumundaki sekmeyi temizle"
+Clear thumbnail cache	Küçük resim önbelleğini temizle
+Click a colour in the picture to make it transparent	Şeffaf yapmak için resimdeki bir rengi tıklayın
+Click a symbol to insert it at the insertion point.	Ekleme noktasına eklemek için bir simgeyi tıklayın.
+Click icon to add chart	Grafik eklemek için simgeyi tıklayın
+Click icon to add diagram	Diyagram eklemek için simgeyi tıklayın
+Click icon to add media	Medya eklemek için simgeyi tıklayın
+Click icon to add picture	Resim eklemek için simgeyi tıklayın
+Click icon to add table	Tablo eklemek için simgeyi tıklayın
+Click the preview to zoom.	Yakınlaştırmak için önizlemeyi tıklayın.
+Click the slide to take the colour under the pointer	İşaretçinin altındaki rengi almak için slaytı tıklayın
+Click the slide to zoom in. Esc cancels.	Yakınlaştırmak için slaytı tıklayın. Esc iptal eder.
+Click to add first slide	İlk slaytı eklemek için tıklayın
+Click to add notes	Not eklemek için tıklayın
+Click to add subtitle	Alt başlık eklemek için tıklayın
+Click to add text	Metin eklemek için tıklayın
+Click to add title	Başlık eklemek için tıklayın
+Click to change this one; Shift-click to change all	Bunu değiştirmek için tıklayın; tümünü değiştirmek için Shift+tıklayın
+Clipboard	Pano
+Clock	Saat
+Clockwise	Saat yönünde
+Close	Kapat
+Close\nMaster View	Asıl Görünümü\nKapat
+Close Master View	Asıl Görünümü Kapat
+Close Path	Yolu Kapat
+Close window	Pencereyi kapat
+Cloud	Bulut
+Clustered Bar	Kümelenmiş Çubuk
+Clustered Column	Kümelenmiş Sütun
+Collapse	Daralt
+Collapse the Ribbon	Şeridi Daralt
+Collated	Harmanlanmış
+Color At	Renk Konumu
+Color Pulse	Renk Darbesi
+Colorful	Renkli
+Colorful Range - Accent Colors 2 to 3	Renkli Aralık - Vurgu Renkleri 2 ila 3
+Colorful Range - Accent Colors 3 to 4	Renkli Aralık - Vurgu Renkleri 3 ila 4
+Colorful Range - Accent Colors 4 to 5	Renkli Aralık - Vurgu Renkleri 4 ila 5
+Colorful Range - Accent Colors 5 to 6	Renkli Aralık - Vurgu Renkleri 5 ila 6
+Colors	Renkler
+Column chart	Sütun grafik
+Columns	Sütunlar
+Columns…	Sütunlar…
+Comb	Tarak
+Combo	Birleşik
+Command Palette	Komut Paleti
+Comment	Yorum
+Comments	Yorumlar
+Commit Composition	Kompozisyonu Onayla
+Communication	İletişim
+Community Links	Topluluk Bağlantıları
+Company	Şirket
+Compare	Karşılaştır
+Compare needs the desktop app for now	Karşılaştırma şimdilik masaüstü uygulamasını gerektirir
+Compare this presentation with a revised copy from Review › Compare.	Bu sunumu Gözden Geçir › Karşılaştır ile düzeltilmiş bir kopyayla karşılaştırın.
+Compared with {name}	{name} ile karşılaştırıldı
+Compare…	Karşılaştır…
+Comparison	Karşılaştırma
+Compass	Pusula
+Complementary Color	Tamamlayıcı Renk
+Compose Text	Metin Oluştur
+Compound Frame, Black	Bileşik Çerçeve, Siyah
+Compound type	Bileşik tür
+Compress	Sıkıştır
+Compress Pictures	Resimleri Sıkıştır
+Compressed {n} picture(s): {before} KB → {after} KB	{n} resim sıkıştırıldı: {before} KB → {after} KB
+Compression options	Sıkıştırma seçenekleri
+Connect Shapes	Şekilleri Bağla
+Connection Sites	Bağlantı Noktaları
+Connector: Curved	Bağlayıcı: Eğri
+Connector: Elbow	Bağlayıcı: Dirsek
+Connector: Elbow (one bend)	Bağlayıcı: Dirsek (tek bükümlü)
+Content	İçerik
+Content with Caption	Başlıklı İçerik
+Continuous Block Process	Sürekli Blok İşlemi
+Continuous Cycle	Sürekli Döngü
+Contour	Dış hat
+Contract	Daralt
+Contrast	Kontrast
+Contrast {n}%	Kontrast %{n}
+Contrasting	Karşıt
+Convert	Dönüştür
+Convert to Diagram	Diyagrama Dönüştür
+Convert to Shapes	Şekillere Dönüştür
+Convert to Text	Metne Dönüştür
+Convex	Dışbükey
+Conveyor	Konveyör
+Cool slant	Serin eğim
+Copied the path	Yol kopyalandı
+Copies:	Kopya sayısı:
+Copy	Kopyala
+Copy path	Yolu kopyala
+Coral Reef	Mercan Resifi
+Corner Point	Köşe noktası
+Corner Tabs: Quarter Circles	Köşe Sekmeleri: Çeyrek Daireler
+Corner Tabs: Squares	Köşe Sekmeleri: Kareler
+Corner Tabs: Triangles	Köşe Sekmeleri: Üçgenler
+Correct TWo INitial CApitals	İKi BAşharfi büyük olan sözcükleri düzelt
+Correct accidental use of cAPS LOCK key	Caps Lock tuşunun yanlışlıkla kullanımını düzelt
+Corrections	Düzeltmeler
+Couldn't create a private print preview: {e}	Özel yazdırma önizlemesi oluşturulamadı: {e}
+Couldn't save AutoRecover information: {e}	Otomatik Kurtarma bilgileri kaydedilemedi: {e}
+Couldn't save {name}: {e}	{name} kaydedilemedi: {e}
+Counterclockwise	Saat yönünün tersine
+Cover	Kapak
+Create	Oluştur
+Create Handouts	Dağıtım Belgeleri Oluştur
+Create New Theme Colors	Yeni Tema Renkleri Oluştur
+Create New Theme Fonts	Yeni Tema Yazı Tipleri Oluştur
+Create PDF	PDF Oluştur
+Create PDF Document	PDF Belgesi Oluştur
+Create a PDF Document	PDF belgesi oluşturun
+Crescent Moon	Hilal
+Crisp	Keskin
+Crop	Kırp
+Crop 10% each side	Her kenardan %10 kırp
+Crop 20% each side	Her kenardan %20 kırp
+Crop to Shape	Şekle Kırp
+Cross	Çapraz
+Crush	Ezme
+Cube	Küp
+Currency	Para birimi
+Curtains	Perdeler
+Curve	Eğri
+Curve Down	Aşağı Eğri
+Curve Up	Yukarı Eğri
+Curved Segment	Eğri Parça
+Curved Square	Eğri Kare
+Custom	Özel
+Custom\nShow	Özel\nGösteri
+Custom Path	Özel Yol
+Custom Range	Özel Aralık
+Custom Show	Özel Gösteri
+Custom Show 1	Özel Gösteri 1
+Custom Shows	Özel Gösteriler
+Custom Show…	Özel Gösteri…
+Custom Slide Show	Özel Slayt Gösterisi
+Custom character:	Özel karakter:
+Custom width	Özel genişlik
+Customize Colors…	Renkleri Özelleştir…
+Customize Fonts…	Yazı Tiplerini Özelleştir…
+Customize Quick Access Toolbar	Hızlı Erişim Araç Çubuğunu Özelleştir
+Cut	Kes
+Cutout	Kesik
+Cycle	Döngü
+Cycle Matrix	Döngü Matrisi
+Cylinder	Silindir
+Dark	Koyu
+Dark\nMode	Koyu\nMod
+Dark Blue	Koyu Mavi
+Dark Mode	Koyu Mod
+Dark Red	Koyu Kırmızı
+Dark Style 1	Koyu Stil 1
+Dark downward diagonal	Koyu aşağı çapraz
+Dark horizontal	Koyu yatay
+Dark upward diagonal	Koyu yukarı çapraz
+Dark vertical	Koyu dikey
+Darken	Koyulaştır
+Darker 10%	%10 daha koyu
+Darker 15%	%15 daha koyu
+Darker 25%	%25 daha koyu
+Darker 35%	%35 daha koyu
+Darker 5%	%5 daha koyu
+Darker 50%	%50 daha koyu
+Darker 75%	%75 daha koyu
+Darker 90%	%90 daha koyu
+Dash	Tire
+Dash Dot	Çizgi Nokta
+Dashed downward diagonal	Kesikli aşağı çapraz
+Dashed horizontal	Kesikli yatay
+Dashed upward diagonal	Kesikli yukarı çapraz
+Dashed vertical	Kesikli dikey
+Dashes	Kesikli çizgiler
+Date	Tarih
+Date &\nTime	Tarih ve\nSaat
+Date & Time	Tarih ve Saat
+Date and Time	Tarih ve Saat
+Date and time	Tarih ve saat
+Decagon	Onkenar
+Decaying Wave	Sönen Dalga
+Decimal Tab	Ondalık Sekmesi
+Decorative Text	Dekoratif Metin
+Decorative Text style {n}	Süslü Metin stili {n}
+Decrease Font Size	Yazı Tipi Boyutunu Küçült
+Decrease List Level	Liste Düzeyini Azalt
+Decrease {label}	{label} Azalt
+Default Printer	Varsayılan Yazıcı
+Default tab stops (in):	Varsayılan sekme durakları (inç):
+Deflate	Söndür
+Deflate Bottom	Alttan Küçült
+Deflate Inflate	Küçült Büyüt
+Deflate Inflate Deflate	Küçült Büyüt Küçült
+Deflate Top	Üstten Küçült
+Delay	Gecikme
+Delay:	Gecikme:
+Delete	Sil
+Delete Columns	Sütunları Sil
+Delete Comment	Yorumu Sil
+Delete Guide	Kılavuzu Sil
+Delete Layout	Yerleşimi Sil
+Delete Point	Noktayı Sil
+Delete Repeated Word	Yinelenen Sözcüğü Sil
+Delete Rows	Satırları Sil
+Delete Segment	Parçayı Sil
+Delete Slide	Slaytı Sil
+Delete Surrounding Text	Çevresindeki Metni Sil
+Delete Table	Tabloyu Sil
+Delete Text	Metni Sil
+Delete cropped areas of pictures	Resimlerin kırpılmış alanlarını sil
+Demote	Düzey Düşür
+Depth	Derinlik
+Desaturate	Doygunluğu Azalt
+Deselect	Seçimi Kaldır
+Design	Tasarım
+Design\nIdeas	Tasarım\nFikirleri
+Design Ideas	Tasarım Fikirleri
+Diagonal Down Border	Aşağı Çapraz Kenarlık
+Diagonal Down Right	Sağa Aşağı Çapraz
+Diagonal Stripe	Çapraz Çizgi
+Diagonal Up Border	Yukarı Çapraz Kenarlık
+Diagonal Up Right	Sağa Yukarı Çapraz
+Diagonal brick	Çapraz tuğla
+Diagonal cross	Çapraz çarpı
+Diagram	Diyagram
+Diagram Design	Diyagram Tasarımı
+Diagram Styles	Diyagram Stilleri
+Diagram items	Diyagram öğeleri
+Diagram text	Diyagram metni
+Diamond	Elmas
+Diamond In	Elmas İçine
+Diamond Out	Elmas Dışına
+Diamonds From Bottom	Alttan Elmaslar
+Diamonds From Left	Soldan Elmaslar
+Diamonds From Right	Sağdan Elmaslar
+Diamonds From Top	Üstten Elmaslar
+Dictionary: {name}	Sözlük: {name}
+Direction	Yön
+Disappear	Kaybolma
+Discard Recovered Presentations	Kurtarılan Sunumları Sil
+Display	Görüntüle
+Display drawing guides on screen	Çizim kılavuzlarını ekranda göster
+Display grid on screen	Izgarayı ekranda göster
+Display theme	Görüntüleme teması
+Display theme:	Görüntüleme teması:
+Dissolve	Çözülme
+Dissolve In	İçine Çözülme
+Dissolve Out	Dışına Çözülme
+Distance	Uzaklık
+Distance from ground	Zeminden uzaklık
+Distribute	Dağıt
+Distribute Columns	Sütunları Eşit Dağıt
+Distribute Horizontally	Yatay Olarak Dağıt
+Distribute Rows	Satırları Eşit Dağıt
+Distribute Vertically	Dikey Olarak Dağıt
+Distributed	Dağıtılmış
+Division Sign	Bölme İşareti
+Divot	Çim Parçası
+Dk edge	Koyu kenar
+Do not Autofit	Otomatik Sığdırma
+Do not check spelling or grammar	Yazım ve dil bilgisini denetleme
+Do you want to save the changes you made to {what}?	{what} üzerinde yaptığınız değişiklikleri kaydetmek istiyor musunuz?
+Do you want to save the changes you made to “{name}”?	“{name}”de yaptığınız değişiklikleri kaydetmek istiyor musunuz?
+Document	Belge
+Dodecagon	On ikigen
+Don't Save	Kaydetme
+Don't show on title slide	Başlık slaytında gösterme
+Done	Bitti
+Donut	Halka
+Doors	Kapılar
+Dot	Nokta
+Dotted	Noktalı
+Dotted diamond	Noktalı elmas
+Dotted grid	Noktalı ızgara
+Double	Çift
+Double Brace	Çift Parantez
+Double Bracket	Çift Köşeli Parantez
+Double Frame, Black	Çift Çerçeve, Siyah
+Double Left	Çift Sol
+Double Right	Çift Sağ
+Double Wave	Çift Dalga
+Double Wave 1	Çift Dalga 1
+Doughnut	Halka
+Down	Aşağı
+Download	İndir
+Download the file	Dosyayı indir
+Downward diagonal	Aşağı çapraz
+Drape	Perde
+Draw	Çiz
+Draw Table	Tablo Çiz
+Drop Shadow Rectangle	Düşen Gölgeli Dikdörtgen
+Duplicate	Çoğalt
+Duplicate Selected Slides	Seçili Slaytları Çoğalt
+Duplicate Slide	Slaytı Çoğalt
+Duration	Süre
+Duration handle {n}	Süre tutamacı {n}
+Duration:	Süre:
+Dusk	Alacakaranlık
+Dynamic Content	Dinamik İçerik
+E-mail (96 ppi): minimise document size for sharing	E-posta (96 ppi): paylaşım için belge boyutunu en aza indir
+Each row is a series	Her satır bir seridir
+Edit	Düzenle
+Edit\nData	Verileri\nDüzenle
+Edit\nShape	Şekli\nDüzenle
+Edit Alt Text…	Alternatif Metni Düzenle…
+Edit Data	Verileri Düzenle
+Edit Diagram Text	Diyagram Metnini Düzenle
+Edit Header & Footer	Üstbilgi ve Altbilgiyi Düzenle
+Edit Photo Album…	Fotoğraf Albümünü Düzenle…
+Edit Points	Noktaları Düzenle
+Edit Text	Metni Düzenle
+Edit the data: first row = series names, first column = categories.	Verileri düzenleyin: ilk satır = seri adları, ilk sütun = kategoriler.
+Editing	Düzenleme
+Effect\nOptions	Efekt\nSeçenekleri
+Effect Options	Efekt Seçenekleri
+Effects	Efektler
+Email Address	E-posta Adresi
+Email address:	E-posta adresi:
+Ember	Kor
+Emphasis	Vurgu
+End	Bitiş
+End\nReview	Gözden Geçirmeyi\nBitir
+End Review	Gözden Geçirmeyi Bitir
+End Show	Gösteriyi Bitir
+End arrow	Bitiş oku
+End of slide show	Slayt gösterisinin sonu
+End of slide show, click to exit.	Slayt gösterisinin sonu, çıkmak için tıklayın.
+End size	Bitiş boyutu
+End trim (s):	Bitiş kırpma (sn):
+English	İngilizce
+English (Australia)	İngilizce (Avustralya)
+English (Canada)	İngilizce (Kanada)
+English (United Kingdom)	İngilizce (Birleşik Krallık)
+English (United States)	İngilizce (Amerika Birleşik Devletleri)
+Enter	Enter
+Enter a scheme name.	Bir şema adı girin.
+Enter a zoom percent	Bir yakınlaştırma yüzdesi girin
+Entrance	Giriş
+Equals	Eşittir
+Equation	Denklem
+Equation Shapes	Denklem Şekilleri
+Erase	Sil
+Eraser	Silgi
+Escape	Esc
+Exactly	Tam
+Exciting	Heyecanlı
+Exit	Çıkış
+Exit Edit Points	Noktaları Düzenlemeden Çık
+Expand	Genişlet
+Explosion: 14 Points	Patlama: 14 Köşe
+Explosion: 8 Points	Patlama: 8 Köşe
+Export	Dışa Aktar
+Export the presentation as:	Sunumu şu biçimde dışa aktar:
+Exported {path}	{path} dışa aktarıldı
+Export…	Dışa Aktar…
+Extra Large (1920 px wide)	Çok Büyük (1920 px genişlik)
+Eyedropper	Damlalık
+Eyedropper: click the slide (Esc cancels)	Damlalık: slayda tıklayın (Esc iptal eder)
+Facet	Faset
+Fade	Solma
+Fade Down	Aşağı Solma
+Fade Left	Sola Solma
+Fade Right	Sağa Solma
+Fade Up	Yukarı Solma
+Fade in (s):	Belirme süresi (sn):
+Fade out (s):	Kaybolma süresi (sn):
+Fall Over	Devrilme
+Ferris Wheel	Dönme dolap
+File	Dosya
+File (Alt+F)	Dosya (Alt+F)
+File › {page} needs an open presentation	Dosya › {page} açık bir sunum gerektirir
+Files	Dosyalar
+Fill	Dolgu
+Fill & Line	Dolgu ve Çizgi
+Fill Color	Dolgu Rengi
+Filled Radar	Dolgulu Radar
+Film Grain	Film Tanesi
+Find	Bul
+Find Next	Sonrakini Bul
+Find and Replace	Bul ve Değiştir
+Find what could be hard to read before you share it.	Paylaşmadan önce okunması zor olabilecek yerleri bulun.
+Find what:	Bul:
+Find whole words only	Yalnızca tam sözcükleri bul
+Find…	Bul…
+First	İlk
+First Column	İlk Sütun
+First Slide	İlk Slayt
+First line	İlk satır
+First {n} slides	İlk {n} slayt
+Fit	Sığdır
+Fit slide to current window	Slaytı geçerli pencereye sığdır
+Fit to\nWindow	Pencereye\nSığdır
+Fit to Window	Pencereye Sığdır
+Fit to slide	Slayta sığdır
+Flag	Bayrak
+Flash	Flaş
+Flat	Düz
+Flip	Çevir
+Flip Horizontal	Yatay Çevir
+Flip Vertical	Dikey Çevir
+Float In	İçine Süzülme
+Float Out	Dışına Süzülme
+Flood	Sel
+Flowchart	Akış Şeması
+Flowchart: Alternate Process	Akış Şeması: Alternatif İşlem
+Flowchart: Card	Akış Şeması: Kart
+Flowchart: Collate	Akış Şeması: Harmanla
+Flowchart: Connector	Akış Şeması: Bağlayıcı
+Flowchart: Data	Akış Şeması: Veri
+Flowchart: Decision	Akış Şeması: Karar
+Flowchart: Delay	Akış Şeması: Gecikme
+Flowchart: Direct Access Storage	Akış Şeması: Doğrudan Erişimli Depolama
+Flowchart: Display	Akış Şeması: Görüntüleme
+Flowchart: Document	Akış Şeması: Belge
+Flowchart: Extract	Akış Şeması: Ayıkla
+Flowchart: Internal Storage	Akış Şeması: Dahili Depolama
+Flowchart: Magnetic Disk	Akış Şeması: Manyetik Disk
+Flowchart: Manual Input	Akış Şeması: Elle Giriş
+Flowchart: Manual Operation	Akış Şeması: Elle İşlem
+Flowchart: Merge	Akış Şeması: Birleştir
+Flowchart: Multidocument	Akış Şeması: Çoklu Belge
+Flowchart: Off-page Connector	Akış Şeması: Sayfa Dışı Bağlayıcı
+Flowchart: Offline Storage	Akış Şeması: Çevrimdışı Depolama
+Flowchart: Or	Akış Şeması: Veya
+Flowchart: Predefined Process	Akış Şeması: Önceden Tanımlı İşlem
+Flowchart: Preparation	Akış Şeması: Hazırlık
+Flowchart: Process	Akış Şeması: İşlem
+Flowchart: Punched Tape	Akış Şeması: Delikli Bant
+Flowchart: Sequential Access Storage	Akış Şeması: Sıralı Erişimli Depolama
+Flowchart: Sort	Akış Şeması: Sırala
+Flowchart: Stored Data	Akış Şeması: Depolanan Veri
+Flowchart: Summing Junction	Akış Şeması: Toplama Noktası
+Flowchart: Terminator	Akış Şeması: Sonlandırıcı
+Fly In	Uçarak Gelme
+Fly Out	Uçarak Gitme
+Fly Through	Uçarak Geçme
+Folded Corner	Katlanmış Köşe
+Folder	Klasör
+Follow Path	Yolu İzle
+Follow the layout	Düzeni izle
+Followed Hyperlink	Ziyaret Edilen Köprü
+Font	Yazı tipi
+Font Color	Yazı Tipi Rengi
+Font Size	Yazı Tipi Boyutu
+Font name	Yazı tipi adı
+Font size	Yazı tipi boyutu
+Font size must be a number	Yazı tipi boyutu bir sayı olmalıdır
+Fonts	Yazı tipleri
+Fonts in Presentation	Sunumdaki Yazı Tipleri
+Font…	Yazı Tipi…
+Football	Amerikan futbolu topu
+Footer	Altbilgi
+Footers	Altbilgiler
+For rectangles and rounded rectangles	Dikdörtgen ve köşeleri yuvarlatılmış dikdörtgenler için
+Foreground	Ön plan
+Forest	Orman
+Format	Biçim
+Format\nBackground	Arka Planı\nBiçimlendir
+Format\nPane	Biçim\nBölmesi
+Format Background	Arka Planı Biçimlendir
+Format Background…	Arka Planı Biçimlendir…
+Format Painter	Biçim Fırçası
+Format Painter (double-click to keep it on)	Biçim Boyacısı (açık tutmak için çift tıklayın)
+Format Shape	Şekli Biçimlendir
+Format Shape…	Şekli Biçimlendir…
+Formatting State	Biçimlendirme Durumu
+Forward 0.25 seconds	0,25 saniye ileri
+Fracture	Kırılma
+Frame	Çerçeve
+Frame Slides	Slayt Çerçevesi
+Frame shape	Çerçeve şekli
+Framed picture beside the title	Başlığın yanında çerçeveli resim
+Freeform	Serbest Biçim
+Freeform: Scribble	Serbest Biçim: Karalama
+Freeform: Shape	Serbest Biçim: Şekil
+Freezing	Dondurma
+French (France)	Fransızca (Fransa)
+Friendly	Dostça
+From	Başlangıç
+From\nBeginning	Baştan\nBaşlat
+From\nCurrent Slide	Geçerli\nSlayttan
+From 	Başlangıç
+From Bottom	Alttan
+From Bottom-Left	Sol Alttan
+From Bottom-Right	Sağ Alttan
+From Left	Soldan
+From Right	Sağdan
+From Spreadsheet…	Çalışma Sayfasından…
+From Top	Üstten
+From Top-Left	Sol Üstten
+From Top-Right	Sağ Üstten
+From bottom left	Sol alttan
+From bottom right	Sağ alttan
+From center	Ortadan
+From slide:	Slayttan:
+From the top-left corner of the slide	Slaytın sol üst köşesinden
+From top left	Sol üstten
+From top right	Sağ üstten
+Full	Tam
+Full Page Slides	Tam Sayfa Slaytlar
+Full-bleed picture, title on a band	Kenardan kenara resim, bant üzerinde başlık
+Funnel	Huni
+GIF encoding failed: {e}	GIF kodlaması başarısız oldu: {e}
+Gallery	Galeri
+Gazette	Gazete
+Gear	Dişli
+Gear: 6 Teeth	Dişli: 6 Diş
+Gear: 9 Teeth	Dişli: 9 Diş
+Geometric	Geometrik
+German (Germany)	Almanca (Almanya)
+Get Text	Metni Al
+Glitter	Parıltı
+Globe	Küre
+Glow	Parlama
+Glow Edges	Parlayan Kenarlar
+Go to	Git
+Go to Slide	Slayta Git
+Go to slide {n}	{n}. slayda git
+Gradient Range - Accent 1	Degrade Aralığı - Vurgu 1
+Gradient Range - Accent 2	Degrade Aralığı - Vurgu 2
+Gradient Range - Accent 3	Degrade Aralığı - Vurgu 3
+Gradient Range - Accent 4	Degrade Aralığı - Vurgu 4
+Gradient Range - Accent 5	Degrade Aralığı - Vurgu 5
+Gradient Range - Accent 6	Degrade Aralığı - Vurgu 6
+Gradient bar	Degrade çubuğu
+Gradient fill	Degrade dolgu
+Gradient stop {n}	Degrade durağı {n}
+Gradient stops	Degrade durakları
+Gradient…	Degrade…
+Grayscale	Gri tonlama
+Greek	Yunanca
+Green	Yeşil
+Grid\nOptions	Izgara\nSeçenekleri
+Grid Matrix	Izgara Matrisi
+Grid Options	Izgara Seçenekleri
+Grid Options…	Izgara Seçenekleri…
+Grid and Guides	Izgara ve Kılavuzlar
+Grid spacing	Izgara aralığı
+Gridlines	Kılavuz Çizgileri
+Group	Grupla
+Group Objects	Nesneleri Grupla
+Grow & Turn	Büyüt ve Döndür
+Grow/Shrink	Büyüt/Küçült
+Guides	Kılavuzlar
+HD (330 ppi): good quality for high-definition displays	HD (330 ppi): yüksek çözünürlüklü ekranlar için iyi kalite
+Half	Yarım
+Half Circle Organization Chart	Yarım Daire Organizasyon Şeması
+Half Frame	Yarım Çerçeve
+Hand	El
+Handout\nMaster	Dağıtım Belgesi\nAsıl Sayfası
+Handout Master	Dağıtım Belgesi Asıl Sayfası
+Handout Placeholders	Dağıtım Belgesi Yer Tutucuları
+Handouts (1 slide per page)	Dağıtım Belgeleri (sayfa başına 1 slayt)
+Handouts (2 slides per page)	Dağıtım Belgeleri (sayfa başına 2 slayt)
+Handouts (3 slides per page)	Dağıtım Belgeleri (sayfa başına 3 slayt)
+Handouts (4 slides per page)	Dağıtım Belgeleri (sayfa başına 4 slayt)
+Handouts (6 slides per page)	Dağıtım Belgeleri (sayfa başına 6 slayt)
+Handouts (9 slides per page)	Dağıtım Belgeleri (sayfa başına 9 slayt)
+Hanging	Asılı
+Harbor	Liman
+Hard edge	Sert kenar
+Hard-to-read text contrast (	Okunması zor metin kontrastı (
+Hard-to-read text contrast ({ratio}:1)	Okunması zor metin kontrastı ({ratio}:1)
+Harsh	Sert
+Header	Üstbilgi
+Header &\nFooter	Üstbilgi ve\nAltbilgi
+Header Row	Başlık Satırı
+Header and Footer	Üstbilgi ve Altbilgi
+Header and Footer…	Üstbilgi ve Altbilgi…
+Heading and body fonts for this presentation.	Bu sunumun başlık ve gövde yazı tipleri.
+Heading font	Başlık yazı tipi
+Heading sample  {font}	Başlık örneği  {font}
+Heading:	Başlık:
+Heart	Kalp
+Heartbeat	Kalp atışı
+Heavy	Kalın
+Height	Yükseklik
+Height (in):	Yükseklik (inç):
+Height ({abbr}):	Yükseklik ({abbr}):
+Height:	Yükseklik:
+Help	Yardım
+Heptagon	Yedigen
+Hexagon	Altıgen
+Hexagons From Bottom	Alttan Altıgenler
+Hexagons From Left	Soldan Altıgenler
+Hexagons From Right	Sağdan Altıgenler
+Hexagons From Top	Üstten Altıgenler
+Hidden	Gizli
+Hidden slides	Gizli slaytlar
+Hide	Gizle
+Hide\nSlide	Slaytı\nGizle
+Hide All	Tümünü Gizle
+Hide Background Graphics	Arka Plan Grafiklerini Gizle
+Hide During Show	Gösteri Sırasında Gizle
+Hide Slide	Slaytı Gizle
+Hide background graphics	Arka plan grafiklerini gizle
+Hierarchy	Hiyerarşi
+High	Yüksek
+Highlight click	Tıklamayı vurgula
+Highlighter	Vurgulayıcı
+Histogram	Histogram
+Home	Giriş
+Honeycomb	Petek
+Horizontal (in):	Yatay (inç):
+Horizontal Bullet List	Yatay Madde İşaretli Liste
+Horizontal Figure 8	Yatay Sekiz
+Horizontal Hierarchy	Yatay Hiyerarşi
+Horizontal In	Yataya İçine
+Horizontal Out	Yataya Dışına
+Horizontal Picture List	Yatay Resim Listesi
+Horizontal brick	Yatay tuğla
+Hourglass	Kum saati
+How would you describe this object and its context to someone who is blind or has low vision?	Görme engelli veya az gören birine bu nesneyi ve bağlamını nasıl anlatırsınız?
+Humanist	Hümanist
+Hyperlink	Köprü
+Hyperlink to:	Köprü hedefi:
+Icon Gallery	Simge Galerisi
+Icons	Simgeler
+Idea	Fikir
+Ignore All	Tümünü Yoksay
+In	İçine
+In with Bounce	Zıplayarak İçine
+Inches	İnç
+Include hidden slides	Gizli slaytları dahil et
+Includes work by other open-source authors (see NOTICE).	Diğer açık kaynak yazarlarının çalışmalarını içerir (NOTICE'a bakın).
+Increase Font Size	Yazı Tipi Boyutunu Büyüt
+Increase List Level	Liste Düzeyini Artır
+Increase {label}	{label} Artır
+Indent after text must be a number of inches	Metinden sonra girinti inç cinsinden bir sayı olmalıdır
+Indent before text must be a number of inches	Metinden önce girinti inç cinsinden bir sayı olmalıdır
+Indentation	Girintileme
+Inflate	Şişir
+Inflate Bottom	Alttan Büyüt
+Inflate Top	Üstten Büyüt
+Info	Bilgi
+Ink to\nMath	Mürekkebi\nMatematiğe Dönüştür
+Ink to\nShape	Mürekkebi\nŞekle Dönüştür
+Ink to\nText	Mürekkebi\nMetne
+Ink to Math (coming soon)	Mürekkebi Matematiğe (yakında)
+Ink to Shape	Mürekkepten Şekle
+Ink to Shape: turn drawn lines, rectangles, ovals and triangles into shapes	Mürekkebi Şekle: çizilen çizgileri, dikdörtgenleri, elipsleri ve üçgenleri şekillere dönüştürür
+Ink to Text (coming soon)	Mürekkebi Metne (yakında)
+Inner	İç
+Inner shadow	İç gölge
+Insert	Ekle
+Insert\nAbove	Üste\nEkle
+Insert\nBelow	Aşağıya\nEkle
+Insert\nLayout	Düzen\nEkle
+Insert\nLeft	Sola\nEkle
+Insert\nPlaceholder	Yer Tutucu\nEkle
+Insert\nRight	Sağa\nEkle
+Insert Above	Üste Ekle
+Insert Below	Alta Ekle
+Insert Hyperlink	Köprü Ekle
+Insert Layout	Düzen Ekle
+Insert Left	Sola Ekle
+Insert Picture	Resim Ekle
+Insert Picture in Diagram	Diyagrama Resim Ekle
+Insert Picture in Diagram…	Diyagrama Resim Ekle…
+Insert Placeholder	Yer Tutucu Ekle
+Insert Right	Sağa Ekle
+Insert Synonym	Eşanlamlı Ekle
+Insert Table	Tablo Ekle
+Insert Table…	Tablo Ekle…
+Insert picture from file…	Dosyadan resim ekle…
+Insert slides from {name} after the current slide:	{name} dosyasındaki slaytları geçerli slayttan sonra ekle:
+Inserted {n} slides	{n} slayt eklendi
+Insert…	Ekle…
+Inset	İç Boşluk
+Inside Borders	İç Kenarlıklar
+Inside Horizontal Border	İç Yatay Kenarlık
+Inside Vertical Border	İç Dikey Kenarlık
+Inspect Shape	Şekli Denetle
+Inspect Slide	Slaytı Denetle
+Inspect Slide Actions	Slayt Eylemlerini Denetle
+Intense Effect	Yoğun Efekt
+Interface language	Arayüz dili
+Interface language:	Arayüz dili:
+Interface size	Arayüz boyutu
+Interface size:	Arabirim boyutu:
+Inverted Chevron	Ters Şevron
+Inverted Pyramid	Ters Piramit
+Inverted Triangle	Ters Üçgen
+Isometric bottom down	İzometrik alt aşağı
+Isometric bottom up	İzometrik alt yukarı
+Isometric left down	İzometrik sol aşağı
+Isometric left up	İzometrik sol yukarı
+Isometric right down	İzometrik sağ aşağı
+Isometric right up	İzometrik sağ yukarı
+Isometric top down	İzometrik üst aşağı
+Isometric top up	İzometrik üst yukarı
+Isosceles Triangle	İkizkenar Üçgen
+It was opened as a repaired copy; save it under a new name to keep the original file.	Onarılmış bir kopya olarak açıldı; özgün dosyayı korumak için yeni bir adla kaydedin.
+Italian (Italy)	İtalyanca (İtalya)
+Italic	İtalik
+JPEG image (current slide)	JPEG resmi (geçerli slayt)
+Japanese	Japonca
+Join type	Birleşim türü
+Justify	İki Yana Yasla
+Justify low	Düşük İki Yana Yasla
+Keep Mouse Cursor Visible	Fare imlecini görünür tut
+Keep Source Formatting	Kaynak Biçimlendirmeyi Koru
+Keep Text Only	Yalnızca Metni Koru
+Keep mouse cursor visible	Fare imlecini görünür tut
+Keep source formatting	Kaynak biçimlendirmeyi koru
+Keeps the layout, fonts and pictures	Düzeni, yazı tiplerini ve resimleri korur
+Key	Anahtar
+Keyboard Shortcuts	Klavye Kısayolları
+Keyboard shortcuts	Klavye kısayolları
+L-Shape	L Şekli
+Landscape	Yatay
+Landscape Orientation	Yatay Yönlendirme
+Language	Dil
+Language for All Text	Tüm Metin için Dil
+Language:	Dil:
+Large	Büyük
+Large (1280 px wide)	Büyük (1280 px genişlik)
+Large checkerboard	Büyük dama tahtası
+Large confetti	Büyük konfeti
+Large grid	Büyük ızgara
+Last	Son
+Last Column	Son Sütun
+Last Slide	Son Slayt
+Last Slide Viewed	Son Görüntülenen Slayt
+Layout	Düzen
+Layout Placeholders	Düzen Yer Tutucuları
+Layouts	Düzenler
+Learn\nMore	Daha Fazla\nBilgi
+Leave the slide background out: only what is on the slide is drawn	Slayt arka planını dışarıda bırakın: yalnızca slayttaki içerik çizilir
+Ledger Paper (11x17 in)	Defter Kağıdı (11x17 inç)
+Left	Sol
+Left Border	Sol Kenarlık
+Left Brace	Sol Süslü Parantez
+Left Bracket	Sol Köşeli Parantez
+Left Down	Sola Aşağı
+Left Tab	Sol Sekme
+Left Up	Sola Yukarı
+Legacy wireframe	Eski tel kafes
+Less Brightness	Daha Az Parlaklık
+Less Contrast	Daha Az Kontrast
+Letter	Letter
+Letter (8.5 × 11 in)	Letter (8,5 × 11 inç)
+Letter Paper (8.5x11 in)	Letter Kağıt (8,5x11 inç)
+Licence: MIT OR Apache-2.0	Lisans: MIT VEYA Apache-2.0
+Lift	Kaldırma
+Light	Açık
+Light Blue	Açık Mavi
+Light Green	Açık Yeşil
+Light Style 1	Açık Stil 1
+Light Style 2	Açık Stil 2
+Light downward diagonal	Açık aşağı çapraz
+Light horizontal	Açık yatay
+Light upward diagonal	Açık yukarı çapraz
+Light vertical	Açık dikey
+Lighten	Açıklaştır
+Lighter 10%	%10 daha açık
+Lighter 15%	%15 daha açık
+Lighter 25%	%25 daha açık
+Lighter 35%	%35 daha açık
+Lighter 40%	%40 daha açık
+Lighter 5%	%5 daha açık
+Lighter 50%	%50 daha açık
+Lighter 60%	%60 daha açık
+Lighter 75%	%75 daha açık
+Lighter 80%	%80 daha açık
+Lighter 90%	%90 daha açık
+Lighting	Aydınlatma
+Lightning Bolt	Şimşek
+Line	Çizgi
+Line Color	Çizgi Rengi
+Line Drawing	Çizgi Çizim
+Line Spacing	Satır Aralığı
+Line Spacing Options…	Satır Aralığı Seçenekleri…
+Line spacing	Satır aralığı
+Line spacing must be a number	Satır aralığı bir sayı olmalıdır
+Line with Markers	İşaretçili Çizgi
+Line: Rising	Çizgi: Yükselen
+Linear	Doğrusal
+Linear Venn	Doğrusal Venn
+Lines	Çizgiler
+Link	Bağlantı
+Link…	Bağlantı…
+List	Liste
+List Commands	Liste Komutları
+List Printers	Yazıcıları Listele
+List Slides to Reuse	Yeniden Kullanılacak Slaytları Listele
+Location	Konum
+Lock	Kilitle
+Lock aspect ratio	En boy oranını kilitle
+Long Dash	Uzun Çizgi
+Long Dash Dot	Uzun Çizgi Nokta
+Look up	Ara
+Looking for printers…	Yazıcılar aranıyor…
+Loop Until Next Sound	Sonraki Sese Kadar Döngüle
+Loop continuously until 'Esc'	'Esc'e basılana kadar sürekli döngüle
+Loop de Loop	Döngü
+Loop forever	Sonsuz döngü
+Loop until Stopped	Durdurulana kadar döngüle
+Loops	Döngüler
+Loose	Gevşek
+Low	Düşük
+Lámina can't export “{format}”	Lámina “{format}” biçimine aktaramıyor
+Lámina can't find “{text}”.	Lámina “{text}” metnini bulamıyor.
+Lámina prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	Lámina PDF üzerinden yazdırır: indirilir ve tarayıcınızdan veya PDF görüntüleyicinizden yazdırmaya hazır olur.
+Lámina prints through a PDF: it opens in your PDF viewer, where you choose the printer.	Lámina PDF üzerinden yazdırır: PDF görüntüleyicinizde açılır ve yazıcıyı orada seçersiniz.
+Mail	Posta
+Main menu	Ana menü
+Map	Harita
+Margins (pt)	Kenar boşlukları (pt)
+Mark all text in the presentation as:	Sunumdaki tüm metni şu şekilde işaretle:
+Mark as decorative	Dekoratif olarak işaretle
+Mark selected text as:	Seçili metni şu olarak işaretle:
+Marks	İşaretler
+Match case	Büyük/küçük harf eşleşsin
+Match {n} of {total} on slide {slide}{where_}.	{total} eşleşmeden {n}. eşleşme slayt {slide}{where_}.
+Math	Matematik
+Matrix	Matris
+Matte	Mat
+Maximize	Büyüt
+Maximize content (else ensure fit)	İçeriği büyüt (aksi halde sığdığından emin ol)
+Meadow	Çayır
+Measurement units	Ölçü birimleri
+Measurement units:	Ölçü birimleri:
+Media	Medya
+Media Info	Medya Bilgisi
+Media control	Medya denetimi
+Media position	Medya konumu
+Medium	Orta
+Medium (960 px wide)	Orta (960 px genişlik)
+Medium Style 2	Orta Stil 2
+Medium Style 4	Orta Stil 4
+Megaphone	Megafon
+Mention	Bahset
+Merge\nCells	Hücreleri\nBirleştir
+Merge\nShapes	Şekilleri\nBirleştir
+Merge Cells	Hücreleri Birleştir
+Merge Shapes	Şekilleri Birleştir
+Message	İleti
+Metal Frame	Metal Çerçeve
+Metal Oval	Metal Oval
+Metal Rounded Rectangle	Metal Yuvarlatılmış Dikdörtgen
+Middle	Orta
+Minimize	Küçült
+Minus	Eksi
+Minus Sign	Eksi İşareti
+Mirror	Ayna
+Mirror type	Ayna türü
+Missing alternative text	Alternatif metin eksik
+Missing slide title	Slayt başlığı eksik
+Miter	Gönye
+Moderate Frame, Black	Orta Çerçeve, Siyah
+Moderate Frame, White	Orta Çerçeve, Beyaz
+Month names are listed for English, Spanish, French, German, Italian and Portuguese. Other languages list the numeric date and 24-hour time.	Ay adları İngilizce, İspanyolca, Fransızca, Almanca, İtalyanca ve Portekizce için listelenir. Diğer dillerde sayısal tarih ve 24 saatlik saat gösterilir.
+Moon	Ay
+More Brightness	Daha Fazla Parlaklık
+More Colors… #	Diğer Renkler… #
+More Columns…	Diğer Sütunlar…
+More Contrast	Daha Fazla Kontrast
+More Picture Styles	Diğer Resim Stilleri
+More presentations	Diğer sunumlar
+More themes and templates	Diğer temalar ve şablonlar
+Morning	Sabah
+Morph	Morph
+Mosaic	Mozaik
+Motion	Hareket
+Motion Paths	Hareket Yolları
+Mouse Click	Fare Tıklaması
+Mouse Over	Fare Üzerine Gelme
+Move	Taşı
+Move Down	Aşağı Taşı
+Move Guide	Kılavuzu Taşı
+Move Handle	Tutamacı Taşı
+Move Insertion Point	Ekleme Noktasını Taşı
+Move Point	Noktayı Taşı
+Move Section	Bölümü Taşı
+Move Section Down	Bölümü Aşağı Taşı
+Move Section Up	Bölümü Yukarı Taşı
+Move Slide	Slaytı Taşı
+Move Up	Yukarı Taşı
+Multidirectional Cycle	Çok Yönlü Döngü
+Multiple	Çoklu
+Multiplication Sign	Çarpma İşareti
+Music	Müzik
+Mute	Sessize Al
+Name	Ad
+Name and Title Organization Chart	Ad ve Unvan Organizasyon Şeması
+Name:	Ad:
+Narrow	Dar
+Narrow horizontal	Dar yatay
+Narrow vertical	Dar dikey
+Nested Target	İç İçe Hedef
+Neutral	Nötr
+Neutron	Nötron
+New	Yeni
+New\nComment	Yeni\nYorum
+New\nSlide	Yeni\nSlayt
+New\nWindow	Yeni\nPencere
+New Comment	Yeni Yorum
+New Photo Album…	Yeni Fotoğraf Albümü…
+New Presentation	Yeni Sunum
+New Slide	Yeni Slayt
+New Slide (⇧⌘N)	Yeni Slayt (⇧⌘N)
+New Text Box	Yeni Metin Kutusu
+New Window	Yeni Pencere
+New Window needs a slide	Yeni pencere için bir slayt gerekir
+New Window needs an open presentation	Yeni pencere için açık bir sunum gerekir
+New show name:	Yeni gösteri adı:
+Next	Sonraki
+Next Comment	Sonraki Yorum
+Next Page	Sonraki Sayfa
+Next Slide	Sonraki Slayt
+Next Window	Sonraki Pencere
+Next ▶	İleri ▶
+No Border	Kenarlık Yok
+No Color	Renk Yok
+No Fill	Dolgu Yok
+No Glow	Parlama Yok
+No Outline	Anahat Yok
+No Recolor	Yeniden renklendirme yok
+No Reflection	Yansıma Yok
+No Shadow	Gölge Yok
+No Soft Edges	Yumuşak Kenar Yok
+No Style, No Grid	Stil yok, ızgara yok
+No Style, Table Grid	Stil yok, tablo ızgarası
+No Transform	Dönüşüm Yok
+No accessibility issues found. People with disabilities should not have difficulty reading this document.	Erişilebilirlik sorunu bulunmadı. Engelli kişilerin bu belgeyi okumakta zorluk yaşamaması gerekir.
+No comments.	Yorum yok.
+No differences left.	Kalan fark yok.
+No fill	Dolgu yok
+No glow	Parlama yok
+No icons match.	Eşleşen simge yok.
+No line	Çizgi yok
+No notes.	Not yok.
+No pictures yet	Henüz resim yok
+No presentation is open.	Açık sunum yok.
+No printer found: Lámina prints through a PDF, which opens in your PDF viewer.	Yazıcı bulunamadı: Lámina PDF üzerinden yazdırır; PDF, PDF görüntüleyicinizde açılır.
+No recent presentations match “{query}”.	“{query}” ile eşleşen yeni sunum yok.
+No shadow	Gölge yok
+No slides.	Slayt yok.
+No soft edges	Yumuşak kenar yok
+No sound: {err}	Ses yok: {err}
+No synonyms for "{word}".	"{word}" için eşanlamlı yok.
+No themes or templates match “{query}”.	“{query}” ile eşleşen tema veya şablon yok.
+No {lang} dictionary is installed, so only common misspellings are found. Put a Hunspell .aff/.dic pair in {folder}.	{lang} sözlüğü yüklü değil, bu nedenle yalnızca yaygın yazım hataları bulunur. Bir Hunspell .aff/.dic çiftini {folder} klasörüne koyun.
+Nocturne	Nocturne
+None	Yok
+Not Equal	Eşit değil
+Not a copy of this presentation: slides are matched by position.	Bu sunumun kopyası değil: slaytlar konuma göre eşleştirilir.
+Not saved yet	Henüz kaydedilmedi
+Notes	Notlar
+Notes\nMaster	Notlar\nAsıl Sayfası
+Notes\nPage	Notlar\nSayfası
+Notes Master	Notlar Asıl Sayfası
+Notes Page	Notlar Sayfası
+Notes Pages	Notlar Sayfaları
+Notes Placeholders	Notlar Yer Tutucuları
+Nothing to print: every slide in the range is hidden.	Yazdırılacak bir şey yok: aralıktaki tüm slaytlar gizli.
+Nudge	İnce ayar
+Number must be a whole number from 1 to 16	Sayı 1 ile 16 arasında bir tam sayı olmalıdır
+Number of columns:	Sütun sayısı:
+Number of rows:	Satır sayısı:
+Number:	Sayı:
+Numbered	Numaralı
+Numbering	Numaralandırma
+OK	Tamam
+Object Color	Nesne Rengi
+Objects	Nesneler
+Oblique bottom left	Eğik sol alt
+Oblique bottom right	Eğik sağ alt
+Oblique top left	Eğik sol üst
+Oblique top right	Eğik sağ üst
+Ocean	Okyanus
+Octagon	Sekizgen
+Office Compatible	Office Uyumlu
+Offset X	Kaydırma X
+Offset Y	Kaydırma Y
+Offset bottom	Alt kaydırma
+Offset left	Sol kaydırma
+Offset of duplicates and pasted objects	Çoğaltılan ve yapıştırılan nesnelerin kayması
+Offset right	Sağ kaydırma
+Offset top	Üst kaydırma
+On Click	Tıklamada
+On Click of {name}	{name} tıklamada
+On Click of… (none)	Tıklamada… (yok)
+On Mouse Click	Fare Tıklamasında
+On-screen Show (16:10)	Ekran Gösterisi (16:10)
+Open	Aç
+Open Arrow	Açık ok
+Open Data	Verileri Aç
+Open Dialog	İletişim Kutusunu Aç
+Open Path	Açık yol
+Open Recovered Presentations	Kurtarılan Sunumları Aç
+Open a presentation from a folder (Ctrl+O)	Bir klasörden sunum aç (Ctrl+O)
+Open another window on this presentation	Bu sunum için başka bir pencere aç
+Open as PDF Instead	Bunun yerine PDF olarak aç
+Open file location	Dosya konumunu aç
+Opened the presentation as a PDF to print	Sunum yazdırmak için PDF olarak açıldı
+Opening {name}…	{name} açılıyor…
+Opens in PowerPoint and other presentation apps	PowerPoint ve diğer sunum uygulamalarında açılır
+Opens on any device with a PDF viewer	PDF görüntüleyicisi olan her cihazda açılır
+Open…	Aç…
+Options	Seçenekler
+Orange	Turuncu
+Orbit	Yörünge
+Order Objects	Nesneleri Sırala
+Ordinals (1st) with superscript	Üst simgeli sıra sayıları (1st)
+Organization Chart	Organizasyon Şeması
+Orientation	Yönlendirme
+Orientation:	Yönlendirme:
+Origami	Origami
+Orthographic front	Ortografik ön
+Other Sound…	Diğer Ses…
+Out	Dışarı
+Out with Bounce	Zıplayarak Dışarı
+Outer	Dış
+Outer shadow	Dış gölge
+Outline	Anahat
+Outline\nView	Anahat\nGörünümü
+Outline (*.txt)	Anahat (*.txt)
+Outline (.txt)	Anahat (.txt)
+Outline View	Anahat Görünümü
+Outline/RTF (*.rtf)	Anahat/RTF (*.rtf)
+Outline/RTF (.rtf)	Anahat/RTF (.rtf)
+Outlined diamond	Anahatlı elmas
+Outside Borders	Dış Kenarlıklar
+Oval	Oval
+Oval ends	Oval uçlar
+Overhead	Üstten
+PDF document (.pdf)	PDF belgesi (.pdf)
+PNG images (all slides)	PNG resimleri (tüm slaytlar)
+PNG images (current slide)	PNG resmi (geçerli slayt)
+Page Curl	Sayfa Kıvrımı
+Page Number	Sayfa Numarası
+Page Setup…	Sayfa Yapısı…
+PageDown	Page Down
+PageUp	Page Up
+Pan	Kaydır
+Pane	Bölme
+Paper	Kağıt
+Paper size	Kağıt boyutu
+Paragraph	Paragraf
+Paragraph…	Paragraf…
+Parallelogram	Paralelkenar
+Part of Nodalia	Nodalia'nın bir parçası
+Part of Nodalia. Open source under MIT OR Apache-2.0.	Nodalia'nın bir parçası. MIT VEYA Apache-2.0 kapsamında açık kaynak.
+Partial Circle	Kısmi Daire
+Particles In	Parçacıklar İçine
+Particles Out	Parçacıklar Dışına
+Pass pictures to insert.photoAlbum	Eklemek için resimleri insert.photoAlbum'a aktarın
+Paste	Yapıştır
+Paste (⌘V)	Yapıştır (⌘V)
+Paste Formatting	Biçimlendirmeyi Yapıştır
+Paste Special	Özel Yapıştır
+Paste Special…	Özel Yapıştır…
+Paste and Match Formatting	Yapıştır ve Hedef Biçimi Kullan
+Paste or type an outline. Unindented lines become slide titles; tab-indented lines become bullets.	Bir anahat yapıştırın veya yazın. Girintisiz satırlar slayt başlığı, sekmeyle girintili satırlar madde işareti olur.
+Path	Yol
+Pattern	Desen
+Pattern fill	Desen dolgu
+Pause	Duraklat
+Pause animated GIF	Animasyonlu GIF'i duraklat
+Peanut	Fıstık
+Peek In	İçine Bakarak
+Peek Out	Dışına Bakarak
+Peel Off	Soyulma
+Pen	Kalem
+Pen Color	Kalem Rengi
+Pen Style	Kalem Stili
+Pen Weight	Kalem Kalınlığı
+Pencil	Kurşun Kalem
+Pencil Grayscale	Kurşun Kalem Gri Tonlama
+Pentagon	Beşgen
+People	Kişiler
+Percent:	Yüzde:
+Perspective	Perspektif
+Perspective Shadow, White	Perspektif Gölge, Beyaz
+Perspective above	Üstten perspektif
+Perspective above left facing	Sola bakan üstten perspektif
+Perspective above right facing	Sağa bakan üstten perspektif
+Perspective below	Alttan perspektif
+Perspective contrasting left facing	Sola bakan karşıt perspektif
+Perspective contrasting right facing	Sağa bakan karşıt perspektif
+Perspective front	Ön perspektif
+Perspective heroic extreme left facing	Sola bakan aşırı kahramanca perspektif
+Perspective heroic extreme right facing	Sağa bakan aşırı kahramanca perspektif
+Perspective heroic left facing	Sola bakan kahramanca perspektif
+Perspective heroic right facing	Sağa bakan kahramanca perspektif
+Perspective left	Sol perspektif
+Perspective relaxed	Rahat perspektif
+Perspective relaxed moderately	Orta düzeyde rahat perspektif
+Perspective right	Sağ perspektif
+Perspective shadow	Perspektif gölge
+Phone	Telefon
+Photo\nAlbum	Fotoğraf\nAlbümü
+Photo Album	Fotoğraf Albümü
+Photo Album options	Fotoğraf albümü seçenekleri
+Photo Album…	Fotoğraf Albümü…
+Photocopy	Fotokopi
+Pick a design for this slide. Ideas are generated on your device.	Bu slayt için bir tasarım seçin. Fikirler cihazınızda oluşturulur.
+Pick a graphic; type one item per line.	Bir grafik seçin; her satıra bir öğe yazın.
+Picture	Resim
+Picture (PNG)	Resim (PNG)
+Picture Accent Process	Resimli Vurgu İşlemi
+Picture Border	Resim Kenarlığı
+Picture Caption List	Resim Başlıklı Liste
+Picture Format	Resim Biçimi
+Picture Style Gallery	Resim Stili Galerisi
+Picture Styles	Resim Stilleri
+Picture from File…	Dosyadan Resim…
+Picture layout	Resim düzeni
+Picture left, text right	Solda resim, sağda metin
+Picture or texture fill	Resim veya doku dolgusu
+Picture right, text left	Sağda resim, solda metin
+Picture source	Resim kaynağı
+Picture with Caption	Başlıklı Resim
+Pictures	Resimler
+Pictures are already at or below that resolution	Resimler zaten bu çözünürlükte veya daha düşük
+Pictures in album	Albümdeki resimler
+Pie	Pasta
+Pie chart	Pasta grafik
+Pin	Sabitle
+Pixels	Piksel
+Placeholder colour	Yer tutucu rengi
+Places	Konumlar
+Plaid	Ekose
+Plain	Düz
+Plan\nBuild\nLaunch	Planla\nOluştur\nBaşlat
+Plaque	Plaket
+Plastic	Plastik
+Play	Oynat
+Play Across Slides	Slaytlar Arası Oynat
+Play Full Screen	Tam Ekran Oynat
+Play Narrations	Anlatımları Oynat
+Play animated GIF	Animasyonlu GIF'i oynat
+Play from\nCurrent Slide	Geçerli\nSlayttan oynat
+Play from\nStart	Baştan\noynat
+Play from Current Slide	Geçerli Slayttan Oynat
+Play from Start	Baştan Oynat
+Play or pause media	Medyayı oynat veya duraklat
+Play the shape's media	Şeklin medyasını oynat
+Play this slide's animations on the canvas	Bu slaytın animasyonlarını tuvalde oynat
+Play this slide's transition	Bu slaytın geçişini oynat
+Play/Pause	Oynat/Duraklat
+Play/Pause GIF	GIF'i Oynat/Duraklat
+Playback	Oynatma
+Plus	Artı
+Plus In	Artı İçine
+Plus Out	Artı Dışına
+Plus Sign	Artı İşareti
+Point Type	Nokta Türü
+Points	Noktalar
+Polished	Cilalı
+Portrait	Dikey
+Portrait (9:16)	Dikey (9:16)
+Portrait Orientation	Dikey Yönlendirme
+Portuguese (Brazil)	Portekizce (Brezilya)
+Position	Konum
+Position Objects	Nesneleri Konumlandır
+Position and Size	Konum ve Boyut
+Post	Gönder
+Poster Frame	Poster karesi
+Powder	Toz
+PowerPoint Presentation (*.pptx)	PowerPoint Sunumu (*.pptx)
+PowerPoint Presentation (.pptx)	PowerPoint Sunumu (.pptx)
+Preferences	Tercihler
+Preferences…	Tercihler…
+Present	Sun
+Presentation	Sunum
+Presentations	Sunumlar
+Presentations and slide shows, in pure Rust.	Sunumlar ve slayt gösterileri, saf Rust ile.
+Presentations you open show up here. Use Open to browse for one.	Açtığınız sunumlar burada görünür. Bir sunum aramak için Aç'ı kullanın.
+Presented by a speaker (full screen)	Konuşmacı tarafından sunulan (tam ekran)
+Presenter	Sunucu
+Presenter\nView	Sunucu\nGörünümü
+Presenter View	Sunucu Görünümü
+Preserve	Koru
+Preset gradients	Hazır degradeler
+Presets	Hazır Ayarlar
+Prestige	Prestij
+Preview	Önizleme
+Preview Animations	Animasyonları Önizle
+Previewing animations	Animasyonlar önizleniyor
+Previous	Önceki
+Previous Comment	Önceki Yorum
+Previous Page	Önceki Sayfa
+Previous Slide	Önceki Slayt
+Print	Yazdır
+Print (220 ppi): excellent quality on most printers and screens	Yazdır (220 ppi): çoğu yazıcı ve ekranda mükemmel kalite
+Print All Slides	Tüm Slaytları Yazdır
+Print Current Slide	Geçerli Slaytı Yazdır
+Print Hidden Slides	Gizli Slaytları Yazdır
+Print layout	Yazdırma düzeni
+Print layout:	Yazdırma düzeni:
+Print on Both Sides (long edge)	Çift Taraflı Yazdır (uzun kenar)
+Print on Both Sides (short edge)	Çift Taraflı Yazdır (kısa kenar)
+Print on One Side	Tek Taraflı Yazdır
+Print range	Yazdırma aralığı
+Print them for your audience	İzleyicileriniz için yazdırın
+Print to Printer	Yazıcıya Yazdır
+Printer	Yazıcı
+Printer's Own Setting	Yazıcının Kendi Ayarı
+Print…	Yazdır…
+Process	Süreç
+Product Information	Ürün Bilgileri
+Program:	Program:
+Promote	Üst düzeye çıkar
+Proofing	Dil Denetimi
+Properties	Özellikler
+Pulse	Darbe
+Punctuation	Noktalama işaretleri
+Purple	Mor
+Push	İtme
+Put a picture in the selected node's picture placeholder	Seçili düğümün resim yer tutucusuna bir resim koyun
+Pyramid	Piramit
+Quarter Wedge	Çeyrek Kama
+Quick\nStyles	Hızlı\nStiller
+Quick Access Toolbar	Hızlı Erişim Araç Çubuğu
+Quick Styles	Hızlı Stiller
+Quit	Çık
+Radar	Radar
+Random	Rastgele
+Random Bars	Rastgele Çubuklar
+Range, such as A1:D9 (optional):	Aralık, ör. A1:D9 (isteğe bağlı):
+Reading\nView	Okuma\nGörünümü
+Reading View	Okuma Görünümü
+Reading the file: {n} s	Dosya okunuyor: {n} sn
+Recent	Son Kullanılanlar
+Recolor	Yeniden Renklendir
+Recolor Gallery	Yeniden Renklendirme Galerisi
+Record	Kayıt
+Recording narration needs audio capture (coming soon)	Anlatım kaydı için ses yakalama gerekir (yakında)
+Recover Unsaved Presentations	Kaydedilmemiş Sunumları Kurtar
+Recovered Presentations	Kurtarılan Sunumlar
+Rectangle	Dikdörtgen
+Rectangle: Diagonal Corners Rounded	Dikdörtgen: Çapraz Köşeleri Yuvarlatılmış
+Rectangle: Diagonal Corners Snipped	Dikdörtgen: Çapraz Köşeleri Kesilmiş
+Rectangle: Rounded Corners	Dikdörtgen: Yuvarlatılmış Köşeler
+Rectangle: Single Corner Rounded	Dikdörtgen: Tek Köşesi Yuvarlatılmış
+Rectangle: Single Corner Snipped	Dikdörtgen: Tek Köşesi Kesilmiş
+Rectangle: Top Corners One Rounded and One Snipped	Dikdörtgen: Üst Köşelerden Biri Yuvarlatılmış, Biri Kesilmiş
+Rectangle: Top Corners Rounded	Dikdörtgen: Üst Köşeleri Yuvarlatılmış
+Rectangle: Top Corners Snipped	Dikdörtgen: Üst Köşeleri Kesilmiş
+Rectangles	Dikdörtgenler
+Red	Kırmızı
+Red Pen	Kırmızı Kalem
+Redo	Yinele
+Reflected Bevel, White	Yansımalı Pah, Beyaz
+Reflected Rounded Rectangle	Yansımalı Yuvarlatılmış Dikdörtgen
+Reflection	Yansıma
+Refresh	Yenile
+Regroup	Yeniden Grupla
+Regular	Normal
+Regular Pentagon	Düzenli Beşgen
+Rehearse\nTimings	Zamanlamayı\nProva Et
+Reject	Reddet
+Reject All ({n})	Tümünü Reddet ({n})
+Reject Revision	Düzeltmeyi Reddet
+Relationship	İlişki
+Relaxed inset	Rahat iç boşluk
+Remove	Kaldır
+Remove\nBackground	Arka Planı\nKaldır
+Remove All Animations	Tüm Animasyonları Kaldır
+Remove All Sections	Tüm Bölümleri Kaldır
+Remove Animation	Animasyonu Kaldır
+Remove Background	Arka Planı Kaldır
+Remove Less (tighter)	Daha Az Kaldır (daha sıkı)
+Remove More (looser)	Daha Fazla Kaldır (daha gevşek)
+Remove Section	Bölümü Kaldır
+Remove Section & Slides	Bölümü ve Slaytları Kaldır
+Remove Shape	Şekli Kaldır
+Remove bullets and numbering	Madde işaretlerini ve numaralandırmayı kaldır
+Remove from Quick Access Toolbar	Hızlı Erişim Araç Çubuğundan Kaldır
+Remove from Recent	Son Kullanılanlardan Kaldır
+Remove stop	Durağı kaldır
+Remove the picture style	Resim stilini kaldır
+Rename	Yeniden Adlandır
+Rename Layout	Yerleşimi Yeniden Adlandır
+Rename Section	Bölümü Yeniden Adlandır
+Rename Section…	Bölümü Yeniden Adlandır…
+Rename Slide	Slaytı Yeniden Adlandır
+Render Slide	Slaytı İşle
+Reopen	Yeniden Aç
+Reorder Animation	Animasyon Sırasını Değiştir
+Reorder Objects	Nesneleri Yeniden Sırala
+Repeated word	Yinelenen sözcük
+Replace	Değiştir
+Replace All	Tümünü Değiştir
+Replace Font	Yazı Tipini Değiştir
+Replace Fonts	Yazı Tiplerini Değiştir
+Replace Fonts…	Yazı Tiplerini Değiştir…
+Replace fractions (1/2) with fraction characters (½)	Kesirleri (1/2) kesir karakterleriyle (½) değiştir
+Replace straight quotes with smart quotes	Düz tırnakları akıllı tırnaklarla değiştir
+Replace text as you type	Yazarken metni değiştir
+Replace with:	Şununla değiştir:
+Replace:	Değiştir:
+Replaced {n} occurrence(s).	{n} örnek değiştirildi.
+Replaced “{from}” with “{to}”.	“{from}” “{to}” ile değiştirildi.
+Replace…	Değiştir…
+Reply	Yanıtla
+Reply…	Yanıtla…
+Report a problem or suggest an idea	Sorun bildirin veya fikir önerin
+Rescan Installed Fonts	Yüklü Yazı Tiplerini Yeniden Tara
+Reset	Sıfırla
+Reset 3-D	3-B'yi Sıfırla
+Reset Background	Arka Planı Sıfırla
+Reset Crop	Kırpmayı Sıfırla
+Reset Effects	Efektleri Sıfırla
+Reset Picture	Resmi Sıfırla
+Reset Slide	Slaytı Sıfırla
+Reset Slide Background	Slayt Arka Planını Sıfırla
+Reset Style	Stili Sıfırla
+Reset to Defaults	Varsayılanlara Sıfırla
+Resize shape to fit text	Şekli metne göre yeniden boyutlandır
+Resolution	Çözünürlük
+Resolve	Çöz
+Resolve Thread	Konuyu Çöz
+Restore	Geri Yükle
+Resume	Devam Et
+Reuse Slides	Slaytları Yeniden Kullan
+Reuse Slides (Keep Source Formatting)…	Slaytları Yeniden Kullan (Kaynak Biçimi Koru)…
+Reuse Slides needs the desktop app	Slaytları yeniden kullanmak masaüstü uygulamasını gerektirir
+Reuse Slides…	Slaytları Yeniden Kullan…
+Reveal	Göster
+Revert	Geri Döndür
+Review	Gözden Geçir
+Revisions	Düzeltmeler
+Rewind after Playing	Oynatmadan Sonra Geri Sar
+Ribbon Tab	Şerit Sekmesi
+Ribbon: Curved and Tilted Down	Şerit: Eğri ve Aşağı Eğimli
+Ribbon: Curved and Tilted Up	Şerit: Eğri ve Yukarı Eğimli
+Ribbon: Left-Right Fold	Şerit: Sol-Sağ Katlama
+Ribbon: Tilted Down	Şerit: Aşağı Eğimli
+Ribbon: Tilted Up	Şerit: Yukarı Eğimli
+Riblet	Riblet
+Right	Sağ
+Right Border	Sağ Kenarlık
+Right Brace	Sağ Süslü Parantez
+Right Bracket	Sağ Köşeli Parantez
+Right Down	Sağa Aşağı
+Right Tab	Sağ Sekme
+Right Triangle	Dik Üçgen
+Right Up	Sağa Yukarı
+Right-click any ribbon button to add it.	Eklemek için herhangi bir şerit düğmesine sağ tıklayın.
+Right-to-Left Text Direction	Sağdan Sola Metin Yönü
+Ring Inside	Halka İçine
+Ring Outside	Halka Dışına
+Ripple	Dalgalanma
+Rise Up	Yukarı Yüksel
+Rotate	Döndür
+Rotate Left	Sola Döndür
+Rotate Left 90°	Sola 90° Döndür
+Rotate Right	Sağa Döndür
+Rotate Right 90°	Sağa 90° Döndür
+Rotate all text 270°	Tüm metni 270° döndür
+Rotate all text 90°	Tüm metni 90° döndür
+Rotate with shape	Şekille birlikte döndür
+Rotated, White	Döndürülmüş, Beyaz
+Rotation	Döndürme
+Rotation (°):	Döndürme (°):
+Rotation {rot}°, brightness {brightness}, contrast {contrast}	Döndürme {rot}°, parlaklık {brightness}, kontrast {contrast}
+Round	Yuvarlak
+Round Dot	Yuvarlak Nokta
+Rounded	Yuvarlatılmış
+Rounded Diagonal Corner, White	Yuvarlatılmış Çapraz Köşe, Beyaz
+Ruler	Cetvel
+Run program:	Programı çalıştır:
+S Curve 1	S Eğrisi 1
+S Curve 2	S Eğrisi 2
+Sample deck: Northern Lights	Örnek sunum: Kuzey Işıkları
+Sandstone	Kumtaşı
+Saturation	Doygunluk
+Saturation {n}%	Doygunluk %{n}
+Save	Kaydet
+Save As	Farklı Kaydet
+Save As…	Farklı Kaydet…
+Save AutoRecover Information	Otomatik Kurtarma Bilgilerini Kaydet
+Save AutoRecover information every	Otomatik Kurtarma bilgilerini şu sıklıkta kaydet
+Save as Template…	Şablon Olarak Kaydet…
+Save as type	Kayıt türü
+Save to Data	Veriye Kaydet
+Save to the page	Sayfaya kaydet
+Saved	Kaydedildi
+Saved {name}	{name} kaydedildi
+Saved {path}	{path} kaydedildi
+Saving a copy needs a file picker, which this window doesn't have.	Bir kopya kaydetmek için dosya seçici gerekir; bu pencerede yok.
+Scale Height	Yüksekliği Ölçekle
+Scale Width	Genişliği Ölçekle
+Scale X	X Ölçeği
+Scale Y	Y Ölçeği
+Scale height	Yükseklik ölçeği
+Scale height (%):	Yükseklik ölçeği (%):
+Scale width	Genişlik ölçeği
+Scale width (%):	Genişlik ölçeği (%):
+Scatter	Dağılım
+Scheme name	Şema adı
+ScreenTip:	Ekran İpucu:
+Screenshot	Ekran Görüntüsü
+Screenshot (not available yet)	Ekran görüntüsü (henüz kullanılamıyor)
+Scribble	Karalama
+Scroll ribbon left	Şeridi sola kaydır
+Scroll ribbon right	Şeridi sağa kaydır
+Scroll: Horizontal	Kaydırma: Yatay
+Scroll: Vertical	Kaydırma: Dikey
+Search	Ara
+Search commands	Komutları Ara
+Search commands  Ctrl+Shift+P	Komutları Ara  Ctrl+Shift+P
+Search commands  ⇧⌘P	Komutları Ara  ⇧⌘P
+Search commands…	Komutları Ara…
+Search for a file	Dosya ara
+Search for a word	Sözcük ara
+Search for themes and templates	Tema ve şablon ara
+Search icons	Simgelerde ara
+Search shortcuts	Kısayollarda ara
+Seconds per slide:	Slayt başına saniye:
+Seconds per slide: enter {min} to {max}	Slayt başına saniye: {min} ile {max} arasında girin
+Section	Bölüm
+Section Header	Bölüm Üstbilgisi
+Section Zoom	Bölüm Yakınlaştırma
+Seek	Konuma Git
+Segment Type	Parça Türü
+Segmented Cycle	Parçalı Döngü
+Segmented Pyramid	Parçalı Piramit
+Select	Seç
+Select All	Tümünü Seç
+Select All Text	Tüm Metni Seç
+Select Cells	Hücreleri Seç
+Select None	Hiçbirini Seçme
+Select Objects	Nesneleri Seç
+Select Paragraph	Paragraf Seç
+Select Slide Range	Slayt Aralığını Seç
+Select Slides	Slaytları Seç
+Select Text	Metin Seç
+Select Word	Sözcük Seç
+Select a Diagram graphic to edit its text.	Metnini düzenlemek için bir diyagram grafiği seçin.
+Select a chart first.	Önce bir grafik seçin.
+Select a picture to rotate it or change brightness and contrast	Döndürmek veya parlaklık ve kontrastı değiştirmek için bir resim seçin
+Select a shape to format it.	Biçimlendirmek için bir şekil seçin.
+Select a word on the slide, or type one above.	Slayttan bir sözcük seçin veya yukarıya yazın.
+Select an object on the slide and add an animation from the Animations tab.	Slayttan bir nesne seçin ve Animasyonlar sekmesinden bir animasyon ekleyin.
+Selected text	Seçili metin
+Selection	Seçim
+Selection\nPane	Seçim\nBölmesi
+Selection Pane…	Seçim Bölmesi…
+Send\nBackward	Geriye\nGönder
+Send Backward	Geriye Gönder
+Send to Back	En Arkaya Gönder
+Sent to the default printer	Varsayılan yazıcıya gönderildi
+Sent to {printer}	{printer} yazıcısına gönderildi
+Sentence case.	Cümle düzeni.
+Sepia	Sepya
+Set	Ayarla
+Set Text	Metni Ayarla
+Set Transparent Color	Saydam Rengi Ayarla
+Set Transparent Color: click the colour in the picture (Esc cancels)	Saydam Rengi Ayarla: resimdeki rengi tıklayın (Esc iptal eder)
+Set Up\nSlide Show	Slayt Gösterisini\nAyarla
+Set Up Show…	Gösteriyi Ayarla…
+Set Up Slide Show	Slayt Gösterisini Ayarla
+Set Up Slide Show…	Slayt Gösterisini Ayarla…
+Set Zoom	Yakınlaştırmayı Ayarla
+Set as Default Shape	Varsayılan Şekil Olarak Ayarla
+Settings	Ayarlar
+Several slides on each page of a PDF	PDF'in her sayfasında birkaç slayt
+Shading	Gölgelendirme
+Shadow	Gölge
+Shape	Şekil
+Shape\nStyles	Şekil\nStilleri
+Shape Effects	Şekil Efektleri
+Shape Fill	Şekil Dolgusu
+Shape Format	Şekil Biçimi
+Shape Gallery	Şekil Galerisi
+Shape Outline	Şekil Çizgisi
+Shape {n}	Şekil {n}
+Shapes	Şekiller
+Share	Paylaş
+Sheet (optional):	Sayfa (isteğe bağlı):
+Shingle	Kiremit
+Show	Göster
+Show\nComments	Yorumları\nGöster
+Show All	Tümünü Göster
+Show Media Controls	Medya Denetimlerini Göster
+Show Slide	Slaytı Göster
+Show smart guides	Akıllı kılavuzları göster
+Show the Start screen when Lámina starts	Lámina başladığında Başlangıç ekranını göster
+Show thumbnails of recent files	Son dosyaların küçük resimlerini göster
+Show type	Gösterim türü
+Show without animation	Animasyon olmadan göster
+Show without narration	Anlatım olmadan göster
+Show/Hide	Göster/Gizle
+Shred	Parçala
+Shrink & Turn	Küçült ve Döndür
+Shrink text on overflow	Taşmada metni küçült
+Sides	Kenarlar
+Simple Fill	Basit Dolgu
+Simple Frame, Black	Basit Çerçeve, Siyah
+Simple Frame, White	Basit Çerçeve, Beyaz
+Simple, white	Basit, beyaz
+Sine Wave	Sinüs Dalgası
+Single	Tek
+Single Left	Tek Sol
+Single Right	Tek Sağ
+Sink Down	Aşağı Batma
+Size	Boyut
+Size & Properties	Boyut ve Özellikler
+Size (% of text):	Boyut (metnin %'si):
+Size and Position	Boyut ve Konum
+Size and Position…	Boyut ve Konum…
+Size:	Boyut:
+Slant Down	Aşağı Eğim
+Slant Up	Yukarı Eğim
+Slate	Kayrak
+Slide	Slayt
+Slide\nMaster	Slayt\nAsıl Sayfası
+Slide\nNumber	Slayt\nNumarası
+Slide\nSize	Slayt\nBoyutu
+Slide\nSorter	Slayt\nSıralayıcı
+Slide Image	Slayt Görüntüsü
+Slide Master	Slayt Asıl Sayfası
+Slide Number	Slayt Numarası
+Slide Show	Slayt Gösterisi
+Slide Size	Slayt Boyutu
+Slide Sorter	Slayt Sıralayıcı
+Slide Zoom	Slayt Yakınlaştırma
+Slide background fill	Slayt arka plan dolgusu
+Slide inserted after {slide}	{slide} sonrasına slayt eklendi
+Slide number	Slayt numarası
+Slide text	Slayt metni
+Slide timings recorded.	Slayt zamanlamaları kaydedildi.
+Slide title	Slayt başlığı
+Slide {n}	Slayt {n}
+Slide {n} changed	Slayt {n} değiştirildi
+Slide {n} deleted	Slayt {n} silindi
+Slide {n} of {total}	{total} slayttan {n}. slayt
+Slide {n}: {issue}{name}	Slayt {n}: {issue}{name}
+Slide {n}: “{word}”	Slayt {n}: “{word}”
+Slide {slide}   Total {total}	Slayt {slide}   Toplam {total}
+Slides	Slaytlar
+Slides (e.g. 1,3,5):	Slaytlar (ör. 1,3,5):
+Slides Per\nPage: {n}	Sayfa Başına\nSlayt: {n}
+Slides from Outline	Anahattan Slaytlar
+Slides from Outline…	Anahattan Slaytlar…
+Slides per page	Sayfa başına slayt
+Slides sized for:	Slaytların boyutu:
+Slides:	Slaytlar:
+Slides: choose a range from 1 to {n}	Slaytlar: 1 ile {n} arasında bir aralık seçin
+Slide…	Slayt…
+Slope	Eğim
+Small	Küçük
+Small (640 px wide)	Küçük (640 px genişlik)
+Small caps	Küçük büyük harf
+Small checkerboard	Küçük dama tahtası
+Small confetti	Küçük konfeti
+Small grid	Küçük ızgara
+SmartArt Design	SmartArt Tasarımı
+Smiley Face	Gülen Yüz
+Smooth Corners	Pürüzsüz Köşeler
+Smooth Point	Pürüzsüz Nokta
+Smoothly	Yumuşakça
+Smoothly From Left	Soldan Yumuşakça
+Smoothly From Right	Sağdan Yumuşakça
+Snap	Yakalama
+Snap objects to grid	Nesneleri ızgaraya yakala
+Snap objects to other objects	Nesneleri diğer nesnelere yakala
+Snip Diagonal Corner, White	Çapraz Köşe Kesme, Beyaz
+Soft	Yumuşak
+Soft Edge Oval	Yumuşak Kenarlı Oval
+Soft Edge Rectangle	Yumuşak Kenarlı Dikdörtgen
+Soft Edges	Yumuşak Kenarlar
+Soft edge	Yumuşak kenar
+Soft round	Yumuşak yuvarlak
+Softmetal	Yumuşak Metal
+Solid	Düz
+Solid diamond	Dolu elmas
+Solid fill	Düz dolgu
+Solid line	Düz çizgi
+Sound	Ses
+Sound:	Ses:
+Source code	Kaynak kodu
+Source on GitHub	GitHub'daki kaynak
+Space	Boşluk
+Spacing	Aralık
+Spacing (in):	Aralık (inç):
+Spacing (pt):	Aralık (pt):
+Spacing after	Sonrası aralık
+Spacing after must be a number	Sonrası aralık bir sayı olmalıdır
+Spacing before	Öncesi aralık
+Spacing before must be a number	Öncesi aralık bir sayı olmalıdır
+Spacing must be from 0 to 22 inches	Aralık 0 ile 22 inç arasında olmalıdır
+Spanish (Mexico)	İspanyolca (Meksika)
+Spanish (Spain)	İspanyolca (İspanya)
+Special	Özel
+Special indent must be a number of inches	Özel girinti inç cinsinden bir sayı olmalıdır
+Specify the company	Şirketi belirtin
+Specify the subject	Konuyu belirtin
+Speech Bubble: Oval	Konuşma Balonu: Oval
+Speech Bubble: Rectangle	Konuşma Balonu: Dikdörtgen
+Speech Bubble: Rectangle with Corners Rounded	Konuşma Balonu: Köşeleri Yuvarlatılmış Dikdörtgen
+Spelling	Yazım
+Spelling Dictionary	Yazım Sözlüğü
+Spelling is checked for languages marked (dictionary).	Sözlüğü olan işaretli diller için yazım denetlenir.
+Sphere	Küre
+Spin	Döndürme
+Spinner	Döndürücü
+Spiral Left	Sol Spiral
+Spiral Right	Sağ Spiral
+Split	Bölme
+Split\nCells	Hücreleri\nBöl
+Split Cells	Hücreleri Böl
+Spreadsheet file:	Çalışma sayfası dosyası:
+Spring	Yay
+Square	Kare
+Square (1:1)	Kare (1:1)
+Square Dot	Kare Nokta
+Stacked	Yığılmış
+Stacked Area	Yığılmış Alan
+Stacked Bar	Yığılmış Çubuk
+Stacked Column	Yığılmış Sütun
+Stacked Line	Yığılmış Çizgi
+Stacked Venn	Yığılmış Venn
+Stairs Down	Aşağı Merdiven
+Standard (4:3)	Standart (4:3)
+Standard Colors	Standart Renkler
+Star	Yıldız
+Star: 10 Points	Yıldız: 10 Köşe
+Star: 12 Points	Yıldız: 12 Köşe
+Star: 16 Points	Yıldız: 16 Köşe
+Star: 24 Points	Yıldız: 24 Köşe
+Star: 32 Points	Yıldız: 32 Köşe
+Star: 4 Points	Yıldız: 4 Köşe
+Star: 5 Points	Yıldız: 5 Köşe
+Star: 6 Points	Yıldız: 6 Köşe
+Star: 7 Points	Yıldız: 7 Köşe
+Star: 8 Points	Yıldız: 8 Köşe
+Stars and Banners	Yıldızlar ve Afişler
+Start	Başlangıç
+Start After Previous	Önceki Efektten Sonra Başlat
+Start Automatically	Otomatik Başlat
+Start On Click	Tıklamada Başlat
+Start With Previous	Önceki Efektle Birlikte Başlat
+Start at:	Başlangıç:
+Start from Beginning	Baştan Başlat
+Start time (s):	Başlangıç süresi (sn):
+Start:	Başlangıç:
+Start: {start}s, End: {end}s	Başlangıç: {start} sn, Bitiş: {end} sn
+Starter Templates	Başlangıç Şablonları
+Stealth	Gizli
+Stealth end	Gizli son
+Step Up Process	Basamaklı Yukarı İşlem
+Still opening {name}	{name} hâlâ açılıyor
+Stock	Hisse senedi grafiği
+Stop	Durdur
+Stop Editing Text	Metin Düzenlemeyi Durdur
+Stop color	Durdurma rengi
+Stopped opening {name}	{name} açılması durduruldu
+Straight Point	Düz Nokta
+Straight Segment	Düz Parça
+Strikethrough	Üstü çizili
+Strips	Şeritler
+Strips In	Şeritler İçine
+Strips Out	Şeritler Dışına
+Style {n}	Stil {n}
+Subject	Konu
+Subscript	Alt simge
+Subtle	İnce
+Subtle Effect	İnce Efekt
+Summary Zoom	Özet Yakınlaştırma
+Sun	Güneş
+Sunburst	Güneş Patlaması
+Sunrise	Gündoğumu
+Sunset	Gün batımı
+Superscript	Üst simge
+Surface	Yüzey
+Swedish	İsveççe
+Switch	Değiştir
+Swivel	Döndürme
+Swoosh	Swoosh
+Symbol	Sembol
+System	Sistem
+Tab	Sekme
+Tab stop position (in):	Sekme durağı konumu (inç):
+Tab stops:	Sekme durakları:
+Table	Tablo
+Table Design	Tablo Tasarımı
+Table Eraser	Tablo Silgisi
+Table List	Tablo Listesi
+Table Style Options	Tablo Stili Seçenekleri
+Table Styles	Tablo Stilleri
+Table…	Tablo…
+Tabs	Sekmeler
+Tabs…	Sekmeler…
+Tags	Etiketler
+Target	Hedef
+Task Pane	Görev Bölmesi
+Teardrop	Damla
+Teeter	Sallanma
+Templates	Şablonlar
+Terrazzo	Terrazzo
+Text	Metin
+Text\nBox	Metin\nKutusu
+Text\nPane	Metin\nBölmesi
+Text Box	Metin Kutusu
+Text Box Margins	Metin Kutusu Kenar Boşlukları
+Text Cycle	Metin Döngüsü
+Text Direction	Metin Yönü
+Text Effects	Metin Efektleri
+Text Fill	Metin Dolgusu
+Text Highlight Color	Metin Vurgu Rengi
+Text Options	Metin Seçenekleri
+Text Outline	Metin Anahattı
+Text Pane	Metin Bölmesi
+Text Shadow	Metin Gölgesi
+Text Transform	Metin Dönüşümü
+Text Transparency	Metin Saydamlığı
+Text above, title at the foot	Metin üstte, başlık altta
+Text box:	Metin kutusu:
+Text boxes have no picture options	Metin kutularında resim seçenekleri yok
+Text color 2	Metin rengi 2
+Text color 2 Dark	Metin rengi 2 Koyu
+Text color 2 Light	Metin rengi 2 Açık
+Text is longer than 400 characters	Metin 400 karakterden uzun
+Text ruler	Metin cetveli
+Text/Background - Dark 1	Metin/Arka Plan - Koyu 1
+Text/Background - Dark 2	Metin/Arka Plan - Koyu 2
+Text/Background - Light 1	Metin/Arka Plan - Açık 1
+Text/Background - Light 2	Metin/Arka Plan - Açık 2
+Text: {text}	Metin: {text}
+That file is empty	Bu dosya boş
+That picture is larger than 32 MB	Bu resim 32 MB'tan büyük
+The Eyedropper takes colours from a slide	Damlalık, renkleri bir slayttan alır
+The current slide as a compressed picture	Geçerli slayt sıkıştırılmış bir resim olarak
+The current slide as a picture	Geçerli slayt bir resim olarak
+The picture list is invalid	Resim listesi geçersiz
+The presentation has no sections. Add one with Home › Section.	Sunumda bölüm yok. Giriş › Bölüm ile bir bölüm ekleyin.
+The presentation keeps its own file	Sunum kendi dosyasını korur
+The slide titles and bullet text as plain text	Slayt başlıkları ve madde metni düz metin olarak
+The slide titles and bullet text for word processors	Slayt başlıkları ve madde metni kelime işlemciler için
+The spelling check is complete. No issues found.	Yazım denetimi tamamlandı. Sorun bulunmadı.
+The web build inserts album pictures from data passed to insert.photoAlbum	Web sürümü, insert.photoAlbum'a aktarılan verilerden albüm resimlerini ekler
+Theme Colors	Tema Renkleri
+Theme Gallery	Tema Galerisi
+Themes	Temalar
+Themes (whole presentation)	Temalar (tüm sunum)
+There are no unsaved changes.	Kaydedilmemiş değişiklik yok.
+There are no unsaved presentations to recover	Kurtarılacak kaydedilmemiş sunum yok
+Thesaurus	Eş Anlamlılar Sözlüğü
+Thick Matte, Black	Kalın Mat, Siyah
+Thick Thin	Kalın İnce
+Thin Thick	İnce Kalın
+This Document	Bu Belge
+This presentation has never been saved.	Bu sunum hiç kaydedilmedi.
+This presentation has no custom shows (Slide Show ▸ Custom Slide Show).	Bu sunumda özel gösteri yok (Slayt Gösterisi ▸ Özel Slayt Gösterisi).
+This presentation has unsaved changes. Revert goes back to the saved file.	Bu sunumda kaydedilmemiş değişiklikler var. Geri Dön, kaydedilmiş dosyaya döner.
+This slide has no animations	Bu slaytta animasyon yok
+Thought Bubble: Cloud	Düşünce Balonu: Bulut
+Three a page leaves lines for notes	Sayfa başına üç, notlar için çizgi bırakır
+Three pt	3 pt
+Through Black	Siyahtan Geçerek
+Through Black From Left	Siyahtan Geçerek Soldan
+Through Black From Right	Siyahtan Geçerek Sağdan
+Thumbs up	Başparmak yukarı
+Tick at least one slide to insert	Eklemek için en az bir slayt işaretleyin
+Tight	Sıkı
+Tile picture as texture	Resmi doku olarak döşe
+Time	Zaman
+Timer	Zamanlayıcı
+Timing	Zamanlama
+Timing bar {n}	Zamanlama çubuğu {n}
+Title	Başlık
+Title Only	Yalnızca Başlık
+Title Slide	Başlık Slaytı
+Title and Content	Başlık ve İçerik
+Title and Vertical Text	Başlık ve Dikey Metin
+Title column beside the text	Başlık sütunu metnin yanında
+Titled Matrix	Başlıklı Matris
+To	Hedef
+To Bottom	Alta
+To Bottom-Left	Sol alta
+To Bottom-Right	Sağ alta
+To Left	Sola
+To Right	Sağa
+To Top	Üste
+To Top-Left	Sol üste
+To Top-Right	Sağ üste
+To slide:	Slayta:
+Top	Üst
+Top Border	Üst Kenarlık
+Top Left	Sol Üst
+Top Left Corner	Sol Üst Köşe
+Top Right	Sağ Üst
+Top bevel	Üst pah
+Top left	Sol üst
+Top right	Sağ üst
+Total Row	Toplam Satırı
+Transform	Dönüştür
+Transition	Geçiş
+Transition Gallery	Geçiş Galerisi
+Transitions	Geçişler
+Translate	Çevir
+Translation needs a language model (not bundled)	Çeviri bir dil modeli gerektirir (birlikte gelmez)
+Translucent powder	Yarı saydam toz
+Transparency	Saydamlık
+Transparent background	Saydam arka plan
+Trapezoid	Yamuk
+Trapezoid List	Yamuk Liste
+Trapezoid: Uneven Sides	Yamuk: Eşit Olmayan Kenarlar
+Treemap	Ağaç Haritası
+Trellis	Kafes
+Trend	Eğilim
+Triangle	Üçgen
+Trigger	Tetikleyici
+Trim	Kırp
+Trim Media	Medyayı Kırp
+Triple	Üçlü
+Turns	Dönüşler
+Two Content	İki İçerik
+Two pt	2 pt
+Type	Tür
+Type Text	Metin Yaz
+Type an equation in linear form (e.g. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).	Doğrusal biçimde bir denklem yazın (ör. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).
+Type and organise the diagram's text	Diyagramın metnini yazın ve düzenleyin
+Type the text for the new text box	Yeni metin kutusunun metnini yazın
+Type your text here	Metninizi buraya yazın
+UPPERCASE	BÜYÜK HARF
+Uncover	Açığa Çıkar
+Underline	Altı çizili
+Undo	Geri Al
+Undo levels	Geri alma düzeyleri
+Ungroup	Grubu Çöz
+Unlock	Kilidi Aç
+Unsaved presentations are kept so they can be recovered after a crash.	Kaydedilmemiş sunumlar, çökmeden sonra kurtarılabilsin diye saklanır.
+Up	Yukarı
+Update	Güncelle
+Update automatically	Otomatik güncelle
+Update from\nSource	Kaynaktan\nGüncelle
+Update from Source	Kaynaktan Güncelle
+Upward diagonal	Yukarı çapraz
+Use Destination Theme	Hedef Temayı Kullan
+Use Timings	Zamanlamaları Kullan
+Use the desktop's	Masaüstününkini kullan
+Use timings, if present	Varsa zamanlamaları kullan
+User	Kullanıcı
+Users	Kullanıcılar
+Variant Gallery	Varyant Galerisi
+Variants	Varyantlar
+Version {version}	Sürüm {version}
+Version, links and licence.	Sürüm, bağlantılar ve lisans.
+Vertical (in):	Dikey (inç):
+Vertical Box List	Dikey Kutu Listesi
+Vertical Bullet List	Dikey Madde Listesi
+Vertical Figure 8	Dikey Sekiz
+Vertical In	Dikey İçine
+Vertical Out	Dikey Dışına
+Vertical Picture List	Dikey Resim Listesi
+Vertical Process	Dikey İşlem
+Vertical Title and Text	Dikey Başlık ve Metin
+Vertical alignment	Dikey hizalama
+Very Loose	Çok Gevşek
+Very Tight	Çok Sıkı
+Very loose	Çok gevşek
+Very tight	Çok sıkı
+Video	Video
+Video from File…	Dosyadan Video…
+View	Görünüm
+Volume	Ses düzeyi
+Vortex	Girdap
+Warm matte	Sıcak mat
+Warning	Uyarı
+Warp	Eğri
+Washout	Soluk
+Waterfall	Şelale
+Wave	Dalga
+Wave 1	Dalga 1
+Wave 2	Dalga 2
+Wave 4	Dalga 4
+Wavy	Dalgalı
+Weave	Örgü
+Web (150 ppi): good for web pages and projectors	Web (150 ppi): web sayfaları ve projektörler için uygun
+Web Page or File	Web Sayfası veya Dosya
+Wedge	Kama
+Weight	Kalınlık
+Wheel	Tekerlek
+White	Beyaz
+White Outline	Beyaz Anahat
+White on	Beyaz üzerine
+Whole presentation	Tüm sunum
+Wide	Geniş
+Wide downward diagonal	Geniş aşağı çapraz
+Wide upward diagonal	Geniş yukarı çapraz
+Widescreen (13.333x7.5 in)	Geniş ekran (13,333x7,5 inç)
+Widescreen (16:9)	Geniş ekran (16:9)
+Width	Genişlik
+Width (in):	Genişlik (inç):
+Width (pixels):	Genişlik (piksel):
+Width ({abbr}):	Genişlik ({abbr}):
+Width:	Genişlik:
+Width: 	Genişlik:
+Width: enter {min} to {max} pixels	Genişlik: {min} ile {max} piksel arasında girin
+Wind	Rüzgâr
+Window	Pencere
+Window controls	Pencere denetimleri
+Window controls:	Pencere denetimleri:
+Window title bar	Pencere başlık çubuğu
+Wipe	Silme
+With	İle
+With Previous	Önceki ile Birlikte
+With:	Yeni:
+Words	Sözcükler
+Wrap Text in Shape	Metni Şekle Sar
+Wrap text in shape	Metni şekle sar
+X Rotation	X Döndürme
+Y Rotation	Y Döndürme
+Yellow	Sarı
+Your changes will be lost if you don't save them.	Kaydetmezseniz değişiklikleriniz kaybolur.
+Your name (comments)	Adınız (yorumlar)
+Your name (comments):	Adınız (yorumlar):
+Z Rotation	Z Döndürme
+Zenith	Zenit
+Zig zag	Zikzak
+Zoom	Yakınlaştır
+Zoom In	Yakınlaştır
+Zoom Out	Uzaklaştır
+Zoom and Rotate	Yakınlaştır ve Döndür
+Zoom level	Yakınlaştırma düzeyi
+Zoom on	Yakınlaştırma
+Zoom to	Yakınlaştır:
+Zoom…	Yakınlaştır…
+[No Sound]	[Ses Yok]
+[Stop Previous Sound]	[Önceki Sesi Durdur]
+a GIF can have at most {n} slides	bir GIF en fazla {n} slayt içerebilir
+a GIF can have at most {n} slides; choose a range	bir GIF en fazla {n} slayt içerebilir; bir aralık seçin
+a dictionaries folder	bir sözlükler klasörü
+a master needs at least one layout	bir asıl sayfa en az bir düzen gerektirir
+a photo album holds at most 48 pictures or text boxes	bir fotoğraf albümü en fazla 48 resim veya metin kutusu içerebilir
+a shape in a group can't be merged; ungroup it first	bir gruptaki şekil birleştirilemez; önce grubu çözün
+a shape in a group can't have its points edited; ungroup it first	bir gruptaki şeklin noktaları düzenlenemez; önce grubu çözün
+a template is not a blank presentation	bir şablon boş bir sunum değildir
+a text box needs some text	bir metin kutusunun biraz metni olmalıdır
+add at least one picture or text box	en az bir resim veya metin kutusu ekleyin
+already at the top level	zaten en üst düzeyde
+an outline keeps at least two points	bir anahat en az iki nokta tutar
+animation preview plays the current slide	animasyon önizlemesi geçerli slaytı oynatır
+both shapes need connection sites (lines and groups have none)	iki şeklin de bağlantı noktaları olmalıdır (çizgilerde ve gruplarda yoktur)
+can't be placed: the slide has no size	yerleştirilemez: slaytın boyutu yok
+can't delete the last column	son sütun silinemez
+can't delete the last row	son satır silinemez
+can't merge those cells	bu hücreler birleştirilemez
+choose the slides (or sections) to zoom to	yakınlaştırılacak slaytları (veya bölümleri) seçin
+command `{id}` is not available right now: {reason}	`{id}` komutu şu anda kullanılamıyor: {reason}
+copy applies to slides	kopyalama slaytlara uygulanır
+copy shapes first to paste them as a picture	resim olarak yapıştırmak için önce şekilleri kopyalayın
+e.g. 1-3, 5	ör. 1-3, 5
+groups can be nested at most {n} deep	gruplar en fazla {n} düzey iç içe olabilir
+insert failed	ekleme başarısız
+invalid parameters for `{id}`: {reason}	`{id}` için geçersiz parametreler: {reason}
+key:Backspace	Backspace
+key:Delete	Delete
+key:End	End
+key:Enter	Enter
+key:Escape	Esc
+key:Home	Home
+key:PageDown	Page Down
+key:PageUp	Page Up
+key:Space	Boşluk
+lowercase	küçük harf
+name is empty	ad boş
+need at least two points	en az iki nokta gerekir
+no active presentation	etkin sunum yok
+no animated GIF on this slide	bu slaytta animasyonlu GIF yok
+no audio or video on this slide	bu slaytta ses veya video yok
+no background found: select a picture whose edges show its background	arka plan bulunamadı: kenarları arka planı gösteren bir resim seçin
+no border to erase there	orada silinecek kenarlık yok
+no comments	yorum yok
+no frame could be decoded there	orada kare çözülemedi
+no handout master	dağıtım asıl sayfası yok
+no master	asıl sayfa yok
+no matches	eşleşme yok
+no media	medya yok
+no more comments	başka yorum yok
+no notes master	not asıl sayfası yok
+no poster frame: {e}	poster karesi yok: {e}
+no presentation	sunum yok
+no presentation is open	açık sunum yok
+no presentation open	açık sunum yok
+no recovery folder is set	kurtarma klasörü ayarlanmamış
+no section	bölüm yok
+no segment ends at that point	o noktada hiçbir parça bitmiyor
+no shape	şekil yok
+no shapes selected	seçili şekil yok
+no slide	slayt yok
+no slide to mark	işaretlenecek slayt yok
+no slide to preview	önizlenecek slayt yok
+no slides	slayt yok
+no slides to export (they are all hidden, or the presentation is empty)	dışa aktarılacak slayt yok (hepsi gizli veya sunum boş)
+no such animation	böyle bir animasyon yok
+no such cell	böyle bir hücre yok
+no such comment	böyle bir yorum yok
+no such guide	böyle bir kılavuz yok
+no such layout	böyle bir düzen yok
+no such line	böyle bir çizgi yok
+no such master	böyle bir asıl sayfa yok
+no such node	böyle bir düğüm yok
+no such path	böyle bir yol yok
+no such point	böyle bir nokta yok
+no such revision	böyle bir düzeltme yok
+no such section	böyle bir bölüm yok
+no such segment	böyle bir parça yok
+no such shape	böyle bir şekil yok
+no such slide	böyle bir slayt yok
+no table there	orada tablo yok
+no target shapes selected	seçili hedef şekil yok
+no text box	metin kutusu yok
+no text insertion point	metin ekleme noktası yok
+not a Diagram graphic	Diyagram grafiği değil
+not a chart	grafik değil
+not a font Lámina can read (or already added)	Lámina'nın okuyabileceği bir yazı tipi değil (veya zaten eklenmiş)
+not a freeform	serbest biçimli değil
+not a media shape	bir medya şekli değil
+not a table	tablo değil
+not a theme or PowerPoint file	bir tema veya PowerPoint dosyası değil
+not an animated GIF	animasyonlu GIF değil
+not comparing	karşılaştırılmıyor
+not editing text	metin düzenlenmiyor
+not ink	mürekkep değil
+nothing above to demote under	üstte düşürülecek bir şey yok
+nothing selected	seçili bir şey yok
+nothing to draw	çizilecek bir şey yok
+nothing to group	gruplanacak bir şey yok
+nothing to print: no presentation is open	yazdırılacak bir şey yok: açık sunum yok
+nothing to redo	yinelenecek bir şey yok
+nothing to regroup	yeniden gruplanacak bir şey yok
+nothing to undo	geri alınacak bir şey yok
+only a segment of a closed outline can be deleted	yalnızca kapalı bir anahattın parçası silinebilir
+only a shape with an outline has points to edit	yalnızca anahattı olan bir şeklin düzenlenecek noktaları var
+only videos have poster frames	yalnızca videolarda poster karesi olur
+open Slide Master view	Slayt Asıl Sayfası görünümünü açın
+open View ▸ Handout Master first	önce Görünüm ▸ Dağıtım Asıl Sayfası'nı açın
+open View ▸ Notes Master first	önce Görünüm ▸ Not Asıl Sayfası'nı açın
+open a presentation first	önce bir sunum açın
+open the presentation to compare first	önce karşılaştırılacak sunumu açın
+pick animations with the Animation Painter first	önce Animasyon Boyacısı ile animasyonları seçin
+pick formatting with the Format Painter first	önce Biçim Boyacısı ile biçimlendirmeyi seçin
+picking a Diagram picture needs the desktop app	Diyagram resmi seçmek masaüstü uygulamasını gerektirir
+picture options need a picture background	resim seçenekleri bir resim arka planı gerektirir
+place the insertion point in text first	önce ekleme noktasını metne yerleştirin
+printing isn't available on the web: export a PDF with file.export and print it	yazdırma web'de kullanılamaz: file.export ile bir PDF dışa aktarıp yazdırın
+select a Diagram graphic	bir Diyagram grafiği seçin
+select a layout in Slide Master view	Slayt Asıl Sayfası görünümünde bir düzen seçin
+select a picture	bir resim seçin
+select a picture, or pass all: true	bir resim seçin veya all: true geçin
+select a shape	bir şekil seçin
+select a shape with text	metni olan bir şekil seçin
+select a table	bir tablo seçin
+select a text box	bir metin kutusu seçin
+select a text box on the slide	slayttaki bir metin kutusunu seçin
+select an animated shape first	önce animasyonlu bir şekil seçin
+select one shape	bir şekil seçin
+select text or a shape	metin veya bir şekil seçin
+select two or more objects	iki veya daha fazla nesne seçin
+select two or more objects on the slide	slayttaki iki veya daha fazla nesneyi seçin
+select two or more shapes (not lines, groups, tables or charts)	iki veya daha fazla şekil seçin (çizgi, grup, tablo veya grafik değil)
+shape {id} has no animations to copy	{id} şeklinin kopyalanacak animasyonu yok
+size (pt)	boyut (pt)
+slide background fill applies to shapes and text boxes	slayt arka plan dolgusu yalnızca şekil ve metin kutularına uygulanır
+slides use this layout	slaytlar bu düzeni kullanıyor
+tOGGLE cASE	bÜYÜK kÜÇÜK dÖNÜŞTÜR
+text is longer than 400 characters	metin 400 karakterden uzun
+that cell isn't merged	bu hücre birleştirilmemiş
+that photo album is no longer in this presentation	bu fotoğraf albümü artık bu sunumda değil
+that range holds no numbers to chart	o aralıkta grafiğe dökülecek sayı yok
+that side of the point has no handle	noktanın o tarafında tutamaç yok
+that spot of the picture is already transparent	resmin o noktası zaten saydam
+the album is larger than 64 MB	albüm 64 MB'tan büyük
+the equation is longer than 2000 characters	denklem 2000 karakterden uzun
+the graphic isn't at the top of the slide	grafik slaytın en üstünde değil
+the layout it was chosen for was deleted	seçildiği düzen silindi
+the line doesn't divide any cell	çizgi hiçbir hücreyi bölmüyor
+the list is full	liste dolu
+the media data is missing	medya verisi eksik
+the object is locked	nesne kilitli
+the outline is closed already	anahat zaten kapalı
+the outline is open already	anahat zaten açık
+the pasted image is empty	yapıştırılan görüntü boş
+the pasted image is too large	yapıştırılan görüntü çok büyük
+the pasted image is {w}×{h} pixels; the limit is 16 megapixels	yapıştırılan görüntü {w}×{h} piksel; sınır 16 megapiksel
+the picture can't be read	resim okunamadı
+the picture was not inserted	resim eklenmedi
+the picture's data is missing	resmin verisi eksik
+the point is not on a selected picture	nokta seçili bir resmin üzerinde değil
+the point is outside the slide	nokta slaytın dışında
+the presentation has unsaved changes: save it first, or pass {"discard": true} to close it without saving	sunumda kaydedilmemiş değişiklikler var: önce kaydedin veya kaydetmeden kapatmak için {"discard": true} geçin
+the presentation has used every object id and can hold no more	sunum tüm nesne kimliklerini kullandı ve daha fazla tutamaz
+the presentation has {count} slides; “{part}” is outside them	sunumda {count} slayt var; “{part}” bunların dışında
+the processed picture couldn't be stored	işlenmiş resim saklanamadı
+the selection is not in the text	seçim metnin içinde değil
+the shape has no position	şeklin konumu yok
+the shape has no size of its own	şeklin kendi boyutu yok
+the shape has no text	şeklin metni yok
+the shape is locked	şekil kilitli
+the shapes could not be drawn	şekiller çizilemedi
+the slide it was chosen for was deleted	seçildiği slayt silindi
+the slide list is not shown while editing a master	bir asıl sayfayı düzenlerken slayt listesi gösterilmez
+the slide master it was chosen for was deleted	seçildiği slayt asıl sayfası silindi
+the table is at its {n}-cell limit	tablo {n} hücrelik sınırında
+the table is larger than {n} cells; edit refused	tablo {n} hücreden büyük; düzenleme reddedildi
+the text being edited is gone	düzenlenmekte olan metin yok
+the word isn't there	sözcük orada değil
+the workbook can't be read: {e}	çalışma kitabı okunamıyor: {e}
+the workbook has no worksheet	çalışma kitabında çalışma sayfası yok
+there are no slides to print: every slide in the range is hidden or the range is empty	yazdırılacak slayt yok: aralıktaki tüm slaytlar gizli veya aralık boş
+there are no values in that range	o aralıkta değer yok
+there was no slide to put it on	onu koyacak slayt yoktu
+this album holds more than the editor can carry; editing it would delete the rest	bu albüm düzenleyicinin taşıyabileceğinden fazlasını içeriyor; düzenlemek geri kalanını siler
+this format isn't available in that language	bu biçim o dilde kullanılamıyor
+this object doesn't hold text	bu nesne metin içermez
+this picture's format can't be processed	bu resmin biçimi işlenemiyor
+this slide is not part of a photo album	bu slayt bir fotoğraf albümünün parçası değil
+too long	çok uzun
+too many guides	çok fazla kılavuz
+transparency needs a solid or picture background	saydamlık katı veya resim arka planı gerektirir
+unknown effect	bilinmeyen efekt
+unknown layout	bilinmeyen düzen
+unknown style	bilinmeyen stil
+updates are handled by the browser: reload the page	güncellemeleri tarayıcı yapar: sayfayı yeniden yükleyin
+{a} and {b}	{a} ve {b}
+{a}, {b} and {c}	{a}, {b} ve {c}
+{a}, {b}, {c} and {n} more	{a}, {b}, {c} ve {n} daha
+{cols}x{rows} Table	{cols}x{rows} Tablo
+{count} presentations	{count} sunum
+{iw}×{ih} pixels is too large; compress the picture first	{iw}×{ih} piksel çok büyük; önce resmi sıkıştırın
+{label} hex	{label} onaltılık
+{label} must be a number	{label} bir sayı olmalıdır
+{label} value	{label} değeri
+{names} aren't installed on this computer. Text that uses them is shown in a similar font.	{names} bu bilgisayarda yüklü değil. Bunları kullanan metin benzer bir yazı tipiyle gösterilir.
+{names} isn't installed on this computer. Text that uses it is shown in a similar font.	{names} bu bilgisayarda yüklü değil. Bunu kullanan metin benzer bir yazı tipiyle gösterilir.
+{name}  (dictionary)	{name}  (sözlük)
+{name} (Body)	{name} (Gövde)
+{name} (Headings)	{name} (Başlıklar)
+{name} ({n} slides)	{name} ({n} slayt)
+{name} Slide Master	{name} Slayt Asıl Sayfası
+{name} color	{name} rengi
+{name} has no audio	{name} sesi yok
+{name} has no slides to reuse	{name} yeniden kullanılacak slayt içermiyor
+{name} has no video	{name} videosu yok
+{name} is in a group; ungroup it first to merge it	{name} bir grupta; birleştirmek için önce grubu çözün
+{name} is larger than 32 MB	{name} 32 MB'tan büyük
+{name} is not a picture	{name} bir resim değil
+{name} is not a sound file ({ct})	{name} bir ses dosyası değil ({ct})
+{name} is not a supported audio file ({ct})	{name} desteklenen bir ses dosyası değil ({ct})
+{name} is not a supported video ({ct})	{name} desteklenen bir video değil ({ct})
+{name} is password-protected. Lámina can't open password-protected presentations yet.	{name} parola korumalı. Lámina henüz parola korumalı sunumları açamaz.
+{name} needs a colour like #RRGGBB.	{name} için #RRGGBB biçiminde bir renk gerekir.
+{name} options	{name} seçenekleri
+{name} was inserted, but it can't be played ({codec} isn't supported yet)	{name} eklendi, ancak oynatılamıyor ({codec} henüz desteklenmiyor)
+{name} was inserted, but it can't be played ({e})	{name} eklendi, ancak oynatılamıyor ({e})
+{name} was inserted, but its video can't be played ({codec} isn't supported yet); only the audio plays	{name} eklendi, ancak videosu oynatılamıyor ({codec} henüz desteklenmiyor); yalnızca ses oynatılır
+{name} was not applied: the presentation it was chosen for is closed	{name} uygulanmadı: seçildiği sunum kapalı
+{name} was not applied: {e}	{name} uygulanmadı: {e}
+{name}: Lámina can't open this kind of file	{name}: Lámina bu türde bir dosyayı açamıyor
+{name}: not a presentation Lámina can read	{name}: Lámina'nın okuyabildiği bir sunum değil
+{name}: reading the file stopped unexpectedly	{name}: dosyayı okuma beklenmedik şekilde durdu
+{name}: the picture can't be read	{name}: resim okunamıyor
+{n} Column	{n} Sütun
+{n} Columns	{n} Sütun
+{n} of {total}	{n} / {total}
+{n} pictures or media files in this presentation couldn't be read and are empty.	Bu sunumdaki {n} resim veya medya dosyası okunamadı ve boş.
+{n} slides at {w}×{h} is too large for a GIF; choose a smaller size or fewer slides	{w}×{h} boyutundaki {n} slayt bir GIF için çok büyük; daha küçük bir boyut veya daha az slayt seçin
+{n} slides in this file couldn't be read and were left out.	Bu dosyadaki {n} slayt okunamadı ve dışarıda bırakıldı.
+{n} slides per page	sayfa başına {n} slayt
+{path} was not loaded	{path} yüklenmedi
+{path} — this file can't be found	{path} — bu dosya bulunamıyor
+{path}: not a regular file	{path}: normal bir dosya değil
+{r} pt glow	{r} pt parlama
+{r} pt soft edges	{r} pt yumuşak kenar
+{style} - Accent {n}	{style} - Vurgu {n}
+{tab} (click to change)	{tab} (değiştirmek için tıklayın)
+{when} · Resolved	{when} · Çözüldü
+“{from}” isn't used explicitly.	“{from}” açıkça kullanılmıyor.
+“{name}” is not available yet.	“{name}” henüz kullanılamıyor.
+“{text}” isn't a valid slide range: use numbers and ranges such as 1-3, 5	“{text}” geçerli bir slayt aralığı değil: 1-3, 5 gibi sayılar ve aralıklar kullanın
+■ Stop	■ Durdur
+▶ Play All	▶ Tümünü Oynat
+▶ Play From	▶ Oynatmayı Başlat

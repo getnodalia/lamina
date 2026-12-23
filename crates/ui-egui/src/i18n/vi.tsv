@@ -1,0 +1,2634 @@
+# Vietnamese (vi) interface catalog. Format: english<TAB>translation, \n \t \\ are escapes.
+# Written from the meaning of the English source; product and technology names stay as they are.
+#
+   Height	Chiều cao
+   Width	Chiều rộng
+  Fixed date (empty = update automatically):	Ngày cố định (để trống = tự cập nhật):
+  Footer text:	Nội dung chân trang:
+  Format:	Định dạng:
+ (Repaired)	(Đã sửa)
+ (centre)	(giữa)
+ (not checked)	(chưa kiểm tra)
+ (notes)	(ghi chú)
+ above centre	phía trên giữa
+ below centre	phía dưới giữa
+ left of centre	bên trái giữa
+ right of centre	bên phải giữa
+ — Edited	— Đã chỉnh sửa
+"Not Allowed" Symbol	Biểu tượng “Không được phép”
+(missing)	(thiếu)
+(no spelling suggestions)	(không có gợi ý chính tả)
+(no title)	(không có tiêu đề)
+(none)	(không có)
++ Add	+ Thêm
++ New Comment	+ Nhận xét mới
++ New Slide	+ Trang chiếu mới
++ Row	+ Hàng
++ Series	+ Chuỗi
+1 Spoke	1 nan hoa
+1 picture or media file in this presentation couldn't be read and is empty.	Không đọc được 1 hình ảnh hoặc tệp đa phương tiện trong bản trình bày này, nên nó trống.
+1 slide in this file couldn't be read and was left out.	Không đọc được 1 trang chiếu trong tệp này nên đã bỏ qua.
+100% Stacked Bar	Thanh xếp chồng 100%
+100% Stacked Column	Cột xếp chồng 100%
+2 Spokes	2 nan hoa
+3 Spokes	3 nan hoa
+3-D Format	Định dạng 3-D
+3-D Rotation	Xoay 3-D
+35mm Slides	Trang chiếu 35mm
+4 Point Star	Ngôi sao 4 cánh
+4 Spokes	4 nan hoa
+5 Point Star	Ngôi sao 5 cánh
+6 Point Star	Ngôi sao 6 cánh
+8 Point Star	Ngôi sao 8 cánh
+8 Spokes	8 nan hoa
+A fixed copy that keeps its layout on any device	Bản sao cố định giữ nguyên bố cục trên mọi thiết bị
+A photo album holds at most 48 pictures or text boxes	Một album ảnh chứa tối đa 48 hình ảnh hoặc hộp văn bản
+A3 Paper (297x420 mm)	Giấy A3 (297x420 mm)
+A4 Paper (210x297 mm)	Giấy A4 (210x297 mm)
+AI assistant	Trợ lý AI
+ALL pictures black and white	TẤT CẢ hình ảnh đen trắng
+About	Giới thiệu
+About this copy	Giới thiệu về bản sao này
+Accent 1	Nhấn mạnh 1
+Accent 2	Nhấn mạnh 2
+Accent 3	Nhấn mạnh 3
+Accent 4	Nhấn mạnh 4
+Accent 5	Nhấn mạnh 5
+Accent 6	Nhấn mạnh 6
+Accent Process	Quy trình nhấn mạnh
+Accent color 1	Màu nhấn 1
+Accent color 1 Dark	Màu nhấn 1 đậm
+Accent color 1 Light	Màu nhấn 1 nhạt
+Accent color 2	Màu nhấn 2
+Accent color 2 Dark	Màu nhấn 2 đậm
+Accent color 2 Light	Màu nhấn 2 nhạt
+Accent color 3	Màu nhấn 3
+Accent color 3 Dark	Màu nhấn 3 đậm
+Accent color 3 Light	Màu nhấn 3 nhạt
+Accent color 4	Màu nhấn 4
+Accent color 4 Dark	Màu nhấn 4 đậm
+Accent color 4 Light	Màu nhấn 4 nhạt
+Accent color 5	Màu nhấn 5
+Accent color 5 Dark	Màu nhấn 5 đậm
+Accent color 5 Light	Màu nhấn 5 nhạt
+Accent color 6	Màu nhấn 6
+Accent color 6 Dark	Màu nhấn 6 đậm
+Accent color 6 Light	Màu nhấn 6 nhạt
+Accept	Chấp nhận
+Accept\nAll	Chấp nhận\ntất cả
+Accept All ({n})	Chấp nhận tất cả ({n})
+Accept Revision	Chấp nhận chỉnh sửa
+Accessibility Checker	Trình kiểm tra trợ năng
+Account	Tài khoản
+Across	Ngang
+Action	Hành động
+Action Button: Custom	Nút hành động: Tùy chỉnh
+Action Button: Document	Nút hành động: Tài liệu
+Action Button: Get Information	Nút hành động: Lấy thông tin
+Action Button: Go Back	Nút hành động: Quay lại
+Action Button: Go Back or Previous	Nút hành động: Quay lại hoặc Trước
+Action Button: Go Forward or Next	Nút hành động: Tiến tới hoặc Tiếp
+Action Button: Go Home	Nút hành động: Về trang đầu
+Action Button: Go to Beginning	Nút hành động: Đến đầu
+Action Button: Go to End	Nút hành động: Đến cuối
+Action Button: Help	Nút hành động: Trợ giúp
+Action Button: Sound	Nút hành động: Âm thanh
+Action Button: Video	Nút hành động: Video
+Action Button: {kind}	Nút hành động: {kind}
+Action Buttons	Nút hành động
+Action Settings	Cài đặt hành động
+Action Settings…	Cài đặt hành động…
+Action on click	Hành động khi bấm
+Action on mouse over	Hành động khi di chuột qua
+Add	Thêm
+Add\nAnimation	Thêm\nhiệu ứng
+Add Animation	Thêm hiệu ứng
+Add Assistant	Thêm trợ lý
+Add Font	Thêm phông chữ
+Add Guide	Thêm đường căn
+Add Horizontal Guide	Thêm đường hướng dẫn ngang
+Add Pictures…	Thêm hình ảnh…
+Add Point	Thêm điểm
+Add Section	Thêm phần
+Add Shape	Thêm hình
+Add Shape Above	Thêm hình phía trên
+Add Shape After	Thêm hình sau
+Add Shape Before	Thêm hình trước
+Add Shape Below	Thêm hình phía dưới
+Add Vertical Guide	Thêm đường hướng dẫn dọc
+Add a category	Thêm danh mục
+Add a picture or a text box first	Hãy thêm hình ảnh hoặc hộp văn bản trước
+Add a tag	Thêm thẻ
+Add a title	Thêm tiêu đề
+Add a title with a picture or some text to get layout ideas.	Thêm tiêu đề cùng hình ảnh hoặc văn bản để nhận gợi ý bố cục.
+Add an author	Thêm tác giả
+Add comments	Thêm nhận xét
+Add to Dictionary	Thêm vào từ điển
+Add to Quick Access Toolbar	Thêm vào thanh công cụ truy cập nhanh
+Address:	Địa chỉ:
+Adjust Shape	Điều chỉnh hình
+Advanced	Nâng cao
+After	Sau
+After Previous	Sau mục trước
+After text	Sau văn bản
+After:	Sau:
+Airplane	Máy bay
+Album theme	Chủ đề album
+Alert	Cảnh báo
+Align	Căn chỉnh
+Align Bottom	Căn dưới
+Align Cell Text	Căn chỉnh văn bản ô
+Align Center	Căn giữa
+Align Left	Căn trái
+Align Middle	Căn giữa theo chiều dọc
+Align Right	Căn phải
+Align Selected Objects	Căn chỉnh đối tượng đã chọn
+Align Text	Căn chỉnh văn bản
+Align Top	Căn trên
+Align text to the bottom of the cell	Căn văn bản xuống đáy ô
+Align text to the center of the cell	Căn văn bản vào giữa ô
+Align text to the top of the cell	Căn văn bản lên đỉnh ô
+Align to Slide	Căn theo trang chiếu
+Alignment	Căn chỉnh
+Alignment:	Căn chỉnh:
+All	Tất cả
+All Borders	Tất cả viền
+All caps	Viết hoa toàn bộ
+All slides	Tất cả trang chiếu
+All slides on	Bật cho mọi trang chiếu
+All themes	Tất cả chủ đề
+Alt\nText	Văn bản\nthay thế
+Alt Text	Văn bản thay thế
+Alt text	Văn bản thay thế
+Angle	Góc
+Animated GIF (.gif)	GIF động (.gif)
+Animation\nPainter	Sao chép\nhiệu ứng
+Animation\nPane	Ngăn\nhiệu ứng
+Animation Gallery	Thư viện hiệu ứng
+Animation Painter	Sao chép hiệu ứng
+Animation Painter (double-click to keep it on)	Sao chép hiệu ứng (nhấp đúp để giữ bật)
+Animation Pane	Ngăn hiệu ứng
+Animation Styles	Kiểu hiệu ứng
+Animations	Hiệu ứng
+Animations on Slide	Hiệu ứng trên trang chiếu
+Appear	Xuất hiện
+Applies to this presentation's theme colours.	Áp dụng cho màu chủ đề của bản trình bày này.
+Apply	Áp dụng
+Apply\nTo All	Áp dụng\ncho tất cả
+Apply Animation	Áp dụng hiệu ứng
+Apply Design Idea	Áp dụng ý tưởng thiết kế
+Apply To All	Áp dụng cho tất cả
+Apply only to this picture	Chỉ áp dụng cho hình ảnh này
+Apply to All	Áp dụng cho tất cả
+Apply to:	Áp dụng cho:
+Arc	Cung tròn
+Arch Down	Vòm xuống
+Arch Down Pour	Đổ cong xuống
+Arch Up	Vòm lên
+Arch Up Pour	Đổ cong lên
+Arcs	Cung tròn
+Area	Vùng
+Arrange	Sắp xếp
+Arrow	Mũi tên
+Arrow at end	Mũi tên ở cuối
+Arrow at start	Mũi tên ở đầu
+Arrow down	Mũi tên xuống
+Arrow left	Mũi tên trái
+Arrow right	Mũi tên phải
+Arrow up	Mũi tên lên
+Arrow: Bent	Mũi tên: Gấp khúc
+Arrow: Bent-Up	Mũi tên: Gấp khúc lên
+Arrow: Chevron	Mũi tên: Chữ V
+Arrow: Circular	Mũi tên: Tròn
+Arrow: Circular Counter-clockwise	Mũi tên: Tròn ngược chiều kim đồng hồ
+Arrow: Circular Two-headed	Mũi tên: Tròn hai đầu
+Arrow: Curved Down	Mũi tên: Cong xuống
+Arrow: Curved Left	Mũi tên: Cong sang trái
+Arrow: Curved Right	Mũi tên: Cong sang phải
+Arrow: Curved Up	Mũi tên: Cong lên
+Arrow: Down	Mũi tên: Xuống
+Arrow: Left	Mũi tên: Trái
+Arrow: Left-Right	Mũi tên: Trái-Phải
+Arrow: Left-Right-Up	Mũi tên: Trái-Phải-Lên
+Arrow: Left-Up	Mũi tên: Trái-Lên
+Arrow: Notched Right	Mũi tên: Phải khía
+Arrow: Pentagon	Mũi tên: Ngũ giác
+Arrow: Quad	Mũi tên: Bốn hướng
+Arrow: Right	Mũi tên: Phải
+Arrow: Striped Right	Mũi tên: Phải có sọc
+Arrow: Swoosh	Mũi tên: Vút
+Arrow: U-Turn	Mũi tên: Quay đầu
+Arrow: Up	Mũi tên: Lên
+Arrow: Up-Down	Mũi tên: Lên-Xuống
+ArrowLeft	Mũi tên trái
+ArrowRight	Mũi tên phải
+Arrows	Mũi tên
+Arrows at both ends	Mũi tên ở cả hai đầu
+Art deco	Art deco
+Artistic\nEffects	Hiệu ứng\nnghệ thuật
+Artistic Effects	Hiệu ứng nghệ thuật
+As One Object	Như một đối tượng
+As:	Dưới dạng:
+Assistant	Trợ lý
+At	Tại
+Attachment	Tệp đính kèm
+Audio from File…	Âm thanh từ tệp…
+Author	Tác giả
+AutoCorrect	Tự động sửa
+AutoCorrect Options	Tùy chọn tự động sửa
+AutoCorrect Options…	Tùy chọn Tự động sửa…
+AutoCorrect as you type	Tự động sửa khi gõ
+Autofit	Tự động vừa khung
+Automatic	Tự động
+Automatic bulleted and numbered lists	Danh sách có dấu đầu dòng và đánh số tự động
+Available formats:	Định dạng có sẵn:
+Award	Giải thưởng
+B4 (ISO) Paper (250x353 mm)	Giấy B4 (ISO) (250x353 mm)
+B5 (ISO) Paper (176x250 mm)	Giấy B5 (ISO) (176x250 mm)
+Back	Quay lại
+Back 0.25 seconds	Lùi 0,25 giây
+Background	Nền
+Background\nStyles	Kiểu\nnền
+Backspace	Backspace
+Balanced	Cân bằng
+Banded Columns	Cột xen kẽ
+Banded Rows	Hàng xen kẽ
+Banner	Biểu ngữ
+Bar chart	Biểu đồ thanh
+Baseline	Đường cơ sở
+Basic Bending Process	Quy trình uốn cơ bản
+Basic Block List	Danh sách khối cơ bản
+Basic Chevron Process	Quy trình chữ V cơ bản
+Basic Cycle	Chu trình cơ bản
+Basic List	Danh sách cơ bản
+Basic Matrix	Ma trận cơ bản
+Basic Pie	Biểu đồ tròn cơ bản
+Basic Process	Quy trình cơ bản
+Basic Pyramid	Kim tự tháp cơ bản
+Basic Radial	Sơ đồ tỏa tâm cơ bản
+Basic Shapes	Hình cơ bản
+Basic Target	Mục tiêu cơ bản
+Basic Timeline	Dòng thời gian cơ bản
+Basic Venn	Sơ đồ Venn cơ bản
+Bean	Hạt đậu
+Before text	Trước văn bản
+Begin arrow	Mũi tên đầu
+Begin size	Kích cỡ đầu
+Bell	Chuông
+Berry	Quả mọng
+Bevel	Vát
+Bevel Perspective	Phối cảnh vát cạnh
+Bevel Rectangle	Hình chữ nhật vát cạnh
+Beveled Matte, White	Vát cạnh mờ, trắng
+Beveled Oval, Black	Hình bầu dục vát cạnh, đen
+Black	Đen
+Black Pen	Bút đen
+Black and White	Đen trắng
+Black and White: 25%	Đen và trắng: 25%
+Black and White: 50%	Đen và trắng: 50%
+Black and White: 75%	Đen và trắng: 75%
+Black on	Đen trên nền
+Blank	Trống
+Blank Presentation	Bản trình bày trống
+Blinds	Rèm cửa chớp
+Block Arc	Cung khối
+Block Arrows	Mũi tên khối
+Block Cycle	Chu trình khối
+Blue	Xanh dương
+Blue Pen	Bút xanh dương
+Blueprint	Bản vẽ kỹ thuật
+Blur	Làm mờ
+Body	Nội dung
+Body font	Phông chữ nội dung
+Body sample  {font}	Mẫu nội dung  {font}
+Body:	Nội dung:
+Bold	Đậm
+Bold Flash	Nhấp nháy đậm
+Bolt	Tia chớp
+Bookmark	Dấu trang
+Borders	Đường viền
+Botanica	Botanica
+Both	Cả hai
+Bottom	Dưới cùng
+Bottom Border	Viền dưới
+Bottom Left	Dưới trái
+Bottom Right	Dưới phải
+Bottom bevel	Vát cạnh dưới
+Bottom left	Dưới bên trái
+Bottom right	Dưới bên phải
+Bottom shadow	Bóng dưới
+Bounce	Nảy
+Bounce Left	Nảy sang trái
+Bounce Right	Nảy sang phải
+Box	Hộp
+Box In	Hộp vào
+Box Out	Hộp ra
+Box and Whisker	Hộp và râu
+Brick Scene	Cảnh gạch
+Briefcase	Cặp tài liệu
+Bright room	Phòng sáng
+Brightness	Độ sáng
+Brightness {n}%	Độ sáng {n}%
+Bring\nForward	Đưa lên\ntrước
+Bring Forward	Đưa lên trước
+Bring to Front	Đưa lên trên cùng
+Browse	Duyệt
+Browse for Themes needs the desktop app for now	Duyệt chủ đề hiện cần ứng dụng máy tính
+Browse for Themes…	Duyệt chủ đề…
+Browsed at a kiosk (full screen)	Xem tại kiosk (toàn màn hình)
+Browsed by an individual (window)	Xem bởi một cá nhân (cửa sổ)
+Bubble	Bong bóng
+Building	Tòa nhà
+Bullet	Dấu đầu dòng
+Bulleted	Có dấu đầu dòng
+Bullets	Dấu đầu dòng
+Bullets and Numbering	Dấu đầu dòng và đánh số
+Bullets and Numbering…	Dấu đầu dòng và đánh số…
+Button	Nút
+Button Pour	Đổ từ nút
+By	Theo
+By Paragraph	Theo đoạn
+Calendar	Lịch
+Callout: Bent Line	Chú thích: Đường gấp khúc
+Callout: Bent Line with Accent Bar	Chú thích: Đường gấp khúc có thanh nhấn
+Callout: Bent Line with Border and Accent Bar	Chú thích: Đường gấp khúc có viền và thanh nhấn
+Callout: Bent Line with No Border	Chú thích: Đường gấp khúc không viền
+Callout: Double Bent Line	Chú thích: Đường gấp khúc đôi
+Callout: Double Bent Line with Accent Bar	Chú thích: Đường gấp khúc đôi có thanh nhấn
+Callout: Double Bent Line with Border and Accent Bar	Chú thích: Đường gấp khúc đôi có viền và thanh nhấn
+Callout: Double Bent Line with No Border	Chú thích: Đường gấp khúc đôi không viền
+Callout: Down Arrow	Chú thích: Mũi tên xuống
+Callout: Left Arrow	Chú thích: Mũi tên trái
+Callout: Left-Right Arrow	Chú thích: Mũi tên trái-phải
+Callout: Line	Chú thích: Đường thẳng
+Callout: Line with Accent Bar	Chú thích: Đường thẳng có thanh nhấn
+Callout: Line with Border and Accent Bar	Chú thích: Đường thẳng có viền và thanh nhấn
+Callout: Line with No Border	Chú thích: Đường thẳng không viền
+Callout: Quad Arrow	Chú thích: Mũi tên bốn hướng
+Callout: Right Arrow	Chú thích: Mũi tên phải
+Callout: Up Arrow	Chú thích: Mũi tên lên
+Callout: Up-Down Arrow	Chú thích: Mũi tên lên-xuống
+Callouts	Chú thích
+Cameo	Khung trang nhã
+Camera	Máy ảnh
+Camera capture is not available yet	Chưa hỗ trợ chụp bằng máy ảnh
+Can Down	Hình trụ xuống
+Can Up	Hình trụ lên
+Cancel	Hủy
+Cap type	Kiểu đầu nút
+Capitalize Each Word	Chữ hoa đầu mỗi từ
+Capitalize first letter of sentences	Viết hoa chữ cái đầu câu
+Capitalize names of days	Viết hoa tên ngày trong tuần
+Caps	Đầu nét
+Captions under pictures	Chú thích dưới hình ảnh
+Cartoon	Hoạt hình
+Cascade Down	Xếp tầng xuống
+Cascade Up	Xếp tầng lên
+Categories	Danh mục
+Cell Margins	Lề ô
+Center	Giữa
+Center Shadow Rectangle	Hình chữ nhật bóng giữa
+Center Tab	Mốc tab giữa
+Centered	Căn giữa
+Centered shadow	Bóng căn giữa
+Centimeters	Xentimét
+Centred title over the text	Tiêu đề căn giữa phía trên văn bản
+Change\nChart Type	Đổi\nloại biểu đồ
+Change Case	Đổi kiểu chữ hoa/thường
+Change Chart Type	Đổi loại biểu đồ
+Change Colors	Đổi màu
+Change File Type	Đổi kiểu tệp
+Change Layout	Đổi bố cục
+Change Picture	Đổi ảnh
+Change Picture…	Đổi ảnh…
+Change Shape	Đổi hình
+Change Spelling	Đổi chính tả
+Change to:	Đổi thành:
+Character Spacing	Khoảng cách ký tự
+Character spacing must be a number	Khoảng cách ký tự phải là một số
+Characters	Ký tự
+Chart	Biểu đồ
+Chart Data	Dữ liệu biểu đồ
+Chart Design	Thiết kế biểu đồ
+Chart Elements	Thành phần biểu đồ
+Chart Marker: Cross Lines	Điểm đánh dấu biểu đồ: Đường chéo chữ thập
+Chart Marker: Plus Lines	Điểm đánh dấu biểu đồ: Đường dấu cộng
+Chart Marker: Star Lines	Điểm đánh dấu biểu đồ: Đường ngôi sao
+Chart cell	Ô biểu đồ
+Chart from Spreadsheet	Biểu đồ từ bảng tính
+Chart from Spreadsheet…	Biểu đồ từ bảng tính…
+Chart type:	Loại biểu đồ:
+Charts	Biểu đồ
+Chart…	Biểu đồ…
+Check	Kiểm tra
+Check\nAccessibility	Kiểm tra\ntrợ năng
+Check Accessibility	Kiểm tra trợ năng
+Check Design	Kiểm tra thiết kế
+Check circle	Vòng tròn dấu kiểm
+Check for Issues	Kiểm tra vấn đề
+Check for Updates…	Kiểm tra cập nhật…
+Check for updates…	Kiểm tra bản cập nhật…
+Checkerboard	Bàn cờ
+Chevron	Chữ V
+Chilly	Lạnh
+Choose a Diagram Graphic	Chọn đồ họa sơ đồ
+Choose a body font.	Chọn phông chữ nội dung.
+Choose a font	Chọn phông chữ
+Choose a heading font.	Chọn phông chữ tiêu đề.
+Choose a slide to show it, or press G to return.	Chọn một trang chiếu để hiển thị, hoặc nhấn G để quay lại.
+Choose a spreadsheet file first.	Hãy chọn tệp bảng tính trước.
+Choose where to save	Chọn nơi lưu
+Choose…	Chọn…
+Choosing a presentation to reuse needs the desktop app	Chọn bản trình bày để dùng lại cần ứng dụng máy tính
+Choosing a sound file needs the desktop app	Chọn tệp âm thanh cần ứng dụng máy tính
+Chord	Dây cung
+Circle	Hình tròn
+Circle In	Tròn vào
+Circle Out	Tròn ra
+Circle Pour	Đổ tròn
+Clapperboard	Bảng phim
+Classic	Cổ điển
+Clear	Xóa
+Clear All	Xóa tất cả
+Clear All Formatting	Xóa tất cả định dạng
+Clear material	Chất liệu trong suốt
+Clear the tab at {pos}"	Xóa mốc tab tại {pos}"
+Clear thumbnail cache	Xóa bộ nhớ đệm hình thu nhỏ
+Click a colour in the picture to make it transparent	Nhấp một màu trong hình ảnh để làm trong suốt
+Click a symbol to insert it at the insertion point.	Nhấp một ký hiệu để chèn tại vị trí con trỏ.
+Click icon to add chart	Nhấp biểu tượng để thêm biểu đồ
+Click icon to add diagram	Nhấp biểu tượng để thêm sơ đồ
+Click icon to add media	Nhấp biểu tượng để thêm đa phương tiện
+Click icon to add picture	Nhấp biểu tượng để thêm hình ảnh
+Click icon to add table	Nhấp biểu tượng để thêm bảng
+Click the preview to zoom.	Nhấp bản xem trước để phóng to.
+Click the slide to take the colour under the pointer	Nhấp trang chiếu để lấy màu dưới con trỏ
+Click the slide to zoom in. Esc cancels.	Nhấp trang chiếu để phóng to. Esc để hủy.
+Click to add first slide	Nhấp để thêm trang chiếu đầu tiên
+Click to add notes	Nhấp để thêm ghi chú
+Click to add subtitle	Nhấp để thêm phụ đề
+Click to add text	Bấm để thêm chữ
+Click to add title	Nhấp để thêm tiêu đề
+Click to change this one; Shift-click to change all	Nhấp để đổi mục này; Shift+nhấp để đổi tất cả
+Clipboard	Bảng tạm
+Clock	Đồng hồ
+Clockwise	Theo chiều kim đồng hồ
+Close	Đóng
+Close\nMaster View	Đóng\nchế độ mẫu
+Close Master View	Đóng chế độ mẫu
+Close Path	Đóng đường dẫn
+Close window	Đóng cửa sổ
+Cloud	Đám mây
+Clustered Bar	Thanh nhóm
+Clustered Column	Cột nhóm
+Collapse	Thu gọn
+Collapse the Ribbon	Thu gọn dải lệnh
+Collated	Sắp xếp theo bộ
+Color At	Màu tại
+Color Pulse	Xung màu
+Colorful	Nhiều màu
+Colorful Range - Accent Colors 2 to 3	Dải nhiều màu - Màu nhấn 2 đến 3
+Colorful Range - Accent Colors 3 to 4	Dải nhiều màu - Màu nhấn 3 đến 4
+Colorful Range - Accent Colors 4 to 5	Dải nhiều màu - Màu nhấn 4 đến 5
+Colorful Range - Accent Colors 5 to 6	Dải nhiều màu - Màu nhấn 5 đến 6
+Colors	Màu sắc
+Column chart	Biểu đồ cột
+Columns	Cột
+Columns…	Cột…
+Comb	Lược
+Combo	Kết hợp
+Command Palette	Bảng lệnh
+Comment	Nhận xét
+Comments	Nhận xét
+Commit Composition	Xác nhận soạn thảo
+Communication	Liên lạc
+Community Links	Liên kết cộng đồng
+Company	Công ty
+Compare	So sánh
+Compare needs the desktop app for now	So sánh hiện cần ứng dụng máy tính
+Compare this presentation with a revised copy from Review › Compare.	So sánh bản trình bày này với bản đã chỉnh sửa từ Đánh giá › So sánh.
+Compared with {name}	So với {name}
+Compare…	So sánh…
+Comparison	So sánh
+Compass	La bàn
+Complementary Color	Màu bổ sung
+Compose Text	Soạn văn bản
+Compound Frame, Black	Khung ghép, đen
+Compound type	Kiểu ghép
+Compress	Nén
+Compress Pictures	Nén ảnh
+Compressed {n} picture(s): {before} KB → {after} KB	Đã nén {n} hình ảnh: {before} KB → {after} KB
+Compression options	Tùy chọn nén
+Connect Shapes	Nối hình
+Connection Sites	Điểm kết nối
+Connector: Curved	Đường nối: Cong
+Connector: Elbow	Đường nối: Gấp khúc
+Connector: Elbow (one bend)	Đường nối: Gấp khúc (một góc)
+Content	Nội dung
+Content with Caption	Nội dung có chú thích
+Continuous Block Process	Quy trình khối liên tục
+Continuous Cycle	Chu trình liên tục
+Contour	Đường viền
+Contract	Thu nhỏ
+Contrast	Độ tương phản
+Contrast {n}%	Độ tương phản {n}%
+Contrasting	Tương phản
+Convert	Chuyển đổi
+Convert to Diagram	Chuyển thành sơ đồ
+Convert to Shapes	Chuyển thành hình
+Convert to Text	Chuyển thành văn bản
+Convex	Lồi
+Conveyor	Băng chuyền
+Cool slant	Nghiêng mát
+Copied the path	Đã sao chép đường dẫn
+Copies:	Bản sao:
+Copy	Sao chép
+Copy path	Sao chép đường dẫn
+Coral Reef	Rạn san hô
+Corner Point	Điểm góc
+Corner Tabs: Quarter Circles	Thẻ góc: Hình một phần tư tròn
+Corner Tabs: Squares	Thẻ góc: Hình vuông
+Corner Tabs: Triangles	Thẻ góc: Tam giác
+Correct TWo INitial CApitals	Sửa lỗi viết hoa hai chữ cái đầu
+Correct accidental use of cAPS LOCK key	Sửa việc vô tình dùng phím CAPS LOCK
+Corrections	Hiệu chỉnh
+Couldn't create a private print preview: {e}	Không tạo được bản xem trước khi in riêng: {e}
+Couldn't save AutoRecover information: {e}	Không lưu được thông tin Tự động khôi phục: {e}
+Couldn't save {name}: {e}	Không thể lưu {name}: {e}
+Counterclockwise	Ngược chiều kim đồng hồ
+Cover	Trang bìa
+Create	Tạo
+Create Handouts	Tạo tài liệu phát
+Create New Theme Colors	Tạo màu chủ đề mới
+Create New Theme Fonts	Tạo phông chữ chủ đề mới
+Create PDF	Tạo PDF
+Create PDF Document	Tạo tài liệu PDF
+Create a PDF Document	Tạo tài liệu PDF
+Crescent Moon	Trăng lưỡi liềm
+Crisp	Rõ nét
+Crop	Cắt xén
+Crop 10% each side	Cắt 10% mỗi bên
+Crop 20% each side	Cắt 20% mỗi bên
+Crop to Shape	Cắt theo hình
+Cross	Chữ thập
+Crush	Nén
+Cube	Khối lập phương
+Currency	Tiền tệ
+Curtains	Rèm
+Curve	Đường cong
+Curve Down	Cong xuống
+Curve Up	Cong lên
+Curved Segment	Đoạn cong
+Curved Square	Hình vuông cong
+Custom	Tùy chỉnh
+Custom\nShow	Trình chiếu\ntùy chỉnh
+Custom Path	Đường chuyển động tùy chỉnh
+Custom Range	Phạm vi tùy chỉnh
+Custom Show	Trình chiếu tùy chỉnh
+Custom Show 1	Trình chiếu tùy chỉnh 1
+Custom Shows	Trình chiếu tùy chỉnh
+Custom Show…	Trình chiếu tùy chỉnh…
+Custom Slide Show	Trình chiếu tùy chỉnh
+Custom character:	Ký tự tùy chỉnh:
+Custom width	Chiều rộng tùy chỉnh
+Customize Colors…	Tùy chỉnh màu…
+Customize Fonts…	Tùy chỉnh phông chữ…
+Customize Quick Access Toolbar	Tùy chỉnh thanh công cụ truy cập nhanh
+Cut	Cắt
+Cutout	Cắt hình
+Cycle	Chu trình
+Cycle Matrix	Ma trận chu trình
+Cylinder	Hình trụ
+Dark	Tối
+Dark\nMode	Chế độ\ntối
+Dark Blue	Xanh dương đậm
+Dark Mode	Chế độ tối
+Dark Red	Đỏ đậm
+Dark Style 1	Kiểu tối 1
+Dark downward diagonal	Chéo xuống đậm
+Dark horizontal	Ngang đậm
+Dark upward diagonal	Chéo lên đậm
+Dark vertical	Dọc đậm
+Darken	Làm tối
+Darker 10%	Đậm hơn 10%
+Darker 15%	Đậm hơn 15%
+Darker 25%	Đậm hơn 25%
+Darker 35%	Đậm hơn 35%
+Darker 5%	Đậm hơn 5%
+Darker 50%	Đậm hơn 50%
+Darker 75%	Đậm hơn 75%
+Darker 90%	Đậm hơn 90%
+Dash	Nét đứt
+Dash Dot	Gạch chấm
+Dashed downward diagonal	Chéo xuống nét đứt
+Dashed horizontal	Ngang nét đứt
+Dashed upward diagonal	Chéo lên nét đứt
+Dashed vertical	Dọc nét đứt
+Dashes	Nét đứt
+Date	Ngày
+Date &\nTime	Ngày &\ngiờ
+Date & Time	Ngày & giờ
+Date and Time	Ngày và giờ
+Date and time	Ngày và giờ
+Decagon	Thập giác
+Decaying Wave	Sóng suy giảm
+Decimal Tab	Mốc tab thập phân
+Decorative Text	Chữ trang trí
+Decorative Text style {n}	Kiểu chữ trang trí {n}
+Decrease Font Size	Giảm cỡ chữ
+Decrease List Level	Giảm cấp danh sách
+Decrease {label}	Giảm {label}
+Default Printer	Máy in mặc định
+Default tab stops (in):	Mốc tab mặc định (inch):
+Deflate	Xẹp
+Deflate Bottom	Co dưới
+Deflate Inflate	Co phồng
+Deflate Inflate Deflate	Co phồng co
+Deflate Top	Co trên
+Delay	Độ trễ
+Delay:	Trễ:
+Delete	Xóa
+Delete Columns	Xóa cột
+Delete Comment	Xóa nhận xét
+Delete Guide	Xóa đường căn
+Delete Layout	Xóa layout
+Delete Point	Xóa điểm
+Delete Repeated Word	Xóa từ lặp
+Delete Rows	Xóa hàng
+Delete Segment	Xóa đoạn
+Delete Slide	Xóa trang chiếu
+Delete Surrounding Text	Xóa văn bản xung quanh
+Delete Table	Xóa bảng
+Delete Text	Xóa văn bản
+Delete cropped areas of pictures	Xóa vùng đã cắt của hình ảnh
+Demote	Hạ xuống
+Depth	Độ sâu
+Desaturate	Khử bão hòa
+Deselect	Bỏ chọn
+Design	Thiết kế
+Design\nIdeas	Ý tưởng\nthiết kế
+Design Ideas	Ý tưởng thiết kế
+Diagonal Down Border	Viền chéo xuống
+Diagonal Down Right	Chéo xuống phải
+Diagonal Stripe	Sọc chéo
+Diagonal Up Border	Viền chéo lên
+Diagonal Up Right	Chéo lên phải
+Diagonal brick	Gạch chéo
+Diagonal cross	Chữ thập chéo
+Diagram	Sơ đồ
+Diagram Design	Thiết kế sơ đồ
+Diagram Styles	Kiểu sơ đồ
+Diagram items	Mục sơ đồ
+Diagram text	Văn bản sơ đồ
+Diamond	Hình thoi
+Diamond In	Hình thoi vào
+Diamond Out	Hình thoi ra
+Diamonds From Bottom	Hình thoi từ dưới
+Diamonds From Left	Hình thoi từ trái
+Diamonds From Right	Hình thoi từ phải
+Diamonds From Top	Hình thoi từ trên
+Dictionary: {name}	Từ điển: {name}
+Direction	Hướng
+Disappear	Biến mất
+Discard Recovered Presentations	Bỏ các bản trình bày đã khôi phục
+Display	Hiển thị
+Display drawing guides on screen	Hiển thị đường hướng dẫn trên màn hình
+Display grid on screen	Hiển thị lưới trên màn hình
+Display theme	Chủ đề hiển thị
+Display theme:	Chủ đề hiển thị:
+Dissolve	Tan biến
+Dissolve In	Tan vào
+Dissolve Out	Tan ra
+Distance	Khoảng cách
+Distance from ground	Khoảng cách từ mặt đất
+Distribute	Phân bố
+Distribute Columns	Chia đều cột
+Distribute Horizontally	Phân bố theo chiều ngang
+Distribute Rows	Chia đều hàng
+Distribute Vertically	Phân bố theo chiều dọc
+Distributed	Phân bố đều
+Division Sign	Dấu chia
+Divot	Vết lõm
+Dk edge	Cạnh tối
+Do not Autofit	Không tự động vừa khung
+Do not check spelling or grammar	Không kiểm tra chính tả hoặc ngữ pháp
+Do you want to save the changes you made to {what}?	Bạn có muốn lưu các thay đổi trong {what} không?
+Do you want to save the changes you made to “{name}”?	Bạn có muốn lưu các thay đổi đã thực hiện với “{name}”?
+Document	Tài liệu
+Dodecagon	Thập nhị giác
+Don't Save	Không lưu
+Don't show on title slide	Không hiển thị trên trang chiếu tiêu đề
+Done	Xong
+Donut	Vành tròn
+Doors	Cánh cửa
+Dot	Chấm
+Dotted	Chấm
+Dotted diamond	Hình thoi chấm
+Dotted grid	Lưới chấm
+Double	Đôi
+Double Brace	Dấu ngoặc nhọn đôi
+Double Bracket	Dấu ngoặc vuông đôi
+Double Frame, Black	Khung đôi, đen
+Double Left	Đôi sang trái
+Double Right	Đôi sang phải
+Double Wave	Sóng đôi
+Double Wave 1	Sóng đôi 1
+Doughnut	Vành khuyên
+Down	Xuống
+Download	Tải xuống
+Download the file	Tải tệp xuống
+Downward diagonal	Chéo xuống
+Drape	Rủ xuống
+Draw	Vẽ
+Draw Table	Vẽ bảng
+Drop Shadow Rectangle	Hình chữ nhật bóng đổ
+Duplicate	Nhân bản
+Duplicate Selected Slides	Nhân bản các trang chiếu đã chọn
+Duplicate Slide	Nhân bản trang chiếu
+Duration	Thời lượng
+Duration handle {n}	Núm thời lượng {n}
+Duration:	Thời lượng:
+Dusk	Hoàng hôn
+Dynamic Content	Nội dung động
+E-mail (96 ppi): minimise document size for sharing	Email (96 ppi): giảm kích thước tài liệu để chia sẻ
+Each row is a series	Mỗi hàng là một chuỗi
+Edit	Chỉnh sửa
+Edit\nData	Sửa\nsố liệu
+Edit\nShape	Chỉnh sửa\nhình
+Edit Alt Text…	Chỉnh sửa văn bản thay thế…
+Edit Data	Sửa số liệu
+Edit Diagram Text	Chỉnh sửa văn bản sơ đồ
+Edit Header & Footer	Chỉnh sửa đầu trang & chân trang
+Edit Photo Album…	Chỉnh sửa album ảnh…
+Edit Points	Chỉnh sửa điểm
+Edit Text	Chỉnh sửa văn bản
+Edit the data: first row = series names, first column = categories.	Chỉnh sửa dữ liệu: hàng đầu là tên chuỗi, cột đầu là danh mục.
+Editing	Chỉnh sửa
+Effect\nOptions	Tùy chọn\nhiệu ứng
+Effect Options	Tùy chọn hiệu ứng
+Effects	Hiệu ứng
+Email Address	Địa chỉ email
+Email address:	Địa chỉ email:
+Ember	Than hồng
+Emphasis	Nhấn mạnh
+End	Kết thúc
+End\nReview	Kết thúc\nđánh giá
+End Review	Kết thúc đánh giá
+End Show	Kết thúc trình chiếu
+End arrow	Mũi tên cuối
+End of slide show	Hết trình chiếu
+End of slide show, click to exit.	Hết trình chiếu, nhấp để thoát.
+End size	Kích cỡ cuối
+End trim (s):	Cắt cuối (giây):
+English	English
+English (Australia)	Tiếng Anh (Úc)
+English (Canada)	Tiếng Anh (Canada)
+English (United Kingdom)	Tiếng Anh (Anh)
+English (United States)	Tiếng Anh (Mỹ)
+Enter	Enter
+Enter a scheme name.	Nhập tên bảng màu.
+Enter a zoom percent	Nhập tỷ lệ phóng to
+Entrance	Vào
+Equals	Dấu bằng
+Equation	Phương trình
+Equation Shapes	Hình công thức
+Erase	Xóa nét
+Eraser	Tẩy
+Escape	Esc
+Exactly	Chính xác
+Exciting	Sôi động
+Exit	Thoát
+Exit Edit Points	Thoát chỉnh sửa điểm
+Expand	Mở rộng
+Explosion: 14 Points	Vụ nổ: 14 cạnh
+Explosion: 8 Points	Vụ nổ: 8 cạnh
+Export	Xuất
+Export the presentation as:	Xuất bản trình bày dưới dạng:
+Exported {path}	Đã xuất {path}
+Export…	Xuất…
+Extra Large (1920 px wide)	Rất lớn (rộng 1920 px)
+Eyedropper	Ống hút màu
+Eyedropper: click the slide (Esc cancels)	Ống hút màu: nhấp trang chiếu (Esc để hủy)
+Facet	Mặt cắt
+Fade	Mờ dần
+Fade Down	Mờ dần xuống
+Fade Left	Mờ dần sang trái
+Fade Right	Mờ dần sang phải
+Fade Up	Mờ dần lên
+Fade in (s):	Mờ dần vào (giây):
+Fade out (s):	Mờ dần ra (giây):
+Fall Over	Đổ ngã
+Ferris Wheel	Vòng quay
+File	Tệp
+File (Alt+F)	Tệp (Alt+F)
+File › {page} needs an open presentation	Tệp › {page} cần một bản trình bày đang mở
+Files	Tệp
+Fill	Tô màu
+Fill & Line	Tô màu & đường viền
+Fill Color	Màu tô
+Filled Radar	Radar tô màu
+Film Grain	Hạt phim
+Find	Tìm
+Find Next	Tìm tiếp
+Find and Replace	Tìm và thay thế
+Find what could be hard to read before you share it.	Tìm những gì có thể khó đọc trước khi chia sẻ.
+Find what:	Tìm:
+Find whole words only	Chỉ tìm từ nguyên
+Find…	Tìm…
+First	Đầu tiên
+First Column	Cột đầu tiên
+First Slide	Trang chiếu đầu
+First line	Dòng đầu
+First {n} slides	{n} trang chiếu đầu
+Fit	Vừa
+Fit slide to current window	Vừa trang chiếu với cửa sổ hiện tại
+Fit to\nWindow	Vừa với\ncửa sổ
+Fit to Window	Vừa với cửa sổ
+Fit to slide	Vừa với trang chiếu
+Flag	Cờ
+Flash	Đèn flash
+Flat	Phẳng
+Flip	Lật
+Flip Horizontal	Lật ngang
+Flip Vertical	Lật dọc
+Float In	Trôi vào
+Float Out	Trôi ra
+Flood	Tràn
+Flowchart	Lưu đồ
+Flowchart: Alternate Process	Lưu đồ: Quy trình thay thế
+Flowchart: Card	Lưu đồ: Thẻ
+Flowchart: Collate	Lưu đồ: Sắp xếp
+Flowchart: Connector	Lưu đồ: Điểm nối
+Flowchart: Data	Lưu đồ: Dữ liệu
+Flowchart: Decision	Lưu đồ: Quyết định
+Flowchart: Delay	Lưu đồ: Trễ
+Flowchart: Direct Access Storage	Lưu đồ: Lưu trữ truy cập trực tiếp
+Flowchart: Display	Lưu đồ: Hiển thị
+Flowchart: Document	Lưu đồ: Tài liệu
+Flowchart: Extract	Lưu đồ: Trích xuất
+Flowchart: Internal Storage	Lưu đồ: Lưu trữ nội bộ
+Flowchart: Magnetic Disk	Lưu đồ: Đĩa từ
+Flowchart: Manual Input	Lưu đồ: Nhập thủ công
+Flowchart: Manual Operation	Lưu đồ: Thao tác thủ công
+Flowchart: Merge	Lưu đồ: Hợp nhất
+Flowchart: Multidocument	Lưu đồ: Nhiều tài liệu
+Flowchart: Off-page Connector	Lưu đồ: Điểm nối trang khác
+Flowchart: Offline Storage	Lưu đồ: Lưu trữ ngoại tuyến
+Flowchart: Or	Lưu đồ: Hoặc
+Flowchart: Predefined Process	Lưu đồ: Quy trình định sẵn
+Flowchart: Preparation	Lưu đồ: Chuẩn bị
+Flowchart: Process	Lưu đồ: Quy trình
+Flowchart: Punched Tape	Lưu đồ: Băng đục lỗ
+Flowchart: Sequential Access Storage	Lưu đồ: Lưu trữ truy cập tuần tự
+Flowchart: Sort	Lưu đồ: Sắp xếp
+Flowchart: Stored Data	Lưu đồ: Dữ liệu lưu trữ
+Flowchart: Summing Junction	Lưu đồ: Điểm cộng
+Flowchart: Terminator	Lưu đồ: Điểm kết thúc
+Fly In	Bay vào
+Fly Out	Bay ra
+Fly Through	Bay xuyên qua
+Folded Corner	Góc gấp
+Folder	Thư mục
+Follow Path	Theo đường dẫn
+Follow the layout	Theo bố cục
+Followed Hyperlink	Siêu liên kết đã truy cập
+Font	Phông chữ
+Font Color	Màu phông chữ
+Font Size	Cỡ chữ
+Font name	Tên phông chữ
+Font size	Cỡ chữ
+Font size must be a number	Cỡ chữ phải là một số
+Fonts	Phông chữ
+Fonts in Presentation	Phông chữ trong bản trình bày
+Font…	Phông chữ…
+Football	Bóng bầu dục
+Footer	Chân trang
+Footers	Chân trang
+For rectangles and rounded rectangles	Cho hình chữ nhật và hình chữ nhật bo góc
+Foreground	Nền trước
+Forest	Rừng
+Format	Định dạng
+Format\nBackground	Định dạng\nnền
+Format\nPane	Ngăn\nđịnh dạng
+Format Background	Định dạng nền
+Format Background…	Định dạng nền…
+Format Painter	Sao chép định dạng
+Format Painter (double-click to keep it on)	Sao định dạng (bấm đúp để giữ)
+Format Shape	Định dạng hình
+Format Shape…	Định dạng hình…
+Formatting State	Trạng thái định dạng
+Forward 0.25 seconds	Tiến 0,25 giây
+Fracture	Vỡ
+Frame	Khung
+Frame Slides	Khung trang chiếu
+Frame shape	Hình khung
+Framed picture beside the title	Hình ảnh có khung bên cạnh tiêu đề
+Freeform	Tự do
+Freeform: Scribble	Hình tự do: Nét vẽ
+Freeform: Shape	Hình tự do
+Freezing	Đóng băng
+French (France)	Tiếng Pháp (Pháp)
+Friendly	Thân thiện
+From	Từ
+From\nBeginning	Từ\nđầu
+From\nCurrent Slide	Từ\ntrang hiện tại
+From 	Từ
+From Bottom	Từ dưới
+From Bottom-Left	Từ dưới bên trái
+From Bottom-Right	Từ dưới bên phải
+From Left	Từ trái
+From Right	Từ phải
+From Spreadsheet…	Từ bảng tính…
+From Top	Từ trên
+From Top-Left	Từ trên bên trái
+From Top-Right	Từ trên bên phải
+From bottom left	Từ dưới bên trái
+From bottom right	Từ dưới bên phải
+From center	Từ giữa
+From slide:	Từ trang chiếu:
+From the top-left corner of the slide	Từ góc trên bên trái của trang chiếu
+From top left	Từ trên bên trái
+From top right	Từ trên bên phải
+Full	Toàn bộ
+Full Page Slides	Trang chiếu toàn trang
+Full-bleed picture, title on a band	Hình ảnh tràn lề, tiêu đề trên dải
+Funnel	Phễu
+GIF encoding failed: {e}	Mã hóa GIF thất bại: {e}
+Gallery	Gallery
+Gazette	Công báo
+Gear	Bánh răng
+Gear: 6 Teeth	Bánh răng: 6 răng
+Gear: 9 Teeth	Bánh răng: 9 răng
+Geometric	Hình học
+German (Germany)	Tiếng Đức (Đức)
+Get Text	Lấy văn bản
+Glitter	Lấp lánh
+Globe	Quả địa cầu
+Glow	Phát sáng
+Glow Edges	Cạnh phát sáng
+Go to	Đi tới
+Go to Slide	Chuyển đến trang chiếu
+Go to slide {n}	Chuyển đến trang chiếu {n}
+Gradient Range - Accent 1	Dải chuyển sắc - Nhấn mạnh 1
+Gradient Range - Accent 2	Dải chuyển sắc - Nhấn mạnh 2
+Gradient Range - Accent 3	Dải chuyển sắc - Nhấn mạnh 3
+Gradient Range - Accent 4	Dải chuyển sắc - Nhấn mạnh 4
+Gradient Range - Accent 5	Dải chuyển sắc - Nhấn mạnh 5
+Gradient Range - Accent 6	Dải chuyển sắc - Nhấn mạnh 6
+Gradient bar	Thanh chuyển sắc
+Gradient fill	Tô chuyển màu
+Gradient stop {n}	Điểm dừng chuyển sắc {n}
+Gradient stops	Điểm dừng chuyển sắc
+Gradient…	Chuyển sắc…
+Grayscale	Thang xám
+Greek	Chữ Hy Lạp
+Green	Xanh lá
+Grid\nOptions	Tùy chọn\nlưới
+Grid Matrix	Ma trận lưới
+Grid Options	Tùy chọn lưới
+Grid Options…	Tùy chọn lưới…
+Grid and Guides	Lưới và đường hướng dẫn
+Grid spacing	Khoảng cách lưới
+Gridlines	Đường lưới
+Group	Nhóm
+Group Objects	Nhóm đối tượng
+Grow & Turn	Phóng to & xoay
+Grow/Shrink	Phóng to/Thu nhỏ
+Guides	Đường căn
+HD (330 ppi): good quality for high-definition displays	HD (330 ppi): chất lượng tốt cho màn hình độ nét cao
+Half	Nửa
+Half Circle Organization Chart	Sơ đồ tổ chức nửa vòng tròn
+Half Frame	Nửa khung
+Hand	Tay
+Handout\nMaster	Mẫu\ntài liệu phát
+Handout Master	Mẫu tài liệu phát
+Handout Placeholders	Chỗ giữ chỗ tài liệu phát
+Handouts (1 slide per page)	Tài liệu phát (1 trang chiếu mỗi trang)
+Handouts (2 slides per page)	Tài liệu phát (2 trang chiếu mỗi trang)
+Handouts (3 slides per page)	Tài liệu phát (3 trang chiếu mỗi trang)
+Handouts (4 slides per page)	Tài liệu phát (4 trang chiếu mỗi trang)
+Handouts (6 slides per page)	Tài liệu phát (6 trang chiếu mỗi trang)
+Handouts (9 slides per page)	Tài liệu phát (9 trang chiếu mỗi trang)
+Hanging	Treo
+Harbor	Bến cảng
+Hard edge	Cạnh cứng
+Hard-to-read text contrast (	Độ tương phản văn bản khó đọc (
+Hard-to-read text contrast ({ratio}:1)	Độ tương phản văn bản khó đọc ({ratio}:1)
+Harsh	Gắt
+Header	Đầu trang
+Header &\nFooter	Đầu trang &\nChân trang
+Header Row	Hàng tiêu đề
+Header and Footer	Đầu trang và chân trang
+Header and Footer…	Đầu trang và chân trang…
+Heading and body fonts for this presentation.	Phông chữ tiêu đề và nội dung cho bản trình bày này.
+Heading font	Phông chữ tiêu đề
+Heading sample  {font}	Mẫu tiêu đề  {font}
+Heading:	Tiêu đề:
+Heart	Trái tim
+Heartbeat	Nhịp tim
+Heavy	Đậm
+Height	Chiều cao
+Height (in):	Chiều cao (inch):
+Height ({abbr}):	Chiều cao ({abbr}):
+Height:	Chiều cao:
+Help	Trợ giúp
+Heptagon	Thất giác
+Hexagon	Lục giác
+Hexagons From Bottom	Lục giác từ dưới
+Hexagons From Left	Lục giác từ trái
+Hexagons From Right	Lục giác từ phải
+Hexagons From Top	Lục giác từ trên
+Hidden	Ẩn
+Hidden slides	Trang chiếu ẩn
+Hide	Ẩn
+Hide\nSlide	Ẩn\ntrang chiếu
+Hide All	Ẩn tất cả
+Hide Background Graphics	Ẩn đồ họa nền
+Hide During Show	Ẩn khi trình chiếu
+Hide Slide	Ẩn trang chiếu
+Hide background graphics	Ẩn đồ họa nền
+Hierarchy	Phân cấp
+High	Cao
+Highlight click	Nhấn khi bấm
+Highlighter	Bút tô sáng
+Histogram	Biểu đồ tần suất
+Home	Trang chủ
+Honeycomb	Tổ ong
+Horizontal (in):	Ngang (inch):
+Horizontal Bullet List	Danh sách dấu đầu dòng ngang
+Horizontal Figure 8	Số 8 ngang
+Horizontal Hierarchy	Phân cấp ngang
+Horizontal In	Ngang vào
+Horizontal Out	Ngang ra
+Horizontal Picture List	Danh sách hình ảnh ngang
+Horizontal brick	Gạch ngang
+Hourglass	Đồng hồ cát
+How would you describe this object and its context to someone who is blind or has low vision?	Bạn sẽ mô tả đối tượng này và ngữ cảnh của nó thế nào cho người khiếm thị hoặc thị lực kém?
+Humanist	Nhân văn
+Hyperlink	Siêu liên kết
+Hyperlink to:	Siêu liên kết đến:
+Icon Gallery	Thư viện biểu tượng
+Icons	Biểu tượng
+Idea	Ý tưởng
+Ignore All	Bỏ qua tất cả
+In	Vào
+In with Bounce	Vào kèm nảy
+Inches	Inch
+Include hidden slides	Bao gồm trang chiếu ẩn
+Includes work by other open-source authors (see NOTICE).	Bao gồm công trình của các tác giả mã nguồn mở khác (xem NOTICE).
+Increase Font Size	Tăng cỡ chữ
+Increase List Level	Tăng cấp danh sách
+Increase {label}	Tăng {label}
+Indent after text must be a number of inches	Thụt lề sau văn bản phải là số inch
+Indent before text must be a number of inches	Thụt lề trước văn bản phải là số inch
+Indentation	Thụt lề
+Inflate	Phồng
+Inflate Bottom	Phồng dưới
+Inflate Top	Phồng trên
+Info	Thông tin
+Ink to\nMath	Mực thành\ncông thức
+Ink to\nShape	Mực thành\nhình
+Ink to\nText	Mực thành\nvăn bản
+Ink to Math (coming soon)	Mực thành công thức (sắp có)
+Ink to Shape	Mực thành hình
+Ink to Shape: turn drawn lines, rectangles, ovals and triangles into shapes	Mực thành hình: biến nét vẽ, hình chữ nhật, hình elip và tam giác thành hình
+Ink to Text (coming soon)	Mực thành văn bản (sắp có)
+Inner	Trong
+Inner shadow	Bóng trong
+Insert	Chèn
+Insert\nAbove	Chèn\nlên trên
+Insert\nBelow	Chèn\nphía dưới
+Insert\nLayout	Chèn\nbố cục
+Insert\nLeft	Chèn\nbên trái
+Insert\nPlaceholder	Chèn\nchỗ giữ chỗ
+Insert\nRight	Chèn\nbên phải
+Insert Above	Chèn lên trên
+Insert Below	Chèn xuống dưới
+Insert Hyperlink	Chèn siêu liên kết
+Insert Layout	Chèn bố cục
+Insert Left	Chèn sang trái
+Insert Picture	Chèn hình ảnh
+Insert Picture in Diagram	Chèn hình ảnh vào sơ đồ
+Insert Picture in Diagram…	Chèn hình ảnh vào sơ đồ…
+Insert Placeholder	Chèn chỗ giữ chỗ
+Insert Right	Chèn sang phải
+Insert Synonym	Chèn từ đồng nghĩa
+Insert Table	Chèn bảng
+Insert Table…	Chèn bảng…
+Insert picture from file…	Chèn hình ảnh từ tệp…
+Insert slides from {name} after the current slide:	Chèn trang chiếu từ {name} sau trang chiếu hiện tại:
+Inserted {n} slides	Đã chèn {n} trang chiếu
+Insert…	Chèn…
+Inset	Lề trong
+Inside Borders	Viền trong
+Inside Horizontal Border	Viền ngang bên trong
+Inside Vertical Border	Viền dọc bên trong
+Inspect Shape	Kiểm tra hình
+Inspect Slide	Kiểm tra trang chiếu
+Inspect Slide Actions	Kiểm tra hành động trang chiếu
+Intense Effect	Hiệu ứng mạnh
+Interface language	Ngôn ngữ giao diện
+Interface language:	Ngôn ngữ giao diện:
+Interface size	Kích thước giao diện
+Interface size:	Cỡ giao diện:
+Inverted Chevron	Chữ V ngược
+Inverted Pyramid	Kim tự tháp ngược
+Inverted Triangle	Tam giác ngược
+Isometric bottom down	Đẳng cự dưới xuống
+Isometric bottom up	Đẳng cự dưới lên
+Isometric left down	Đẳng cự trái xuống
+Isometric left up	Đẳng cự trái lên
+Isometric right down	Đẳng cự phải xuống
+Isometric right up	Đẳng cự phải lên
+Isometric top down	Đẳng cự trên xuống
+Isometric top up	Đẳng cự trên lên
+Isosceles Triangle	Tam giác cân
+It was opened as a repaired copy; save it under a new name to keep the original file.	Tệp đã được mở dưới dạng bản đã sửa; hãy lưu với tên mới để giữ tệp gốc.
+Italian (Italy)	Tiếng Ý (Ý)
+Italic	In nghiêng
+JPEG image (current slide)	Hình ảnh JPEG (trang chiếu hiện tại)
+Japanese	Tiếng Nhật
+Join type	Kiểu nối
+Justify	Căn đều
+Justify low	Căn đều thấp
+Keep Mouse Cursor Visible	Giữ con trỏ chuột hiển thị
+Keep Source Formatting	Giữ định dạng nguồn
+Keep Text Only	Chỉ giữ văn bản
+Keep mouse cursor visible	Giữ con trỏ chuột hiển thị
+Keep source formatting	Giữ định dạng nguồn
+Keeps the layout, fonts and pictures	Giữ nguyên bố cục, phông chữ và hình ảnh
+Key	Phím
+Keyboard Shortcuts	Phím tắt
+Keyboard shortcuts	Phím tắt
+L-Shape	Hình chữ L
+Landscape	Ngang
+Landscape Orientation	Hướng ngang
+Language	Ngôn ngữ
+Language for All Text	Ngôn ngữ cho mọi văn bản
+Language:	Ngôn ngữ:
+Large	Lớn
+Large (1280 px wide)	Lớn (rộng 1280 px)
+Large checkerboard	Bàn cờ lớn
+Large confetti	Giấy vụn lớn
+Large grid	Lưới lớn
+Last	Cuối cùng
+Last Column	Cột cuối cùng
+Last Slide	Trang chiếu cuối
+Last Slide Viewed	Trang chiếu xem gần nhất
+Layout	Bố cục
+Layout Placeholders	Chỗ giữ chỗ bố cục
+Layouts	Bố cục
+Learn\nMore	Tìm hiểu\nthêm
+Leave the slide background out: only what is on the slide is drawn	Bỏ nền trang chiếu: chỉ vẽ những gì có trên trang chiếu
+Ledger Paper (11x17 in)	Giấy Ledger (11x17 inch)
+Left	Trái
+Left Border	Viền trái
+Left Brace	Dấu ngoặc nhọn trái
+Left Bracket	Dấu ngoặc vuông trái
+Left Down	Trái xuống
+Left Tab	Mốc tab trái
+Left Up	Trái lên
+Legacy wireframe	Khung dây kế thừa
+Less Brightness	Giảm độ sáng
+Less Contrast	Giảm tương phản
+Letter	Thư
+Letter (8.5 × 11 in)	Thư (8.5 × 11 inch)
+Letter Paper (8.5x11 in)	Giấy thư (8.5x11 inch)
+Licence: MIT OR Apache-2.0	Giấy phép: MIT OR Apache-2.0
+Lift	Nâng
+Light	Sáng
+Light Blue	Xanh lam nhạt
+Light Green	Xanh lá nhạt
+Light Style 1	Kiểu sáng 1
+Light Style 2	Kiểu sáng 2
+Light downward diagonal	Chéo xuống nhạt
+Light horizontal	Ngang nhạt
+Light upward diagonal	Chéo lên nhạt
+Light vertical	Dọc nhạt
+Lighten	Làm sáng
+Lighter 10%	Nhạt hơn 10%
+Lighter 15%	Nhạt hơn 15%
+Lighter 25%	Nhạt hơn 25%
+Lighter 35%	Nhạt hơn 35%
+Lighter 40%	Nhạt hơn 40%
+Lighter 5%	Nhạt hơn 5%
+Lighter 50%	Nhạt hơn 50%
+Lighter 60%	Nhạt hơn 60%
+Lighter 75%	Nhạt hơn 75%
+Lighter 80%	Nhạt hơn 80%
+Lighter 90%	Nhạt hơn 90%
+Lighting	Ánh sáng
+Lightning Bolt	Tia sét
+Line	Đường
+Line Color	Màu đường
+Line Drawing	Vẽ đường nét
+Line Spacing	Giãn dòng
+Line Spacing Options…	Tùy chọn giãn dòng…
+Line spacing	Giãn dòng
+Line spacing must be a number	Khoảng cách dòng phải là một số
+Line with Markers	Đường có điểm đánh dấu
+Line: Rising	Đường: Đi lên
+Linear	Tuyến tính
+Linear Venn	Venn tuyến tính
+Lines	Đường
+Link	Liên kết
+Link…	Liên kết…
+List	Danh sách
+List Commands	Lệnh danh sách
+List Printers	Liệt kê máy in
+List Slides to Reuse	Liệt kê trang chiếu để dùng lại
+Location	Vị trí
+Lock	Khóa
+Lock aspect ratio	Khóa tỷ lệ khung hình
+Long Dash	Gạch dài
+Long Dash Dot	Gạch dài chấm
+Look up	Tra cứu
+Looking for printers…	Đang tìm máy in…
+Loop Until Next Sound	Lặp đến âm thanh tiếp theo
+Loop continuously until 'Esc'	Lặp liên tục đến khi nhấn 'Esc'
+Loop de Loop	Vòng lặp
+Loop forever	Lặp mãi
+Loop until Stopped	Lặp đến khi dừng
+Loops	Vòng lặp
+Loose	Thoáng
+Low	Thấp
+Lámina can't export “{format}”	Lámina không thể xuất “{format}”
+Lámina can't find “{text}”.	Lámina không tìm thấy “{text}”.
+Lámina prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	Lámina in qua PDF: tệp được tải xuống, sẵn sàng để in từ trình duyệt hoặc trình xem PDF.
+Lámina prints through a PDF: it opens in your PDF viewer, where you choose the printer.	Lámina in qua PDF: tệp mở trong trình xem PDF, nơi bạn chọn máy in.
+Mail	Thư
+Main menu	Menu chính
+Map	Bản đồ
+Margins (pt)	Lề (pt)
+Mark all text in the presentation as:	Đánh dấu toàn bộ văn bản trong bản trình bày là:
+Mark as decorative	Đánh dấu là trang trí
+Mark selected text as:	Đánh dấu chữ đã chọn là:
+Marks	Dấu
+Match case	Khớp chữ hoa/thường
+Match {n} of {total} on slide {slide}{where_}.	Khớp {n} trên {total} ở trang chiếu {slide}{where_}.
+Math	Toán học
+Matrix	Ma trận
+Matte	Mờ
+Maximize	Phóng to
+Maximize content (else ensure fit)	Phóng to nội dung (nếu không thì đảm bảo vừa khung)
+Meadow	Đồng cỏ
+Measurement units	Đơn vị đo
+Measurement units:	Đơn vị đo:
+Media	Phương tiện
+Media Info	Thông tin đa phương tiện
+Media control	Điều khiển đa phương tiện
+Media position	Vị trí đa phương tiện
+Medium	Vừa
+Medium (960 px wide)	Trung bình (rộng 960 px)
+Medium Style 2	Kiểu trung bình 2
+Medium Style 4	Kiểu trung bình 4
+Megaphone	Loa cầm tay
+Mention	Nhắc đến
+Merge\nCells	Gộp\nô
+Merge\nShapes	Hợp nhất\nhình
+Merge Cells	Gộp ô
+Merge Shapes	Hợp nhất hình
+Message	Thông báo
+Metal Frame	Khung kim loại
+Metal Oval	Hình bầu dục kim loại
+Metal Rounded Rectangle	Hình chữ nhật bo góc kim loại
+Middle	Giữa
+Minimize	Thu nhỏ
+Minus	Trừ
+Minus Sign	Dấu trừ
+Mirror	Phản chiếu
+Mirror type	Kiểu phản chiếu
+Missing alternative text	Thiếu văn bản thay thế
+Missing slide title	Thiếu tiêu đề trang chiếu
+Miter	Góc vát
+Moderate Frame, Black	Khung vừa, đen
+Moderate Frame, White	Khung vừa, trắng
+Month names are listed for English, Spanish, French, German, Italian and Portuguese. Other languages list the numeric date and 24-hour time.	Tên tháng được liệt kê cho tiếng Anh, Tây Ban Nha, Pháp, Đức, Ý và Bồ Đào Nha. Các ngôn ngữ khác hiển thị ngày dạng số và giờ 24 giờ.
+Moon	Mặt trăng
+More Brightness	Tăng độ sáng
+More Colors… #	Thêm màu… #
+More Columns…	Thêm cột…
+More Contrast	Tăng tương phản
+More Picture Styles	Thêm kiểu hình ảnh
+More presentations	Thêm bản trình bày
+More themes and templates	Thêm chủ đề và mẫu
+Morning	Buổi sáng
+Morph	Morph
+Mosaic	Khảm
+Motion	Chuyển động
+Motion Paths	Đường chuyển động
+Mouse Click	Nhấp chuột
+Mouse Over	Di chuột qua
+Move	Di chuyển
+Move Down	Di chuyển xuống
+Move Guide	Di chuyển đường căn
+Move Handle	Di chuyển núm
+Move Insertion Point	Di chuyển con trỏ chèn
+Move Point	Di chuyển điểm
+Move Section	Di chuyển phần
+Move Section Down	Di chuyển phần xuống
+Move Section Up	Di chuyển phần lên
+Move Slide	Di chuyển trang chiếu
+Move Up	Di chuyển lên
+Multidirectional Cycle	Chu trình đa hướng
+Multiple	Nhiều
+Multiplication Sign	Dấu nhân
+Music	Âm nhạc
+Mute	Tắt tiếng
+Name	Tên
+Name and Title Organization Chart	Sơ đồ tổ chức tên và chức danh
+Name:	Tên:
+Narrow	Hẹp
+Narrow horizontal	Ngang hẹp
+Narrow vertical	Dọc hẹp
+Nested Target	Mục tiêu lồng nhau
+Neutral	Trung tính
+Neutron	Neutron
+New	Mới
+New\nComment	Nhận xét\nmới
+New\nSlide	Trang chiếu\nmới
+New\nWindow	Cửa sổ\nmới
+New Comment	Nhận xét mới
+New Photo Album…	Album ảnh mới…
+New Presentation	Bản trình bày mới
+New Slide	Trang chiếu mới
+New Slide (⇧⌘N)	Trang chiếu mới (⇧⌘N)
+New Text Box	Hộp văn bản mới
+New Window	Cửa sổ mới
+New Window needs a slide	Cửa sổ mới cần một trang chiếu
+New Window needs an open presentation	Cửa sổ mới cần một bản trình bày đang mở
+New show name:	Tên trình chiếu mới:
+Next	Tiếp theo
+Next Comment	Nhận xét tiếp theo
+Next Page	Trang tiếp theo
+Next Slide	Trang chiếu tiếp theo
+Next Window	Cửa sổ tiếp theo
+Next ▶	Tiếp ▶
+No Border	Không viền
+No Color	Không màu
+No Fill	Không tô
+No Glow	Không phát sáng
+No Outline	Không viền
+No Recolor	Không đổi màu
+No Reflection	Không phản chiếu
+No Shadow	Không bóng đổ
+No Soft Edges	Không cạnh mềm
+No Style, No Grid	Không kiểu, không lưới
+No Style, Table Grid	Không kiểu, lưới bảng
+No Transform	Không biến đổi
+No accessibility issues found. People with disabilities should not have difficulty reading this document.	Không tìm thấy vấn đề về trợ năng. Người khuyết tật sẽ không gặp khó khăn khi đọc tài liệu này.
+No comments.	Không có nhận xét.
+No differences left.	Không còn khác biệt.
+No fill	Không tô
+No glow	Không phát sáng
+No icons match.	Không có biểu tượng nào khớp.
+No line	Không đường viền
+No notes.	Không có ghi chú.
+No pictures yet	Chưa có hình ảnh
+No presentation is open.	Chưa mở bản trình bày nào.
+No printer found: Lámina prints through a PDF, which opens in your PDF viewer.	Không tìm thấy máy in: Lámina in qua PDF, tệp sẽ mở trong trình xem PDF của bạn.
+No recent presentations match “{query}”.	Không có bản trình bày gần đây nào khớp với “{query}”.
+No shadow	Không bóng
+No slides.	Không có trang chiếu.
+No soft edges	Không cạnh mềm
+No sound: {err}	Không có âm thanh: {err}
+No synonyms for "{word}".	Không có từ đồng nghĩa cho "{word}".
+No themes or templates match “{query}”.	Không có chủ đề hoặc mẫu nào khớp với “{query}”.
+No {lang} dictionary is installed, so only common misspellings are found. Put a Hunspell .aff/.dic pair in {folder}.	Chưa cài từ điển {lang}, nên chỉ tìm được các lỗi chính tả thông dụng. Hãy đặt cặp tệp Hunspell .aff/.dic vào {folder}.
+Nocturne	Nocturne
+None	Không có
+Not Equal	Không bằng
+Not a copy of this presentation: slides are matched by position.	Không phải bản sao của bản trình bày này: các trang chiếu được khớp theo vị trí.
+Not saved yet	Chưa lưu
+Notes	Ghi chú
+Notes\nMaster	Mẫu\nghi chú
+Notes\nPage	Trang\nghi chú
+Notes Master	Mẫu ghi chú
+Notes Page	Trang ghi chú
+Notes Pages	Trang ghi chú
+Notes Placeholders	Chỗ giữ chỗ ghi chú
+Nothing to print: every slide in the range is hidden.	Không có gì để in: mọi trang chiếu trong phạm vi đều bị ẩn.
+Nudge	Nhích
+Number must be a whole number from 1 to 16	Số phải là số nguyên từ 1 đến 16
+Number of columns:	Số cột:
+Number of rows:	Số hàng:
+Number:	Số lượng:
+Numbered	Đánh số
+Numbering	Đánh số
+OK	OK
+Object Color	Màu đối tượng
+Objects	Đối tượng
+Oblique bottom left	Xiên dưới bên trái
+Oblique bottom right	Xiên dưới bên phải
+Oblique top left	Xiên trên bên trái
+Oblique top right	Xiên trên bên phải
+Ocean	Đại dương
+Octagon	Bát giác
+Office Compatible	Tương thích Office
+Offset X	Độ lệch X
+Offset Y	Độ lệch Y
+Offset bottom	Độ lệch dưới
+Offset left	Độ lệch trái
+Offset of duplicates and pasted objects	Độ lệch của đối tượng nhân bản và đã dán
+Offset right	Độ lệch phải
+Offset top	Độ lệch trên
+On Click	Khi bấm
+On Click of {name}	Khi bấm {name}
+On Click of… (none)	Khi bấm… (không có)
+On Mouse Click	Khi nhấp chuột
+On-screen Show (16:10)	Trình chiếu trên màn hình (16:10)
+Open	Mở
+Open Arrow	Mũi tên mở
+Open Data	Mở dữ liệu
+Open Dialog	Hộp thoại mở
+Open Path	Đường dẫn mở
+Open Recovered Presentations	Mở các bản trình bày đã khôi phục
+Open a presentation from a folder (Ctrl+O)	Mở bản trình bày từ thư mục (Ctrl+O)
+Open another window on this presentation	Mở cửa sổ khác cho bản trình bày này
+Open as PDF Instead	Mở dưới dạng PDF
+Open file location	Mở vị trí tệp
+Opened the presentation as a PDF to print	Đã mở bản trình bày dưới dạng PDF để in
+Opening {name}…	Đang mở {name}…
+Opens in PowerPoint and other presentation apps	Mở được trong PowerPoint và các ứng dụng trình chiếu khác
+Opens on any device with a PDF viewer	Mở trên mọi thiết bị có trình xem PDF
+Open…	Mở…
+Options	Tùy chọn
+Orange	Cam
+Orbit	Xoay quanh
+Order Objects	Sắp xếp đối tượng
+Ordinals (1st) with superscript	Số thứ tự (1st) với chỉ số trên
+Organization Chart	Sơ đồ tổ chức
+Orientation	Hướng
+Orientation:	Hướng:
+Origami	Origami
+Orthographic front	Chính diện trực giao
+Other Sound…	Âm thanh khác…
+Out	Ra
+Out with Bounce	Ra kèm nảy
+Outer	Ngoài
+Outer shadow	Bóng ngoài
+Outline	Đường viền
+Outline\nView	Chế độ xem\ndàn ý
+Outline (*.txt)	Dàn ý (*.txt)
+Outline (.txt)	Dàn ý (.txt)
+Outline View	Chế độ xem dàn ý
+Outline/RTF (*.rtf)	Dàn ý/RTF (*.rtf)
+Outline/RTF (.rtf)	Dàn ý/RTF (.rtf)
+Outlined diamond	Hình thoi viền
+Outside Borders	Viền ngoài
+Oval	Hình bầu dục
+Oval ends	Đầu hình elip
+Overhead	Máy chiếu trên cao
+PDF document (.pdf)	Tài liệu PDF (.pdf)
+PNG images (all slides)	Hình PNG (tất cả trang chiếu)
+PNG images (current slide)	Hình PNG (trang chiếu hiện tại)
+Page Curl	Cuộn trang
+Page Number	Số trang
+Page Setup…	Thiết lập trang…
+PageDown	Page Down
+PageUp	Page Up
+Pan	Pan
+Pane	Ngăn
+Paper	Giấy
+Paper size	Khổ giấy
+Paragraph	Đoạn
+Paragraph…	Đoạn…
+Parallelogram	Hình bình hành
+Part of Nodalia	Một phần của Nodalia
+Part of Nodalia. Open source under MIT OR Apache-2.0.	Thuộc Nodalia. Mã nguồn mở theo MIT OR Apache-2.0.
+Partial Circle	Hình tròn một phần
+Particles In	Hạt vào
+Particles Out	Hạt ra
+Pass pictures to insert.photoAlbum	Truyền hình ảnh cho insert.photoAlbum
+Paste	Dán
+Paste (⌘V)	Dán (⌘V)
+Paste Formatting	Dán định dạng
+Paste Special	Dán đặc biệt
+Paste Special…	Dán đặc biệt…
+Paste and Match Formatting	Dán và khớp định dạng
+Paste or type an outline. Unindented lines become slide titles; tab-indented lines become bullets.	Dán hoặc gõ dàn ý. Dòng không thụt lề thành tiêu đề trang chiếu; dòng thụt bằng tab thành dấu đầu dòng.
+Path	Đường dẫn
+Pattern	Mẫu hoa văn
+Pattern fill	Tô mẫu hoa văn
+Pause	Tạm dừng
+Pause animated GIF	Tạm dừng GIF động
+Peanut	Hạt lạc
+Peek In	Ló vào
+Peek Out	Ló ra
+Peel Off	Bóc ra
+Pen	Bút
+Pen Color	Màu bút
+Pen Style	Kiểu bút
+Pen Weight	Độ dày bút
+Pencil	Bút chì
+Pencil Grayscale	Bút chì thang xám
+Pentagon	Ngũ giác
+People	Người
+Percent:	Phần trăm:
+Perspective	Phối cảnh
+Perspective Shadow, White	Bóng phối cảnh, trắng
+Perspective above	Phối cảnh phía trên
+Perspective above left facing	Phối cảnh phía trên, hướng trái
+Perspective above right facing	Phối cảnh phía trên, hướng phải
+Perspective below	Phối cảnh phía dưới
+Perspective contrasting left facing	Phối cảnh tương phản, hướng trái
+Perspective contrasting right facing	Phối cảnh tương phản, hướng phải
+Perspective front	Phối cảnh chính diện
+Perspective heroic extreme left facing	Phối cảnh anh hùng, cực trái
+Perspective heroic extreme right facing	Phối cảnh anh hùng, cực phải
+Perspective heroic left facing	Phối cảnh anh hùng, hướng trái
+Perspective heroic right facing	Phối cảnh anh hùng, hướng phải
+Perspective left	Phối cảnh trái
+Perspective relaxed	Phối cảnh thư giãn
+Perspective relaxed moderately	Phối cảnh thư giãn vừa phải
+Perspective right	Phối cảnh phải
+Perspective shadow	Bóng phối cảnh
+Phone	Điện thoại
+Photo\nAlbum	Album\nảnh
+Photo Album	Album ảnh
+Photo Album options	Tùy chọn album ảnh
+Photo Album…	Album ảnh…
+Photocopy	Sao chụp
+Pick a design for this slide. Ideas are generated on your device.	Chọn thiết kế cho trang chiếu này. Ý tưởng được tạo trên thiết bị của bạn.
+Pick a graphic; type one item per line.	Chọn đồ họa; gõ mỗi mục một dòng.
+Picture	Ảnh
+Picture (PNG)	Hình ảnh (PNG)
+Picture Accent Process	Quy trình nhấn mạnh có hình ảnh
+Picture Border	Viền ảnh
+Picture Caption List	Danh sách hình ảnh có chú thích
+Picture Format	Định dạng ảnh
+Picture Style Gallery	Thư viện kiểu hình ảnh
+Picture Styles	Kiểu ảnh
+Picture from File…	Hình ảnh từ tệp…
+Picture layout	Bố cục hình ảnh
+Picture left, text right	Hình ảnh bên trái, văn bản bên phải
+Picture or texture fill	Tô hình ảnh hoặc kết cấu
+Picture right, text left	Hình ảnh bên phải, văn bản bên trái
+Picture source	Nguồn hình ảnh
+Picture with Caption	Hình ảnh có chú thích
+Pictures	Ảnh
+Pictures are already at or below that resolution	Hình ảnh đã ở độ phân giải đó hoặc thấp hơn
+Pictures in album	Hình ảnh trong album
+Pie	Hình quạt
+Pie chart	Biểu đồ tròn
+Pin	Ghim
+Pixels	Pixel
+Placeholder colour	Màu chỗ giữ chỗ
+Places	Vị trí
+Plaid	Kẻ ô
+Plain	Đơn giản
+Plan\nBuild\nLaunch	Lập kế hoạch\nXây dựng\nRa mắt
+Plaque	Tấm biển
+Plastic	Nhựa
+Play	Phát
+Play Across Slides	Phát xuyên suốt các trang chiếu
+Play Full Screen	Phát toàn màn hình
+Play Narrations	Phát lời thuyết minh
+Play animated GIF	Phát GIF động
+Play from\nCurrent Slide	Phát từ\ntrang chiếu hiện tại
+Play from\nStart	Phát từ\nđầu
+Play from Current Slide	Phát từ trang chiếu hiện tại
+Play from Start	Phát từ đầu
+Play or pause media	Phát hoặc tạm dừng đa phương tiện
+Play the shape's media	Phát đa phương tiện của hình
+Play this slide's animations on the canvas	Phát hiệu ứng của trang chiếu này trên vùng vẽ
+Play this slide's transition	Phát chuyển tiếp của trang chiếu này
+Play/Pause	Phát/Tạm dừng
+Play/Pause GIF	Phát/Tạm dừng GIF
+Playback	Phát lại
+Plus	Dấu cộng
+Plus In	Dấu cộng vào
+Plus Out	Dấu cộng ra
+Plus Sign	Dấu cộng
+Point Type	Kiểu điểm
+Points	Điểm
+Polished	Bóng bẩy
+Portrait	Dọc
+Portrait (9:16)	Dọc (9:16)
+Portrait Orientation	Hướng dọc
+Portuguese (Brazil)	Tiếng Bồ Đào Nha (Brazil)
+Position	Vị trí
+Position Objects	Đặt vị trí đối tượng
+Position and Size	Vị trí và kích thước
+Post	Đăng
+Poster Frame	Khung ảnh bìa
+Powder	Bột phấn
+PowerPoint Presentation (*.pptx)	Bản trình bày PowerPoint (*.pptx)
+PowerPoint Presentation (.pptx)	Bản trình bày PowerPoint (.pptx)
+Preferences	Tùy chọn
+Preferences…	Tùy chọn…
+Present	Trình chiếu
+Presentation	Bản trình bày
+Presentations	Bản trình bày
+Presentations and slide shows, in pure Rust.	Bản trình bày và trình chiếu, viết hoàn toàn bằng Rust.
+Presentations you open show up here. Use Open to browse for one.	Bản trình bày bạn mở sẽ hiện ở đây. Dùng Mở để tìm một bản.
+Presented by a speaker (full screen)	Người thuyết trình trình bày (toàn màn hình)
+Presenter	Người thuyết trình
+Presenter\nView	Chế độ xem\nngười trình bày
+Presenter View	Chế độ xem người trình bày
+Preserve	Giữ hồ sơ nhúng
+Preset gradients	Chuyển màu đặt sẵn
+Presets	Thiết lập sẵn
+Prestige	Thanh lịch
+Preview	Xem trước
+Preview Animations	Xem trước hiệu ứng
+Previewing animations	Đang xem trước hiệu ứng
+Previous	Trước
+Previous Comment	Nhận xét trước
+Previous Page	Trang trước
+Previous Slide	Trang chiếu trước
+Print	In
+Print (220 ppi): excellent quality on most printers and screens	In (220 ppi): chất lượng tốt trên hầu hết máy in và màn hình
+Print All Slides	In tất cả trang chiếu
+Print Current Slide	In trang chiếu hiện tại
+Print Hidden Slides	In trang chiếu ẩn
+Print layout	Bố cục in
+Print layout:	Bố cục in:
+Print on Both Sides (long edge)	In hai mặt (cạnh dài)
+Print on Both Sides (short edge)	In hai mặt (cạnh ngắn)
+Print on One Side	In một mặt
+Print range	Phạm vi in
+Print them for your audience	In cho khán giả
+Print to Printer	In ra máy in
+Printer	Máy in
+Printer's Own Setting	Cài đặt riêng của máy in
+Print…	In…
+Process	Quy trình
+Product Information	Thông tin sản phẩm
+Program:	Chương trình:
+Promote	Nâng cấp
+Proofing	Hiệu đính
+Properties	Thuộc tính
+Pulse	Xung
+Punctuation	Dấu câu
+Purple	Tím
+Push	Đẩy
+Put a picture in the selected node's picture placeholder	Đặt hình ảnh vào chỗ giữ chỗ hình của nút đã chọn
+Pyramid	Kim tự tháp
+Quarter Wedge	Nêm một phần tư
+Quick\nStyles	Kiểu\nnhanh
+Quick Access Toolbar	Thanh công cụ truy cập nhanh
+Quick Styles	Kiểu nhanh
+Quit	Thoát
+Radar	Radar
+Random	Ngẫu nhiên
+Random Bars	Thanh ngẫu nhiên
+Range, such as A1:D9 (optional):	Phạm vi, ví dụ A1:D9 (tùy chọn):
+Reading\nView	Chế độ xem\nđọc
+Reading View	Chế độ xem đọc
+Reading the file: {n} s	Đang đọc tệp: {n} s
+Recent	Gần đây
+Recolor	Tô màu lại
+Recolor Gallery	Thư viện đổi màu
+Record	Ghi
+Recording narration needs audio capture (coming soon)	Ghi lời thuyết minh cần thu âm (sắp có)
+Recover Unsaved Presentations	Khôi phục bản trình bày chưa lưu
+Recovered Presentations	Bản trình bày đã khôi phục
+Rectangle	Hình chữ nhật
+Rectangle: Diagonal Corners Rounded	Hình chữ nhật: Hai góc chéo bo tròn
+Rectangle: Diagonal Corners Snipped	Hình chữ nhật: Hai góc chéo cắt
+Rectangle: Rounded Corners	Hình chữ nhật: Góc bo tròn
+Rectangle: Single Corner Rounded	Hình chữ nhật: Một góc bo tròn
+Rectangle: Single Corner Snipped	Hình chữ nhật: Một góc cắt
+Rectangle: Top Corners One Rounded and One Snipped	Hình chữ nhật: Hai góc trên, một bo tròn và một cắt
+Rectangle: Top Corners Rounded	Hình chữ nhật: Hai góc trên bo tròn
+Rectangle: Top Corners Snipped	Hình chữ nhật: Hai góc trên cắt
+Rectangles	Hình chữ nhật
+Red	Đỏ
+Red Pen	Bút đỏ
+Redo	Làm lại
+Reflected Bevel, White	Vát cạnh phản chiếu, trắng
+Reflected Rounded Rectangle	Hình chữ nhật bo góc phản chiếu
+Reflection	Phản chiếu
+Refresh	Làm mới
+Regroup	Nhóm lại
+Regular	Thường
+Regular Pentagon	Ngũ giác đều
+Rehearse\nTimings	Diễn tập\nthời gian
+Reject	Từ chối
+Reject All ({n})	Từ chối tất cả ({n})
+Reject Revision	Từ chối chỉnh sửa
+Relationship	Mối quan hệ
+Relaxed inset	Lề trong thoải mái
+Remove	Xóa
+Remove\nBackground	Xóa\nnền
+Remove All Animations	Xóa tất cả hiệu ứng
+Remove All Sections	Xóa tất cả phần
+Remove Animation	Xóa hiệu ứng
+Remove Background	Xóa nền
+Remove Less (tighter)	Xóa bớt (chặt hơn)
+Remove More (looser)	Xóa nhiều hơn (lỏng hơn)
+Remove Section	Xóa phần
+Remove Section & Slides	Xóa phần và trang chiếu
+Remove Shape	Xóa hình
+Remove bullets and numbering	Xóa dấu đầu dòng và đánh số
+Remove from Quick Access Toolbar	Gỡ khỏi thanh công cụ truy cập nhanh
+Remove from Recent	Xóa khỏi Gần đây
+Remove stop	Xóa điểm dừng
+Remove the picture style	Xóa kiểu hình ảnh
+Rename	Đổi tên
+Rename Layout	Đổi tên layout
+Rename Section	Đổi tên phần
+Rename Section…	Đổi tên phần…
+Rename Slide	Đổi tên trang chiếu
+Render Slide	Kết xuất trang chiếu
+Reopen	Mở lại
+Reorder Animation	Sắp xếp lại hiệu ứng
+Reorder Objects	Sắp xếp lại đối tượng
+Repeated word	Từ lặp
+Replace	Thay thế
+Replace All	Thay thế tất cả
+Replace Font	Thay thế phông chữ
+Replace Fonts	Thay thế phông chữ
+Replace Fonts…	Thay thế phông chữ…
+Replace fractions (1/2) with fraction characters (½)	Thay phân số (1/2) bằng ký tự phân số (½)
+Replace straight quotes with smart quotes	Thay dấu nháy thẳng bằng dấu nháy cong
+Replace text as you type	Thay thế văn bản khi nhập
+Replace with:	Thay bằng:
+Replace:	Thay thế:
+Replaced {n} occurrence(s).	Đã thay {n} lần xuất hiện.
+Replaced “{from}” with “{to}”.	Đã thay “{from}” bằng “{to}”.
+Replace…	Thay thế…
+Reply	Trả lời
+Reply…	Trả lời…
+Report a problem or suggest an idea	Báo lỗi hoặc đề xuất ý tưởng
+Rescan Installed Fonts	Quét lại phông chữ đã cài
+Reset	Đặt lại
+Reset 3-D	Đặt lại 3-D
+Reset Background	Đặt lại nền
+Reset Crop	Đặt lại cắt xén
+Reset Effects	Đặt lại hiệu ứng
+Reset Picture	Đặt lại ảnh
+Reset Slide	Đặt lại trang chiếu
+Reset Slide Background	Đặt lại nền trang chiếu
+Reset Style	Đặt lại kiểu
+Reset to Defaults	Về mặc định
+Resize shape to fit text	Đổi kích cỡ hình vừa với văn bản
+Resolution	Độ phân giải
+Resolve	Giải quyết
+Resolve Thread	Giải quyết luồng
+Restore	Khôi phục
+Resume	Tiếp tục
+Reuse Slides	Dùng lại trang chiếu
+Reuse Slides (Keep Source Formatting)…	Dùng lại trang chiếu (giữ định dạng nguồn)…
+Reuse Slides needs the desktop app	Dùng lại trang chiếu cần ứng dụng máy tính
+Reuse Slides…	Dùng lại trang chiếu…
+Reveal	Hiện ra
+Revert	Hoàn nguyên
+Review	Đánh giá
+Revisions	Chỉnh sửa
+Rewind after Playing	Tua lại sau khi phát
+Ribbon Tab	Thẻ dải lệnh
+Ribbon: Curved and Tilted Down	Dải băng: Cong và nghiêng xuống
+Ribbon: Curved and Tilted Up	Dải băng: Cong và nghiêng lên
+Ribbon: Left-Right Fold	Dải băng: Gấp trái-phải
+Ribbon: Tilted Down	Dải băng: Nghiêng xuống
+Ribbon: Tilted Up	Dải băng: Nghiêng lên
+Riblet	Gờ răng cưa
+Right	Phải
+Right Border	Viền phải
+Right Brace	Dấu ngoặc nhọn phải
+Right Bracket	Dấu ngoặc vuông phải
+Right Down	Phải xuống
+Right Tab	Mốc tab phải
+Right Triangle	Tam giác vuông
+Right Up	Phải lên
+Right-click any ribbon button to add it.	Nhấp chuột phải vào nút trên dải lệnh để thêm.
+Right-to-Left Text Direction	Hướng chữ từ phải sang trái
+Ring Inside	Vòng vào trong
+Ring Outside	Vòng ra ngoài
+Ripple	Gợn sóng
+Rise Up	Trỗi lên
+Rotate	Xoay
+Rotate Left	Xoay sang trái
+Rotate Left 90°	Xoay trái 90°
+Rotate Right	Xoay sang phải
+Rotate Right 90°	Xoay phải 90°
+Rotate all text 270°	Xoay toàn bộ chữ 270°
+Rotate all text 90°	Xoay toàn bộ chữ 90°
+Rotate with shape	Xoay cùng hình
+Rotated, White	Xoay, trắng
+Rotation	Xoay
+Rotation (°):	Góc xoay (°):
+Rotation {rot}°, brightness {brightness}, contrast {contrast}	Xoay {rot}°, độ sáng {brightness}, độ tương phản {contrast}
+Round	Tròn
+Round Dot	Chấm tròn
+Rounded	Bo tròn
+Rounded Diagonal Corner, White	Góc chéo bo tròn, trắng
+Ruler	Thước
+Run program:	Chạy chương trình:
+S Curve 1	Đường cong S 1
+S Curve 2	Đường cong S 2
+Sample deck: Northern Lights	Bản trình bày mẫu: Cực quang
+Sandstone	Đá sa thạch
+Saturation	Độ bão hòa
+Saturation {n}%	Độ bão hòa {n}%
+Save	Lưu
+Save As	Lưu thành
+Save As…	Lưu thành…
+Save AutoRecover Information	Lưu thông tin Tự động khôi phục
+Save AutoRecover information every	Lưu thông tin Tự động khôi phục mỗi
+Save as Template…	Lưu thành mẫu…
+Save as type	Lưu dưới dạng
+Save to Data	Lưu vào dữ liệu
+Save to the page	Lưu vào trang
+Saved	Đã lưu
+Saved {name}	Đã lưu {name}
+Saved {path}	Đã lưu {path}
+Saving a copy needs a file picker, which this window doesn't have.	Lưu bản sao cần bộ chọn tệp, cửa sổ này không có.
+Scale Height	Tỷ lệ chiều cao
+Scale Width	Tỷ lệ chiều rộng
+Scale X	Tỷ lệ X
+Scale Y	Tỷ lệ Y
+Scale height	Tỷ lệ chiều cao
+Scale height (%):	Tỷ lệ chiều cao (%):
+Scale width	Tỷ lệ chiều rộng
+Scale width (%):	Tỷ lệ chiều rộng (%):
+Scatter	Phân tán
+Scheme name	Tên bảng màu
+ScreenTip:	Gợi ý màn hình:
+Screenshot	Ảnh chụp màn hình
+Screenshot (not available yet)	Ảnh chụp màn hình (chưa hỗ trợ)
+Scribble	Nét vẽ
+Scroll ribbon left	Cuộn dải lệnh sang trái
+Scroll ribbon right	Cuộn dải lệnh sang phải
+Scroll: Horizontal	Cuộn: Ngang
+Scroll: Vertical	Cuộn: Dọc
+Search	Tìm kiếm
+Search commands	Tìm kiếm lệnh
+Search commands  Ctrl+Shift+P	Tìm lệnh  Ctrl+Shift+P
+Search commands  ⇧⌘P	Tìm lệnh  ⇧⌘P
+Search commands…	Tìm lệnh…
+Search for a file	Tìm tệp
+Search for a word	Tìm từ
+Search for themes and templates	Tìm chủ đề và mẫu
+Search icons	Tìm biểu tượng
+Search shortcuts	Tìm phím tắt
+Seconds per slide:	Giây mỗi trang chiếu:
+Seconds per slide: enter {min} to {max}	Giây mỗi trang chiếu: nhập từ {min} đến {max}
+Section	Phần
+Section Header	Tiêu đề phần
+Section Zoom	Thu phóng phần
+Seek	Tua
+Segment Type	Kiểu đoạn
+Segmented Cycle	Chu trình phân đoạn
+Segmented Pyramid	Kim tự tháp phân đoạn
+Select	Chọn
+Select All	Chọn tất cả
+Select All Text	Chọn toàn bộ văn bản
+Select Cells	Chọn ô
+Select None	Bỏ chọn tất cả
+Select Objects	Chọn đối tượng
+Select Paragraph	Chọn đoạn
+Select Slide Range	Chọn phạm vi trang chiếu
+Select Slides	Chọn trang chiếu
+Select Text	Chọn văn bản
+Select Word	Chọn từ
+Select a Diagram graphic to edit its text.	Chọn một đồ họa sơ đồ để chỉnh sửa văn bản.
+Select a chart first.	Hãy chọn một biểu đồ trước.
+Select a picture to rotate it or change brightness and contrast	Chọn một hình ảnh để xoay hoặc đổi độ sáng và tương phản
+Select a shape to format it.	Chọn một hình để định dạng.
+Select a word on the slide, or type one above.	Chọn một từ trên trang chiếu hoặc gõ một từ phía trên.
+Select an object on the slide and add an animation from the Animations tab.	Chọn một đối tượng trên trang chiếu và thêm hiệu ứng từ thẻ Hiệu ứng.
+Selected text	Văn bản đã chọn
+Selection	Vùng chọn
+Selection\nPane	Ngăn\nvùng chọn
+Selection Pane…	Ngăn vùng chọn…
+Send\nBackward	Đưa\nxuống dưới
+Send Backward	Đưa ra sau
+Send to Back	Đưa xuống dưới cùng
+Sent to the default printer	Đã gửi tới máy in mặc định
+Sent to {printer}	Đã gửi tới {printer}
+Sentence case.	Viết hoa đầu câu.
+Sepia	Nâu cổ
+Set	Đặt
+Set Text	Đặt văn bản
+Set Transparent Color	Đặt màu trong suốt
+Set Transparent Color: click the colour in the picture (Esc cancels)	Đặt màu trong suốt: nhấp màu trong hình ảnh (Esc để hủy)
+Set Up\nSlide Show	Thiết lập\ntrình chiếu
+Set Up Show…	Thiết lập trình chiếu…
+Set Up Slide Show	Thiết lập trình chiếu
+Set Up Slide Show…	Thiết lập trình chiếu…
+Set Zoom	Đặt thu phóng
+Set as Default Shape	Đặt làm hình mặc định
+Settings	Cài đặt
+Several slides on each page of a PDF	Nhiều trang chiếu trên mỗi trang PDF
+Shading	Tô bóng
+Shadow	Bóng
+Shape	Hình dạng
+Shape\nStyles	Kiểu\nhình
+Shape Effects	Hiệu ứng hình
+Shape Fill	Tô nền hình
+Shape Format	Định dạng hình
+Shape Gallery	Thư viện hình
+Shape Outline	Viền hình
+Shape {n}	Hình {n}
+Shapes	Hình
+Share	Chia sẻ
+Sheet (optional):	Trang tính (tùy chọn):
+Shingle	Ván lợp
+Show	Hiện
+Show\nComments	Hiện\nnhận xét
+Show All	Hiện tất cả
+Show Media Controls	Hiện điều khiển đa phương tiện
+Show Slide	Hiện trang chiếu
+Show smart guides	Hiện đường hướng dẫn thông minh
+Show the Start screen when Lámina starts	Hiện màn hình Bắt đầu khi khởi động Lámina
+Show thumbnails of recent files	Hiện hình thu nhỏ của các tệp gần đây
+Show type	Kiểu hiển thị
+Show without animation	Trình chiếu không có hiệu ứng
+Show without narration	Trình chiếu không có lời thuyết minh
+Show/Hide	Hiện/Ẩn
+Shred	Băm nhỏ
+Shrink & Turn	Thu nhỏ & xoay
+Shrink text on overflow	Thu nhỏ văn bản khi tràn
+Sides	Số cạnh
+Simple Fill	Tô đơn giản
+Simple Frame, Black	Khung đơn giản, đen
+Simple Frame, White	Khung đơn giản, trắng
+Simple, white	Đơn giản, trắng
+Sine Wave	Sóng sin
+Single	Đơn
+Single Left	Một bên trái
+Single Right	Một bên phải
+Sink Down	Chìm xuống
+Size	Kích cỡ
+Size & Properties	Kích cỡ & thuộc tính
+Size (% of text):	Kích cỡ (% văn bản):
+Size and Position	Kích cỡ và vị trí
+Size and Position…	Kích cỡ và vị trí…
+Size:	Kích cỡ:
+Slant Down	Nghiêng xuống
+Slant Up	Nghiêng lên
+Slate	Đá phiến
+Slide	Trang chiếu
+Slide\nMaster	Mẫu\ntrang chiếu
+Slide\nNumber	Số\ntrang chiếu
+Slide\nSize	Kích cỡ\ntrang chiếu
+Slide\nSorter	Trình sắp xếp\ntrang chiếu
+Slide Image	Hình trang chiếu
+Slide Master	Mẫu trang chiếu
+Slide Number	Số trang chiếu
+Slide Show	Trình chiếu
+Slide Size	Kích cỡ trang chiếu
+Slide Sorter	Trình sắp xếp trang chiếu
+Slide Zoom	Thu phóng trang chiếu
+Slide background fill	Tô nền trang chiếu
+Slide inserted after {slide}	Đã chèn trang chiếu sau {slide}
+Slide number	Số trang chiếu
+Slide text	Văn bản trang chiếu
+Slide timings recorded.	Đã ghi thời gian trang chiếu.
+Slide title	Tiêu đề trang chiếu
+Slide {n}	Trang chiếu {n}
+Slide {n} changed	Trang chiếu {n} đã thay đổi
+Slide {n} deleted	Đã xóa trang chiếu {n}
+Slide {n} of {total}	Trang chiếu {n} trên {total}
+Slide {n}: {issue}{name}	Trang chiếu {n}: {issue}{name}
+Slide {n}: “{word}”	Trang chiếu {n}: “{word}”
+Slide {slide}   Total {total}	Trang chiếu {slide}   Tổng {total}
+Slides	Trang chiếu
+Slides (e.g. 1,3,5):	Trang chiếu (ví dụ 1,3,5):
+Slides Per\nPage: {n}	Trang chiếu\nmỗi trang: {n}
+Slides from Outline	Trang chiếu từ dàn ý
+Slides from Outline…	Trang chiếu từ dàn ý…
+Slides per page	Trang chiếu mỗi trang
+Slides sized for:	Kích cỡ trang chiếu cho:
+Slides:	Trang chiếu:
+Slides: choose a range from 1 to {n}	Trang chiếu: chọn phạm vi từ 1 đến {n}
+Slide…	Trang chiếu…
+Slope	Dốc
+Small	Nhỏ
+Small (640 px wide)	Nhỏ (rộng 640 px)
+Small caps	Chữ hoa nhỏ
+Small checkerboard	Bàn cờ nhỏ
+Small confetti	Giấy vụn nhỏ
+Small grid	Lưới nhỏ
+SmartArt Design	Thiết kế SmartArt
+Smiley Face	Mặt cười
+Smooth Corners	Góc mượt
+Smooth Point	Điểm mượt
+Smoothly	Mượt
+Smoothly From Left	Mượt từ trái
+Smoothly From Right	Mượt từ phải
+Snap	Bắt dính
+Snap objects to grid	Bắt đối tượng vào lưới
+Snap objects to other objects	Bắt đối tượng vào đối tượng khác
+Snip Diagonal Corner, White	Góc chéo cắt, trắng
+Soft	Mềm
+Soft Edge Oval	Hình elip cạnh mềm
+Soft Edge Rectangle	Hình chữ nhật cạnh mềm
+Soft Edges	Cạnh mềm
+Soft edge	Cạnh mềm
+Soft round	Tròn mềm
+Softmetal	Kim loại mềm
+Solid	Đặc
+Solid diamond	Hình thoi đặc
+Solid fill	Tô đặc
+Solid line	Đường liền
+Sound	Âm thanh
+Sound:	Âm thanh:
+Source code	Mã nguồn
+Source on GitHub	Mã nguồn trên GitHub
+Space	Space
+Spacing	Khoảng cách
+Spacing (in):	Khoảng cách (inch):
+Spacing (pt):	Khoảng cách (pt):
+Spacing after	Khoảng cách sau
+Spacing after must be a number	Khoảng cách sau phải là một số
+Spacing before	Khoảng cách trước
+Spacing before must be a number	Khoảng cách trước phải là một số
+Spacing must be from 0 to 22 inches	Khoảng cách phải từ 0 đến 22 inch
+Spanish (Mexico)	Tiếng Tây Ban Nha (Mexico)
+Spanish (Spain)	Tiếng Tây Ban Nha (Tây Ban Nha)
+Special	Đặc biệt
+Special indent must be a number of inches	Thụt lề đặc biệt phải là số inch
+Specify the company	Nhập tên công ty
+Specify the subject	Nhập chủ đề
+Speech Bubble: Oval	Bong bóng lời nói: Elip
+Speech Bubble: Rectangle	Bong bóng lời nói: Chữ nhật
+Speech Bubble: Rectangle with Corners Rounded	Bong bóng lời nói: Chữ nhật bo góc
+Spelling	Chính tả
+Spelling Dictionary	Từ điển chính tả
+Spelling is checked for languages marked (dictionary).	Chính tả được kiểm tra cho các ngôn ngữ có đánh dấu (từ điển).
+Sphere	Hình cầu
+Spin	Quay
+Spinner	Con quay
+Spiral Left	Xoắn trái
+Spiral Right	Xoắn phải
+Split	Chia
+Split\nCells	Chia\nô
+Split Cells	Chia ô
+Spreadsheet file:	Tệp bảng tính:
+Spring	Lò xo
+Square	Hình vuông
+Square (1:1)	Vuông (1:1)
+Square Dot	Chấm vuông
+Stacked	Xếp chồng
+Stacked Area	Vùng xếp chồng
+Stacked Bar	Thanh xếp chồng
+Stacked Column	Cột xếp chồng
+Stacked Line	Đường xếp chồng
+Stacked Venn	Venn xếp chồng
+Stairs Down	Cầu thang xuống
+Standard (4:3)	Chuẩn (4:3)
+Standard Colors	Màu chuẩn
+Star	Ngôi sao
+Star: 10 Points	Ngôi sao: 10 cánh
+Star: 12 Points	Ngôi sao: 12 cánh
+Star: 16 Points	Ngôi sao: 16 cánh
+Star: 24 Points	Ngôi sao: 24 cánh
+Star: 32 Points	Ngôi sao: 32 cánh
+Star: 4 Points	Ngôi sao: 4 cánh
+Star: 5 Points	Ngôi sao: 5 cánh
+Star: 6 Points	Ngôi sao: 6 cánh
+Star: 7 Points	Ngôi sao: 7 cánh
+Star: 8 Points	Ngôi sao: 8 cánh
+Stars and Banners	Sao và biểu ngữ
+Start	Bắt đầu
+Start After Previous	Bắt đầu sau mục trước
+Start Automatically	Bắt đầu tự động
+Start On Click	Bắt đầu khi bấm
+Start With Previous	Bắt đầu cùng mục trước
+Start at:	Bắt đầu từ:
+Start from Beginning	Bắt đầu từ đầu
+Start time (s):	Thời gian bắt đầu (giây):
+Start:	Bắt đầu:
+Start: {start}s, End: {end}s	Bắt đầu: {start}s, kết thúc: {end}s
+Starter Templates	Mẫu khởi đầu
+Stealth	Kín đáo
+Stealth end	Kết thúc kín đáo
+Step Up Process	Quy trình bậc thang lên
+Still opening {name}	Đang mở {name}
+Stock	Cổ phiếu
+Stop	Dừng
+Stop Editing Text	Dừng chỉnh sửa văn bản
+Stop color	Màu điểm dừng
+Stopped opening {name}	Đã dừng mở {name}
+Straight Point	Điểm thẳng
+Straight Segment	Đoạn thẳng
+Strikethrough	Gạch ngang
+Strips	Dải
+Strips In	Dải vào
+Strips Out	Dải ra
+Style {n}	Kiểu {n}
+Subject	Chủ đề
+Subscript	Chỉ số dưới
+Subtle	Tinh tế
+Subtle Effect	Hiệu ứng tinh tế
+Summary Zoom	Thu phóng tóm tắt
+Sun	Mặt trời
+Sunburst	Tia nắng
+Sunrise	Bình minh
+Sunset	Hoàng hôn
+Superscript	Chỉ số trên
+Surface	Bề mặt
+Swedish	Tiếng Thụy Điển
+Switch	Chuyển
+Swivel	Xoay vòng
+Swoosh	Vút
+Symbol	Ký hiệu
+System	Hệ thống
+Tab	Tab
+Tab stop position (in):	Vị trí mốc tab (inch):
+Tab stops:	Mốc tab:
+Table	Bảng
+Table Design	Thiết kế bảng
+Table Eraser	Tẩy bảng
+Table List	Danh sách bảng
+Table Style Options	Tùy chọn kiểu bảng
+Table Styles	Kiểu bảng
+Table…	Bảng…
+Tabs	Tab
+Tabs…	Mốc tab…
+Tags	Thẻ
+Target	Mục tiêu
+Task Pane	Ngăn tác vụ
+Teardrop	Giọt nước
+Teeter	Chao đảo
+Templates	Mẫu
+Terrazzo	Đá mài
+Text	Văn bản
+Text\nBox	Hộp\nvăn bản
+Text\nPane	Ngăn\nvăn bản
+Text Box	Hộp văn bản
+Text Box Margins	Lề hộp văn bản
+Text Cycle	Chu trình văn bản
+Text Direction	Hướng văn bản
+Text Effects	Hiệu ứng chữ
+Text Fill	Tô chữ
+Text Highlight Color	Màu tô sáng chữ
+Text Options	Tùy chọn văn bản
+Text Outline	Viền chữ
+Text Pane	Ngăn văn bản
+Text Shadow	Bóng văn bản
+Text Transform	Biến đổi văn bản
+Text Transparency	Độ trong suốt văn bản
+Text above, title at the foot	Văn bản phía trên, tiêu đề ở chân
+Text box:	Hộp văn bản:
+Text boxes have no picture options	Hộp văn bản không có tùy chọn hình ảnh
+Text color 2	Màu văn bản 2
+Text color 2 Dark	Màu văn bản 2 đậm
+Text color 2 Light	Màu văn bản 2 nhạt
+Text is longer than 400 characters	Văn bản dài hơn 400 ký tự
+Text ruler	Thước văn bản
+Text/Background - Dark 1	Văn bản/Nền - Tối 1
+Text/Background - Dark 2	Văn bản/Nền - Tối 2
+Text/Background - Light 1	Văn bản/Nền - Sáng 1
+Text/Background - Light 2	Văn bản/Nền - Sáng 2
+Text: {text}	Văn bản: {text}
+That file is empty	Tệp đó trống
+That picture is larger than 32 MB	Hình ảnh đó lớn hơn 32 MB
+The Eyedropper takes colours from a slide	Ống hút màu lấy màu từ trang chiếu
+The current slide as a compressed picture	Trang chiếu hiện tại dưới dạng hình ảnh đã nén
+The current slide as a picture	Trang chiếu hiện tại dưới dạng hình ảnh
+The picture list is invalid	Danh sách hình ảnh không hợp lệ
+The presentation has no sections. Add one with Home › Section.	Bản trình bày chưa có phần nào. Thêm phần bằng Trang chủ › Phần.
+The presentation keeps its own file	Bản trình bày giữ tệp riêng của nó
+The slide titles and bullet text as plain text	Tiêu đề trang chiếu và văn bản dấu đầu dòng dưới dạng văn bản thuần
+The slide titles and bullet text for word processors	Tiêu đề trang chiếu và văn bản dấu đầu dòng cho trình soạn thảo văn bản
+The spelling check is complete. No issues found.	Đã kiểm tra chính tả xong. Không tìm thấy vấn đề nào.
+The web build inserts album pictures from data passed to insert.photoAlbum	Bản web chèn hình ảnh album từ dữ liệu truyền cho insert.photoAlbum
+Theme Colors	Màu chủ đề
+Theme Gallery	Thư viện chủ đề
+Themes	Chủ đề
+Themes (whole presentation)	Chủ đề (toàn bộ bản trình bày)
+There are no unsaved changes.	Không có thay đổi chưa lưu.
+There are no unsaved presentations to recover	Không có bản trình bày chưa lưu nào để khôi phục
+Thesaurus	Từ điển đồng nghĩa
+Thick Matte, Black	Mờ dày, đen
+Thick Thin	Dày mỏng
+Thin Thick	Mỏng dày
+This Document	Tài liệu này
+This presentation has never been saved.	Bản trình bày này chưa từng được lưu.
+This presentation has no custom shows (Slide Show ▸ Custom Slide Show).	Bản trình bày này không có trình chiếu tùy chỉnh (Trình chiếu ▸ Trình chiếu tùy chỉnh).
+This presentation has unsaved changes. Revert goes back to the saved file.	Bản trình bày này có thay đổi chưa lưu. Hoàn nguyên sẽ quay về tệp đã lưu.
+This slide has no animations	Trang chiếu này không có hiệu ứng
+Thought Bubble: Cloud	Bong bóng suy nghĩ: Đám mây
+Three a page leaves lines for notes	Ba trang mỗi trang có dòng để ghi chú
+Three pt	3 pt
+Through Black	Qua màu đen
+Through Black From Left	Qua màu đen từ trái
+Through Black From Right	Qua màu đen từ phải
+Thumbs up	Ngón tay cái
+Tick at least one slide to insert	Chọn ít nhất một trang chiếu để chèn
+Tight	Khít
+Tile picture as texture	Lát hình ảnh làm kết cấu
+Time	Thời gian
+Timer	Bộ hẹn giờ
+Timing	Định thời
+Timing bar {n}	Thanh thời gian {n}
+Title	Tiêu đề
+Title Only	Chỉ tiêu đề
+Title Slide	Trang tiêu đề
+Title and Content	Tiêu đề và nội dung
+Title and Vertical Text	Tiêu đề và văn bản dọc
+Title column beside the text	Cột tiêu đề bên cạnh văn bản
+Titled Matrix	Ma trận có tiêu đề
+To	Đến
+To Bottom	Xuống dưới
+To Bottom-Left	Xuống dưới bên trái
+To Bottom-Right	Xuống dưới bên phải
+To Left	Sang trái
+To Right	Sang phải
+To Top	Lên trên
+To Top-Left	Lên trên bên trái
+To Top-Right	Lên trên bên phải
+To slide:	Đến trang chiếu:
+Top	Trên
+Top Border	Viền trên
+Top Left	Trên trái
+Top Left Corner	Góc trên bên trái
+Top Right	Trên phải
+Top bevel	Vát cạnh trên
+Top left	Trên bên trái
+Top right	Trên bên phải
+Total Row	Hàng tổng
+Transform	Biến đổi
+Transition	Chuyển tiếp
+Transition Gallery	Thư viện chuyển tiếp
+Transitions	Chuyển tiếp
+Translate	Dịch
+Translation needs a language model (not bundled)	Dịch cần mô hình ngôn ngữ (không đi kèm)
+Translucent powder	Bột mờ trong
+Transparency	Độ trong suốt
+Transparent background	Nền trong suốt
+Trapezoid	Hình thang
+Trapezoid List	Danh sách hình thang
+Trapezoid: Uneven Sides	Hình thang: Cạnh không đều
+Treemap	Bản đồ cây
+Trellis	Giàn
+Trend	Xu hướng
+Triangle	Tam giác
+Trigger	Kích hoạt
+Trim	Cắt
+Trim Media	Cắt đa phương tiện
+Triple	Nét ba
+Turns	Lượt xoay
+Two Content	Hai nội dung
+Two pt	2 pt
+Type	Kiểu
+Type Text	Nhập văn bản
+Type an equation in linear form (e.g. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).	Gõ công thức dạng tuyến tính (ví dụ a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).
+Type and organise the diagram's text	Gõ và sắp xếp văn bản sơ đồ
+Type the text for the new text box	Gõ văn bản cho hộp văn bản mới
+Type your text here	Gõ văn bản của bạn tại đây
+UPPERCASE	CHỮ HOA
+Uncover	Lộ ra
+Underline	Gạch chân
+Undo	Hoàn tác
+Undo levels	Số bước hoàn tác
+Ungroup	Bỏ nhóm
+Unlock	Mở khóa
+Unsaved presentations are kept so they can be recovered after a crash.	Bản trình bày chưa lưu được giữ lại để có thể khôi phục sau sự cố.
+Up	Lên
+Update	Cập nhật
+Update automatically	Tự động cập nhật
+Update from\nSource	Cập nhật từ\nnguồn
+Update from Source	Cập nhật từ nguồn
+Upward diagonal	Chéo lên
+Use Destination Theme	Dùng chủ đề đích
+Use Timings	Dùng thời gian
+Use the desktop's	Dùng của màn hình nền
+Use timings, if present	Dùng thời gian nếu có
+User	Người dùng
+Users	Người dùng
+Variant Gallery	Thư viện biến thể
+Variants	Biến thể
+Version {version}	Phiên bản {version}
+Version, links and licence.	Phiên bản, liên kết và giấy phép.
+Vertical (in):	Dọc (inch):
+Vertical Box List	Danh sách hộp dọc
+Vertical Bullet List	Danh sách dấu đầu dòng dọc
+Vertical Figure 8	Số 8 dọc
+Vertical In	Dọc vào
+Vertical Out	Dọc ra
+Vertical Picture List	Danh sách hình ảnh dọc
+Vertical Process	Quy trình dọc
+Vertical Title and Text	Tiêu đề và văn bản dọc
+Vertical alignment	Căn chỉnh dọc
+Very Loose	Rất lỏng
+Very Tight	Rất chặt
+Very loose	Rất lỏng
+Very tight	Rất chặt
+Video	Video
+Video from File…	Video từ tệp…
+View	Xem
+Volume	Âm lượng
+Vortex	Xoáy
+Warm matte	Mờ ấm
+Warning	Cảnh báo
+Warp	Biến dạng
+Washout	Nhạt màu
+Waterfall	Thác nước
+Wave	Sóng
+Wave 1	Sóng 1
+Wave 2	Sóng 2
+Wave 4	Sóng 4
+Wavy	Lượn sóng
+Weave	Đan
+Web (150 ppi): good for web pages and projectors	Web (150 ppi): tốt cho trang web và máy chiếu
+Web Page or File	Trang web hoặc tệp
+Wedge	Nêm
+Weight	Độ dày
+Wheel	Bánh xe
+White	Trắng
+White Outline	Viền trắng
+White on	Trắng trên
+Whole presentation	Toàn bộ bản trình bày
+Wide	Rộng
+Wide downward diagonal	Chéo xuống rộng
+Wide upward diagonal	Chéo lên rộng
+Widescreen (13.333x7.5 in)	Màn hình rộng (13.333x7.5 inch)
+Widescreen (16:9)	Màn hình rộng (16:9)
+Width	Chiều rộng
+Width (in):	Chiều rộng (inch):
+Width (pixels):	Chiều rộng (pixel):
+Width ({abbr}):	Chiều rộng ({abbr}):
+Width:	Chiều rộng:
+Width: 	Chiều rộng:
+Width: enter {min} to {max} pixels	Chiều rộng: nhập từ {min} đến {max} pixel
+Wind	Gió
+Window	Cửa sổ
+Window controls	Nút điều khiển cửa sổ
+Window controls:	Nút điều khiển cửa sổ:
+Window title bar	Thanh tiêu đề cửa sổ
+Wipe	Quét
+With	Với
+With Previous	Cùng mục trước
+With:	Bằng:
+Words	Từ
+Wrap Text in Shape	Ngắt văn bản trong hình
+Wrap text in shape	Ngắt văn bản trong hình
+X Rotation	Xoay X
+Y Rotation	Xoay Y
+Yellow	Vàng
+Your changes will be lost if you don't save them.	Thay đổi của bạn sẽ bị mất nếu bạn không lưu.
+Your name (comments)	Tên của bạn (nhận xét)
+Your name (comments):	Tên của bạn (nhận xét):
+Z Rotation	Xoay Z
+Zenith	Thiên đỉnh
+Zig zag	Zích zắc
+Zoom	Thu phóng
+Zoom In	Phóng to
+Zoom Out	Thu nhỏ
+Zoom and Rotate	Phóng to và xoay
+Zoom level	Mức phóng to
+Zoom on	Phóng to tại
+Zoom to	Phóng to đến
+Zoom…	Phóng to…
+[No Sound]	[Không có âm thanh]
+[Stop Previous Sound]	[Dừng âm thanh trước]
+a GIF can have at most {n} slides	GIF có tối đa {n} trang chiếu
+a GIF can have at most {n} slides; choose a range	GIF có tối đa {n} trang chiếu; hãy chọn phạm vi
+a dictionaries folder	thư mục từ điển
+a master needs at least one layout	mẫu cần ít nhất một bố cục
+a photo album holds at most 48 pictures or text boxes	album ảnh chứa tối đa 48 hình ảnh hoặc hộp văn bản
+a shape in a group can't be merged; ungroup it first	không thể hợp nhất hình trong nhóm; hãy bỏ nhóm trước
+a shape in a group can't have its points edited; ungroup it first	không thể chỉnh sửa điểm của hình trong nhóm; hãy bỏ nhóm trước
+a template is not a blank presentation	mẫu không phải là bản trình bày trống
+a text box needs some text	hộp văn bản cần có văn bản
+add at least one picture or text box	thêm ít nhất một hình ảnh hoặc hộp văn bản
+already at the top level	đã ở cấp cao nhất
+an outline keeps at least two points	đường viền cần ít nhất hai điểm
+animation preview plays the current slide	xem trước hiệu ứng phát trang chiếu hiện tại
+both shapes need connection sites (lines and groups have none)	cả hai hình cần điểm kết nối (đường thẳng và nhóm không có)
+can't be placed: the slide has no size	không thể đặt: trang chiếu không có kích cỡ
+can't delete the last column	không thể xóa cột cuối cùng
+can't delete the last row	không thể xóa hàng cuối cùng
+can't merge those cells	không thể gộp các ô đó
+choose the slides (or sections) to zoom to	chọn các trang chiếu (hoặc phần) để phóng to đến
+command `{id}` is not available right now: {reason}	lệnh `{id}` hiện không khả dụng: {reason}
+copy applies to slides	sao chép áp dụng cho trang chiếu
+copy shapes first to paste them as a picture	hãy sao chép hình trước để dán thành hình ảnh
+e.g. 1-3, 5	ví dụ: 1-3, 5
+groups can be nested at most {n} deep	nhóm có thể lồng tối đa {n} cấp
+insert failed	chèn thất bại
+invalid parameters for `{id}`: {reason}	tham số không hợp lệ cho `{id}`: {reason}
+key:Backspace	Backspace
+key:Delete	Delete
+key:End	End
+key:Enter	Enter
+key:Escape	Esc
+key:Home	Home
+key:PageDown	Page Down
+key:PageUp	Page Up
+key:Space	Space
+lowercase	chữ thường
+name is empty	tên đang trống
+need at least two points	cần ít nhất hai điểm
+no active presentation	không có bản trình bày đang hoạt động
+no animated GIF on this slide	không có GIF động trên trang chiếu này
+no audio or video on this slide	không có âm thanh hoặc video trên trang chiếu này
+no background found: select a picture whose edges show its background	không tìm thấy nền: hãy chọn hình ảnh có các cạnh thể hiện nền
+no border to erase there	không có viền để tẩy ở đó
+no comments	không có nhận xét
+no frame could be decoded there	không giải mã được khung hình nào ở đó
+no handout master	không có mẫu tài liệu phát
+no master	không có mẫu
+no matches	không có kết quả khớp
+no media	không có đa phương tiện
+no more comments	không còn nhận xét
+no notes master	không có mẫu ghi chú
+no poster frame: {e}	không có khung ảnh bìa: {e}
+no presentation	không có bản trình bày
+no presentation is open	chưa mở bản trình bày nào
+no presentation open	chưa mở bản trình bày nào
+no recovery folder is set	chưa đặt thư mục khôi phục
+no section	không có phần
+no segment ends at that point	không có đoạn nào kết thúc tại điểm đó
+no shape	không có hình
+no shapes selected	chưa chọn hình nào
+no slide	không có trang chiếu
+no slide to mark	không có trang chiếu để đánh dấu
+no slide to preview	không có trang chiếu để xem trước
+no slides	không có trang chiếu
+no slides to export (they are all hidden, or the presentation is empty)	không có trang chiếu để xuất (tất cả đều bị ẩn hoặc bản trình bày trống)
+no such animation	không có hiệu ứng này
+no such cell	không có ô này
+no such comment	không có nhận xét này
+no such guide	không có đường hướng dẫn này
+no such layout	không có bố cục này
+no such line	không có đường này
+no such master	không có mẫu này
+no such node	không có nút này
+no such path	không có đường dẫn này
+no such point	không có điểm này
+no such revision	không có chỉnh sửa này
+no such section	không có phần này
+no such segment	không có đoạn này
+no such shape	không có hình này
+no such slide	không có trang chiếu này
+no table there	không có bảng ở đó
+no target shapes selected	chưa chọn hình đích nào
+no text box	không có hộp văn bản
+no text insertion point	không có con trỏ chèn văn bản
+not a Diagram graphic	không phải đồ họa sơ đồ
+not a chart	không phải biểu đồ
+not a font Lámina can read (or already added)	không phải phông chữ Lámina đọc được (hoặc đã thêm)
+not a freeform	không phải hình tự do
+not a media shape	không phải hình đa phương tiện
+not a table	không phải bảng
+not a theme or PowerPoint file	không phải tệp chủ đề hoặc PowerPoint
+not an animated GIF	không phải GIF động
+not comparing	không so sánh
+not editing text	không đang chỉnh sửa văn bản
+not ink	không phải nét mực
+nothing above to demote under	không có gì ở trên để hạ cấp
+nothing selected	chưa chọn gì
+nothing to draw	không có gì để vẽ
+nothing to group	không có gì để nhóm
+nothing to print: no presentation is open	không có gì để in: chưa mở bản trình bày nào
+nothing to redo	không có gì để làm lại
+nothing to regroup	không có gì để nhóm lại
+nothing to undo	không có gì để hoàn tác
+only a segment of a closed outline can be deleted	chỉ có thể xóa một đoạn của đường viền kín
+only a shape with an outline has points to edit	chỉ hình có đường viền mới có điểm để chỉnh sửa
+only videos have poster frames	chỉ video mới có khung ảnh bìa
+open Slide Master view	mở chế độ xem Mẫu trang chiếu
+open View ▸ Handout Master first	hãy mở Xem ▸ Mẫu tài liệu phát trước
+open View ▸ Notes Master first	hãy mở Xem ▸ Mẫu ghi chú trước
+open a presentation first	hãy mở bản trình bày trước
+open the presentation to compare first	hãy mở bản trình bày để so sánh trước
+pick animations with the Animation Painter first	hãy chọn hiệu ứng bằng Sao chép hiệu ứng trước
+pick formatting with the Format Painter first	hãy chọn định dạng bằng Sao chép định dạng trước
+picking a Diagram picture needs the desktop app	chọn hình ảnh sơ đồ cần ứng dụng máy tính
+picture options need a picture background	tùy chọn hình ảnh cần nền là hình ảnh
+place the insertion point in text first	hãy đặt con trỏ chèn vào văn bản trước
+printing isn't available on the web: export a PDF with file.export and print it	không có chức năng in trên web: hãy xuất PDF bằng file.export rồi in
+select a Diagram graphic	chọn một đồ họa sơ đồ
+select a layout in Slide Master view	chọn một bố cục trong chế độ xem Mẫu trang chiếu
+select a picture	chọn một hình ảnh
+select a picture, or pass all: true	chọn một hình ảnh, hoặc truyền all: true
+select a shape	chọn một hình
+select a shape with text	chọn một hình có văn bản
+select a table	chọn một bảng
+select a text box	chọn một hộp văn bản
+select a text box on the slide	chọn một hộp văn bản trên trang chiếu
+select an animated shape first	hãy chọn một hình có hiệu ứng trước
+select one shape	chọn một hình
+select text or a shape	chọn văn bản hoặc một hình
+select two or more objects	chọn hai đối tượng trở lên
+select two or more objects on the slide	chọn hai đối tượng trở lên trên trang chiếu
+select two or more shapes (not lines, groups, tables or charts)	chọn hai hình trở lên (không phải đường thẳng, nhóm, bảng hoặc biểu đồ)
+shape {id} has no animations to copy	hình {id} không có hiệu ứng để sao chép
+size (pt)	kích cỡ (pt)
+slide background fill applies to shapes and text boxes	tô nền trang chiếu chỉ áp dụng cho hình và hộp văn bản
+slides use this layout	các trang chiếu dùng bố cục này
+tOGGLE cASE	đẢO hOA tHƯỜNG
+text is longer than 400 characters	văn bản dài hơn 400 ký tự
+that cell isn't merged	ô đó chưa được gộp
+that photo album is no longer in this presentation	album ảnh đó không còn trong bản trình bày này
+that range holds no numbers to chart	phạm vi đó không có số để vẽ biểu đồ
+that side of the point has no handle	phía đó của điểm không có núm
+that spot of the picture is already transparent	vị trí đó của hình ảnh đã trong suốt
+the album is larger than 64 MB	album lớn hơn 64 MB
+the equation is longer than 2000 characters	công thức dài hơn 2000 ký tự
+the graphic isn't at the top of the slide	đồ họa không nằm ở đầu trang chiếu
+the layout it was chosen for was deleted	bố cục đã chọn cho nó đã bị xóa
+the line doesn't divide any cell	đường thẳng không chia bất kỳ ô nào
+the list is full	danh sách đã đầy
+the media data is missing	thiếu dữ liệu đa phương tiện
+the object is locked	đối tượng đã bị khóa
+the outline is closed already	đường viền đã kín
+the outline is open already	đường viền đã mở
+the pasted image is empty	hình ảnh đã dán trống
+the pasted image is too large	hình ảnh đã dán quá lớn
+the pasted image is {w}×{h} pixels; the limit is 16 megapixels	hình ảnh đã dán có kích thước {w}×{h} pixel; giới hạn là 16 megapixel
+the picture can't be read	không đọc được hình ảnh
+the picture was not inserted	hình ảnh chưa được chèn
+the picture's data is missing	thiếu dữ liệu của hình ảnh
+the point is not on a selected picture	điểm không nằm trên hình ảnh đã chọn
+the point is outside the slide	điểm nằm ngoài trang chiếu
+the presentation has unsaved changes: save it first, or pass {"discard": true} to close it without saving	bản trình bày có thay đổi chưa lưu: hãy lưu trước, hoặc truyền {"discard": true} để đóng mà không lưu
+the presentation has used every object id and can hold no more	bản trình bày đã dùng hết mã đối tượng và không thể chứa thêm
+the presentation has {count} slides; “{part}” is outside them	bản trình bày có {count} trang chiếu; “{part}” nằm ngoài phạm vi đó
+the processed picture couldn't be stored	không lưu được hình ảnh đã xử lý
+the selection is not in the text	vùng chọn không nằm trong văn bản
+the shape has no position	hình không có vị trí
+the shape has no size of its own	hình không có kích cỡ riêng
+the shape has no text	hình không có văn bản
+the shape is locked	hình đã bị khóa
+the shapes could not be drawn	không vẽ được các hình
+the slide it was chosen for was deleted	trang chiếu đã chọn cho nó đã bị xóa
+the slide list is not shown while editing a master	danh sách trang chiếu không hiển thị khi đang chỉnh sửa mẫu
+the slide master it was chosen for was deleted	mẫu trang chiếu đã chọn cho nó đã bị xóa
+the table is at its {n}-cell limit	bảng đã đạt giới hạn {n} ô
+the table is larger than {n} cells; edit refused	bảng lớn hơn {n} ô; từ chối chỉnh sửa
+the text being edited is gone	văn bản đang chỉnh sửa đã biến mất
+the word isn't there	không có từ đó
+the workbook can't be read: {e}	không đọc được sổ tính: {e}
+the workbook has no worksheet	sổ tính không có trang tính
+there are no slides to print: every slide in the range is hidden or the range is empty	không có trang chiếu để in: mọi trang chiếu trong phạm vi đều bị ẩn hoặc phạm vi trống
+there are no values in that range	không có giá trị trong phạm vi đó
+there was no slide to put it on	không có trang chiếu để đặt nó lên
+this album holds more than the editor can carry; editing it would delete the rest	album này chứa nhiều hơn trình soạn thảo có thể xử lý; chỉnh sửa sẽ xóa phần còn lại
+this format isn't available in that language	định dạng này không có sẵn trong ngôn ngữ đó
+this object doesn't hold text	đối tượng này không chứa văn bản
+this picture's format can't be processed	không xử lý được định dạng của hình ảnh này
+this slide is not part of a photo album	trang chiếu này không thuộc album ảnh
+too long	quá dài
+too many guides	quá nhiều đường hướng dẫn
+transparency needs a solid or picture background	độ trong suốt cần nền đặc hoặc nền hình ảnh
+unknown effect	hiệu ứng không xác định
+unknown layout	bố cục không xác định
+unknown style	kiểu không xác định
+updates are handled by the browser: reload the page	cập nhật do trình duyệt xử lý: hãy tải lại trang
+{a} and {b}	{a} và {b}
+{a}, {b} and {c}	{a}, {b} và {c}
+{a}, {b}, {c} and {n} more	{a}, {b}, {c} và {n} mục khác
+{cols}x{rows} Table	Bảng {cols}x{rows}
+{count} presentations	{count} bản trình bày
+{iw}×{ih} pixels is too large; compress the picture first	{iw}×{ih} pixel quá lớn; hãy nén hình ảnh trước
+{label} hex	{label} hex
+{label} must be a number	{label} phải là một số
+{label} value	giá trị {label}
+{names} aren't installed on this computer. Text that uses them is shown in a similar font.	{names} chưa được cài trên máy tính này. Văn bản dùng các phông này sẽ hiển thị bằng phông tương tự.
+{names} isn't installed on this computer. Text that uses it is shown in a similar font.	{names} chưa được cài trên máy tính này. Văn bản dùng phông này sẽ hiển thị bằng phông tương tự.
+{name}  (dictionary)	{name}  (từ điển)
+{name} (Body)	{name} (Nội dung)
+{name} (Headings)	{name} (Tiêu đề)
+{name} ({n} slides)	{name} ({n} trang chiếu)
+{name} Slide Master	Mẫu trang chiếu {name}
+{name} color	Màu {name}
+{name} has no audio	{name} không có âm thanh
+{name} has no slides to reuse	{name} không có trang chiếu để dùng lại
+{name} has no video	{name} không có video
+{name} is in a group; ungroup it first to merge it	{name} nằm trong nhóm; hãy bỏ nhóm trước để hợp nhất
+{name} is larger than 32 MB	{name} lớn hơn 32 MB
+{name} is not a picture	{name} không phải hình ảnh
+{name} is not a sound file ({ct})	{name} không phải tệp âm thanh ({ct})
+{name} is not a supported audio file ({ct})	{name} không phải tệp âm thanh được hỗ trợ ({ct})
+{name} is not a supported video ({ct})	{name} không phải video được hỗ trợ ({ct})
+{name} is password-protected. Lámina can't open password-protected presentations yet.	{name} được bảo vệ bằng mật khẩu. Lámina chưa thể mở bản trình bày được bảo vệ bằng mật khẩu.
+{name} needs a colour like #RRGGBB.	{name} cần một màu dạng #RRGGBB.
+{name} options	Tùy chọn {name}
+{name} was inserted, but it can't be played ({codec} isn't supported yet)	Đã chèn {name}, nhưng không phát được ({codec} chưa được hỗ trợ)
+{name} was inserted, but it can't be played ({e})	Đã chèn {name}, nhưng không phát được ({e})
+{name} was inserted, but its video can't be played ({codec} isn't supported yet); only the audio plays	Đã chèn {name}, nhưng không phát được video ({codec} chưa được hỗ trợ); chỉ phát âm thanh
+{name} was not applied: the presentation it was chosen for is closed	{name} chưa được áp dụng: bản trình bày đã chọn cho nó đã đóng
+{name} was not applied: {e}	{name} chưa được áp dụng: {e}
+{name}: Lámina can't open this kind of file	{name}: Lámina không mở được loại tệp này
+{name}: not a presentation Lámina can read	{name}: không phải bản trình bày Lámina đọc được
+{name}: reading the file stopped unexpectedly	{name}: việc đọc tệp đã dừng bất ngờ
+{name}: the picture can't be read	{name}: không đọc được hình ảnh
+{n} Column	{n} cột
+{n} Columns	{n} cột
+{n} of {total}	{n} / {total}
+{n} pictures or media files in this presentation couldn't be read and are empty.	Không đọc được {n} hình ảnh hoặc tệp đa phương tiện trong bản trình bày này, nên chúng trống.
+{n} slides at {w}×{h} is too large for a GIF; choose a smaller size or fewer slides	{n} trang chiếu với kích thước {w}×{h} quá lớn cho GIF; hãy chọn kích thước nhỏ hơn hoặc ít trang chiếu hơn
+{n} slides in this file couldn't be read and were left out.	Không đọc được {n} trang chiếu trong tệp này nên đã bỏ qua.
+{n} slides per page	{n} trang chiếu mỗi trang
+{path} was not loaded	{path} chưa được tải
+{path} — this file can't be found	{path} — không tìm thấy tệp này
+{path}: not a regular file	{path}: không phải tệp thông thường
+{r} pt glow	Phát sáng {r} pt
+{r} pt soft edges	Cạnh mềm {r} pt
+{style} - Accent {n}	{style} - Nhấn mạnh {n}
+{tab} (click to change)	{tab} (nhấp để đổi)
+{when} · Resolved	{when} · Đã giải quyết
+“{from}” isn't used explicitly.	“{from}” không được dùng rõ ràng.
+“{name}” is not available yet.	“{name}” chưa khả dụng.
+“{text}” isn't a valid slide range: use numbers and ranges such as 1-3, 5	“{text}” không phải phạm vi trang chiếu hợp lệ: hãy dùng số và phạm vi như 1-3, 5
+■ Stop	■ Dừng
+▶ Play All	▶ Phát tất cả
+▶ Play From	▶ Phát từ

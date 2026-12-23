@@ -57,10 +57,18 @@ fn act(ctx: &egui::Context, action: Action) {
     }
 }
 
+/// The update window speaks English or Spanish.
+fn update_language(language: crate::i18n::Language) -> nodalia_update::Language {
+    match language {
+        crate::i18n::Language::Es => nodalia_update::Language::Spanish,
+        _ => nodalia_update::Language::English,
+    }
+}
+
 pub(crate) fn show(app: &mut SlideApp, ctx: &egui::Context) {
-    // An installation waits until nothing is unsaved. The interface is in English.
+    // An installation waits until nothing is unsaved.
     let clean = !app.session.documents().iter().any(|d| d.is_dirty());
-    let action = app.updates_rt.updater.show(ctx, nodalia_update::Language::English, clean);
+    let action = app.updates_rt.updater.show(ctx, update_language(crate::i18n::current()), clean);
     act(ctx, action);
 }
 
@@ -68,6 +76,13 @@ pub(crate) fn show(app: &mut SlideApp, ctx: &egui::Context) {
 mod tests {
     use super::*;
     use nodalia_update::egui::Status;
+
+    #[test]
+    fn the_update_window_follows_a_spanish_interface() {
+        use crate::i18n::Language;
+        assert_eq!(update_language(Language::Es), nodalia_update::Language::Spanish);
+        assert_eq!(update_language(Language::De), nodalia_update::Language::English);
+    }
 
     #[test]
     fn the_releases_are_this_apps_own() {

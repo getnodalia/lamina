@@ -1,8 +1,12 @@
-La próxima versión de Lámina traduce al español los menús contextuales y todo lo que aún aparecía en inglés.
+La próxima versión de Lámina habla 30 idiomas y traduce los menús contextuales y todo lo que aún aparecía en inglés.
 
-*The next release of Lámina puts the right-click menus, and everything else that still showed in English, into Spanish.*
+*The next release of Lámina speaks 30 languages and translates the right-click menus and everything else that still showed in English.*
 
 ## Español
+
+### Novedades
+
+- **30 idiomas.** Se eligen en Preferencias › General; «Automático» sigue el idioma del sistema. Las 28 traducciones nuevas son borradores de IA sin revisión de hablantes nativos. En árabe y hebreo la ventana todavía no se invierte.
 
 ### Correcciones
 
@@ -11,6 +15,10 @@ La próxima versión de Lámina traduce al español los menús contextuales y to
 - **Mensajes en español.** Los avisos de por qué algo no se puede hacer («selecciona una imagen», «no hay nada que deshacer»), los de apertura de archivos y los de fuentes que faltan.
 
 ## English
+
+### New
+
+- **30 languages.** Pick one in Preferences › General; "Automatic" follows the system language. The 28 new translations are AI drafts that no native speaker has reviewed. The window layout is not mirrored yet in Arabic and Hebrew.
 
 ### Fixes
 
