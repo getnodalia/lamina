@@ -18,7 +18,7 @@ impl PrintPreviews {
         Ok(dir.join(format!("{safe} (print).pdf")))
     }
 
-    fn discard(&mut self, path: &std::path::Path) {
+    pub(crate) fn discard(&mut self, path: &std::path::Path) {
         if let Some(dir) = path.parent() {
             let _ = std::fs::remove_dir_all(dir);
             self.0.retain(|owned| owned != dir);
