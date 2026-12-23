@@ -226,6 +226,10 @@ enum Drag {
     Ink {
         points: Vec<(f64, f64, f32)>,
     },
+    /// The ink eraser: whether it erased a stroke yet, so that one drag is one undo step.
+    Erase {
+        erased: bool,
+    },
     /// Freeform drawing (`freeform` polygon, `curve`, `scribble`): placed points; `pressed` while
     /// the button is down (dragging adds scribbled points).
     Freeform {
@@ -297,6 +301,8 @@ pub struct ToolState {
     pub guide_hover: Option<usize>,
     /// Pressure from the pointer event being handled, if the device reported one.
     pressure: Option<f32>,
+    /// The pointer is the eraser end of a pen: with an ink tool in hand, a press erases.
+    pub eraser_end: bool,
 }
 
 impl ToolState {

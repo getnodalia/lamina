@@ -89,7 +89,10 @@ pub struct Show {
     pen: bool,
     /// A dot that follows the pointer and leaves no ink (`Cmd/Ctrl+L`).
     laser: bool,
-    strokes: Vec<Vec<Pos2>>,
+    /// Each point with the pen pressure there (1 without one).
+    strokes: Vec<Vec<(Pos2, f32)>>,
+    /// The pen is down on the slide.
+    drawing: bool,
     /// Digits typed for Go to Slide, shown until Enter, Esc, or a short pause.
     goto: String,
     goto_at: f64,
@@ -257,6 +260,7 @@ impl Show {
             pen: false,
             laser: false,
             strokes: vec![],
+            drawing: false,
             goto: String::new(),
             goto_at: 0.0,
             started: false,
@@ -419,6 +423,33 @@ impl Show {
     /// cursor visible is on. Reading View always keeps it.
     fn hides_idle_cursor(&self, now: f64) -> bool {
         !self.pointer_awake(now) && !self.reading && !self.keep_cursor
+    }
+
+    /// Draw on the slide with the pen: the point `q` of the pointer, at `at` on the slide (0..1), or
+    /// off it. The eraser end of a pen erases the strokes it touches.
+    fn draw(&mut self, q: egui::PointerPathPoint, at: Option<Pos2>) {
+        use egui::{
+            PointerButton::Primary,
+            PointerPathKind::{Moved, Pressed, Released},
+        };
+        match q.kind {
+            Pressed(Primary) => {
+                self.drawing = true;
+                if !q.is_eraser() {
+                    self.strokes.push(vec![]);
+                }
+            }
+            Released(Primary) => self.drawing = false,
+            Moved => {}
+            _ => return,
+        }
+        // The pen lifts with no pressure left: its release is not a point of the stroke.
+        let Some(at) = at.filter(|_| self.drawing) else { return };
+        if q.is_eraser() {
+            self.strokes.retain(|s| !s.iter().any(|(p, _)| p.distance(at) < 0.012));
+        } else if let Some(s) = self.strokes.last_mut() {
+            s.push((at, q.pressure().unwrap_or(1.0)));
+        }
     }
 
     /// Pen and laser are different pointers: turning one on puts the other away.
