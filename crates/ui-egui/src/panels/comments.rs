@@ -42,6 +42,7 @@ pub(super) fn revisions(app: &mut SlideApp, ui: &mut Ui) {
         };
         egui::Frame::NONE.fill(t.chrome).corner_radius(CornerRadius::same(6)).inner_margin(egui::Margin::same(8)).show(ui, |ui| {
             ui.set_width(ui.available_width());
+            super::fill_buttons(ui, t.card);
             ui.horizontal(|ui| {
                 let (r, _) = ui.allocate_exact_size(vec2(4.0, 16.0), Sense::hover());
                 ui.painter().rect_filled(r, CornerRadius::same(2), col);
@@ -108,6 +109,7 @@ fn comment_card(app: &mut SlideApp, ui: &mut Ui, slide: usize, index: usize, c: 
         .inner_margin(egui::Margin::same(8))
         .show(ui, |ui| {
             ui.set_width(ui.available_width());
+            super::fill_buttons(ui, t.card);
             let head = ui.horizontal(|ui| {
                 let (r, _) = ui.allocate_exact_size(vec2(24.0, 24.0), Sense::hover());
                 ui.painter().circle_filled(r.center(), 12.0, t.accent);
