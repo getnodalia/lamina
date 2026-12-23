@@ -136,7 +136,7 @@ fn general_pane(app: &mut SlideApp, ui: &mut egui::Ui, d: &mut Dialog, lang: cra
         if let Some(value) = office_prefs::theme_row(ui, look, lang.tr("Display theme"), mode, labels) {
             let _ = app.run("view.theme", json!({"mode": value}));
         }
-        if app.client_frame {
+        if app.client_frame && !nodalia_caption::WANTED {
             let options = [("nodalia", lang.tr("Nodalia")), ("system", lang.tr("Use the desktop's"))];
             let current = if app.ui.window_controls == crate::WindowControls::Nodalia { "nodalia" } else { "system" };
             if let Some(value) = office_prefs::dropdown_row(ui, look, lang.tr("Window controls"), "window_controls", current, &options) {

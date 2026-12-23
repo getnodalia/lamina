@@ -3166,6 +3166,7 @@ dependencies = [
  "lamina-text",
  "log",
  "nodalia-assistant",
+ "nodalia-caption",
  "nodalia-theme",
  "nodalia-typography",
  "nodalia-ui",
@@ -3528,6 +3529,15 @@ source = "git+https://github.com/getnodalia/foundation?rev=46d6d9970a609c064cb7f
 dependencies = [
  "nodalia-media",
  "thiserror 2.0.21",
+]
+
+[[package]]
+name = "nodalia-caption"
+version = "0.1.0-alpha.1"
+source = "git+https://github.com/getnodalia/nodalia-design?rev=e862fd8e6151bde3903a45d0f659fd0087652011#e862fd8e6151bde3903a45d0f659fd0087652011"
+dependencies = [
+ "egui",
+ "windows-sys 0.59.0",
 ]
 
 [[package]]
