@@ -97,6 +97,27 @@ fn fill_buttons(ui: &mut Ui, fill: Color32) {
     ui.spacing_mut().button_padding = vec2(10.0, 4.0);
 }
 
+/// The kind of fill or line at the top of a section: a drop-down as wide as the pane, named by its
+/// section's title. Returns the kind picked when it is another one.
+fn kind_dropdown<'a>(ui: &mut Ui, title: &str, current: &str, kinds: &[(&str, &'a str)]) -> Option<&'a str> {
+    let shown = kinds.iter().find(|(_, k)| *k == current).map_or("", |(l, _)| *l);
+    let mut picked = None;
+    let combo =
+        nodalia_ui::ComboBox::from_id_salt(("pane-kind", title)).selected_text(crate::i18n::t(shown)).width(ui.available_width()).show_ui(ui, |ui| {
+            for (l, k) in kinds {
+                if ui.selectable_label(*k == current, crate::i18n::t(l)).clicked() && *k != current {
+                    picked = Some(*k);
+                }
+            }
+        });
+    combo.response.widget_info(|| egui::WidgetInfo {
+        current_text_value: Some(crate::i18n::t(shown).to_string()),
+        ..egui::WidgetInfo::labeled(egui::Role::ComboBox, true, crate::i18n::t(title))
+    });
+    ui.add_space(4.0);
+    picked
+}
+
 fn run(app: &mut SlideApp, id: &str, p: Value) {
     let _ = app.run(id, p);
 }
@@ -110,19 +131,18 @@ fn color_button(
     ui: &mut Ui,
     label: &str,
     none_label: Option<&str>,
+    shown: Option<Color32>,
     on_pick: impl Fn(Option<lamina_model::ColorRef>) -> (String, Value),
 ) {
     let sc = scheme(app);
     ui.horizontal(|ui| {
-        ui.label(label);
-        ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-            let r = widgets::drop_button(ui, "Color", vec2(70.0, 22.0), true);
-            widgets::color_popup(&r).show(|ui| {
-                if let Some(c) = widgets::color_grid(ui, &sc, none_label) {
-                    let (id, p) = on_pick(c);
-                    run(app, &id, p);
-                }
-            });
+        widgets::row_label(ui, label);
+        let r = widgets::color_drop_button(ui, "Color", shown);
+        widgets::color_popup(&r).show(|ui| {
+            if let Some(c) = widgets::color_grid(ui, &sc, none_label) {
+                let (id, p) = on_pick(c);
+                run(app, &id, p);
+            }
         });
     });
 }
@@ -352,6 +372,41 @@ mod tests {
         assert!(alpha(&h).is_some_and(|a| (a - 0.6).abs() < 1e-9), "{:?}", alpha(&h));
     }
 
+    fn kind_box<'h>(h: &'h Harness<'_, SlideApp>, title: &'h str) -> egui_kittest::Node<'h> {
+        h.get_by_role_and_label(egui::accesskit::Role::ComboBox, title)
+    }
+
+    fn kind_shown(h: &Harness<'_, SlideApp>, title: &str) -> String {
+        kind_box(h, title).value().unwrap_or_default()
+    }
+
+    fn pick_kind(h: &mut Harness<'_, SlideApp>, title: &str, kind: &str) {
+        kind_box(h, title).click();
+        h.run_steps(3);
+        let option = h.get_all_by_label(kind).find(|n| n.accesskit_node().role() != egui::accesskit::Role::ComboBox);
+        option.expect("the kind is in the menu").click();
+        h.run_steps(3);
+    }
+
+    /// The kinds of fill and line are drop-downs, not a column of round options, and the line's
+    /// dash is one of them too.
+    #[test]
+    fn fill_line_and_dash_are_drop_downs() {
+        let mut h = fill_pane(None);
+        assert_eq!(h.query_all_by_role(egui::accesskit::Role::RadioButton).count(), 0);
+        let line = |h: &Harness<'_, SlideApp>| h.state().session.active().unwrap().selected_shapes()[0].line.clone();
+        pick_kind(&mut h, "Line", "Solid line");
+        assert_eq!(kind_shown(&h, "Line"), "Solid line");
+        pick_kind(&mut h, "Dash type", "Long Dash");
+        assert_eq!(line(&h).and_then(|l| l.dash), Some(lamina_model::style::Dash::Preset { name: "lgDash".into() }));
+        pick_kind(&mut h, "Line", "No line");
+        assert!(matches!(line(&h).and_then(|l| l.fill), Some(Fill::None)));
+        // Picking the kind that is already chosen changes nothing.
+        let undo = h.state().session.active().unwrap().history.undo.len();
+        pick_kind(&mut h, "Line", "No line");
+        assert_eq!(h.state().session.active().unwrap().history.undo.len(), undo);
+    }
+
     /// Slide background fill is one of the Fill options. It has no Color button or Transparency
     /// slider of its own.
     #[test]
@@ -359,18 +414,16 @@ mod tests {
         let mut h = fill_pane(None);
         let fill = |h: &Harness<'_, SlideApp>| h.state().session.active().unwrap().selected_shapes()[0].fill.clone();
         let undo = h.state().session.active().unwrap().history.undo.len();
-        h.get_by_label("Slide background fill").click();
-        h.run_steps(3);
+        pick_kind(&mut h, "Fill", "Slide background fill");
         assert_eq!(fill(&h), Some(Fill::Background));
         assert_eq!(h.state().session.active().unwrap().history.undo.len(), undo + 1, "one undo step");
-        assert_eq!(h.get_by_label("Slide background fill").accesskit_node().toggled(), Some(egui::accesskit::Toggled::True));
+        assert_eq!(kind_shown(&h, "Fill"), "Slide background fill");
         assert_eq!(color_buttons(&h), 1, "only the line's Color button");
         assert_eq!(h.query_all_by_role_and_label(egui::accesskit::Role::Slider, "Transparency").count(), 0);
         // A shape that already has the background fill shows this option chosen, not Automatic.
         let h = fill_pane(Some(json!({"background": true})));
-        assert_eq!(h.get_by_label("Slide background fill").accesskit_node().toggled(), Some(egui::accesskit::Toggled::True));
-        let automatic = h.query_all_by_label("Automatic").filter(|n| n.accesskit_node().toggled() == Some(egui::accesskit::Toggled::True)).count();
-        assert_eq!(automatic, 1, "only the line's Automatic is chosen");
+        assert_eq!(kind_shown(&h, "Fill"), "Slide background fill");
+        assert_eq!(kind_shown(&h, "Line"), "Automatic");
     }
 
     /// A picture cannot save a slide background fill, so its Fill options leave it out. A group
@@ -402,19 +455,20 @@ mod tests {
             h.run_steps(3);
             h
         };
-        let h = pane(false);
+        let mut h = pane(false);
+        kind_box(&h, "Fill").click();
+        h.run_steps(3);
         assert!(h.query_by_label("Pattern fill").is_some(), "the Fill options are shown");
         assert!(h.query_by_label("Slide background fill").is_none());
         let mut h = pane(true);
-        h.get_by_label("Slide background fill").click();
-        h.run_steps(3);
+        pick_kind(&mut h, "Fill", "Slide background fill");
         let st = h.state().session.active().unwrap();
         let group = st.selected_shapes()[0];
         let fills: Vec<_> = group.children().iter().map(|m| m.fill.clone()).collect();
         assert_eq!(fills[1], Some(Fill::Background), "the group's shape takes the fill");
         assert!(matches!(fills[0], Some(Fill::Solid { .. })), "the picture keeps its fill: {:?}", fills[0]);
         assert_eq!(group.fill, None, "the group's own fill is cleared");
-        assert_eq!(h.get_by_label("Slide background fill").accesskit_node().toggled(), Some(egui::accesskit::Toggled::True));
+        assert_eq!(kind_shown(&h, "Fill"), "Slide background fill");
         assert_eq!(h.query_all_by_role_and_label(egui::accesskit::Role::Slider, "Transparency").count(), 0);
         assert_eq!(color_buttons(&h), 1, "only the line's Color button");
     }
@@ -454,12 +508,11 @@ mod tests {
             app,
         );
         h.run_steps(3);
-        h.get_by_label("Slide background fill").click();
-        h.run_steps(3);
+        pick_kind(&mut h, "Fill", "Slide background fill");
         let st = h.state().session.active().unwrap();
         assert!(matches!(st.selected_shapes()[0].fill, Some(Fill::Gradient(_))), "the group keeps the fill its picture uses");
         assert_eq!(st.shape(ShapeId(shape as u32)).unwrap().fill, Some(Fill::Background));
-        assert_eq!(h.get_by_label("Slide background fill").accesskit_node().toggled(), Some(egui::accesskit::Toggled::True));
+        assert_eq!(kind_shown(&h, "Fill"), "Slide background fill");
         assert!(h.query_by_label("Rotate with shape").is_none(), "no editor for the group's kept gradient");
         assert_eq!(h.query_all_by_role_and_label(egui::accesskit::Role::Slider, "Transparency").count(), 0);
         assert_eq!(color_buttons(&h), 1, "only the line's Color button");
