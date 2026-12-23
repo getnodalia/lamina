@@ -6,6 +6,7 @@ La próxima versión de Lámina habla 30 idiomas y traduce los menús contextual
 
 ### Novedades
 
+- **Lápices y tabletas gráficas.** En macOS y Linux la tinta sigue la presión de la tableta, también el lápiz de la presentación. La tinta sigue todos los puntos que manda la tableta, no uno por fotograma, así que los trazos rápidos no salen con esquinas. Al dar la vuelta al lápiz, la goma borra, y un toque deja un punto. Se ha probado con lápices simulados, todavía no con tabletas reales; la inclinación del lápiz no cambia el trazo.
 - **Preferencias › Vista.** Reglas, cuadrícula, guías y notas bajo la diapositiva, y si la rueda del ratón pasa de diapositiva cuando la diapositiva cabe entera en la ventana.
 - **Preferencias › Presentación.** Usar la vista del moderador con una segunda pantalla, mantener visible el cursor y terminar con una diapositiva negra; sin ella, la presentación se cierra tras la última diapositiva.
 - **Diapositivas de las presentaciones nuevas.** En General se elige panorámica (16:9) o estándar (4:3).
@@ -32,6 +33,7 @@ La próxima versión de Lámina habla 30 idiomas y traduce los menús contextual
 
 ### New
 
+- **Pens and drawing tablets.** On macOS and Linux ink follows the tablet's pressure, and so does the pen of the slide show. Ink follows every point the tablet sends, not one a frame, so quick strokes have no corners. Turn the pen over and the eraser end erases, and a tap leaves a dot. Tested with simulated pens, not yet with real tablets; the tilt of the pen does not change the stroke.
 - **Preferences › View.** Rulers, gridlines, guides and the notes below the slide, and whether the mouse wheel turns slides when the whole slide fits in the window.
 - **Preferences › Slide Show.** Use Presenter View with a second screen, keep the mouse cursor visible, and end with a black slide; without it the show closes after the last slide.
 - **Slides of new presentations.** General offers widescreen (16:9) or standard (4:3).
