@@ -22,13 +22,13 @@ La próxima versión de Lámina traduce al español los menús contextuales y to
 
 | Sistema · System | Archivo · File |
 |---|---|
-| macOS (Apple Silicon e Intel) | `lamina-next release-macos-universal.dmg` |
-| macOS · línea de comandos / CLI | `lamina-cli-next release-macos-universal.zip` |
-| Windows x64 | `lamina-next release-windows-x64.msi` · `lamina-next release-windows-x64-portable.zip` |
-| Linux x86_64 · AppImage | `lamina-next release-linux-x86_64.AppImage` |
-| Debian, Ubuntu | `lamina-next release-linux-x86_64.deb` |
-| Fedora, openSUSE | `lamina-next release-linux-x86_64.rpm` |
-| Linux x86_64 · tar.gz | `lamina-next release-linux-x86_64.tar.gz` |
+| macOS (Apple Silicon e Intel) | `lamina-X.Y.Z-macos-universal.dmg` |
+| macOS · línea de comandos / CLI | `lamina-cli-X.Y.Z-macos-universal.zip` |
+| Windows x64 | `lamina-X.Y.Z-windows-x64.msi` · `lamina-X.Y.Z-windows-x64-portable.zip` |
+| Linux x86_64 · AppImage | `lamina-X.Y.Z-linux-x86_64.AppImage` |
+| Debian, Ubuntu | `lamina-X.Y.Z-linux-x86_64.deb` |
+| Fedora, openSUSE | `lamina-X.Y.Z-linux-x86_64.rpm` |
+| Linux x86_64 · tar.gz | `lamina-X.Y.Z-linux-x86_64.tar.gz` |
 
-- **AppImage:** `chmod +x lamina-next release-linux-x86_64.AppImage` y ábrela · *then run it*.
+- **AppImage:** `chmod +x lamina-X.Y.Z-linux-x86_64.AppImage` y ábrela · *then run it*.
 - Sumas SHA-256 en `SHA256SUMS`, `SHA256SUMS-macos` y `SHA256SUMS-windows`.
