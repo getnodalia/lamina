@@ -104,8 +104,9 @@ fn read_prefs() -> Saved {
     config_dir().map(|dir| lamina_ui_egui::settings::load(&dir)).unwrap_or((None, None))
 }
 
-/// Linux and the BSDs get Nodalia's frame; macOS and Windows keep the system's own controls.
-const CLIENT_FRAME: bool = cfg!(all(unix, not(target_os = "macos")));
+/// Linux and the BSDs get Nodalia's frame, and Windows the same with its own style of caption
+/// buttons; macOS keeps the system's controls.
+const CLIENT_FRAME: bool = cfg!(not(target_os = "macos"));
 
 fn load_prefs(app: &mut SlideApp, (ui, prefs): Saved) {
     if let Some(ui) = ui {
@@ -250,7 +251,8 @@ fn main() -> eframe::Result {
         }
     }
     let saved = read_prefs();
-    let nodalia_frame = CLIENT_FRAME && saved.0.as_ref().is_none_or(|ui| ui.window_controls == lamina_ui_egui::WindowControls::Nodalia);
+    let nodalia_frame =
+        CLIENT_FRAME && (cfg!(windows) || saved.0.as_ref().is_none_or(|ui| ui.window_controls == lamina_ui_egui::WindowControls::Nodalia));
     let mut options = eframe::NativeOptions {
         viewport: egui::ViewportBuilder::default()
             .with_title("Lámina")
