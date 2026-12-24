@@ -377,20 +377,26 @@ pub fn paint_pen(painter: &egui::Painter, rect: egui::Rect, icon: Icon, ink: egu
     }
 }
 
-/// A status-bar icon: the NDL glyph in one ink, regular weight, so a row of small icons reads as a
-/// set (the composed colour drawings are for the ribbon). Falls back to the in-code drawing.
-pub fn paint_plain(painter: &egui::Painter, rect: egui::Rect, icon: Icon, ink: egui::Color32) {
+/// Draws `icon` as Nodalia's system icon, as the Creator apps do: the suite drawing in `ink`
+/// with one node in `accent`. The title bar uses it. A command the set has no drawing for
+/// (undo, redo) keeps its glyph; the in-code drawing is the last resort.
+pub fn paint_system(painter: &egui::Painter, rect: egui::Rect, icon: Icon, ink: egui::Color32, accent: egui::Color32) {
     let size = rect.width().min(rect.height());
     if !size.is_finite() || size <= 0.5 {
         return;
     }
     let square = egui::Rect::from_center_size(rect.center(), vec2(size, size));
     if let Some(ndl) = nodalia_theme::icons::get(icon.ndl_name())
-        && nodalia_theme::icons::paint(painter, square, ndl, nodalia_theme::icons::Style::regular(ink))
+        && nodalia_theme::icons::suite::paint_tool(painter, square, ndl, ink, accent)
     {
         return;
     }
     paint(painter, rect, icon, ink, false);
+}
+
+/// [`paint_system`] in one ink, node included: the status bar is monochrome.
+pub fn paint_mono(painter: &egui::Painter, rect: egui::Rect, icon: Icon, ink: egui::Color32) {
+    paint_system(painter, rect, icon, ink, ink);
 }
 
 impl Icon {
@@ -583,6 +589,20 @@ mod tests {
             ("spellcheck", Icon::Spelling),
         ] {
             assert_eq!(icon.ndl_name(), ndl, "{icon:?}");
+        }
+    }
+}
+
+#[cfg(test)]
+mod system_icon_tests {
+    use super::*;
+
+    /// The title and status bars draw the redesigned suite icons, not the old plain glyphs.
+    #[test]
+    fn bar_icons_have_a_suite_drawing() {
+        for icon in [Icon::Home, Icon::Save, Icon::CommentsBubble, Icon::Search] {
+            let name = icon.ndl_name();
+            assert!(nodalia_theme::icons::suite::get(name).is_some(), "{name}");
         }
     }
 }
