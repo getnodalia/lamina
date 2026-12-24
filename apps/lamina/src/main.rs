@@ -179,6 +179,7 @@ const USAGE: &str = "\
 Usage: lamina [--control PORT] [--sample] [--show] [FILE...]
 
   --control PORT  JSON control server on 127.0.0.1:PORT
+  --mcp           let an agent work in the open window (docs/mcp.md)
   --sample        open the sample presentation
   --show          start the slide show
   --help, -h      print this help and exit
@@ -221,7 +222,24 @@ fn app_icon() -> Option<egui::IconData> {
 
 /// Install logging, parse startup arguments and environment, launch the native app, and
 /// propagate an eframe startup failure.
+/// `lamina --mcp`: an agent started this copy to reach the window that is open. It carries its
+/// messages between standard input and output, and opens no window.
+fn agent_pipe() {
+    if !nodalia_assistant::live::wanted() {
+        return;
+    }
+    let code = match nodalia_assistant::live::stdio("lamina", "Lámina") {
+        Ok(()) => 0,
+        Err(e) => {
+            let _ = std::io::Write::write_fmt(&mut std::io::stderr(), format_args!("lamina: {e}\n"));
+            1
+        }
+    };
+    std::process::exit(code);
+}
+
 fn main() -> eframe::Result {
+    agent_pipe();
     // First, so every start-up record (and the engine's panic hook, installed with the first
     // Session) is captured; see `logging`.
     let logger = logging::install();
