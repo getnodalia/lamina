@@ -214,11 +214,6 @@ fn startup(mut control_port: Option<u16>, args: impl IntoIterator<Item = String>
     Startup::Run { control_port, files, sample, show }
 }
 
-fn app_icon() -> Option<egui::IconData> {
-    let png: &[u8] = include_bytes!("../../../assets/app-icon/hicolor/256x256/apps/dev.danielmiguelt.Lamina.png");
-    eframe::icon_data::from_png_bytes(png).map_err(|e| log::warn!("app icon: {e}")).ok()
-}
-
 /// Install logging, parse startup arguments and environment, launch the native app, and
 /// propagate an eframe startup failure.
 fn main() -> eframe::Result {
@@ -266,9 +261,10 @@ fn main() -> eframe::Result {
         ..Default::default()
     };
     options.viewport = options.viewport.with_app_id(APP_ID);
-    if let Some(icon) = app_icon() {
-        options.viewport = options.viewport.with_icon(icon);
-    }
+    // The drawing the person chose in Preferences; the official one until they do.
+    let settings = config_dir().filter(|_| std::env::var_os("LAMINA_NO_PREFS").is_none());
+    let icon = nodalia_app_icon::Chooser::load(&nodalia_app_icon::apps::LAMINA, settings);
+    options.viewport = options.viewport.with_icon(icon.window_icon());
     #[cfg(all(unix, not(target_os = "macos")))]
     let x11 = match display::choose_from_env() {
         display::Choice::X11 => true,
@@ -312,6 +308,9 @@ fn main() -> eframe::Result {
         "Lámina",
         options,
         Box::new(move |cc| {
+            if let Err(e) = icon.install(&cc.egui_ctx) {
+                log::warn!("the app icon was not shown in the system: {e}");
+            }
             // Number fields and sliders follow the system's decimal mark.
             cc.egui_ctx.options_mut(|o| o.decimal_separator = nodalia_region::system().decimal);
             lamina_ui_egui::install_ime_pass_hooks(&cc.egui_ctx);
