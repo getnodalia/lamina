@@ -70,7 +70,10 @@ pub fn status_bar(app: &mut SlideApp, ui: &mut Ui) {
         // Slider 10%–400% (log scale).
         let mut z = app.ui.zoom.unwrap_or(app.canvas_scale).clamp(0.1, 4.0);
         let mut zp = z * 100.0;
+        // The status bar is monochrome, so the slider's bar is an ink here, not the accent.
+        nodalia_theme::slider::set_accent(right.ctx(), t.text_dim);
         let s = right.add(nodalia_theme::slider::Slider::new(&mut zp, 10.0..=400.0).logarithmic(true).show_value(false).width(110.0).height(18.0));
+        nodalia_theme::slider::set_accent(right.ctx(), t.accent);
         // The status bar has no room for a visible "Zoom" label; name the slider for assistive
         // technology only, leaving its geometry unchanged. Its value is the percentage shown.
         let shown = format!("{}%", zp.round());
@@ -134,9 +137,9 @@ fn icon_button(ui: &mut Ui, icon: Icon, on: bool) -> egui::Response {
     let t = Tokens::get(ui.ctx());
     let (r, resp) = ui.allocate_exact_size(vec2(26.0, 20.0), Sense::click());
     if on || resp.hovered() {
-        ui.painter().rect_filled(r, CornerRadius::same(4), if on { t.selected } else { t.hover });
+        ui.painter().rect_filled(r, CornerRadius::same(4), if on { t.pressed } else { t.hover });
     }
-    icons::paint_plain(ui.painter(), Rect::from_center_size(r.center(), vec2(17.0, 17.0)), icon, if on { t.text } else { t.text_dim });
+    icons::paint_mono(ui.painter(), Rect::from_center_size(r.center(), vec2(17.0, 17.0)), icon, t.text);
     resp
 }
 
@@ -161,10 +164,10 @@ fn labeled(ui: &mut Ui, icon: Icon, label: &str, on: bool) -> egui::Response {
     let w = 25.0 + ui.fonts_mut(|f| f.layout_no_wrap(label.into(), theme::font(12.0), t.text).size().x) + 8.0;
     let (r, resp) = ui.allocate_exact_size(vec2(w, 20.0), Sense::click());
     if on || resp.hovered() {
-        ui.painter().rect_filled(r, CornerRadius::same(4), if on { t.selected } else { t.hover });
+        ui.painter().rect_filled(r, CornerRadius::same(4), if on { t.pressed } else { t.hover });
     }
+    icons::paint_mono(ui.painter(), Rect::from_center_size(pos2(r.min.x + 12.0, r.center().y), vec2(17.0, 17.0)), icon, t.text);
     let ink = if on { t.text } else { t.text_dim };
-    icons::paint_plain(ui.painter(), Rect::from_center_size(pos2(r.min.x + 12.0, r.center().y), vec2(17.0, 17.0)), icon, ink);
     ui.painter().text(pos2(r.min.x + 25.0, r.center().y), Align2::LEFT_CENTER, label, theme::font(12.0), ink);
     // The visible label is painted directly, so name the interactive control explicitly and
     // expose the toggle state as selected: a screen reader hears "Notes, pressed" not "Notes".
