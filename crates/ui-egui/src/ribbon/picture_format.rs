@@ -53,7 +53,7 @@ pub(super) fn picture_format(app: &mut SlideApp, ui: &mut Ui) {
                         paint_recolor(p, r, id, &sc);
                     }
                 },
-                |i| names.get(i).cloned().unwrap_or_default(),
+                |i| names.get(i).map(|n| crate::i18n::t(n).to_string()).unwrap_or_default(),
             ) && let Some((id, _)) = presets.get(i)
             {
                 run(app, "picture.recolor", json!({"preset": id}));
@@ -76,7 +76,7 @@ pub(super) fn picture_format(app: &mut SlideApp, ui: &mut Ui) {
                 run(app, "picture.artisticEffect", json!({"effect": "none"}));
             }
             for (e, l) in lamina_engine::cmd::artistic::EFFECTS {
-                if ui.button(*l).clicked() {
+                if ui.button(crate::i18n::t(l)).clicked() {
                     run(app, "picture.artisticEffect", json!({"effect": e}));
                 }
             }
@@ -111,7 +111,7 @@ pub(super) fn picture_format(app: &mut SlideApp, ui: &mut Ui) {
                 STYLE_TILE,
                 None,
                 |p, r, i| paint_picture_style(p, r, STYLES.get(i).and_then(|(id, _)| look(id))),
-                |i| names.get(i).cloned().unwrap_or_default(),
+                |i| names.get(i).map(|n| crate::i18n::t(n).to_string()).unwrap_or_default(),
             )
         };
         let mut picked = tiles(ui, inline_styles(ui));

@@ -1,0 +1,2635 @@
+# Italian (it) interface catalog. Format: english<TAB>translation, \n \t \\ are escapes.
+# Written from the meaning of the English source; product and technology names stay as they are.
+#
+   Height	Altezza
+   Width	Larghezza
+  Fixed date (empty = update automatically):	Data fissa (vuoto = aggiorna automaticamente):
+  Footer text:	Testo del piè di pagina:
+  Format:	Formato:
+ (Repaired)	(Riparato)
+ (centre)	(centro)
+ (not checked)	(non verificato)
+ (notes)	(note)
+ above centre	sopra il centro
+ below centre	sotto il centro
+ left of centre	a sinistra del centro
+ right of centre	a destra del centro
+ — Edited	— Modificato
+"Not Allowed" Symbol	Simbolo "Non consentito"
+(missing)	(mancante)
+(no spelling suggestions)	(nessun suggerimento ortografico)
+(no title)	(nessun titolo)
+(none)	(nessuno)
++ Add	+ Aggiungi
++ New Comment	+ Nuovo commento
++ New Slide	+ Nuova diapositiva
++ Row	+ Riga
++ Series	+ Serie
+1 Spoke	1 raggio
+1 picture or media file in this presentation couldn't be read and is empty.	Un'immagine o un file multimediale di questa presentazione non può essere letto ed è vuoto.
+1 slide in this file couldn't be read and was left out.	Una diapositiva di questo file non può essere letta ed è stata omessa.
+100% Stacked Bar	Barre in pila 100%
+100% Stacked Column	Colonne in pila 100%
+2 Spokes	2 raggi
+3 Spokes	3 raggi
+3-D Format	Formato 3-D
+3-D Rotation	Rotazione 3-D
+35mm Slides	Diapositive 35 mm
+4 Point Star	Stella a 4 punte
+4 Spokes	4 raggi
+5 Point Star	Stella a 5 punte
+6 Point Star	Stella a 6 punte
+8 Point Star	Stella a 8 punte
+8 Spokes	8 raggi
+A fixed copy that keeps its layout on any device	Una copia fissa che mantiene il layout su qualsiasi dispositivo
+A photo album holds at most 48 pictures or text boxes	Un album fotografico può contenere al massimo 48 immagini o caselle di testo
+A3 Paper (297x420 mm)	Carta A3 (297x420 mm)
+A4 Paper (210x297 mm)	Carta A4 (210x297 mm)
+AI assistant	Assistente IA
+ALL pictures black and white	TUTTE le immagini in bianco e nero
+About	Informazioni
+About this copy	Informazioni su questa copia
+Accent 1	Colore accento 1
+Accent 2	Colore accento 2
+Accent 3	Colore accento 3
+Accent 4	Colore accento 4
+Accent 5	Colore accento 5
+Accent 6	Colore accento 6
+Accent Process	Processo con accento
+Accent color 1	Colore accento 1
+Accent color 1 Dark	Colore accento 1 scuro
+Accent color 1 Light	Colore accento 1 chiaro
+Accent color 2	Colore accento 2
+Accent color 2 Dark	Colore accento 2 scuro
+Accent color 2 Light	Colore accento 2 chiaro
+Accent color 3	Colore accento 3
+Accent color 3 Dark	Colore accento 3 scuro
+Accent color 3 Light	Colore accento 3 chiaro
+Accent color 4	Colore accento 4
+Accent color 4 Dark	Colore accento 4 scuro
+Accent color 4 Light	Colore accento 4 chiaro
+Accent color 5	Colore accento 5
+Accent color 5 Dark	Colore accento 5 scuro
+Accent color 5 Light	Colore accento 5 chiaro
+Accent color 6	Colore accento 6
+Accent color 6 Dark	Colore accento 6 scuro
+Accent color 6 Light	Colore accento 6 chiaro
+Accept	Accetta
+Accept\nAll	Accetta\ntutte
+Accept All ({n})	Accetta tutte ({n})
+Accept Revision	Accetta revisione
+Accessibility Checker	Controllo accessibilità
+Account	Account
+Across	Trasversale
+Action	Azione
+Action Button: Custom	Pulsante di azione: personalizzato
+Action Button: Document	Pulsante di azione: documento
+Action Button: Get Information	Pulsante di azione: ottieni informazioni
+Action Button: Go Back	Pulsante di azione: indietro
+Action Button: Go Back or Previous	Pulsante di azione: indietro o precedente
+Action Button: Go Forward or Next	Pulsante di azione: avanti o successivo
+Action Button: Go Home	Pulsante di azione: vai alla home
+Action Button: Go to Beginning	Pulsante di azione: vai all'inizio
+Action Button: Go to End	Pulsante di azione: vai alla fine
+Action Button: Help	Pulsante di azione: guida
+Action Button: Sound	Pulsante di azione: audio
+Action Button: Video	Pulsante di azione: video
+Action Button: {kind}	Pulsante di azione: {kind}
+Action Buttons	Pulsanti di azione
+Action Settings	Impostazioni azione
+Action Settings…	Impostazioni azione…
+Action on click	Azione al clic
+Action on mouse over	Azione al passaggio del mouse
+Add	Aggiungi
+Add\nAnimation	Aggiungi\nanimazione
+Add Animation	Aggiungi animazione
+Add Assistant	Aggiungi assistente
+Add Font	Aggiungi carattere
+Add Guide	Aggiungi guida
+Add Horizontal Guide	Aggiungi guida orizzontale
+Add Pictures…	Aggiungi immagini…
+Add Point	Aggiungi punto
+Add Section	Aggiungi sezione
+Add Shape	Aggiungi forma
+Add Shape Above	Aggiungi forma sopra
+Add Shape After	Aggiungi forma dopo
+Add Shape Before	Aggiungi forma prima
+Add Shape Below	Aggiungi forma sotto
+Add Vertical Guide	Aggiungi guida verticale
+Add a category	Aggiungi una categoria
+Add a picture or a text box first	Aggiungi prima un'immagine o una casella di testo
+Add a tag	Aggiungi un tag
+Add a title	Aggiungi un titolo
+Add a title with a picture or some text to get layout ideas.	Aggiungi un titolo con un'immagine o del testo per ottenere idee di layout.
+Add an author	Aggiungi un autore
+Add comments	Aggiungi commenti
+Add to Dictionary	Aggiungi al dizionario
+Add to Quick Access Toolbar	Aggiungi alla barra di accesso rapido
+Address:	Indirizzo:
+Adjust Shape	Regola forma
+Advanced	Avanzate
+After	Dopo
+After Previous	Dopo precedente
+After text	Dopo il testo
+After:	Dopo:
+Airplane	Aereo
+Album theme	Tema dell'album
+Alert	Avviso
+Align	Allinea
+Align Bottom	Allinea in basso
+Align Cell Text	Allinea testo cella
+Align Center	Allinea al centro
+Align Left	Allinea a sinistra
+Align Middle	Allinea al centro
+Align Right	Allinea a destra
+Align Selected Objects	Allinea oggetti selezionati
+Align Text	Allinea testo
+Align Top	Allinea in alto
+Align text to the bottom of the cell	Allinea il testo in basso nella cella
+Align text to the center of the cell	Allinea il testo al centro della cella
+Align text to the top of the cell	Allinea il testo in alto nella cella
+Align to Slide	Allinea alla diapositiva
+Alignment	Allineamento
+Alignment:	Allineamento:
+All	Tutte
+All Borders	Tutti i bordi
+All caps	Tutto maiuscolo
+All slides	Tutte le diapositive
+All slides on	Tutte le diapositive attive
+All themes	Tutti i temi
+Alt\nText	Testo\nalternativo
+Alt Text	Testo alternativo
+Alt text	Testo alternativo
+Angle	Angolo
+Animated GIF (.gif)	GIF animata (.gif)
+Animation\nPainter	Copia\nanimazione
+Animation\nPane	Riquadro\nanimazione
+Animation Gallery	Galleria animazioni
+Animation Painter	Copia animazione
+Animation Painter (double-click to keep it on)	Copia animazione (doppio clic per mantenerla attiva)
+Animation Pane	Riquadro animazione
+Animation Styles	Stili di animazione
+Animations	Animazioni
+Animations on Slide	Animazioni sulla diapositiva
+Appear	Comparsa
+Applies to this presentation's theme colours.	Si applica ai colori del tema di questa presentazione.
+Apply	Applica
+Apply\nTo All	Applica\na tutte
+Apply Animation	Applica animazione
+Apply Design Idea	Applica idea di progettazione
+Apply To All	Applica a tutte
+Apply only to this picture	Applica solo a questa immagine
+Apply to All	Applica a tutti
+Apply to:	Applica a:
+Arc	Arco
+Arch Down	Arco in giù
+Arch Down Pour	Versamento ad arco verso il basso
+Arch Up	Arco in su
+Arch Up Pour	Versamento ad arco verso l'alto
+Arcs	Archi
+Area	Area
+Arrange	Disponi
+Arrow	Freccia
+Arrow at end	Freccia alla fine
+Arrow at start	Freccia all'inizio
+Arrow down	Freccia giù
+Arrow left	Freccia sinistra
+Arrow right	Freccia destra
+Arrow up	Freccia su
+Arrow: Bent	Freccia: piegata
+Arrow: Bent-Up	Freccia: piegata verso l'alto
+Arrow: Chevron	Freccia: chevron
+Arrow: Circular	Freccia: circolare
+Arrow: Circular Counter-clockwise	Freccia: circolare antioraria
+Arrow: Circular Two-headed	Freccia: circolare a due punte
+Arrow: Curved Down	Freccia: curva in basso
+Arrow: Curved Left	Freccia: curva a sinistra
+Arrow: Curved Right	Freccia: curva a destra
+Arrow: Curved Up	Freccia: curva in alto
+Arrow: Down	Freccia: giù
+Arrow: Left	Freccia: sinistra
+Arrow: Left-Right	Freccia: sinistra-destra
+Arrow: Left-Right-Up	Freccia: sinistra-destra-su
+Arrow: Left-Up	Freccia: sinistra-su
+Arrow: Notched Right	Freccia: destra con tacca
+Arrow: Pentagon	Freccia: pentagono
+Arrow: Quad	Freccia: quadrupla
+Arrow: Right	Freccia: destra
+Arrow: Striped Right	Freccia: destra a strisce
+Arrow: Swoosh	Freccia: svolazzo
+Arrow: U-Turn	Freccia: inversione a U
+Arrow: Up	Freccia: su
+Arrow: Up-Down	Freccia: su-giù
+ArrowLeft	Freccia sinistra
+ArrowRight	Freccia destra
+Arrows	Frecce
+Arrows at both ends	Frecce a entrambe le estremità
+Art deco	Art deco
+Artistic\nEffects	Effetti\nartistici
+Artistic Effects	Effetti artistici
+As One Object	Come un unico oggetto
+As:	Come:
+Assistant	Assistente
+At	Posizione
+Attachment	Allegato
+Audio from File…	Audio da file…
+Author	Autore
+AutoCorrect	Correzione automatica
+AutoCorrect Options	Opzioni di correzione automatica
+AutoCorrect Options…	Opzioni di correzione automatica…
+AutoCorrect as you type	Correzione automatica durante la digitazione
+Autofit	Adatta automaticamente
+Automatic	Automatico
+Automatic bulleted and numbered lists	Elenchi puntati e numerati automatici
+Available formats:	Formati disponibili:
+Award	Premio
+B4 (ISO) Paper (250x353 mm)	Carta B4 (ISO) (250x353 mm)
+B5 (ISO) Paper (176x250 mm)	Carta B5 (ISO) (176x250 mm)
+Back	Indietro
+Back 0.25 seconds	Indietro di 0,25 secondi
+Background	Sfondo
+Background\nStyles	Stili\nsfondo
+Backspace	Backspace
+Balanced	Bilanciato
+Banded Columns	Colonne alternate
+Banded Rows	Righe alternate
+Banner	Banner
+Bar chart	Grafico a barre
+Baseline	Linea di base
+Basic Bending Process	Processo di piegatura di base
+Basic Block List	Elenco a blocchi di base
+Basic Chevron Process	Processo a chevron di base
+Basic Cycle	Ciclo di base
+Basic List	Elenco di base
+Basic Matrix	Matrice di base
+Basic Pie	Torta di base
+Basic Process	Processo di base
+Basic Pyramid	Piramide di base
+Basic Radial	Radiale di base
+Basic Shapes	Forme di base
+Basic Target	Bersaglio di base
+Basic Timeline	Sequenza temporale di base
+Basic Venn	Venn di base
+Bean	Fagiolo
+Before text	Prima del testo
+Begin arrow	Freccia di inizio
+Begin size	Dimensione inizio
+Bell	Campana
+Berry	Bacca
+Bevel	Smusso
+Bevel Perspective	Smusso prospettico
+Bevel Rectangle	Rettangolo smussato
+Beveled Matte, White	Opaco smussato, bianco
+Beveled Oval, Black	Ovale smussato, nero
+Black	Nero
+Black Pen	Penna nera
+Black and White	Bianco e nero
+Black and White: 25%	Bianco e nero: 25%
+Black and White: 50%	Bianco e nero: 50%
+Black and White: 75%	Bianco e nero: 75%
+Black on	Nero attivo
+Blank	Vuoto
+Blank Presentation	Presentazione vuota
+Blinds	Persiane
+Block Arc	Arco pieno
+Block Arrows	Frecce piene
+Block Cycle	Ciclo a blocchi
+Blue	Blu
+Blue Pen	Penna blu
+Blueprint	Planimetria
+Blur	Sfocatura
+Body	Corpo
+Body font	Carattere del corpo
+Body sample  {font}	Esempio corpo  {font}
+Body:	Corpo:
+Bold	Grassetto
+Bold Flash	Lampo grassetto
+Bolt	Fulmine
+Bookmark	Segnalibro
+Borders	Bordi
+Botanica	Botanica
+Both	Entrambi
+Bottom	In basso
+Bottom Border	Bordo inferiore
+Bottom Left	In basso a sinistra
+Bottom Right	In basso a destra
+Bottom bevel	Smusso inferiore
+Bottom left	In basso a sinistra
+Bottom right	In basso a destra
+Bottom shadow	Ombra inferiore
+Bounce	Rimbalzo
+Bounce Left	Rimbalzo a sinistra
+Bounce Right	Rimbalzo a destra
+Box	Riquadro
+Box In	Riquadro in entrata
+Box Out	Riquadro in uscita
+Box and Whisker	Scatola e baffi
+Brick Scene	Scena di mattoni
+Briefcase	Valigetta
+Bright room	Stanza luminosa
+Brightness	Luminosità
+Brightness {n}%	Luminosità {n}%
+Bring\nForward	Porta\nin primo piano
+Bring Forward	Porta avanti
+Bring to Front	Porta in primo piano
+Browse	Sfoglia
+Browse for Themes needs the desktop app for now	Per ora, la scelta dei temi richiede l'app desktop
+Browse for Themes…	Sfoglia temi…
+Browsed at a kiosk (full screen)	Visualizzata in un chiosco (schermo intero)
+Browsed by an individual (window)	Visualizzata da una persona (finestra)
+Bubble	Fumetto
+Building	Edificio
+Bullet	Punto elenco
+Bulleted	Puntato
+Bullets	Elenchi puntati
+Bullets and Numbering	Elenchi puntati e numerati
+Bullets and Numbering…	Elenchi puntati e numerati…
+Button	Pulsante
+Button Pour	Versamento a pulsante
+By	Di
+By Paragraph	Per paragrafo
+Calendar	Calendario
+Callout: Bent Line	Callout: linea piegata
+Callout: Bent Line with Accent Bar	Callout: linea piegata con barra di enfasi
+Callout: Bent Line with Border and Accent Bar	Callout: linea piegata con bordo e barra di enfasi
+Callout: Bent Line with No Border	Callout: linea piegata senza bordo
+Callout: Double Bent Line	Callout: doppia linea piegata
+Callout: Double Bent Line with Accent Bar	Callout: doppia linea piegata con barra di enfasi
+Callout: Double Bent Line with Border and Accent Bar	Callout: doppia linea piegata con bordo e barra di enfasi
+Callout: Double Bent Line with No Border	Callout: doppia linea piegata senza bordo
+Callout: Down Arrow	Callout: freccia giù
+Callout: Left Arrow	Callout: freccia sinistra
+Callout: Left-Right Arrow	Callout: freccia sinistra-destra
+Callout: Line	Callout: linea
+Callout: Line with Accent Bar	Callout: linea con barra di enfasi
+Callout: Line with Border and Accent Bar	Callout: linea con bordo e barra di enfasi
+Callout: Line with No Border	Callout: linea senza bordo
+Callout: Quad Arrow	Callout: freccia quadrupla
+Callout: Right Arrow	Callout: freccia destra
+Callout: Up Arrow	Callout: freccia su
+Callout: Up-Down Arrow	Callout: freccia su-giù
+Callouts	Didascalie
+Cameo	Cammeo
+Camera	Fotocamera
+Camera capture is not available yet	L'acquisizione da fotocamera non è ancora disponibile
+Can Down	Lattina giù
+Can Up	Lattina su
+Cancel	Annulla
+Cap type	Tipo di terminazione
+Capitalize Each Word	Iniziali maiuscole
+Capitalize first letter of sentences	Maiuscola all'inizio delle frasi
+Capitalize names of days	Maiuscola nei nomi dei giorni
+Caps	Estremità
+Captions under pictures	Didascalie sotto le immagini
+Cartoon	Cartone
+Cascade Down	Cascata verso il basso
+Cascade Up	Cascata verso l'alto
+Categories	Categorie
+Cell Margins	Margini cella
+Center	Centro
+Center Shadow Rectangle	Rettangolo con ombra centrale
+Center Tab	Tabulazione centrata
+Centered	Centrato
+Centered shadow	Ombra centrata
+Centimeters	Centimetri
+Centred title over the text	Titolo centrato sopra il testo
+Change\nChart Type	Cambia tipo\ndi grafico
+Change Case	Maiuscole/minuscole
+Change Chart Type	Cambia tipo di grafico
+Change Colors	Cambia colori
+Change File Type	Cambia tipo di file
+Change Layout	Cambia layout
+Change Picture	Cambia immagine
+Change Picture…	Cambia immagine…
+Change Shape	Cambia forma
+Change Spelling	Cambia ortografia
+Change to:	Cambia in:
+Character Spacing	Spaziatura caratteri
+Character spacing must be a number	La spaziatura dei caratteri deve essere un numero
+Characters	Caratteri
+Chart	Grafico
+Chart Data	Dati grafico
+Chart Design	Progettazione grafico
+Chart Elements	Elementi grafico
+Chart Marker: Cross Lines	Indicatore grafico: linee a croce
+Chart Marker: Plus Lines	Indicatore grafico: linee a più
+Chart Marker: Star Lines	Indicatore grafico: linee a stella
+Chart cell	Cella del grafico
+Chart from Spreadsheet	Grafico da foglio di calcolo
+Chart from Spreadsheet…	Grafico da foglio di calcolo…
+Chart type:	Tipo di grafico:
+Charts	Grafici
+Chart…	Grafico…
+Check	Verifica
+Check\nAccessibility	Verifica\naccessibilità
+Check Accessibility	Verifica accessibilità
+Check Design	Verifica progettazione
+Check circle	Cerchio di verifica
+Check for Issues	Verifica problemi
+Check for Updates…	Verifica aggiornamenti…
+Check for updates…	Verifica aggiornamenti…
+Checkerboard	Scacchiera
+Chevron	Chevron
+Chilly	Freddo
+Choose a Diagram Graphic	Scegli una grafica di diagramma
+Choose a body font.	Scegli un carattere per il corpo del testo.
+Choose a font	Scegli un carattere
+Choose a heading font.	Scegli un carattere per i titoli.
+Choose a slide to show it, or press G to return.	Scegli una diapositiva da mostrare oppure premi G per tornare.
+Choose a spreadsheet file first.	Scegli prima un file di foglio di calcolo.
+Choose where to save	Scegli dove salvare
+Choose…	Scegli…
+Choosing a presentation to reuse needs the desktop app	La scelta di una presentazione da riutilizzare richiede l'app desktop
+Choosing a sound file needs the desktop app	La scelta di un file audio richiede l'app desktop
+Chord	Corda
+Circle	Cerchio
+Circle In	Cerchio in entrata
+Circle Out	Cerchio in uscita
+Circle Pour	Versamento a cerchio
+Clapperboard	Ciak
+Classic	Classico
+Clear	Cancella
+Clear All	Cancella tutto
+Clear All Formatting	Cancella formattazione
+Clear material	Rimuovi materiale
+Clear the tab at {pos}"	Rimuovi la tabulazione a {pos}"
+Clear thumbnail cache	Svuota la cache delle miniature
+Click a colour in the picture to make it transparent	Fai clic su un colore dell'immagine per renderlo trasparente
+Click a symbol to insert it at the insertion point.	Fai clic su un simbolo per inserirlo nel punto di inserimento.
+Click icon to add chart	Fai clic sull'icona per aggiungere un grafico
+Click icon to add diagram	Fai clic sull'icona per aggiungere un diagramma
+Click icon to add media	Fai clic sull'icona per aggiungere contenuti multimediali
+Click icon to add picture	Fai clic sull'icona per aggiungere un'immagine
+Click icon to add table	Fai clic sull'icona per aggiungere una tabella
+Click the preview to zoom.	Fai clic sull'anteprima per ingrandire.
+Click the slide to take the colour under the pointer	Fai clic sulla diapositiva per prelevare il colore sotto il puntatore
+Click the slide to zoom in. Esc cancels.	Fai clic sulla diapositiva per ingrandire. Esc annulla.
+Click to add first slide	Fai clic per aggiungere la prima diapositiva
+Click to add notes	Fai clic per aggiungere note
+Click to add subtitle	Fai clic per aggiungere un sottotitolo
+Click to add text	Fai clic per aggiungere testo
+Click to add title	Fai clic per aggiungere un titolo
+Click to change this one; Shift-click to change all	Fai clic per cambiare questo; Maiusc+clic per cambiare tutto
+Clipboard	Appunti
+Clock	Orologio
+Clockwise	In senso orario
+Close	Chiudi
+Close\nMaster View	Chiudi\nvisualizzazione master
+Close Master View	Chiudi visualizzazione master
+Close Path	Chiudi tracciato
+Close window	Chiudi finestra
+Cloud	Nuvola
+Clustered Bar	Barre raggruppate
+Clustered Column	Colonne raggruppate
+Collapse	Comprimi
+Collapse the Ribbon	Comprimi la barra multifunzione
+Collated	Ordinata
+Color At	Colore a
+Color Pulse	Impulso colore
+Colorful	Colorato
+Colorful Range - Accent Colors 2 to 3	Gamma colorata - Colori accento da 2 a 3
+Colorful Range - Accent Colors 3 to 4	Gamma colorata - Colori accento da 3 a 4
+Colorful Range - Accent Colors 4 to 5	Gamma colorata - Colori accento da 4 a 5
+Colorful Range - Accent Colors 5 to 6	Gamma colorata - Colori accento da 5 a 6
+Colors	Colori
+Column chart	Grafico a colonne
+Columns	Colonne
+Columns…	Colonne…
+Comb	Pettine
+Combo	Combinato
+Command Palette	Tavolozza dei comandi
+Comment	Commento
+Comments	Commenti
+Commit Composition	Conferma composizione
+Communication	Comunicazione
+Community Links	Link della community
+Company	Azienda
+Compare	Confronta
+Compare needs the desktop app for now	Il confronto richiede per ora l'app desktop
+Compare this presentation with a revised copy from Review › Compare.	Confronta questa presentazione con una copia rivista da Revisione › Confronta.
+Compared with {name}	Confrontato con {name}
+Compare…	Confronta…
+Comparison	Confronto
+Compass	Bussola
+Complementary Color	Colore complementare
+Compose Text	Componi testo
+Compound Frame, Black	Cornice composta, nera
+Compound type	Tipo composto
+Compress	Comprimi
+Compress Pictures	Comprimi immagini
+Compressed {n} picture(s): {before} KB → {after} KB	Compresse {n} immagini: da {before} KB a {after} KB
+Compression options	Opzioni di compressione
+Connect Shapes	Connetti forme
+Connection Sites	Punti di connessione
+Connector: Curved	Connettore: curvo
+Connector: Elbow	Connettore: a gomito
+Connector: Elbow (one bend)	Connettore: a gomito (una piega)
+Content	Contenuto
+Content with Caption	Contenuto con didascalia
+Continuous Block Process	Processo a blocchi continuo
+Continuous Cycle	Ciclo continuo
+Contour	Contorno
+Contract	Contrai
+Contrast	Contrasto
+Contrast {n}%	Contrasto {n}%
+Contrasting	Contrastante
+Convert	Converti
+Convert to Diagram	Converti in diagramma
+Convert to Shapes	Converti in forme
+Convert to Text	Converti in testo
+Convex	Convesso
+Conveyor	Nastro trasportatore
+Cool slant	Obliquo freddo
+Copied the path	Percorso copiato
+Copies:	Copie:
+Copy	Copia
+Copy path	Copia percorso
+Coral Reef	Barriera corallina
+Corner Point	Punto d'angolo
+Corner Tabs: Quarter Circles	Linguette d'angolo: quarti di cerchio
+Corner Tabs: Squares	Linguette d'angolo: quadrati
+Corner Tabs: Triangles	Linguette d'angolo: triangoli
+Correct TWo INitial CApitals	Correggi DUe MAiuscole INiziali
+Correct accidental use of cAPS LOCK key	Correggi l'uso accidentale del tasto BLOC MAIUSC
+Corrections	Correzioni
+Couldn't create a private print preview: {e}	Impossibile creare un'anteprima di stampa privata: {e}
+Couldn't save AutoRecover information: {e}	Impossibile salvare le informazioni di recupero automatico: {e}
+Couldn't save {name}: {e}	Impossibile salvare {name}: {e}
+Counterclockwise	Antiorario
+Cover	Copertina
+Create	Crea
+Create Handouts	Crea dispense
+Create New Theme Colors	Crea nuovi colori del tema
+Create New Theme Fonts	Crea nuovi caratteri del tema
+Create PDF	Crea PDF
+Create PDF Document	Crea documento PDF
+Create a PDF Document	Crea un documento PDF
+Crescent Moon	Mezzaluna
+Crisp	Definito
+Crop	Ritaglia
+Crop 10% each side	Ritaglia il 10% per lato
+Crop 20% each side	Ritaglia il 20% per lato
+Crop to Shape	Ritaglia in forma
+Cross	Croce
+Crush	Schiaccia
+Cube	Cubo
+Currency	Valuta
+Curtains	Sipario
+Curve	Curva
+Curve Down	Curva in basso
+Curve Up	Curva in alto
+Curved Segment	Segmento curvo
+Curved Square	Quadrato curvo
+Custom	Personalizzato
+Custom\nShow	Presentazione\npersonalizzata
+Custom Path	Percorso personalizzato
+Custom Range	Intervallo personalizzato
+Custom Show	Presentazione personalizzata
+Custom Show 1	Presentazione personalizzata 1
+Custom Shows	Presentazioni personalizzate
+Custom Show…	Presentazione personalizzata…
+Custom Slide Show	Presentazione personalizzata
+Custom character:	Carattere personalizzato:
+Custom width	Larghezza personalizzata
+Customize Colors…	Personalizza colori…
+Customize Fonts…	Personalizza caratteri…
+Customize Quick Access Toolbar	Personalizza barra di accesso rapido
+Cut	Taglia
+Cutout	Ritaglio
+Cycle	Ciclo
+Cycle Matrix	Matrice ciclica
+Cylinder	Cilindro
+Dark	Scuro
+Dark\nMode	Modalità\nscura
+Dark Blue	Blu scuro
+Dark Mode	Modalità scura
+Dark Red	Rosso scuro
+Dark Style 1	Stile scuro 1
+Dark downward diagonal	Diagonale discendente scura
+Dark horizontal	Orizzontale scura
+Dark upward diagonal	Diagonale ascendente scura
+Dark vertical	Verticale scura
+Darken	Scurisci
+Darker 10%	Più scuro 10%
+Darker 15%	Più scuro 15%
+Darker 25%	Più scuro 25%
+Darker 35%	Più scuro 35%
+Darker 5%	Più scuro 5%
+Darker 50%	Più scuro 50%
+Darker 75%	Più scuro 75%
+Darker 90%	Più scuro 90%
+Dash	Tratteggio
+Dash Dot	Trattino punto
+Dashed downward diagonal	Diagonale discendente tratteggiata
+Dashed horizontal	Orizzontale tratteggiata
+Dashed upward diagonal	Diagonale ascendente tratteggiata
+Dashed vertical	Verticale tratteggiata
+Dashes	Trattini
+Date	Data
+Date &\nTime	Data e\nora
+Date & Time	Data e ora
+Date and Time	Data e ora
+Date and time	Data e ora
+Decagon	Decagono
+Decaying Wave	Onda decrescente
+Decimal Tab	Tabulazione decimale
+Decorative Text	Testo decorativo
+Decorative Text style {n}	Stile di testo decorativo {n}
+Decrease Font Size	Riduci dimensione carattere
+Decrease List Level	Riduci livello elenco
+Decrease {label}	Riduci {label}
+Default Printer	Stampante predefinita
+Default tab stops (in):	Tabulazioni predefinite (in):
+Deflate	Sgonfia
+Deflate Bottom	Sgonfia in basso
+Deflate Inflate	Sgonfia gonfia
+Deflate Inflate Deflate	Sgonfia gonfia sgonfia
+Deflate Top	Sgonfia in alto
+Delay	Ritardo
+Delay:	Ritardo:
+Delete	Elimina
+Delete Columns	Elimina colonne
+Delete Comment	Elimina commento
+Delete Guide	Elimina guida
+Delete Layout	Elimina layout
+Delete Point	Elimina punto
+Delete Repeated Word	Elimina parola ripetuta
+Delete Rows	Elimina righe
+Delete Segment	Elimina segmento
+Delete Slide	Elimina diapositiva
+Delete Surrounding Text	Elimina testo circostante
+Delete Table	Elimina tabella
+Delete Text	Elimina testo
+Delete cropped areas of pictures	Elimina le aree ritagliate delle immagini
+Demote	Abbassa di livello
+Depth	Profondità
+Desaturate	Desatura
+Deselect	Deseleziona
+Design	Design
+Design\nIdeas	Idee di\nprogettazione
+Design Ideas	Idee di progettazione
+Diagonal Down Border	Bordo diagonale discendente
+Diagonal Down Right	Diagonale discendente a destra
+Diagonal Stripe	Striscia diagonale
+Diagonal Up Border	Bordo diagonale ascendente
+Diagonal Up Right	Diagonale ascendente a destra
+Diagonal brick	Mattoni diagonali
+Diagonal cross	Croce diagonale
+Diagram	Diagramma
+Diagram Design	Progettazione diagramma
+Diagram Styles	Stili diagramma
+Diagram items	Elementi del diagramma
+Diagram text	Testo del diagramma
+Diamond	Rombo
+Diamond In	Rombo in entrata
+Diamond Out	Rombo in uscita
+Diamonds From Bottom	Rombi dal basso
+Diamonds From Left	Rombi da sinistra
+Diamonds From Right	Rombi da destra
+Diamonds From Top	Rombi dall'alto
+Dictionary: {name}	Dizionario: {name}
+Direction	Direzione
+Disappear	Scomparsa
+Discard Recovered Presentations	Scarta presentazioni recuperate
+Display	Visualizzazione
+Display drawing guides on screen	Mostra guide di disegno sullo schermo
+Display grid on screen	Mostra griglia sullo schermo
+Display theme	Tema di visualizzazione
+Display theme:	Tema di visualizzazione:
+Dissolve	Dissolvenza
+Dissolve In	Dissolvenza in entrata
+Dissolve Out	Dissolvenza in uscita
+Distance	Distanza
+Distance from ground	Distanza dal suolo
+Distribute	Distribuisci
+Distribute Columns	Distribuisci colonne
+Distribute Horizontally	Distribuisci orizzontalmente
+Distribute Rows	Distribuisci righe
+Distribute Vertically	Distribuisci verticalmente
+Distributed	Distribuito
+Division Sign	Segno di divisione
+Divot	Zolla
+Dk edge	Bordo scuro
+Do not Autofit	Non adattare automaticamente
+Do not check spelling or grammar	Non controllare ortografia e grammatica
+Do you want to save the changes you made to {what}?	Vuoi salvare le modifiche apportate a {what}?
+Do you want to save the changes you made to “{name}”?	Vuoi salvare le modifiche apportate a “{name}”?
+Document	Documento
+Dodecagon	Dodecagono
+Don't Save	Non salvare
+Don't show on title slide	Non mostrare nella diapositiva del titolo
+Done	Fine
+Donut	Anello
+Doors	Porte
+Dot	Punto
+Dotted	Punteggiato
+Dotted diamond	Rombo puntinato
+Dotted grid	Griglia puntinata
+Double	Doppio
+Double Brace	Parentesi graffa doppia
+Double Bracket	Parentesi quadra doppia
+Double Frame, Black	Cornice doppia, nera
+Double Left	Doppia a sinistra
+Double Right	Doppia a destra
+Double Wave	Doppia onda
+Double Wave 1	Doppia onda 1
+Doughnut	Anello
+Down	Giù
+Download	Scarica
+Download the file	Scarica il file
+Downward diagonal	Diagonale discendente
+Drape	Drappeggio
+Draw	Disegna
+Draw Table	Disegna tabella
+Drop Shadow Rectangle	Rettangolo con ombra esterna
+Duplicate	Duplica
+Duplicate Selected Slides	Duplica diapositive selezionate
+Duplicate Slide	Duplica diapositiva
+Duration	Durata
+Duration handle {n}	Maniglia di durata {n}
+Duration:	Durata:
+Dusk	Crepuscolo
+Dynamic Content	Contenuto dinamico
+E-mail (96 ppi): minimise document size for sharing	Posta elettronica (96 ppi): riduci le dimensioni del documento per la condivisione
+Each row is a series	Ogni riga è una serie
+Edit	Modifica
+Edit\nData	Modifica\ndati
+Edit\nShape	Modifica\nforma
+Edit Alt Text…	Modifica testo alternativo…
+Edit Data	Modifica dati
+Edit Diagram Text	Modifica testo del diagramma
+Edit Header & Footer	Modifica intestazione e piè di pagina
+Edit Photo Album…	Modifica album fotografico…
+Edit Points	Modifica punti
+Edit Text	Modifica testo
+Edit the data: first row = series names, first column = categories.	Modifica i dati: la prima riga contiene i nomi delle serie, la prima colonna le categorie.
+Editing	Modifica
+Effect\nOptions	Opzioni\neffetto
+Effect Options	Opzioni effetto
+Effects	Effetti
+Email Address	Indirizzo e-mail
+Email address:	Indirizzo e-mail:
+Ember	Brace
+Emphasis	Enfasi
+End	Fine
+End\nReview	Termina\nrevisione
+End Review	Termina revisione
+End Show	Termina presentazione
+End arrow	Freccia di fine
+End of slide show	Fine presentazione
+End of slide show, click to exit.	Fine presentazione, fai clic per uscire.
+End size	Dimensione fine
+End trim (s):	Taglio fine (s):
+English	Inglese
+English (Australia)	Inglese (Australia)
+English (Canada)	Inglese (Canada)
+English (United Kingdom)	Inglese (Regno Unito)
+English (United States)	Inglese (Stati Uniti)
+Enter	Invio
+Enter a scheme name.	Inserisci un nome per lo schema.
+Enter a zoom percent	Inserisci una percentuale di zoom
+Entrance	Entrata
+Equals	Uguale
+Equation	Equazione
+Equation Shapes	Forme di equazioni
+Erase	Cancella
+Eraser	Gomma
+Escape	Esc
+Exactly	Esattamente
+Exciting	Entusiasmante
+Exit	Esci
+Exit Edit Points	Esci da modifica punti
+Expand	Espandi
+Explosion: 14 Points	Esplosione: 14 punte
+Explosion: 8 Points	Esplosione: 8 punte
+Export	Esporta
+Export the presentation as:	Esporta la presentazione come:
+Exported {path}	Esportato in {path}
+Export…	Esporta…
+Extra Large (1920 px wide)	Molto grande (larghezza 1920 px)
+Eyedropper	Contagocce
+Eyedropper: click the slide (Esc cancels)	Contagocce: fai clic sulla diapositiva (Esc annulla)
+Facet	Sfaccetta
+Fade	Dissolvenza
+Fade Down	Dissolvenza verso il basso
+Fade Left	Dissolvenza a sinistra
+Fade Right	Dissolvenza a destra
+Fade Up	Dissolvenza verso l'alto
+Fade in (s):	Dissolvenza in entrata (s):
+Fade out (s):	Dissolvenza in uscita (s):
+Fall Over	Cadere
+Ferris Wheel	Ruota panoramica
+File	File
+File (Alt+F)	File (Alt+F)
+File › {page} needs an open presentation	File › {page} richiede una presentazione aperta
+Files	File
+Fill	Riempimento
+Fill & Line	Riempimento e contorno
+Fill Color	Colore di riempimento
+Filled Radar	Radar pieno
+Film Grain	Grana pellicola
+Find	Trova
+Find Next	Trova successivo
+Find and Replace	Trova e sostituisci
+Find what could be hard to read before you share it.	Trova ciò che potrebbe essere difficile da leggere prima di condividerlo.
+Find what:	Trova:
+Find whole words only	Solo parole intere
+Find…	Trova…
+First	Primo
+First Column	Prima colonna
+First Slide	Prima diapositiva
+First line	Prima riga
+First {n} slides	Prime {n} diapositive
+Fit	Adatta
+Fit slide to current window	Adatta diapositiva alla finestra corrente
+Fit to\nWindow	Adatta alla\nfinestra
+Fit to Window	Adatta alla finestra
+Fit to slide	Adatta alla diapositiva
+Flag	Bandiera
+Flash	Flash
+Flat	Piatto
+Flip	Capovolgi
+Flip Horizontal	Capovolgi orizzontalmente
+Flip Vertical	Capovolgi verticalmente
+Float In	Galleggia in entrata
+Float Out	Galleggia in uscita
+Flood	Inondazione
+Flowchart	Diagramma di flusso
+Flowchart: Alternate Process	Diagramma di flusso: processo alternativo
+Flowchart: Card	Diagramma di flusso: scheda
+Flowchart: Collate	Diagramma di flusso: ordina
+Flowchart: Connector	Diagramma di flusso: connettore
+Flowchart: Data	Diagramma di flusso: dati
+Flowchart: Decision	Diagramma di flusso: decisione
+Flowchart: Delay	Diagramma di flusso: ritardo
+Flowchart: Direct Access Storage	Diagramma di flusso: memoria ad accesso diretto
+Flowchart: Display	Diagramma di flusso: visualizzazione
+Flowchart: Document	Diagramma di flusso: documento
+Flowchart: Extract	Diagramma di flusso: estrazione
+Flowchart: Internal Storage	Diagramma di flusso: memoria interna
+Flowchart: Magnetic Disk	Diagramma di flusso: disco magnetico
+Flowchart: Manual Input	Diagramma di flusso: input manuale
+Flowchart: Manual Operation	Diagramma di flusso: operazione manuale
+Flowchart: Merge	Diagramma di flusso: unione
+Flowchart: Multidocument	Diagramma di flusso: multidocumento
+Flowchart: Off-page Connector	Diagramma di flusso: connettore fuori pagina
+Flowchart: Offline Storage	Diagramma di flusso: memoria offline
+Flowchart: Or	Diagramma di flusso: o
+Flowchart: Predefined Process	Diagramma di flusso: processo predefinito
+Flowchart: Preparation	Diagramma di flusso: preparazione
+Flowchart: Process	Diagramma di flusso: processo
+Flowchart: Punched Tape	Diagramma di flusso: nastro perforato
+Flowchart: Sequential Access Storage	Diagramma di flusso: memoria ad accesso sequenziale
+Flowchart: Sort	Diagramma di flusso: ordinamento
+Flowchart: Stored Data	Diagramma di flusso: dati memorizzati
+Flowchart: Summing Junction	Diagramma di flusso: giunzione di somma
+Flowchart: Terminator	Diagramma di flusso: terminatore
+Fly In	Volo in entrata
+Fly Out	Volo in uscita
+Fly Through	Attraversamento
+Folded Corner	Angolo piegato
+Folder	Cartella
+Follow Path	Segui percorso
+Follow the layout	Segui il layout
+Followed Hyperlink	Collegamento ipertestuale visitato
+Font	Carattere
+Font Color	Colore carattere
+Font Size	Dimensione carattere
+Font name	Nome carattere
+Font size	Dimensione carattere
+Font size must be a number	La dimensione del carattere deve essere un numero
+Fonts	Caratteri
+Fonts in Presentation	Caratteri nella presentazione
+Font…	Carattere…
+Football	Pallone da football
+Footer	Piè di pagina
+Footers	Piè di pagina
+For rectangles and rounded rectangles	Per rettangoli e rettangoli arrotondati
+Foreground	Primo piano
+Forest	Foresta
+Format	Formato
+Format\nBackground	Formatta\nsfondo
+Format\nPane	Riquadro\nformato
+Format Background	Formatta sfondo
+Format Background…	Formatta sfondo…
+Format Painter	Copia formato
+Format Painter (double-click to keep it on)	Copia formato (doppio clic per mantenerlo attivo)
+Format Shape	Formato forma
+Format Shape…	Formato forma…
+Formatting State	Stato formattazione
+Forward 0.25 seconds	Avanti di 0,25 secondi
+Fracture	Frattura
+Frame	Cornice
+Frame Slides	Diapositive con cornice
+Frame shape	Forma cornice
+Framed picture beside the title	Immagine incorniciata accanto al titolo
+Freeform	Libera
+Freeform: Scribble	Forma libera: scarabocchio
+Freeform: Shape	Forma libera: forma
+Freezing	Gelo
+French (France)	Francese (Francia)
+Friendly	Amichevole
+From	Da
+From\nBeginning	Dall'\ninizio
+From\nCurrent Slide	Dalla\ndiapositiva corrente
+From 	Da
+From Bottom	Dal basso
+From Bottom-Left	Dal basso a sinistra
+From Bottom-Right	Dal basso a destra
+From Left	Da sinistra
+From Right	Da destra
+From Spreadsheet…	Da foglio di calcolo…
+From Top	Dall'alto
+From Top-Left	Dall'alto a sinistra
+From Top-Right	Dall'alto a destra
+From bottom left	Dal basso a sinistra
+From bottom right	Dal basso a destra
+From center	Dal centro
+From slide:	Dalla diapositiva:
+From the top-left corner of the slide	Dall'angolo in alto a sinistra della diapositiva
+From top left	Dall'alto a sinistra
+From top right	Dall'alto a destra
+Full	Completa
+Full Page Slides	Diapositive a pagina intera
+Full-bleed picture, title on a band	Immagine a tutta pagina, titolo su una fascia
+Funnel	Imbuto
+GIF encoding failed: {e}	Codifica GIF non riuscita: {e}
+Gallery	Galleria
+Gazette	Gazzetta
+Gear	Ingranaggio
+Gear: 6 Teeth	Ingranaggio: 6 denti
+Gear: 9 Teeth	Ingranaggio: 9 denti
+Geometric	Geometrico
+German (Germany)	Tedesco (Germania)
+Get Text	Ottieni testo
+Glitter	Scintillio
+Globe	Globo
+Glow	Bagliore
+Glow Edges	Bordi luminosi
+Go to	Vai a
+Go to Slide	Vai alla diapositiva
+Go to slide {n}	Vai alla diapositiva {n}
+Gradient Range - Accent 1	Gamma sfumata - Colore accento 1
+Gradient Range - Accent 2	Gamma sfumata - Colore accento 2
+Gradient Range - Accent 3	Gamma sfumata - Colore accento 3
+Gradient Range - Accent 4	Gamma sfumata - Colore accento 4
+Gradient Range - Accent 5	Gamma sfumata - Colore accento 5
+Gradient Range - Accent 6	Gamma sfumata - Colore accento 6
+Gradient bar	Barra sfumatura
+Gradient fill	Riempimento sfumato
+Gradient stop {n}	Punto di interruzione sfumatura {n}
+Gradient stops	Punti di interruzione sfumatura
+Gradient…	Sfumatura…
+Grayscale	Scala di grigi
+Greek	Greco
+Green	Verde
+Grid\nOptions	Opzioni\ngriglia
+Grid Matrix	Matrice a griglia
+Grid Options	Opzioni griglia
+Grid Options…	Opzioni griglia…
+Grid and Guides	Griglia e guide
+Grid spacing	Spaziatura griglia
+Gridlines	Griglia
+Group	Raggruppa
+Group Objects	Raggruppa oggetti
+Grow & Turn	Ingrandisci e ruota
+Grow/Shrink	Ingrandisci/riduci
+Guides	Guide
+HD (330 ppi): good quality for high-definition displays	HD (330 ppi): buona qualità per schermi ad alta definizione
+Half	Metà
+Half Circle Organization Chart	Organigramma a semicerchio
+Half Frame	Mezza cornice
+Hand	Mano
+Handout\nMaster	Master\ndispense
+Handout Master	Master dispense
+Handout Placeholders	Segnaposto dispense
+Handouts (1 slide per page)	Dispense (1 diapositiva per pagina)
+Handouts (2 slides per page)	Dispense (2 diapositive per pagina)
+Handouts (3 slides per page)	Dispense (3 diapositive per pagina)
+Handouts (4 slides per page)	Dispense (4 diapositive per pagina)
+Handouts (6 slides per page)	Dispense (6 diapositive per pagina)
+Handouts (9 slides per page)	Dispense (9 diapositive per pagina)
+Hanging	Sospeso
+Harbor	Porto
+Hard edge	Bordo netto
+Hard-to-read text contrast (	Contrasto del testo difficile da leggere (
+Hard-to-read text contrast ({ratio}:1)	Contrasto del testo difficile da leggere ({ratio}:1)
+Harsh	Severo
+Header	Intestazione
+Header &\nFooter	Intestazione e\npiè di pagina
+Header Row	Riga di intestazione
+Header and Footer	Intestazione e piè di pagina
+Header and Footer…	Intestazione e piè di pagina…
+Heading and body fonts for this presentation.	Caratteri dei titoli e del corpo testo per questa presentazione.
+Heading font	Carattere dei titoli
+Heading sample  {font}	Esempio titolo  {font}
+Heading:	Titolo:
+Heart	Cuore
+Heartbeat	Battito
+Heavy	Pesante
+Height	Altezza
+Height (in):	Altezza (in):
+Height ({abbr}):	Altezza ({abbr}):
+Height:	Altezza:
+Help	Aiuto
+Heptagon	Ettagono
+Hexagon	Esagono
+Hexagons From Bottom	Esagoni dal basso
+Hexagons From Left	Esagoni da sinistra
+Hexagons From Right	Esagoni da destra
+Hexagons From Top	Esagoni dall'alto
+Hidden	Nascosta
+Hidden slides	Diapositive nascoste
+Hide	Nascondi
+Hide\nSlide	Nascondi\ndiapositiva
+Hide All	Nascondi tutto
+Hide Background Graphics	Nascondi grafica di sfondo
+Hide During Show	Nascondi durante la presentazione
+Hide Slide	Nascondi diapositiva
+Hide background graphics	Nascondi grafica di sfondo
+Hierarchy	Gerarchia
+High	Alta
+Highlight click	Evidenzia clic
+Highlighter	Evidenziatore
+Histogram	Istogramma
+Home	Home
+Honeycomb	Favo
+Horizontal (in):	Orizzontale (in):
+Horizontal Bullet List	Elenco puntato orizzontale
+Horizontal Figure 8	Figura 8 orizzontale
+Horizontal Hierarchy	Gerarchia orizzontale
+Horizontal In	Orizzontale in entrata
+Horizontal Out	Orizzontale in uscita
+Horizontal Picture List	Elenco di immagini orizzontale
+Horizontal brick	Mattoni orizzontali
+Hourglass	Clessidra
+How would you describe this object and its context to someone who is blind or has low vision?	Come descriveresti questo oggetto e il suo contesto a una persona cieca o ipovedente?
+Humanist	Umanistico
+Hyperlink	Collegamento ipertestuale
+Hyperlink to:	Collegamento ipertestuale a:
+Icon Gallery	Galleria icone
+Icons	Icone
+Idea	Idea
+Ignore All	Ignora tutto
+In	Entrata
+In with Bounce	Entrata con rimbalzo
+Inches	Pollici
+Include hidden slides	Includi diapositive nascoste
+Includes work by other open-source authors (see NOTICE).	Include il lavoro di altri autori open source (vedi NOTICE).
+Increase Font Size	Aumenta dimensione carattere
+Increase List Level	Aumenta livello elenco
+Increase {label}	Aumenta {label}
+Indent after text must be a number of inches	Il rientro dopo il testo deve essere un numero di pollici
+Indent before text must be a number of inches	Il rientro prima del testo deve essere un numero di pollici
+Indentation	Rientri
+Inflate	Gonfia
+Inflate Bottom	Gonfia in basso
+Inflate Top	Gonfia in alto
+Info	Info
+Ink to\nMath	Input penna\nin formula
+Ink to\nShape	Inchiostro in\nforma
+Ink to\nText	Inchiostro in\ntesto
+Ink to Math (coming soon)	Inchiostro in formula (in arrivo)
+Ink to Shape	Input penna in forma
+Ink to Shape: turn drawn lines, rectangles, ovals and triangles into shapes	Inchiostro in forma: trasforma linee, rettangoli, ovali e triangoli disegnati in forme
+Ink to Text (coming soon)	Inchiostro in testo (in arrivo)
+Inner	Interno
+Inner shadow	Ombra interna
+Insert	Inserisci
+Insert\nAbove	Inserisci\nsopra
+Insert\nBelow	Inserisci\nsotto
+Insert\nLayout	Inserisci\nlayout
+Insert\nLeft	Inserisci\na sinistra
+Insert\nPlaceholder	Inserisci\nsegnaposto
+Insert\nRight	Inserisci\na destra
+Insert Above	Inserisci sopra
+Insert Below	Inserisci sotto
+Insert Hyperlink	Inserisci collegamento ipertestuale
+Insert Layout	Inserisci layout
+Insert Left	Inserisci a sinistra
+Insert Picture	Inserisci immagine
+Insert Picture in Diagram	Inserisci immagine nel diagramma
+Insert Picture in Diagram…	Inserisci immagine nel diagramma…
+Insert Placeholder	Inserisci segnaposto
+Insert Right	Inserisci a destra
+Insert Synonym	Inserisci sinonimo
+Insert Table	Inserisci tabella
+Insert Table…	Inserisci tabella…
+Insert picture from file…	Inserisci immagine da file…
+Insert slides from {name} after the current slide:	Inserisci diapositive da {name} dopo la diapositiva corrente:
+Inserted {n} slides	Inserite {n} diapositive
+Insert…	Inserisci…
+Inset	Rientro
+Inside Borders	Bordi interni
+Inside Horizontal Border	Bordo orizzontale interno
+Inside Vertical Border	Bordo verticale interno
+Inspect Shape	Verifica forma
+Inspect Slide	Verifica diapositiva
+Inspect Slide Actions	Verifica azioni diapositiva
+Intense Effect	Effetto intenso
+Interface language	Lingua dell'interfaccia
+Interface language:	Lingua dell'interfaccia:
+Interface size	Dimensione dell'interfaccia
+Interface size:	Dimensioni interfaccia:
+Inverted Chevron	Chevron invertito
+Inverted Pyramid	Piramide invertita
+Inverted Triangle	Triangolo invertito
+Isometric bottom down	Isometrico basso discendente
+Isometric bottom up	Isometrico basso ascendente
+Isometric left down	Isometrico sinistra discendente
+Isometric left up	Isometrico sinistra ascendente
+Isometric right down	Isometrico destra discendente
+Isometric right up	Isometrico destra ascendente
+Isometric top down	Isometrico alto discendente
+Isometric top up	Isometrico alto ascendente
+Isosceles Triangle	Triangolo isoscele
+It was opened as a repaired copy; save it under a new name to keep the original file.	Il file è stato aperto come copia riparata; salvalo con un nuovo nome per conservare il file originale.
+Italian (Italy)	Italiano (Italia)
+Italic	Corsivo
+JPEG image (current slide)	Immagine JPEG (diapositiva corrente)
+Japanese	Giapponese
+Join type	Tipo di giunzione
+Justify	Giustifica
+Justify low	Giustifica in basso
+Keep Mouse Cursor Visible	Mantieni visibile il puntatore del mouse
+Keep Source Formatting	Mantieni formattazione origine
+Keep Text Only	Mantieni solo testo
+Keep mouse cursor visible	Mantieni visibile il puntatore del mouse
+Keep source formatting	Mantieni formattazione origine
+Keeps the layout, fonts and pictures	Mantiene layout, caratteri e immagini
+Key	Chiave
+Keyboard Shortcuts	Scorciatoie da tastiera
+Keyboard shortcuts	Scorciatoie da tastiera
+L-Shape	Forma a L
+Landscape	Orizzontale
+Landscape Orientation	Orientamento orizzontale
+Language	Lingua
+Language for All Text	Lingua per tutto il testo
+Language:	Lingua:
+Large	Grande
+Large (1280 px wide)	Grande (larghezza 1280 px)
+Large checkerboard	Scacchiera grande
+Large confetti	Coriandoli grandi
+Large grid	Griglia grande
+Last	Ultimo
+Last Column	Ultima colonna
+Last Slide	Ultima diapositiva
+Last Slide Viewed	Ultima diapositiva visualizzata
+Layout	Layout
+Layout Placeholders	Segnaposto del layout
+Layouts	Layout
+Learn\nMore	Scopri\ndi più
+Leave the slide background out: only what is on the slide is drawn	Ignora lo sfondo della diapositiva: viene disegnato solo ciò che è sulla diapositiva
+Ledger Paper (11x17 in)	Carta Ledger (11x17 in)
+Left	Sinistra
+Left Border	Bordo sinistro
+Left Brace	Parentesi graffa sinistra
+Left Bracket	Parentesi quadra sinistra
+Left Down	Sinistra in basso
+Left Tab	Tabulazione sinistra
+Left Up	Sinistra in alto
+Legacy wireframe	Struttura metallica precedente
+Less Brightness	Riduci luminosità
+Less Contrast	Riduci contrasto
+Letter	Lettera
+Letter (8.5 × 11 in)	Lettera (8,5 × 11 in)
+Letter Paper (8.5x11 in)	Carta lettera (8,5x11 in)
+Licence: MIT OR Apache-2.0	Licenza: MIT OR Apache-2.0
+Lift	Solleva
+Light	Chiara
+Light Blue	Blu chiaro
+Light Green	Verde chiaro
+Light Style 1	Stile chiaro 1
+Light Style 2	Stile chiaro 2
+Light downward diagonal	Diagonale discendente chiara
+Light horizontal	Orizzontale chiara
+Light upward diagonal	Diagonale ascendente chiara
+Light vertical	Verticale chiara
+Lighten	Schiarisci
+Lighter 10%	Più chiaro 10%
+Lighter 15%	Più chiaro 15%
+Lighter 25%	Più chiaro 25%
+Lighter 35%	Più chiaro 35%
+Lighter 40%	Più chiaro 40%
+Lighter 5%	Più chiaro 5%
+Lighter 50%	Più chiaro 50%
+Lighter 60%	Più chiaro 60%
+Lighter 75%	Più chiaro 75%
+Lighter 80%	Più chiaro 80%
+Lighter 90%	Più chiaro 90%
+Lighting	Illuminazione
+Lightning Bolt	Fulmine
+Line	Linea
+Line Color	Colore linea
+Line Drawing	Disegno a linee
+Line Spacing	Interlinea
+Line Spacing Options…	Opzioni interlinea…
+Line spacing	Interlinea
+Line spacing must be a number	L'interlinea deve essere un numero
+Line with Markers	Linee con indicatori
+Line: Rising	Linea: ascendente
+Linear	Lineare
+Linear Venn	Venn lineare
+Lines	Linee
+Link	Collegamento
+Link…	Collegamento…
+List	Elenco
+List Commands	Elenca comandi
+List Printers	Elenca stampanti
+List Slides to Reuse	Elenca diapositive da riutilizzare
+Location	Posizione
+Lock	Blocca
+Lock aspect ratio	Blocca proporzioni
+Long Dash	Trattino lungo
+Long Dash Dot	Trattino lungo punto
+Look up	Cerca
+Looking for printers…	Ricerca delle stampanti…
+Loop Until Next Sound	Ripeti fino al suono successivo
+Loop continuously until 'Esc'	Ripeti continuamente fino a 'Esc'
+Loop de Loop	Doppio giro
+Loop forever	Ripeti all'infinito
+Loop until Stopped	Ripeti fino all'arresto
+Loops	Cicli
+Loose	Ampia
+Low	Bassa
+Lámina can't export “{format}”	Lámina non può esportare «{format}»
+Lámina can't find “{text}”.	Lámina non trova «{text}».
+Lámina prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	Lámina stampa tramite un PDF: viene scaricato, pronto per la stampa dal browser o dal visualizzatore PDF.
+Lámina prints through a PDF: it opens in your PDF viewer, where you choose the printer.	Lámina stampa tramite un PDF: si apre nel visualizzatore PDF, dove scegli la stampante.
+Mail	Posta
+Main menu	Menu principale
+Map	Mappa
+Margins (pt)	Margini (pt)
+Mark all text in the presentation as:	Contrassegna tutto il testo della presentazione come:
+Mark as decorative	Contrassegna come decorativo
+Mark selected text as:	Contrassegna il testo selezionato come:
+Marks	Segni
+Match case	Maiuscole/minuscole
+Match {n} of {total} on slide {slide}{where_}.	Corrispondenza {n} di {total} nella diapositiva {slide}{where_}.
+Math	Matematica
+Matrix	Matrice
+Matte	Opaco
+Maximize	Massimizza
+Maximize content (else ensure fit)	Ingrandisci contenuto (altrimenti adatta)
+Meadow	Prato
+Measurement units	Unità di misura
+Measurement units:	Unità di misura:
+Media	Contenuti multimediali
+Media Info	Info contenuti multimediali
+Media control	Controllo multimediale
+Media position	Posizione multimediale
+Medium	Media
+Medium (960 px wide)	Media (larghezza 960 px)
+Medium Style 2	Stile medio 2
+Medium Style 4	Stile medio 4
+Megaphone	Megafono
+Mention	Menzione
+Merge\nCells	Unisci\ncelle
+Merge\nShapes	Unisci\nforme
+Merge Cells	Unisci celle
+Merge Shapes	Unisci forme
+Message	Messaggio
+Metal Frame	Cornice metallica
+Metal Oval	Ovale metallico
+Metal Rounded Rectangle	Rettangolo arrotondato metallico
+Middle	Centro
+Minimize	Riduci a icona
+Minus	Meno
+Minus Sign	Segno meno
+Mirror	Specchio
+Mirror type	Tipo di riflesso
+Missing alternative text	Testo alternativo mancante
+Missing slide title	Titolo della diapositiva mancante
+Miter	Smussato
+Moderate Frame, Black	Cornice moderata, nera
+Moderate Frame, White	Cornice moderata, bianca
+Month names are listed for English, Spanish, French, German, Italian and Portuguese. Other languages list the numeric date and 24-hour time.	I nomi dei mesi sono elencati per inglese, spagnolo, francese, tedesco, italiano e portoghese. Le altre lingue mostrano la data numerica e l'ora nel formato a 24 ore.
+Moon	Luna
+More Brightness	Aumenta luminosità
+More Colors… #	Altri colori… #
+More Columns…	Altre colonne…
+More Contrast	Aumenta contrasto
+More Picture Styles	Altri stili immagine
+More presentations	Altre presentazioni
+More themes and templates	Altri temi e modelli
+Morning	Mattina
+Morph	Morph
+Mosaic	Mosaico
+Motion	Movimento
+Motion Paths	Percorsi di movimento
+Mouse Click	Clic del mouse
+Mouse Over	Passaggio del mouse
+Move	Sposta
+Move Down	Sposta giù
+Move Guide	Sposta guida
+Move Handle	Maniglia di spostamento
+Move Insertion Point	Sposta punto di inserimento
+Move Point	Sposta punto
+Move Section	Sposta sezione
+Move Section Down	Sposta sezione in basso
+Move Section Up	Sposta sezione in alto
+Move Slide	Sposta diapositiva
+Move Up	Sposta su
+Multidirectional Cycle	Ciclo multidirezionale
+Multiple	Multiplo
+Multiplication Sign	Segno di moltiplicazione
+Music	Musica
+Mute	Muto
+Name	Nome
+Name and Title Organization Chart	Organigramma con nome e titolo
+Name:	Nome:
+Narrow	Stretta
+Narrow horizontal	Orizzontale stretta
+Narrow vertical	Verticale stretta
+Nested Target	Bersaglio annidato
+Neutral	Neutro
+Neutron	Neutrone
+New	Nuovo
+New\nComment	Nuovo\ncommento
+New\nSlide	Nuova\ndiapositiva
+New\nWindow	Nuova\nfinestra
+New Comment	Nuovo commento
+New Photo Album…	Nuovo album fotografico…
+New Presentation	Nuova presentazione
+New Slide	Nuova diapositiva
+New Slide (⇧⌘N)	Nuova diapositiva (⇧⌘N)
+New Text Box	Nuova casella di testo
+New Window	Nuova finestra
+New Window needs a slide	Una nuova finestra richiede una diapositiva
+New Window needs an open presentation	Una nuova finestra richiede una presentazione aperta
+New show name:	Nome nuova presentazione:
+Next	Successiva
+Next Comment	Commento successivo
+Next Page	Pagina successiva
+Next Slide	Diapositiva successiva
+Next Window	Finestra successiva
+Next ▶	Successiva ▶
+No Border	Nessun bordo
+No Color	Nessun colore
+No Fill	Nessun riempimento
+No Glow	Nessun bagliore
+No Outline	Nessun contorno
+No Recolor	Nessuna ricolorazione
+No Reflection	Nessun riflesso
+No Shadow	Nessuna ombreggiatura
+No Soft Edges	Nessun bordo sfumato
+No Style, No Grid	Nessuno stile, nessuna griglia
+No Style, Table Grid	Nessuno stile, griglia tabella
+No Transform	Nessuna trasformazione
+No accessibility issues found. People with disabilities should not have difficulty reading this document.	Nessun problema di accessibilità rilevato. Le persone con disabilità non dovrebbero avere difficoltà a leggere questo documento.
+No comments.	Nessun commento.
+No differences left.	Nessuna differenza rimasta.
+No fill	Nessun riempimento
+No glow	Nessun bagliore
+No icons match.	Nessuna icona corrisponde.
+No line	Nessuna linea
+No notes.	Nessuna nota.
+No pictures yet	Nessuna immagine per ora
+No presentation is open.	Nessuna presentazione aperta.
+No printer found: Lámina prints through a PDF, which opens in your PDF viewer.	Nessuna stampante trovata: Lámina stampa tramite un PDF, che si apre nel visualizzatore PDF.
+No recent presentations match “{query}”.	Nessuna presentazione recente corrisponde a «{query}».
+No shadow	Nessuna ombra
+No slides.	Nessuna diapositiva.
+No soft edges	Nessun bordo sfumato
+No sound: {err}	Nessun audio: {err}
+No synonyms for "{word}".	Nessun sinonimo per "{word}".
+No themes or templates match “{query}”.	Nessun tema o modello corrisponde a «{query}».
+No {lang} dictionary is installed, so only common misspellings are found. Put a Hunspell .aff/.dic pair in {folder}.	Nessun dizionario {lang} installato: vengono trovati solo gli errori comuni. Inserisci una coppia Hunspell .aff/.dic in {folder}.
+Nocturne	Notturno
+None	Nessuno
+Not Equal	Diverso da
+Not a copy of this presentation: slides are matched by position.	Non è una copia di questa presentazione: le diapositive sono confrontate per posizione.
+Not saved yet	Non ancora salvato
+Notes	Note
+Notes\nMaster	Master\nnote
+Notes\nPage	Pagina\nnote
+Notes Master	Master note
+Notes Page	Pagina note
+Notes Pages	Pagine note
+Notes Placeholders	Segnaposto note
+Nothing to print: every slide in the range is hidden.	Niente da stampare: tutte le diapositive nell'intervallo sono nascoste.
+Nudge	Sposta leggermente
+Number must be a whole number from 1 to 16	Il numero deve essere un intero da 1 a 16
+Number of columns:	Numero di colonne:
+Number of rows:	Numero di righe:
+Number:	Numero:
+Numbered	Numerato
+Numbering	Numerazione
+OK	OK
+Object Color	Colore oggetto
+Objects	Oggetti
+Oblique bottom left	Obliquo in basso a sinistra
+Oblique bottom right	Obliquo in basso a destra
+Oblique top left	Obliquo in alto a sinistra
+Oblique top right	Obliquo in alto a destra
+Ocean	Oceano
+Octagon	Ottagono
+Office Compatible	Compatibile con Office
+Offset X	Spostamento X
+Offset Y	Scostamento Y
+Offset bottom	Scostamento inferiore
+Offset left	Scostamento sinistro
+Offset of duplicates and pasted objects	Scostamento di duplicati e oggetti incollati
+Offset right	Scostamento destro
+Offset top	Scostamento superiore
+On Click	Al clic
+On Click of {name}	Al clic di {name}
+On Click of… (none)	Al clic di… (nessuno)
+On Mouse Click	Al clic del mouse
+On-screen Show (16:10)	Presentazione a schermo (16:10)
+Open	Apri
+Open Arrow	Freccia aperta
+Open Data	Apri dati
+Open Dialog	Apri finestra di dialogo
+Open Path	Percorso aperto
+Open Recovered Presentations	Apri presentazioni recuperate
+Open a presentation from a folder (Ctrl+O)	Apri una presentazione da una cartella (Ctrl+O)
+Open another window on this presentation	Apri un'altra finestra su questa presentazione
+Open as PDF Instead	Apri invece come PDF
+Open file location	Apri posizione file
+Opened the presentation as a PDF to print	La presentazione è stata aperta come PDF per la stampa
+Opening {name}…	Apertura di {name}…
+Opens in PowerPoint and other presentation apps	Si apre in PowerPoint e in altre app di presentazione
+Opens on any device with a PDF viewer	Si apre su qualsiasi dispositivo con un visualizzatore PDF
+Open…	Apri…
+Options	Opzioni
+Orange	Arancione
+Orbit	Orbita
+Order Objects	Ordina oggetti
+Ordinals (1st) with superscript	Ordinali (1°) con apice
+Organization Chart	Organigramma
+Orientation	Orientamento
+Orientation:	Orientamento:
+Origami	Origami
+Orthographic front	Ortografica frontale
+Other Sound…	Altro audio…
+Out	Uscita
+Out with Bounce	Uscita con rimbalzo
+Outer	Esterno
+Outer shadow	Ombra esterna
+Outline	Contorno
+Outline\nView	Visualizzazione\ncontorno
+Outline (*.txt)	Contorno (*.txt)
+Outline (.txt)	Contorno (.txt)
+Outline View	Visualizzazione contorno
+Outline/RTF (*.rtf)	Contorno/RTF (*.rtf)
+Outline/RTF (.rtf)	Contorno/RTF (.rtf)
+Outlined diamond	Rombo con contorno
+Outside Borders	Bordi esterni
+Oval	Ovale
+Oval ends	Estremità ovali
+Overhead	Lucido
+PDF document (.pdf)	Documento PDF (.pdf)
+PNG images (all slides)	Immagini PNG (tutte le diapositive)
+PNG images (current slide)	Immagini PNG (diapositiva corrente)
+Page Curl	Piega d'angolo
+Page Number	Numero di pagina
+Page Setup…	Imposta pagina…
+PageDown	PagGiù
+PageUp	PagSu
+Pan	Pan
+Pane	Riquadro
+Paper	Carta
+Paper size	Formato carta
+Paragraph	Paragrafo
+Paragraph…	Paragrafo…
+Parallelogram	Parallelogramma
+Part of Nodalia	Parte di Nodalia
+Part of Nodalia. Open source under MIT OR Apache-2.0.	Parte di Nodalia. Open source sotto MIT OR Apache-2.0.
+Partial Circle	Cerchio parziale
+Particles In	Particelle in entrata
+Particles Out	Particelle in uscita
+Pass pictures to insert.photoAlbum	Passa le immagini a insert.photoAlbum
+Paste	Incolla
+Paste (⌘V)	Incolla (⌘V)
+Paste Formatting	Incolla formattazione
+Paste Special	Incolla speciale
+Paste Special…	Incolla speciale…
+Paste and Match Formatting	Incolla e allinea formattazione
+Paste or type an outline. Unindented lines become slide titles; tab-indented lines become bullets.	Incolla o digita un contorno. Le righe senza rientro diventano titoli di diapositiva; quelle con tabulazione diventano punti elenco.
+Path	Tracciato
+Pattern	Motivo
+Pattern fill	Riempimento a motivo
+Pause	Pausa
+Pause animated GIF	Metti in pausa GIF animata
+Peanut	Arachide
+Peek In	Sbircia in entrata
+Peek Out	Sbircia in uscita
+Peel Off	Stacca
+Pen	Penna
+Pen Color	Colore penna
+Pen Style	Stile penna
+Pen Weight	Spessore penna
+Pencil	Matita
+Pencil Grayscale	Matita in scala di grigi
+Pentagon	Pentagono
+People	Persone
+Percent:	Percentuale:
+Perspective	Prospettiva
+Perspective Shadow, White	Ombra prospettica, bianca
+Perspective above	Prospettiva dall'alto
+Perspective above left facing	Prospettiva dall'alto, rivolta a sinistra
+Perspective above right facing	Prospettiva dall'alto, rivolta a destra
+Perspective below	Prospettiva dal basso
+Perspective contrasting left facing	Prospettiva contrastante, rivolta a sinistra
+Perspective contrasting right facing	Prospettiva contrastante, rivolta a destra
+Perspective front	Prospettiva frontale
+Perspective heroic extreme left facing	Prospettiva eroica estrema, rivolta a sinistra
+Perspective heroic extreme right facing	Prospettiva eroica estrema, rivolta a destra
+Perspective heroic left facing	Prospettiva eroica, rivolta a sinistra
+Perspective heroic right facing	Prospettiva eroica, rivolta a destra
+Perspective left	Prospettiva sinistra
+Perspective relaxed	Prospettiva rilassata
+Perspective relaxed moderately	Prospettiva rilassata moderatamente
+Perspective right	Prospettiva destra
+Perspective shadow	Ombra prospettica
+Phone	Telefono
+Photo\nAlbum	Album\nfotografico
+Photo Album	Album fotografico
+Photo Album options	Opzioni album fotografico
+Photo Album…	Album fotografico…
+Photocopy	Fotocopia
+Pick a design for this slide. Ideas are generated on your device.	Scegli un design per questa diapositiva. Le idee vengono generate sul tuo dispositivo.
+Pick a graphic; type one item per line.	Scegli una grafica; digita un elemento per riga.
+Picture	Immagine
+Picture (PNG)	Immagine (PNG)
+Picture Accent Process	Processo con immagine e accento
+Picture Border	Bordo immagine
+Picture Caption List	Elenco immagini con didascalia
+Picture Format	Formato immagine
+Picture Style Gallery	Galleria stili immagine
+Picture Styles	Stili immagine
+Picture from File…	Immagine da file…
+Picture layout	Layout immagine
+Picture left, text right	Immagine a sinistra, testo a destra
+Picture or texture fill	Riempimento con immagine o trama
+Picture right, text left	Immagine a destra, testo a sinistra
+Picture source	Origine immagine
+Picture with Caption	Immagine con didascalia
+Pictures	Immagini
+Pictures are already at or below that resolution	Le immagini hanno già questa risoluzione o una inferiore
+Pictures in album	Immagini nell'album
+Pie	Torta
+Pie chart	Grafico a torta
+Pin	Blocca
+Pixels	Pixel
+Placeholder colour	Colore segnaposto
+Places	Percorsi
+Plaid	Quadri
+Plain	Semplice
+Plan\nBuild\nLaunch	Pianifica\nCostruisci\nLancia
+Plaque	Targa
+Plastic	Plastica
+Play	Riproduci
+Play Across Slides	Riproduci su tutte le diapositive
+Play Full Screen	Riproduci a schermo intero
+Play Narrations	Riproduci narrazioni
+Play animated GIF	Riproduci GIF animata
+Play from\nCurrent Slide	Riproduci dalla\ndiapositiva corrente
+Play from\nStart	Riproduci dall'\ninizio
+Play from Current Slide	Riproduci dalla diapositiva corrente
+Play from Start	Riproduci dall'inizio
+Play or pause media	Riproduci o metti in pausa il contenuto multimediale
+Play the shape's media	Riproduci il contenuto multimediale della forma
+Play this slide's animations on the canvas	Riproduci le animazioni di questa diapositiva sulla tela
+Play this slide's transition	Riproduci la transizione di questa diapositiva
+Play/Pause	Riproduci/pausa
+Play/Pause GIF	Riproduci/pausa GIF
+Playback	Riproduzione
+Plus	Più
+Plus In	Più in entrata
+Plus Out	Più in uscita
+Plus Sign	Segno più
+Point Type	Tipo di punto
+Points	Punti
+Polished	Lucido
+Portrait	Verticale
+Portrait (9:16)	Verticale (9:16)
+Portrait Orientation	Orientamento verticale
+Portuguese (Brazil)	Portoghese (Brasile)
+Position	Posizione
+Position Objects	Posiziona oggetti
+Position and Size	Posizione e dimensione
+Post	Post
+Poster Frame	Fotogramma di copertina
+Powder	Polvere
+PowerPoint Presentation (*.pptx)	Presentazione PowerPoint (*.pptx)
+PowerPoint Presentation (.pptx)	Presentazione PowerPoint (.pptx)
+Preferences	Preferenze
+Preferences…	Preferenze…
+Present	Presenta
+Presentation	Presentazione
+Presentations	Presentazioni
+Presentations and slide shows, in pure Rust.	Presentazioni e proiezioni di diapositive, in puro Rust.
+Presentations you open show up here. Use Open to browse for one.	Le presentazioni che apri compaiono qui. Usa Apri per sfogliarne una.
+Presented by a speaker (full screen)	Presentata da un relatore (schermo intero)
+Presenter	Relatore
+Presenter\nView	Visualizzazione\nrelatore
+Presenter View	Visualizzazione relatore
+Preserve	Mantieni
+Preset gradients	Sfumature predefinite
+Presets	Predefiniti
+Prestige	Prestigio
+Preview	Anteprima
+Preview Animations	Anteprima animazioni
+Previewing animations	Anteprima animazioni in corso
+Previous	Precedente
+Previous Comment	Commento precedente
+Previous Page	Pagina precedente
+Previous Slide	Diapositiva precedente
+Print	Stampa
+Print (220 ppi): excellent quality on most printers and screens	Stampa (220 ppi): qualità eccellente per la maggior parte delle stampanti e degli schermi
+Print All Slides	Stampa tutte le diapositive
+Print Current Slide	Stampa diapositiva corrente
+Print Hidden Slides	Stampa diapositive nascoste
+Print layout	Layout di stampa
+Print layout:	Layout di stampa:
+Print on Both Sides (long edge)	Stampa fronte/retro (bordo lungo)
+Print on Both Sides (short edge)	Stampa fronte/retro (bordo corto)
+Print on One Side	Stampa su un lato
+Print range	Intervallo di stampa
+Print them for your audience	Stampale per il pubblico
+Print to Printer	Stampa su stampante
+Printer	Stampante
+Printer's Own Setting	Impostazione della stampante
+Print…	Stampa…
+Process	Processo
+Product Information	Informazioni sul prodotto
+Program:	Programma:
+Promote	Promuovi
+Proofing	Strumenti di correzione
+Properties	Proprietà
+Pulse	Impulso
+Punctuation	Punteggiatura
+Purple	Viola
+Push	Spingi
+Put a picture in the selected node's picture placeholder	Inserisci un'immagine nel segnaposto immagine del nodo selezionato
+Pyramid	Piramide
+Quarter Wedge	Quarto di cerchio
+Quick\nStyles	Stili\nrapidi
+Quick Access Toolbar	Barra di accesso rapido
+Quick Styles	Stili rapidi
+Quit	Esci
+Radar	Radar
+Random	Casuale
+Random Bars	Barre casuali
+Range, such as A1:D9 (optional):	Intervallo, ad esempio A1:D9 (facoltativo):
+Reading\nView	Visualizzazione\nlettura
+Reading View	Visualizzazione lettura
+Reading the file: {n} s	Lettura del file: {n} s
+Recent	Recenti
+Recolor	Ricolora
+Recolor Gallery	Galleria ricolorazione
+Record	Registra
+Recording narration needs audio capture (coming soon)	La registrazione della narrazione richiede l'acquisizione audio (in arrivo)
+Recover Unsaved Presentations	Recupera presentazioni non salvate
+Recovered Presentations	Presentazioni recuperate
+Rectangle	Rettangolo
+Rectangle: Diagonal Corners Rounded	Rettangolo: angoli diagonali arrotondati
+Rectangle: Diagonal Corners Snipped	Rettangolo: angoli diagonali tagliati
+Rectangle: Rounded Corners	Rettangolo: angoli arrotondati
+Rectangle: Single Corner Rounded	Rettangolo: un angolo arrotondato
+Rectangle: Single Corner Snipped	Rettangolo: un angolo tagliato
+Rectangle: Top Corners One Rounded and One Snipped	Rettangolo: angoli superiori uno arrotondato e uno tagliato
+Rectangle: Top Corners Rounded	Rettangolo: angoli superiori arrotondati
+Rectangle: Top Corners Snipped	Rettangolo: angoli superiori tagliati
+Rectangles	Rettangoli
+Red	Rosso
+Red Pen	Penna rossa
+Redo	Ripeti
+Reflected Bevel, White	Smusso riflesso, bianco
+Reflected Rounded Rectangle	Rettangolo arrotondato riflesso
+Reflection	Riflesso
+Refresh	Aggiorna
+Regroup	Raggruppa di nuovo
+Regular	Normale
+Regular Pentagon	Pentagono regolare
+Rehearse\nTimings	Prova\ntempi
+Reject	Rifiuta
+Reject All ({n})	Rifiuta tutte ({n})
+Reject Revision	Rifiuta revisione
+Relationship	Relazione
+Relaxed inset	Rientro rilassato
+Remove	Rimuovi
+Remove\nBackground	Rimuovi\nsfondo
+Remove All Animations	Rimuovi tutte le animazioni
+Remove All Sections	Rimuovi tutte le sezioni
+Remove Animation	Rimuovi animazione
+Remove Background	Rimuovi sfondo
+Remove Less (tighter)	Rimuovi meno (più stretto)
+Remove More (looser)	Rimuovi di più (più ampio)
+Remove Section	Rimuovi sezione
+Remove Section & Slides	Rimuovi sezione e diapositive
+Remove Shape	Rimuovi forma
+Remove bullets and numbering	Rimuovi elenchi puntati e numerati
+Remove from Quick Access Toolbar	Rimuovi dalla barra di accesso rapido
+Remove from Recent	Rimuovi dai recenti
+Remove stop	Rimuovi punto di interruzione
+Remove the picture style	Rimuovi lo stile immagine
+Rename	Rinomina
+Rename Layout	Rinomina layout
+Rename Section	Rinomina sezione
+Rename Section…	Rinomina sezione…
+Rename Slide	Rinomina diapositiva
+Render Slide	Rendering diapositiva
+Reopen	Riapri
+Reorder Animation	Riordina animazione
+Reorder Objects	Riordina oggetti
+Repeated word	Parola ripetuta
+Replace	Sostituisci
+Replace All	Sostituisci tutto
+Replace Font	Sostituisci font
+Replace Fonts	Sostituisci caratteri
+Replace Fonts…	Sostituisci caratteri…
+Replace fractions (1/2) with fraction characters (½)	Sostituisci le frazioni (1/2) con i caratteri frazione (½)
+Replace straight quotes with smart quotes	Sostituisci virgolette dritte con virgolette tipografiche
+Replace text as you type	Sostituisci testo durante la digitazione
+Replace with:	Sostituisci con:
+Replace:	Sostituisci:
+Replaced {n} occurrence(s).	Sostituite {n} occorrenza/e.
+Replaced “{from}” with “{to}”.	Sostituito «{from}» con «{to}».
+Replace…	Sostituisci…
+Reply	Rispondi
+Reply…	Rispondi…
+Report a problem or suggest an idea	Segnala un problema o suggerisci un'idea
+Rescan Installed Fonts	Riesamina caratteri installati
+Reset	Reimposta
+Reset 3-D	Reimposta 3-D
+Reset Background	Reimposta sfondo
+Reset Crop	Reimposta ritaglio
+Reset Effects	Reimposta effetti
+Reset Picture	Reimposta immagine
+Reset Slide	Reimposta diapositiva
+Reset Slide Background	Reimposta sfondo diapositiva
+Reset Style	Reimposta stile
+Reset to Defaults	Ripristina predefiniti
+Resize shape to fit text	Ridimensiona forma per adattarla al testo
+Resolution	Risoluzione
+Resolve	Risolvi
+Resolve Thread	Risolvi thread
+Restore	Ripristina
+Resume	Riprendi
+Reuse Slides	Riutilizza diapositive
+Reuse Slides (Keep Source Formatting)…	Riutilizza diapositive (Mantieni formattazione origine)…
+Reuse Slides needs the desktop app	Riutilizza diapositive richiede l'app desktop
+Reuse Slides…	Riutilizza diapositive…
+Reveal	Rivela
+Revert	Ripristina
+Review	Revisione
+Revisions	Revisioni
+Rewind after Playing	Riavvolgi dopo la riproduzione
+Ribbon Tab	Scheda della barra multifunzione
+Ribbon: Curved and Tilted Down	Nastro: curvo e inclinato verso il basso
+Ribbon: Curved and Tilted Up	Nastro: curvo e inclinato verso l'alto
+Ribbon: Left-Right Fold	Nastro: piega sinistra-destra
+Ribbon: Tilted Down	Nastro: inclinato verso il basso
+Ribbon: Tilted Up	Nastro: inclinato verso l'alto
+Riblet	Nervatura
+Right	Destra
+Right Border	Bordo destro
+Right Brace	Parentesi graffa destra
+Right Bracket	Parentesi quadra destra
+Right Down	Destra in basso
+Right Tab	Tabulazione destra
+Right Triangle	Triangolo rettangolo
+Right Up	Destra in alto
+Right-click any ribbon button to add it.	Fai clic destro su un pulsante della barra multifunzione per aggiungerlo.
+Right-to-Left Text Direction	Direzione del testo da destra a sinistra
+Ring Inside	Anello interno
+Ring Outside	Anello esterno
+Ripple	Increspatura
+Rise Up	Sali
+Rotate	Ruota
+Rotate Left	Ruota a sinistra
+Rotate Left 90°	Ruota a sinistra di 90°
+Rotate Right	Ruota a destra
+Rotate Right 90°	Ruota a destra di 90°
+Rotate all text 270°	Ruota tutto il testo di 270°
+Rotate all text 90°	Ruota tutto il testo di 90°
+Rotate with shape	Ruota con la forma
+Rotated, White	Ruotato, bianco
+Rotation	Rotazione
+Rotation (°):	Rotazione (°):
+Rotation {rot}°, brightness {brightness}, contrast {contrast}	Rotazione {rot}°, luminosità {brightness}, contrasto {contrast}
+Round	Tondo
+Round Dot	Punto tondo
+Rounded	Arrotondato
+Rounded Diagonal Corner, White	Angolo diagonale arrotondato, bianco
+Ruler	Righello
+Run program:	Esegui programma:
+S Curve 1	Curva a S 1
+S Curve 2	Curva a S 2
+Sample deck: Northern Lights	Presentazione di esempio: Aurora boreale
+Sandstone	Arenaria
+Saturation	Saturazione
+Saturation {n}%	Saturazione {n}%
+Save	Salva
+Save As	Salva con nome
+Save As…	Salva con nome…
+Save AutoRecover Information	Salva informazioni di recupero automatico
+Save AutoRecover information every	Salva informazioni di recupero automatico ogni
+Save as Template…	Salva come modello…
+Save as type	Salva come tipo
+Save to Data	Salva nei dati
+Save to the page	Salva nella pagina
+Saved	Salvato
+Saved {name}	Salvato {name}
+Saved {path}	Salvato {path}
+Saving a copy needs a file picker, which this window doesn't have.	Per salvare una copia serve un selettore di file, che questa finestra non ha.
+Scale Height	Scala altezza
+Scale Width	Scala larghezza
+Scale X	Scala X
+Scale Y	Scala Y
+Scale height	Scala altezza
+Scale height (%):	Scala altezza (%):
+Scale width	Scala larghezza
+Scale width (%):	Scala larghezza (%):
+Scatter	Dispersione
+Scheme name	Nome schema
+ScreenTip:	Descrizione comando:
+Screenshot	Screenshot
+Screenshot (not available yet)	Screenshot (non ancora disponibile)
+Scribble	Scarabocchio
+Scroll ribbon left	Scorri la barra multifunzione a sinistra
+Scroll ribbon right	Scorri la barra multifunzione a destra
+Scroll: Horizontal	Scorrimento: orizzontale
+Scroll: Vertical	Scorrimento: verticale
+Search	Cerca
+Search commands	Cerca comandi
+Search commands  Ctrl+Shift+P	Cerca comandi  Ctrl+Shift+P
+Search commands  ⇧⌘P	Cerca comandi  ⇧⌘P
+Search commands…	Cerca comandi…
+Search for a file	Cerca un file
+Search for a word	Cerca una parola
+Search for themes and templates	Cerca temi e modelli
+Search icons	Cerca icone
+Search shortcuts	Cerca scorciatoie
+Seconds per slide:	Secondi per diapositiva:
+Seconds per slide: enter {min} to {max}	Secondi per diapositiva: inserisci da {min} a {max}
+Section	Sezione
+Section Header	Intestazione di sezione
+Section Zoom	Zoom sezione
+Seek	Cerca posizione
+Segment Type	Tipo di segmento
+Segmented Cycle	Ciclo segmentato
+Segmented Pyramid	Piramide segmentata
+Select	Seleziona
+Select All	Seleziona tutto
+Select All Text	Seleziona tutto il testo
+Select Cells	Seleziona celle
+Select None	Deseleziona tutto
+Select Objects	Seleziona oggetti
+Select Paragraph	Seleziona paragrafo
+Select Slide Range	Seleziona intervallo di diapositive
+Select Slides	Seleziona diapositive
+Select Text	Seleziona testo
+Select Word	Seleziona parola
+Select a Diagram graphic to edit its text.	Seleziona una grafica del diagramma per modificarne il testo.
+Select a chart first.	Seleziona prima un grafico.
+Select a picture to rotate it or change brightness and contrast	Seleziona un'immagine per ruotarla o modificarne luminosità e contrasto
+Select a shape to format it.	Seleziona una forma per formattarla.
+Select a word on the slide, or type one above.	Seleziona una parola nella diapositiva oppure digitane una sopra.
+Select an object on the slide and add an animation from the Animations tab.	Seleziona un oggetto nella diapositiva e aggiungi un'animazione dalla scheda Animazioni.
+Selected text	Testo selezionato
+Selection	Selezione
+Selection\nPane	Riquadro\nselezione
+Selection Pane…	Riquadro selezione…
+Send\nBackward	Porta\nindietro
+Send Backward	Porta indietro
+Send to Back	Porta in secondo piano
+Sent to the default printer	Inviato alla stampante predefinita
+Sent to {printer}	Inviato a {printer}
+Sentence case.	Iniziale maiuscola.
+Sepia	Seppia
+Set	Imposta
+Set Text	Imposta testo
+Set Transparent Color	Imposta colore trasparente
+Set Transparent Color: click the colour in the picture (Esc cancels)	Imposta colore trasparente: fai clic sul colore nell'immagine (Esc annulla)
+Set Up\nSlide Show	Imposta\npresentazione
+Set Up Show…	Imposta presentazione…
+Set Up Slide Show	Imposta presentazione
+Set Up Slide Show…	Imposta presentazione…
+Set Zoom	Imposta zoom
+Set as Default Shape	Imposta come forma predefinita
+Settings	Impostazioni
+Several slides on each page of a PDF	Più diapositive per pagina di un PDF
+Shading	Ombreggiatura
+Shadow	Ombra
+Shape	Forma
+Shape\nStyles	Stili\nforma
+Shape Effects	Effetti forma
+Shape Fill	Riempimento forma
+Shape Format	Formato forma
+Shape Gallery	Galleria forme
+Shape Outline	Contorno forma
+Shape {n}	Forma {n}
+Shapes	Forme
+Share	Condividi
+Sheet (optional):	Foglio (facoltativo):
+Shingle	Tegola
+Show	Mostra
+Show\nComments	Mostra\ncommenti
+Show All	Mostra tutto
+Show Media Controls	Mostra controlli multimediali
+Show Slide	Mostra diapositiva
+Show smart guides	Mostra guide intelligenti
+Show the Start screen when Lámina starts	Mostra la schermata iniziale all'avvio di Lámina
+Show thumbnails of recent files	Mostra le miniature dei file recenti
+Show type	Tipo di visualizzazione
+Show without animation	Mostra senza animazione
+Show without narration	Mostra senza narrazione
+Show/Hide	Mostra/nascondi
+Shred	Strappo
+Shrink & Turn	Riduci e ruota
+Shrink text on overflow	Riduci testo in caso di overflow
+Sides	Lati
+Simple Fill	Riempimento semplice
+Simple Frame, Black	Cornice semplice, nera
+Simple Frame, White	Cornice semplice, bianca
+Simple, white	Semplice, bianco
+Sine Wave	Onda sinusoidale
+Single	Singola
+Single Left	Singola a sinistra
+Single Right	Singola a destra
+Sink Down	Affonda
+Size	Dimensione
+Size & Properties	Dimensioni e proprietà
+Size (% of text):	Dimensione (% del testo):
+Size and Position	Dimensioni e posizione
+Size and Position…	Dimensioni e posizione…
+Size:	Dimensione:
+Slant Down	Inclinato in giù
+Slant Up	Inclinato in su
+Slate	Ardesia
+Slide	Diapositiva
+Slide\nMaster	Master\ndiapositiva
+Slide\nNumber	Numero\ndiapositiva
+Slide\nSize	Dimensioni\ndiapositiva
+Slide\nSorter	Sequenza\ndiapositive
+Slide Image	Immagine diapositiva
+Slide Master	Master diapositiva
+Slide Number	Numero diapositiva
+Slide Show	Presentazione
+Slide Size	Dimensioni diapositiva
+Slide Sorter	Sequenza diapositive
+Slide Zoom	Zoom diapositiva
+Slide background fill	Riempimento sfondo diapositiva
+Slide inserted after {slide}	Diapositiva inserita dopo {slide}
+Slide number	Numero diapositiva
+Slide text	Testo diapositiva
+Slide timings recorded.	Tempi delle diapositive registrati.
+Slide title	Titolo diapositiva
+Slide {n}	Diapositiva {n}
+Slide {n} changed	Diapositiva {n} modificata
+Slide {n} deleted	Diapositiva {n} eliminata
+Slide {n} of {total}	Diapositiva {n} di {total}
+Slide {n}: {issue}{name}	Diapositiva {n}: {issue}{name}
+Slide {n}: “{word}”	Diapositiva {n}: «{word}»
+Slide {slide}   Total {total}	Diapositiva {slide}   Totale {total}
+Slides	Diapositive
+Slides (e.g. 1,3,5):	Diapositive (ad esempio 1,3,5):
+Slides Per\nPage: {n}	Diapositive per\npagina: {n}
+Slides from Outline	Diapositive dal contorno
+Slides from Outline…	Diapositive dal contorno…
+Slides per page	Diapositive per pagina
+Slides sized for:	Dimensioni diapositive per:
+Slides:	Diapositive:
+Slides: choose a range from 1 to {n}	Diapositive: scegli un intervallo da 1 a {n}
+Slide…	Diapositiva…
+Slope	Pendenza
+Small	Piccola
+Small (640 px wide)	Piccola (larghezza 640 px)
+Small caps	Maiuscoletto
+Small checkerboard	Scacchiera piccola
+Small confetti	Coriandoli piccoli
+Small grid	Griglia piccola
+SmartArt Design	SmartArt Design
+Smiley Face	Faccina sorridente
+Smooth Corners	Angoli smussati
+Smooth Point	Punto liscio
+Smoothly	Dolcemente
+Smoothly From Left	Dolcemente da sinistra
+Smoothly From Right	Dolcemente da destra
+Snap	Aggancia
+Snap objects to grid	Aggancia oggetti alla griglia
+Snap objects to other objects	Aggancia oggetti ad altri oggetti
+Snip Diagonal Corner, White	Angolo diagonale tagliato, bianco
+Soft	Morbida
+Soft Edge Oval	Ovale a bordo sfumato
+Soft Edge Rectangle	Rettangolo a bordo sfumato
+Soft Edges	Bordi sfumati
+Soft edge	Bordo sfumato
+Soft round	Tondo morbido
+Softmetal	Metallo morbido
+Solid	Pieno
+Solid diamond	Rombo pieno
+Solid fill	Riempimento a tinta unita
+Solid line	Linea continua
+Sound	Audio
+Sound:	Audio:
+Source code	Codice sorgente
+Source on GitHub	Codice sorgente su GitHub
+Space	Spazio
+Spacing	Spaziatura
+Spacing (in):	Spaziatura (in):
+Spacing (pt):	Spaziatura (pt):
+Spacing after	Spaziatura dopo
+Spacing after must be a number	La spaziatura dopo deve essere un numero
+Spacing before	Spaziatura prima
+Spacing before must be a number	La spaziatura prima deve essere un numero
+Spacing must be from 0 to 22 inches	La spaziatura deve essere compresa tra 0 e 22 pollici
+Spanish (Mexico)	Spagnolo (Messico)
+Spanish (Spain)	Spagnolo (Spagna)
+Special	Speciale
+Special indent must be a number of inches	Il rientro speciale deve essere un numero di pollici
+Specify the company	Specifica la società
+Specify the subject	Specifica l'oggetto
+Speech Bubble: Oval	Fumetto: ovale
+Speech Bubble: Rectangle	Fumetto: rettangolo
+Speech Bubble: Rectangle with Corners Rounded	Fumetto: rettangolo con angoli arrotondati
+Spelling	Ortografia
+Spelling Dictionary	Dizionario ortografico
+Spelling is checked for languages marked (dictionary).	L'ortografia viene controllata per le lingue contrassegnate (dizionario).
+Sphere	Sfera
+Spin	Rotazione
+Spinner	Rotella
+Spiral Left	Spirale a sinistra
+Spiral Right	Spirale a destra
+Split	Dividi
+Split\nCells	Dividi\ncelle
+Split Cells	Dividi celle
+Spreadsheet file:	File del foglio di calcolo:
+Spring	Molla
+Square	Quadrato
+Square (1:1)	Quadrato (1:1)
+Square Dot	Punto quadrato
+Stacked	In pila
+Stacked Area	Area impilata
+Stacked Bar	Barre in pila
+Stacked Column	Colonne in pila
+Stacked Line	Linee impilate
+Stacked Venn	Venn impilato
+Stairs Down	Scale in discesa
+Standard (4:3)	Standard (4:3)
+Standard Colors	Colori standard
+Star	Stella
+Star: 10 Points	Stella: 10 punte
+Star: 12 Points	Stella: 12 punte
+Star: 16 Points	Stella: 16 punte
+Star: 24 Points	Stella: 24 punte
+Star: 32 Points	Stella: 32 punte
+Star: 4 Points	Stella: 4 punte
+Star: 5 Points	Stella: 5 punte
+Star: 6 Points	Stella: 6 punte
+Star: 7 Points	Stella: 7 punte
+Star: 8 Points	Stella: 8 punte
+Stars and Banners	Stelle e striscioni
+Start	Inizio
+Start After Previous	Inizia dopo precedente
+Start Automatically	Avvia automaticamente
+Start On Click	Avvia al clic
+Start With Previous	Inizia con precedente
+Start at:	Inizia da:
+Start from Beginning	Inizia dall'inizio
+Start time (s):	Ora di inizio (s):
+Start:	Inizio:
+Start: {start}s, End: {end}s	Inizio: {start} s, fine: {end} s
+Starter Templates	Modelli iniziali
+Stealth	Furtivo
+Stealth end	Fine furtiva
+Step Up Process	Processo a gradini
+Still opening {name}	Apertura di {name} in corso
+Stock	Stock
+Stop	Interrompi
+Stop Editing Text	Termina modifica testo
+Stop color	Colore di interruzione
+Stopped opening {name}	Apertura di {name} interrotta
+Straight Point	Punto dritto
+Straight Segment	Segmento dritto
+Strikethrough	Barrato
+Strips	Strisce
+Strips In	Strisce in entrata
+Strips Out	Strisce in uscita
+Style {n}	Stile {n}
+Subject	Oggetto
+Subscript	Pedice
+Subtle	Sottile
+Subtle Effect	Effetto sottile
+Summary Zoom	Zoom di riepilogo
+Sun	Sole
+Sunburst	Raggio di sole
+Sunrise	Alba
+Sunset	Tramonto
+Superscript	Apice
+Surface	Superficie
+Swedish	Svedese
+Switch	Cambia
+Swivel	Snodo
+Swoosh	Svolazzo
+Symbol	Simbolo
+System	Sistema
+Tab	Tabulazione
+Tab stop position (in):	Posizione tabulazione (in):
+Tab stops:	Tabulazioni:
+Table	Tabella
+Table Design	Progettazione tabella
+Table Eraser	Gomma tabella
+Table List	Elenco tabelle
+Table Style Options	Opzioni stile tabella
+Table Styles	Stili tabella
+Table…	Tabella…
+Tabs	Tabulazioni
+Tabs…	Tabulazioni…
+Tags	Tag
+Target	Destinazione
+Task Pane	Riquadro attività
+Teardrop	Goccia
+Teeter	Oscillazione
+Templates	Modelli
+Terrazzo	Terrazzo
+Text	Testo
+Text\nBox	Casella\ndi testo
+Text\nPane	Riquadro\ntesto
+Text Box	Casella di testo
+Text Box Margins	Margini casella di testo
+Text Cycle	Ciclo di testo
+Text Direction	Direzione testo
+Text Effects	Effetti di testo
+Text Fill	Riempimento testo
+Text Highlight Color	Colore evidenziazione testo
+Text Options	Opzioni testo
+Text Outline	Contorno testo
+Text Pane	Riquadro di testo
+Text Shadow	Ombra testo
+Text Transform	Trasformazione testo
+Text Transparency	Trasparenza testo
+Text above, title at the foot	Testo sopra, titolo in fondo
+Text box:	Casella di testo:
+Text boxes have no picture options	Le caselle di testo non hanno opzioni immagine
+Text color 2	Colore testo 2
+Text color 2 Dark	Colore testo 2 scuro
+Text color 2 Light	Colore testo 2 chiaro
+Text is longer than 400 characters	Il testo è più lungo di 400 caratteri
+Text ruler	Righello del testo
+Text/Background - Dark 1	Testo/Sfondo - Scuro 1
+Text/Background - Dark 2	Testo/Sfondo - Scuro 2
+Text/Background - Light 1	Testo/Sfondo - Chiaro 1
+Text/Background - Light 2	Testo/Sfondo - Chiaro 2
+Text: {text}	Testo: {text}
+That file is empty	Il file è vuoto
+That picture is larger than 32 MB	L'immagine supera 32 MB
+The Eyedropper takes colours from a slide	Il contagocce preleva i colori da una diapositiva
+The current slide as a compressed picture	La diapositiva corrente come immagine compressa
+The current slide as a picture	La diapositiva corrente come immagine
+The picture list is invalid	L'elenco delle immagini non è valido
+The presentation has no sections. Add one with Home › Section.	La presentazione non ha sezioni. Aggiungine una con Home › Sezione.
+The presentation keeps its own file	La presentazione conserva il proprio file
+The slide titles and bullet text as plain text	I titoli delle diapositive e il testo puntato come testo semplice
+The slide titles and bullet text for word processors	I titoli delle diapositive e il testo puntato per elaboratori di testi
+The spelling check is complete. No issues found.	Controllo ortografico completato. Nessun problema trovato.
+The web build inserts album pictures from data passed to insert.photoAlbum	La versione web inserisce le immagini dell'album dai dati passati a insert.photoAlbum
+Theme Colors	Colori tema
+Theme Gallery	Galleria temi
+Themes	Temi
+Themes (whole presentation)	Temi (intera presentazione)
+There are no unsaved changes.	Non ci sono modifiche non salvate.
+There are no unsaved presentations to recover	Non ci sono presentazioni non salvate da recuperare
+Thesaurus	Sinonimi
+Thick Matte, Black	Opaco spesso, nero
+Thick Thin	Spesso sottile
+Thin Thick	Sottile spesso
+This Document	Questo documento
+This presentation has never been saved.	Questa presentazione non è mai stata salvata.
+This presentation has no custom shows (Slide Show ▸ Custom Slide Show).	Questa presentazione non ha presentazioni personalizzate (Presentazione ▸ Presentazione personalizzata).
+This presentation has unsaved changes. Revert goes back to the saved file.	Questa presentazione ha modifiche non salvate. Ripristina torna al file salvato.
+This slide has no animations	Questa diapositiva non ha animazioni
+Thought Bubble: Cloud	Fumetto di pensiero: nuvola
+Three a page leaves lines for notes	Tre per pagina con righe per le note
+Three pt	Tre pt
+Through Black	Attraverso il nero
+Through Black From Left	Attraverso il nero da sinistra
+Through Black From Right	Attraverso il nero da destra
+Thumbs up	Pollice in su
+Tick at least one slide to insert	Seleziona almeno una diapositiva da inserire
+Tight	Ravvicinato
+Tile picture as texture	Riempi con immagine a mosaico
+Time	Ora
+Timer	Timer
+Timing	Tempi
+Timing bar {n}	Barra tempi {n}
+Title	Titolo
+Title Only	Solo titolo
+Title Slide	Diapositiva titolo
+Title and Content	Titolo e contenuto
+Title and Vertical Text	Titolo e testo verticale
+Title column beside the text	Colonna del titolo accanto al testo
+Titled Matrix	Matrice con titolo
+To	A
+To Bottom	Verso il basso
+To Bottom-Left	Verso il basso a sinistra
+To Bottom-Right	Verso il basso a destra
+To Left	Verso sinistra
+To Right	Verso destra
+To Top	Verso l'alto
+To Top-Left	Verso l'alto a sinistra
+To Top-Right	Verso l'alto a destra
+To slide:	Alla diapositiva:
+Top	In alto
+Top Border	Bordo superiore
+Top Left	In alto a sinistra
+Top Left Corner	Angolo superiore sinistro
+Top Right	In alto a destra
+Top bevel	Smusso superiore
+Top left	In alto a sinistra
+Top right	In alto a destra
+Total Row	Riga totale
+Transform	Trasforma
+Transition	Transizione
+Transition Gallery	Galleria transizioni
+Transitions	Transizioni
+Translate	Traduci
+Translation needs a language model (not bundled)	La traduzione richiede un modello linguistico (non incluso)
+Translucent powder	Polvere traslucida
+Transparency	Trasparenza
+Transparent background	Sfondo trasparente
+Trapezoid	Trapezio
+Trapezoid List	Elenco a trapezi
+Trapezoid: Uneven Sides	Trapezio: lati disuguali
+Treemap	Treemap
+Trellis	Graticcio
+Trend	Tendenza
+Triangle	Triangolo
+Trigger	Trigger
+Trim	Ritaglia
+Trim Media	Ritaglia contenuto multimediale
+Triple	Triplo
+Turns	Giri
+Two Content	Due contenuti
+Two pt	Due pt
+Type	Tipo
+Type Text	Digita testo
+Type an equation in linear form (e.g. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).	Digita un'equazione in forma lineare (ad esempio a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).
+Type and organise the diagram's text	Digita e organizza il testo del diagramma
+Type the text for the new text box	Digita il testo per la nuova casella di testo
+Type your text here	Digita qui il tuo testo
+UPPERCASE	MAIUSCOLO
+Uncover	Scopri
+Underline	Sottolineato
+Undo	Annulla
+Undo levels	Livelli di annullamento
+Ungroup	Separa
+Unlock	Sblocca
+Unsaved presentations are kept so they can be recovered after a crash.	Le presentazioni non salvate vengono conservate per poterle recuperare dopo un arresto anomalo.
+Up	Su
+Update	Aggiorna
+Update automatically	Aggiorna automaticamente
+Update from\nSource	Aggiorna da\norigine
+Update from Source	Aggiorna da origine
+Upward diagonal	Diagonale ascendente
+Use Destination Theme	Usa tema di destinazione
+Use Timings	Usa tempi
+Use the desktop's	Quelli del desktop
+Use timings, if present	Usa i tempi, se presenti
+User	Utente
+Users	Utenti
+Variant Gallery	Galleria varianti
+Variants	Varianti
+Version {version}	Versione {version}
+Version, links and licence.	Versione, collegamenti e licenza.
+Vertical (in):	Verticale (in):
+Vertical Box List	Elenco verticale a riquadri
+Vertical Bullet List	Elenco puntato verticale
+Vertical Figure 8	Figura 8 verticale
+Vertical In	Verticale in entrata
+Vertical Out	Verticale in uscita
+Vertical Picture List	Elenco di immagini verticale
+Vertical Process	Processo verticale
+Vertical Title and Text	Titolo verticale e testo
+Vertical alignment	Allineamento verticale
+Very Loose	Molto ampia
+Very Tight	Molto stretta
+Very loose	Molto ampia
+Very tight	Molto stretta
+Video	Video
+Video from File…	Video da file…
+View	Visualizza
+Volume	Volume
+Vortex	Vortice
+Warm matte	Opaco caldo
+Warning	Avviso
+Warp	Altera
+Washout	Sbiadito
+Waterfall	Cascata
+Wave	Onda
+Wave 1	Onda 1
+Wave 2	Onda 2
+Wave 4	Onda 4
+Wavy	Ondulato
+Weave	Intreccio
+Web (150 ppi): good for web pages and projectors	Web (150 ppi): adatta a pagine web e proiettori
+Web Page or File	Pagina web o file
+Wedge	Cuneo
+Weight	Spessore
+Wheel	Ruota
+White	Bianco
+White Outline	Contorno bianco
+White on	Bianco attivo
+Whole presentation	Intera presentazione
+Wide	Larga
+Wide downward diagonal	Diagonale discendente larga
+Wide upward diagonal	Diagonale ascendente larga
+Widescreen (13.333x7.5 in)	Widescreen (13,333x7,5 in)
+Widescreen (16:9)	Widescreen (16:9)
+Width	Larghezza
+Width (in):	Larghezza (in):
+Width (pixels):	Larghezza (pixel):
+Width ({abbr}):	Larghezza ({abbr}):
+Width:	Larghezza:
+Width: 	Larghezza:
+Width: enter {min} to {max} pixels	Larghezza: inserisci da {min} a {max} pixel
+Wind	Vento
+Window	Finestra
+Window controls	Controlli della finestra
+Window controls:	Controlli della finestra:
+Window title bar	Barra del titolo della finestra
+Wipe	Tendina
+With	Con
+With Previous	Con precedente
+With:	Con:
+Words	Parole
+Wrap Text in Shape	Testo a capo nella forma
+Wrap text in shape	Testo a capo nella forma
+Writing {name} stopped unexpectedly	La scrittura di {name} si è interrotta in modo imprevisto
+X Rotation	Rotazione X
+Y Rotation	Rotazione Y
+Yellow	Giallo
+Your changes will be lost if you don't save them.	Le modifiche andranno perse se non le salvi.
+Your name (comments)	Il tuo nome (commenti)
+Your name (comments):	Il tuo nome (commenti):
+Z Rotation	Rotazione Z
+Zenith	Zenit
+Zig zag	Zigzag
+Zoom	Zoom
+Zoom In	Ingrandisci
+Zoom Out	Riduci
+Zoom and Rotate	Zoom e rotazione
+Zoom level	Livello di zoom
+Zoom on	Zoom su
+Zoom to	Zoom a
+Zoom…	Zoom…
+[No Sound]	[Nessun audio]
+[Stop Previous Sound]	[Interrompi audio precedente]
+a GIF can have at most {n} slides	una GIF può contenere al massimo {n} diapositive
+a GIF can have at most {n} slides; choose a range	una GIF può contenere al massimo {n} diapositive; scegli un intervallo
+a dictionaries folder	una cartella di dizionari
+a master needs at least one layout	un master richiede almeno un layout
+a photo album holds at most 48 pictures or text boxes	un album fotografico può contenere al massimo 48 immagini o caselle di testo
+a shape in a group can't be merged; ungroup it first	una forma in un gruppo non può essere unita; prima separala dal gruppo
+a shape in a group can't have its points edited; ungroup it first	una forma in un gruppo non può avere i punti modificati; prima separala dal gruppo
+a template is not a blank presentation	un modello non è una presentazione vuota
+a text box needs some text	una casella di testo deve contenere del testo
+add at least one picture or text box	aggiungi almeno un'immagine o una casella di testo
+already at the top level	già al livello superiore
+an outline keeps at least two points	un contorno mantiene almeno due punti
+animation preview plays the current slide	l'anteprima delle animazioni riproduce la diapositiva corrente
+both shapes need connection sites (lines and groups have none)	entrambe le forme devono avere punti di connessione (linee e gruppi non ne hanno)
+can't be placed: the slide has no size	impossibile posizionare: la diapositiva non ha dimensioni
+can't delete the last column	impossibile eliminare l'ultima colonna
+can't delete the last row	impossibile eliminare l'ultima riga
+can't merge those cells	impossibile unire quelle celle
+choose the slides (or sections) to zoom to	scegli le diapositive (o le sezioni) a cui ingrandire
+command `{id}` is not available right now: {reason}	il comando `{id}` non è disponibile al momento: {reason}
+copy applies to slides	la copia si applica alle diapositive
+copy shapes first to paste them as a picture	copia prima le forme per incollarle come immagine
+e.g. 1-3, 5	es. 1-3, 5
+groups can be nested at most {n} deep	i gruppi possono essere annidati al massimo a {n} livelli
+insert failed	inserimento non riuscito
+invalid parameters for `{id}`: {reason}	parametri non validi per `{id}`: {reason}
+key:Backspace	Backspace
+key:Delete	Canc
+key:End	Fine
+key:Enter	Invio
+key:Escape	Esc
+key:Home	Home
+key:PageDown	PagGiù
+key:PageUp	PagSu
+key:Space	Spazio
+lowercase	minuscole
+name is empty	il nome è vuoto
+need at least two points	servono almeno due punti
+no active presentation	nessuna presentazione attiva
+no animated GIF on this slide	nessuna GIF animata in questa diapositiva
+no audio or video on this slide	nessun audio o video in questa diapositiva
+no background found: select a picture whose edges show its background	nessuno sfondo trovato: seleziona un'immagine i cui bordi mostrano lo sfondo
+no border to erase there	nessun bordo da cancellare qui
+no comments	nessun commento
+no frame could be decoded there	non è stato possibile decodificare alcun fotogramma
+no handout master	nessun master dispense
+no master	nessun master
+no matches	nessuna corrispondenza
+no media	nessun contenuto multimediale
+no more comments	nessun altro commento
+no notes master	nessun master note
+no poster frame: {e}	nessun fotogramma di copertina: {e}
+no presentation	nessuna presentazione
+no presentation is open	nessuna presentazione aperta
+no presentation open	nessuna presentazione aperta
+no recovery folder is set	nessuna cartella di recupero impostata
+no section	nessuna sezione
+no segment ends at that point	nessun segmento termina in quel punto
+no shape	nessuna forma
+no shapes selected	nessuna forma selezionata
+no slide	nessuna diapositiva
+no slide to mark	nessuna diapositiva da contrassegnare
+no slide to preview	nessuna diapositiva da visualizzare in anteprima
+no slides	nessuna diapositiva
+no slides to export (they are all hidden, or the presentation is empty)	nessuna diapositiva da esportare (sono tutte nascoste oppure la presentazione è vuota)
+no such animation	animazione inesistente
+no such cell	cella inesistente
+no such comment	commento inesistente
+no such guide	guida inesistente
+no such layout	layout inesistente
+no such line	linea inesistente
+no such master	master inesistente
+no such node	nodo inesistente
+no such path	percorso inesistente
+no such point	punto inesistente
+no such revision	revisione inesistente
+no such section	sezione inesistente
+no such segment	segmento inesistente
+no such shape	forma inesistente
+no such slide	diapositiva inesistente
+no table there	nessuna tabella qui
+no target shapes selected	nessuna forma di destinazione selezionata
+no text box	nessuna casella di testo
+no text insertion point	nessun punto di inserimento del testo
+not a Diagram graphic	non è una grafica di diagramma
+not a chart	non è un grafico
+not a font Lámina can read (or already added)	non è un carattere che Lámina può leggere (oppure è già stato aggiunto)
+not a freeform	non è una forma libera
+not a media shape	non è una forma multimediale
+not a table	non è una tabella
+not a theme or PowerPoint file	non è un tema o un file PowerPoint
+not an animated GIF	non è una GIF animata
+not comparing	nessun confronto in corso
+not editing text	nessuna modifica del testo in corso
+not ink	non è un inchiostro
+nothing above to demote under	nulla sopra cui declassare
+nothing selected	nulla di selezionato
+nothing to draw	niente da disegnare
+nothing to group	niente da raggruppare
+nothing to print: no presentation is open	niente da stampare: nessuna presentazione aperta
+nothing to redo	niente da ripetere
+nothing to regroup	niente da raggruppare di nuovo
+nothing to undo	niente da annullare
+only a segment of a closed outline can be deleted	si può eliminare solo un segmento di un contorno chiuso
+only a shape with an outline has points to edit	solo una forma con contorno ha punti da modificare
+only videos have poster frames	solo i video hanno fotogrammi di copertina
+open Slide Master view	apri la visualizzazione Master diapositiva
+open View ▸ Handout Master first	apri prima Visualizza ▸ Master dispense
+open View ▸ Notes Master first	apri prima Visualizza ▸ Master note
+open a presentation first	apri prima una presentazione
+open the presentation to compare first	apri prima la presentazione da confrontare
+pick animations with the Animation Painter first	scegli prima le animazioni con Copia animazione
+pick formatting with the Format Painter first	scegli prima la formattazione con Copia formato
+picking a Diagram picture needs the desktop app	la scelta di un'immagine di diagramma richiede l'app desktop
+picture options need a picture background	le opzioni immagine richiedono uno sfondo immagine
+place the insertion point in text first	posiziona prima il punto di inserimento nel testo
+printing isn't available on the web: export a PDF with file.export and print it	la stampa non è disponibile sul web: esporta un PDF con file.export e stampalo
+select a Diagram graphic	seleziona una grafica di diagramma
+select a layout in Slide Master view	seleziona un layout nella visualizzazione Master diapositiva
+select a picture	seleziona un'immagine
+select a picture, or pass all: true	seleziona un'immagine, oppure passa all: true
+select a shape	seleziona una forma
+select a shape with text	seleziona una forma con testo
+select a table	seleziona una tabella
+select a text box	seleziona una casella di testo
+select a text box on the slide	seleziona una casella di testo nella diapositiva
+select an animated shape first	seleziona prima una forma animata
+select one shape	seleziona una forma
+select text or a shape	seleziona del testo o una forma
+select two or more objects	seleziona due o più oggetti
+select two or more objects on the slide	seleziona due o più oggetti nella diapositiva
+select two or more shapes (not lines, groups, tables or charts)	seleziona due o più forme (non linee, gruppi, tabelle o grafici)
+shape {id} has no animations to copy	la forma {id} non ha animazioni da copiare
+size (pt)	dimensione (pt)
+slide background fill applies to shapes and text boxes	il riempimento dello sfondo della diapositiva si applica a forme e caselle di testo
+slides use this layout	le diapositive usano questo layout
+tOGGLE cASE	iNVERTI mAIUSCOLE
+text is longer than 400 characters	il testo è più lungo di 400 caratteri
+that cell isn't merged	quella cella non è unita
+that photo album is no longer in this presentation	quell'album fotografico non è più in questa presentazione
+that range holds no numbers to chart	quell'intervallo non contiene numeri da rappresentare
+that side of the point has no handle	quel lato del punto non ha maniglie
+that spot of the picture is already transparent	quel punto dell'immagine è già trasparente
+the album is larger than 64 MB	l'album supera 64 MB
+the equation is longer than 2000 characters	l'equazione supera 2000 caratteri
+the graphic isn't at the top of the slide	la grafica non è in cima alla diapositiva
+the layout it was chosen for was deleted	il layout scelto è stato eliminato
+the line doesn't divide any cell	la linea non divide nessuna cella
+the list is full	l'elenco è pieno
+the media data is missing	i dati del contenuto multimediale mancano
+the object is locked	l'oggetto è bloccato
+the outline is closed already	il contorno è già chiuso
+the outline is open already	il contorno è già aperto
+the pasted image is empty	l'immagine incollata è vuota
+the pasted image is too large	l'immagine incollata è troppo grande
+the pasted image is {w}×{h} pixels; the limit is 16 megapixels	l'immagine incollata è {w}×{h} pixel; il limite è 16 megapixel
+the picture can't be read	impossibile leggere l'immagine
+the picture was not inserted	l'immagine non è stata inserita
+the picture's data is missing	i dati dell'immagine mancano
+the point is not on a selected picture	il punto non si trova su un'immagine selezionata
+the point is outside the slide	il punto è fuori dalla diapositiva
+the presentation has unsaved changes: save it first, or pass {"discard": true} to close it without saving	la presentazione ha modifiche non salvate: salvala prima, oppure passa {"discard": true} per chiuderla senza salvare
+the presentation has used every object id and can hold no more	la presentazione ha usato tutti gli identificativi degli oggetti e non può contenerne altri
+the presentation has {count} slides; “{part}” is outside them	la presentazione ha {count} diapositive; «{part}» è fuori intervallo
+the processed picture couldn't be stored	impossibile memorizzare l'immagine elaborata
+the selection is not in the text	la selezione non è nel testo
+the shape has no position	la forma non ha una posizione
+the shape has no size of its own	la forma non ha dimensioni proprie
+the shape has no text	la forma non contiene testo
+the shape is locked	la forma è bloccata
+the shapes could not be drawn	impossibile disegnare le forme
+the slide it was chosen for was deleted	la diapositiva scelta è stata eliminata
+the slide list is not shown while editing a master	l'elenco delle diapositive non viene mostrato durante la modifica di un master
+the slide master it was chosen for was deleted	il master diapositiva scelto è stato eliminato
+the table is at its {n}-cell limit	la tabella ha raggiunto il limite di {n} celle
+the table is larger than {n} cells; edit refused	la tabella supera {n} celle; modifica rifiutata
+the text being edited is gone	il testo in fase di modifica non esiste più
+the word isn't there	la parola non c'è
+the workbook can't be read: {e}	impossibile leggere la cartella di lavoro: {e}
+the workbook has no worksheet	la cartella di lavoro non contiene fogli di lavoro
+there are no slides to print: every slide in the range is hidden or the range is empty	non ci sono diapositive da stampare: tutte le diapositive dell'intervallo sono nascoste oppure l'intervallo è vuoto
+there are no values in that range	non ci sono valori in quell'intervallo
+there was no slide to put it on	non c'era una diapositiva in cui inserirlo
+this album holds more than the editor can carry; editing it would delete the rest	questo album contiene più di quanto l'editor possa gestire; modificarlo eliminerebbe il resto
+this format isn't available in that language	questo formato non è disponibile in quella lingua
+this object doesn't hold text	questo oggetto non contiene testo
+this picture's format can't be processed	non è possibile elaborare il formato di questa immagine
+this slide is not part of a photo album	questa diapositiva non fa parte di un album fotografico
+too long	troppo lungo
+too many guides	troppe guide
+transparency needs a solid or picture background	la trasparenza richiede uno sfondo pieno o un'immagine
+unknown effect	effetto sconosciuto
+unknown layout	layout sconosciuto
+unknown style	stile sconosciuto
+updates are handled by the browser: reload the page	gli aggiornamenti sono gestiti dal browser: ricarica la pagina
+{a} and {b}	{a} e {b}
+{a}, {b} and {c}	{a}, {b} e {c}
+{a}, {b}, {c} and {n} more	{a}, {b}, {c} e altri {n}
+{cols}x{rows} Table	Tabella {cols}x{rows}
+{count} presentations	{count} presentazioni
+{iw}×{ih} pixels is too large; compress the picture first	{iw}×{ih} pixel sono troppi; comprimi prima l'immagine
+{label} hex	{label} esadecimale
+{label} must be a number	{label} deve essere un numero
+{label} value	valore {label}
+{names} aren't installed on this computer. Text that uses them is shown in a similar font.	{names} non sono installati su questo computer. Il testo che li usa viene mostrato con un carattere simile.
+{names} isn't installed on this computer. Text that uses it is shown in a similar font.	{names} non è installato su questo computer. Il testo che lo usa viene mostrato con un carattere simile.
+{name}  (dictionary)	{name}  (dizionario)
+{name} (Body)	{name} (Corpo)
+{name} (Headings)	{name} (Titoli)
+{name} ({n} slides)	{name} ({n} diapositive)
+{name} Slide Master	Master diapositiva {name}
+{name} color	colore {name}
+{name} has no audio	{name} non ha audio
+{name} has no slides to reuse	{name} non ha diapositive da riutilizzare
+{name} has no video	{name} non ha video
+{name} is in a group; ungroup it first to merge it	{name} è in un gruppo; separalo prima dal gruppo per unirlo
+{name} is larger than 32 MB	{name} supera 32 MB
+{name} is not a picture	{name} non è un'immagine
+{name} is not a sound file ({ct})	{name} non è un file audio ({ct})
+{name} is not a supported audio file ({ct})	{name} non è un file audio supportato ({ct})
+{name} is not a supported video ({ct})	{name} non è un video supportato ({ct})
+{name} is password-protected. Lámina can't open password-protected presentations yet.	{name} è protetto da password. Lámina non può ancora aprire presentazioni protette da password.
+{name} needs a colour like #RRGGBB.	{name} richiede un colore nel formato #RRGGBB.
+{name} options	Opzioni {name}
+{name} was inserted, but it can't be played ({codec} isn't supported yet)	{name} è stato inserito, ma non può essere riprodotto ({codec} non è ancora supportato)
+{name} was inserted, but it can't be played ({e})	{name} è stato inserito, ma non può essere riprodotto ({e})
+{name} was inserted, but its video can't be played ({codec} isn't supported yet); only the audio plays	{name} è stato inserito, ma il suo video non può essere riprodotto ({codec} non è ancora supportato); viene riprodotto solo l'audio
+{name} was not applied: the presentation it was chosen for is closed	{name} non è stato applicato: la presentazione scelta è chiusa
+{name} was not applied: {e}	{name} non è stato applicato: {e}
+{name}: Lámina can't open this kind of file	{name}: Lámina non può aprire questo tipo di file
+{name}: not a presentation Lámina can read	{name}: non è una presentazione che Lámina può leggere
+{name}: reading the file stopped unexpectedly	{name}: la lettura del file si è interrotta inaspettatamente
+{name}: the picture can't be read	{name}: impossibile leggere l'immagine
+{n} Column	{n} colonna
+{n} Columns	{n} colonne
+{n} of {total}	{n} di {total}
+{n} pictures or media files in this presentation couldn't be read and are empty.	{n} immagini o file multimediali di questa presentazione non possono essere letti e sono vuoti.
+{n} slides at {w}×{h} is too large for a GIF; choose a smaller size or fewer slides	{n} diapositive a {w}×{h} sono troppe per una GIF; scegli una dimensione minore o meno diapositive
+{n} slides in this file couldn't be read and were left out.	{n} diapositive di questo file non possono essere lette e sono state omesse.
+{n} slides per page	{n} diapositive per pagina
+{path} was not loaded	{path} non è stato caricato
+{path} — this file can't be found	{path} — impossibile trovare questo file
+{path}: not a regular file	{path}: non è un file normale
+{r} pt glow	Bagliore {r} pt
+{r} pt soft edges	Bordi sfumati {r} pt
+{style} - Accent {n}	{style} - Accento {n}
+{tab} (click to change)	{tab} (fai clic per modificare)
+{when} · Resolved	{when} · Risolto
+“{from}” isn't used explicitly.	«{from}» non è usato esplicitamente.
+“{name}” is not available yet.	«{name}» non è ancora disponibile.
+“{text}” isn't a valid slide range: use numbers and ranges such as 1-3, 5	«{text}» non è un intervallo di diapositive valido: usa numeri e intervalli come 1-3, 5
+■ Stop	■ Stop
+▶ Play All	▶ Riproduci tutto
+▶ Play From	▶ Riproduci da

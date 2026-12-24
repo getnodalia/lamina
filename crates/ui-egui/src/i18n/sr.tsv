@@ -1,0 +1,2635 @@
+# Serbian (Cyrillic script) (sr) interface catalog. Format: english<TAB>translation, \n \t \\ are escapes.
+# Written from the meaning of the English source; product and technology names stay as they are.
+#
+   Height	Висина
+   Width	Ширина
+  Fixed date (empty = update automatically):	Фиксни датум (празно = аутоматски ажурирај):
+  Footer text:	Текст подножја:
+  Format:	Формат:
+ (Repaired)	(поправљено)
+ (centre)	(центар)
+ (not checked)	(није означено)
+ (notes)	(белешке)
+ above centre	изнад центра
+ below centre	испод центра
+ left of centre	лево од центра
+ right of centre	десно од центра
+ — Edited	— измењено
+"Not Allowed" Symbol	Симбол „Није дозвољено“
+(missing)	(недостаје)
+(no spelling suggestions)	(нема предлога за исправку)
+(no title)	(без наслова)
+(none)	(нема)
++ Add	+ Додај
++ New Comment	+ Нови коментар
++ New Slide	+ Нови слајд
++ Row	+ Ред
++ Series	+ Серија
+1 Spoke	1 крак
+1 picture or media file in this presentation couldn't be read and is empty.	Једна слика или медијска датотека у овој презентацији не може да се прочита и празна је.
+1 slide in this file couldn't be read and was left out.	Један слајд у овој датотеци не може да се прочита и изостављен је.
+100% Stacked Bar	100% naslagane trake
+100% Stacked Column	100% naslagane kolone
+2 Spokes	2 крака
+3 Spokes	3 крака
+3-D Format	3-D формат
+3-D Rotation	3-D ротација
+35mm Slides	Слајдови 35 mm
+4 Point Star	Звезда са 4 крака
+4 Spokes	4 крака
+5 Point Star	Звезда са 5 кракова
+6 Point Star	Звезда са 6 кракова
+8 Point Star	Звезда са 8 кракова
+8 Spokes	8 кракова
+A fixed copy that keeps its layout on any device	Фиксна копија која задржава распоред на било ком уређају
+A photo album holds at most 48 pictures or text boxes	Фото-албум може да садржи највише 48 слика или текстних оквира
+A3 Paper (297x420 mm)	Папир A3 (297x420 mm)
+A4 Paper (210x297 mm)	Папир A4 (210x297 mm)
+AI assistant	ВИ асистент
+ALL pictures black and white	СВЕ слике црно-беле
+About	О програму
+About this copy	О овој копији
+Accent 1	Акценат 1
+Accent 2	Акценат 2
+Accent 3	Акценат 3
+Accent 4	Акценат 4
+Accent 5	Акценат 5
+Accent 6	Акценат 6
+Accent Process	Процес са акцентом
+Accent color 1	Боја акцента 1
+Accent color 1 Dark	Боја акцента 1, тамнија
+Accent color 1 Light	Боја акцента 1, светлија
+Accent color 2	Боја акцента 2
+Accent color 2 Dark	Боја акцента 2, тамнија
+Accent color 2 Light	Боја акцента 2, светлија
+Accent color 3	Боја акцента 3
+Accent color 3 Dark	Боја акцента 3, тамнија
+Accent color 3 Light	Боја акцента 3, светлија
+Accent color 4	Боја акцента 4
+Accent color 4 Dark	Боја акцента 4, тамнија
+Accent color 4 Light	Боја акцента 4, светлија
+Accent color 5	Боја акцента 5
+Accent color 5 Dark	Боја акцента 5, тамнија
+Accent color 5 Light	Боја акцента 5, светлија
+Accent color 6	Боја акцента 6
+Accent color 6 Dark	Боја акцента 6, тамнија
+Accent color 6 Light	Боја акцента 6, светлија
+Accept	Прихвати
+Accept\nAll	Прихвати\nсве
+Accept All ({n})	Прихвати све ({n})
+Accept Revision	Прихвати измену
+Accessibility Checker	Провера приступачности
+Account	Налог
+Across	Преко
+Action	Радња
+Action Button: Custom	Дугме за радњу: прилагођено
+Action Button: Document	Дугме за радњу: документ
+Action Button: Get Information	Дугме за радњу: преузми информације
+Action Button: Go Back	Дугме за радњу: назад
+Action Button: Go Back or Previous	Дугме за радњу: назад или претходни
+Action Button: Go Forward or Next	Дугме за радњу: напред или следећи
+Action Button: Go Home	Дугме за радњу: почетна
+Action Button: Go to Beginning	Дугме за радњу: на почетак
+Action Button: Go to End	Дугме за радњу: на крај
+Action Button: Help	Дугме за радњу: помоћ
+Action Button: Sound	Дугме за радњу: звук
+Action Button: Video	Дугме за радњу: видео
+Action Button: {kind}	Дугме за радњу: {kind}
+Action Buttons	Дугмад за радње
+Action Settings	Поставке радње
+Action Settings…	Поставке радње…
+Action on click	Радња при клику
+Action on mouse over	Радња при преласку миша
+Add	Додај
+Add\nAnimation	Додај\nанимацију
+Add Animation	Додај анимацију
+Add Assistant	Додај асистента
+Add Font	Додај фонт
+Add Guide	Додај вођицу
+Add Horizontal Guide	Додај хоризонталну водилицу
+Add Pictures…	Додај слике…
+Add Point	Додај тачку
+Add Section	Додај одељак
+Add Shape	Додај облик
+Add Shape Above	Додај облик изнад
+Add Shape After	Додај облик после
+Add Shape Before	Додај облик пре
+Add Shape Below	Додај облик испод
+Add Vertical Guide	Додај вертикалну водилицу
+Add a category	Додај категорију
+Add a picture or a text box first	Прво додајте слику или текстни оквир
+Add a tag	Додај ознаку
+Add a title	Додај наслов
+Add a title with a picture or some text to get layout ideas.	Додајте наслов са сликом или текстом да бисте добили идеје за распоред.
+Add an author	Додај аутора
+Add comments	Додај коментаре
+Add to Dictionary	Додај у речник
+Add to Quick Access Toolbar	Додај на траку са алаткама за брзи приступ
+Address:	Адреса:
+Adjust Shape	Прилагоди облик
+Advanced	Напредно
+After	После
+After Previous	После претходног
+After text	После текста
+After:	После:
+Airplane	Авион
+Album theme	Тема албума
+Alert	Упозорење
+Align	Поравнај
+Align Bottom	Поравнај доле
+Align Cell Text	Поравнање текста у ћелији
+Align Center	Поравнај по средини
+Align Left	Поравнај лево
+Align Middle	Поравнај по средини
+Align Right	Поравнај десно
+Align Selected Objects	Поравнај изабране објекте
+Align Text	Поравнај текст
+Align Top	Поравнај горе
+Align text to the bottom of the cell	Поравнај текст према дну ћелије
+Align text to the center of the cell	Поравнај текст према средини ћелије
+Align text to the top of the cell	Поравнај текст према врху ћелије
+Align to Slide	Поравнај према слајду
+Alignment	Поравнање
+Alignment:	Поравнање:
+All	Све
+All Borders	Све ивице
+All caps	Сва велика слова
+All slides	Сви слајдови
+All slides on	Сви слајдови са
+All themes	Све теме
+Alt\nText	Алтернативни\nтекст
+Alt Text	Алтернативни текст
+Alt text	Алтернативни текст
+Angle	Угао
+Animated GIF (.gif)	Анимирани GIF (.gif)
+Animation\nPainter	Пренос\nанимације
+Animation\nPane	Окно\nанимације
+Animation Gallery	Галерија анимација
+Animation Painter	Пренос анимације
+Animation Painter (double-click to keep it on)	Пренос анимације (двоструки клик да би остао укључен)
+Animation Pane	Окно анимације
+Animation Styles	Стилови анимације
+Animations	Анимације
+Animations on Slide	Анимације на слајду
+Appear	Појављивање
+Applies to this presentation's theme colours.	Примењује се на боје теме ове презентације.
+Apply	Примени
+Apply\nTo All	Примени\nна све
+Apply Animation	Примени анимацију
+Apply Design Idea	Примени идеју дизајна
+Apply To All	Примени на све
+Apply only to this picture	Примени само на ову слику
+Apply to All	Примени на све
+Apply to:	Примени на:
+Arc	Лук
+Arch Down	Лук надоле
+Arch Down Pour	Сливање луком надоле
+Arch Up	Лук нагоре
+Arch Up Pour	Сливање луком нагоре
+Arcs	Лукови
+Area	Површински
+Arrange	Распореди
+Arrow	Стрелица
+Arrow at end	Стрелица на крају
+Arrow at start	Стрелица на почетку
+Arrow down	Стрелица надоле
+Arrow left	Стрелица улево
+Arrow right	Стрелица удесно
+Arrow up	Стрелица нагоре
+Arrow: Bent	Стрелица: савијена
+Arrow: Bent-Up	Стрелица: савијена нагоре
+Arrow: Chevron	Стрелица: шеврон
+Arrow: Circular	Стрелица: кружна
+Arrow: Circular Counter-clockwise	Стрелица: кружна у смеру супротном од казаљке на сату
+Arrow: Circular Two-headed	Стрелица: кружна са две главе
+Arrow: Curved Down	Стрелица: закривљена надоле
+Arrow: Curved Left	Стрелица: закривљена улево
+Arrow: Curved Right	Стрелица: закривљена удесно
+Arrow: Curved Up	Стрелица: закривљена нагоре
+Arrow: Down	Стрелица: надоле
+Arrow: Left	Стрелица: улево
+Arrow: Left-Right	Стрелица: лево-десно
+Arrow: Left-Right-Up	Стрелица: лево-десно-нагоре
+Arrow: Left-Up	Стрелица: лево-нагоре
+Arrow: Notched Right	Стрелица: са урезом удесно
+Arrow: Pentagon	Стрелица: петоугао
+Arrow: Quad	Стрелица: четворострука
+Arrow: Right	Стрелица: удесно
+Arrow: Striped Right	Стрелица: пругаста удесно
+Arrow: Swoosh	Стрелица: замах
+Arrow: U-Turn	Стрелица: окрет
+Arrow: Up	Стрелица: нагоре
+Arrow: Up-Down	Стрелица: горе-доле
+ArrowLeft	Стрелица улево
+ArrowRight	Стрелица удесно
+Arrows	Стрелице
+Arrows at both ends	Стрелице на оба краја
+Art deco	Арт деко
+Artistic\nEffects	Уметнички\nефекти
+Artistic Effects	Уметнички ефекти
+As One Object	Као један објекат
+As:	Као:
+Assistant	Асистент
+At	На
+Attachment	Прилог
+Audio from File…	Звук из датотеке…
+Author	Аутор
+AutoCorrect	Аутоматска исправка
+AutoCorrect Options	Опције аутоматске исправке
+AutoCorrect Options…	Опције аутоматске исправке…
+AutoCorrect as you type	Аутоматска исправка док куцате
+Autofit	Аутоматско прилагођавање
+Automatic	Аутоматски
+Automatic bulleted and numbered lists	Аутоматске набројане и нумерисане листе
+Available formats:	Доступни формати:
+Award	Награда
+B4 (ISO) Paper (250x353 mm)	Папир B4 (ISO) (250x353 mm)
+B5 (ISO) Paper (176x250 mm)	Папир B5 (ISO) (176x250 mm)
+Back	Назад
+Back 0.25 seconds	Назад 0,25 секунди
+Background	Позадина
+Background\nStyles	Стилови\nпозадине
+Backspace	Backspace
+Balanced	Уравнотежено
+Banded Columns	Тракасте колоне
+Banded Rows	Тракасти редови
+Banner	Банер
+Bar chart	Линијски графикон
+Baseline	Основна линија
+Basic Bending Process	Основни процес савијања
+Basic Block List	Основна блок листа
+Basic Chevron Process	Основни шеврон процес
+Basic Cycle	Основни циклус
+Basic List	Основна листа
+Basic Matrix	Основна матрица
+Basic Pie	Основни кружни
+Basic Process	Основни процес
+Basic Pyramid	Основна пирамида
+Basic Radial	Основни радијални
+Basic Shapes	Основни облици
+Basic Target	Основна мета
+Basic Timeline	Основна временска линија
+Basic Venn	Основни Венов дијаграм
+Bean	Пасуљ
+Before text	Пре текста
+Begin arrow	Стрелица на почетку
+Begin size	Величина почетка
+Bell	Звоно
+Berry	Бобица
+Bevel	Скошење
+Bevel Perspective	Перспектива скошења
+Bevel Rectangle	Правоугаоник са скошењем
+Beveled Matte, White	Скошен матиран, бели
+Beveled Oval, Black	Скошен овал, црни
+Black	Црна
+Black Pen	Црна оловка
+Black and White	Црно-бело
+Black and White: 25%	Црно-бело: 25%
+Black and White: 50%	Црно-бело: 50%
+Black and White: 75%	Црно-бело: 75%
+Black on	Црно на
+Blank	Празно
+Blank Presentation	Празна презентација
+Blinds	Ролетне
+Block Arc	Блок лук
+Block Arrows	Блок стрелице
+Block Cycle	Блок циклус
+Blue	Плава
+Blue Pen	Плава оловка
+Blueprint	Нацрт
+Blur	Замућење
+Body	Основни текст
+Body font	Фонт основног текста
+Body sample  {font}	Узорак основног текста  {font}
+Body:	Основни текст:
+Bold	Подебљано
+Bold Flash	Подебљани блесак
+Bolt	Муња
+Bookmark	Обележивач
+Borders	Ивице
+Botanica	Ботаника
+Both	Оба
+Bottom	Доле
+Bottom Border	Доња ивица
+Bottom Left	Доле лево
+Bottom Right	Доле десно
+Bottom bevel	Доње скошење
+Bottom left	Доле лево
+Bottom right	Доле десно
+Bottom shadow	Доња сенка
+Bounce	Одскакање
+Bounce Left	Одскакање улево
+Bounce Right	Одскакање удесно
+Box	Оквир
+Box In	Кутија унутра
+Box Out	Кутија напоље
+Box and Whisker	Кутијски графикон
+Brick Scene	Цигласта сцена
+Briefcase	Актовка
+Bright room	Светла соба
+Brightness	Осветљеност
+Brightness {n}%	Осветљеност {n}%
+Bring\nForward	Пренеси\nнапред
+Bring Forward	Пренеси напред
+Bring to Front	Premesti na vrh
+Browse	Прегледај
+Browse for Themes needs the desktop app for now	Прегледање тема тренутно захтева апликацију за рачунар
+Browse for Themes…	Прегледај теме…
+Browsed at a kiosk (full screen)	Прегледано на киоску (преко целог екрана)
+Browsed by an individual (window)	Прегледано од стране појединца (прозор)
+Bubble	Облачић
+Building	Зграда
+Bullet	Ознака
+Bulleted	Са ознакама
+Bullets	Ознаке
+Bullets and Numbering	Набрајање и нумерација
+Bullets and Numbering…	Набрајање и нумерација…
+Button	Дугме
+Button Pour	Сливање дугмадима
+By	По
+By Paragraph	По пасусу
+Calendar	Календар
+Callout: Bent Line	Опис: савијена линија
+Callout: Bent Line with Accent Bar	Опис: савијена линија са акцентном траком
+Callout: Bent Line with Border and Accent Bar	Опис: савијена линија са ивицом и акцентном траком
+Callout: Bent Line with No Border	Опис: савијена линија без ивице
+Callout: Double Bent Line	Опис: двострука савијена линија
+Callout: Double Bent Line with Accent Bar	Опис: двострука савијена линија са акцентном траком
+Callout: Double Bent Line with Border and Accent Bar	Опис: двострука савијена линија са ивицом и акцентном траком
+Callout: Double Bent Line with No Border	Опис: двострука савијена линија без ивице
+Callout: Down Arrow	Опис: стрелица надоле
+Callout: Left Arrow	Опис: стрелица улево
+Callout: Left-Right Arrow	Опис: стрелица лево-десно
+Callout: Line	Опис: линија
+Callout: Line with Accent Bar	Опис: линија са акцентном траком
+Callout: Line with Border and Accent Bar	Опис: линија са ивицом и акцентном траком
+Callout: Line with No Border	Опис: линија без ивице
+Callout: Quad Arrow	Опис: четворострука стрелица
+Callout: Right Arrow	Опис: стрелица удесно
+Callout: Up Arrow	Опис: стрелица нагоре
+Callout: Up-Down Arrow	Опис: стрелица горе-доле
+Callouts	Описи
+Cameo	Камеја
+Camera	Камера
+Camera capture is not available yet	Снимање камером још није доступно
+Can Down	Цилиндар надоле
+Can Up	Цилиндар нагоре
+Cancel	Откажи
+Cap type	Врста завршетка
+Capitalize Each Word	Велико почетно слово сваке речи
+Capitalize first letter of sentences	Велико прво слово реченице
+Capitalize names of days	Велико слово у називима дана
+Caps	Велика слова
+Captions under pictures	Натписи испод слика
+Cartoon	Цртани филм
+Cascade Down	Каскада надоле
+Cascade Up	Каскада нагоре
+Categories	Категорије
+Cell Margins	Маргине ћелије
+Center	Средина
+Center Shadow Rectangle	Правоугаоник са сенком у средини
+Center Tab	Централни табулатор
+Centered	Центрирано
+Centered shadow	Сенка у средини
+Centimeters	Центиметри
+Centred title over the text	Наслов у средини изнад текста
+Change\nChart Type	Промени\nтип графикона
+Change Case	Промени величину слова
+Change Chart Type	Промени тип графикона
+Change Colors	Промени боје
+Change File Type	Promeni tip fajla
+Change Layout	Промени распоред
+Change Picture	Промени слику
+Change Picture…	Промени слику…
+Change Shape	Промени облик
+Change Spelling	Промени правопис
+Change to:	Промени у:
+Character Spacing	Размак између знакова
+Character spacing must be a number	Размак између знакова мора бити број
+Characters	Знакови
+Chart	Графикон
+Chart Data	Подаци графикона
+Chart Design	Дизајн графикона
+Chart Elements	Елементи графикона
+Chart Marker: Cross Lines	Ознака графикона: укрштене линије
+Chart Marker: Plus Lines	Ознака графикона: линије плус
+Chart Marker: Star Lines	Ознака графикона: звездасте линије
+Chart cell	Ћелија графикона
+Chart from Spreadsheet	Графикон из табеле
+Chart from Spreadsheet…	Графикон из табеле…
+Chart type:	Тип графикона:
+Charts	Графикони
+Chart…	Графикон…
+Check	Провери
+Check\nAccessibility	Провери\nприступачност
+Check Accessibility	Провери приступачност
+Check Design	Провери дизајн
+Check circle	Кружић са знаком за проверу
+Check for Issues	Провери проблеме
+Check for Updates…	Proveri ažuriranja…
+Check for updates…	Провери ажурирања…
+Checkerboard	Шаховска табла
+Chevron	Шеврон
+Chilly	Хладно
+Choose a Diagram Graphic	Изаберите графику дијаграма
+Choose a body font.	Изаберите фонт основног текста.
+Choose a font	Изаберите фонт
+Choose a heading font.	Изаберите фонт наслова.
+Choose a slide to show it, or press G to return.	Изаберите слајд за приказ или притисните G да се вратите.
+Choose a spreadsheet file first.	Прво изаберите датотеку табеле.
+Choose where to save	Изаберите где да сачувате
+Choose…	Изабери…
+Choosing a presentation to reuse needs the desktop app	Избор презентације за поновну употребу захтева апликацију за рачунар
+Choosing a sound file needs the desktop app	Избор звучне датотеке захтева апликацију за рачунар
+Chord	Тетива
+Circle	Круг
+Circle In	Круг унутра
+Circle Out	Круг напоље
+Circle Pour	Сливање кругом
+Clapperboard	Клапетна
+Classic	Класично
+Clear	Обриши
+Clear All	Обриши све
+Clear All Formatting	Обриши све форматирање
+Clear material	Провидан материјал
+Clear the tab at {pos}"	Уклони табулатор на {pos}"
+Clear thumbnail cache	Обриши кеш сличица
+Click a colour in the picture to make it transparent	Кликните боју на слици да бисте је учинили провидном
+Click a symbol to insert it at the insertion point.	Кликните симбол да бисте га уметнули на место уметања.
+Click icon to add chart	Кликните икону да додате графикон
+Click icon to add diagram	Кликните икону да додате дијаграм
+Click icon to add media	Кликните икону да додате медије
+Click icon to add picture	Кликните икону да додате слику
+Click icon to add table	Кликните икону да додате табелу
+Click the preview to zoom.	Кликните преглед да увећате.
+Click the slide to take the colour under the pointer	Кликните слајд да преузмете боју испод показивача
+Click the slide to zoom in. Esc cancels.	Кликните слајд да увећате. Esc отказује.
+Click to add first slide	Кликните да додате први слајд
+Click to add notes	Кликните да додате белешке
+Click to add subtitle	Кликните да додате подднаслов
+Click to add text	Кликните да додате текст
+Click to add title	Кликните да додате наслов
+Click to change this one; Shift-click to change all	Кликните да промените ово; Shift + клик да промените све
+Clipboard	Остава
+Clock	Сат
+Clockwise	У смеру казаљке на сату
+Close	Затвори
+Close\nMaster View	Затвори\nприказ мастера
+Close Master View	Затвори приказ мастера
+Close Path	Затвори путању
+Close window	Затвори прозор
+Cloud	Облак
+Clustered Bar	Груписани линијски
+Clustered Column	Груписани стубићи
+Collapse	Скупи
+Collapse the Ribbon	Скупи траку
+Collated	Слагање по примерцима
+Color At	Боја на
+Color Pulse	Пулсирање боје
+Colorful	Шарено
+Colorful Range - Accent Colors 2 to 3	Шарени опсег - акцентне боје од 2 до 3
+Colorful Range - Accent Colors 3 to 4	Шарени опсег - акцентне боје од 3 до 4
+Colorful Range - Accent Colors 4 to 5	Шарени опсег - акцентне боје од 4 до 5
+Colorful Range - Accent Colors 5 to 6	Шарени опсег - акцентне боје од 5 до 6
+Colors	Боје
+Column chart	Стубичасти графикон
+Columns	Колоне
+Columns…	Колоне…
+Comb	Чешаљ
+Combo	Комбиновано
+Command Palette	Палета команди
+Comment	Коментар
+Comments	Коментари
+Commit Composition	Потврди састав
+Communication	Комуникација
+Community Links	Везе заједнице
+Company	Компанија
+Compare	Упореди
+Compare needs the desktop app for now	Упоређивање тренутно захтева апликацију за рачунар
+Compare this presentation with a revised copy from Review › Compare.	Упоредите ову презентацију са изменљеном копијом из менија Преглед › Упореди.
+Compared with {name}	Упоређено са {name}
+Compare…	Упореди…
+Comparison	Поређење
+Compass	Компас
+Complementary Color	Комплементарна боја
+Compose Text	Састави текст
+Compound Frame, Black	Сложени оквир, црни
+Compound type	Врста сложене линије
+Compress	Компресуј
+Compress Pictures	Компресуј слике
+Compressed {n} picture(s): {before} KB → {after} KB	Компресовано слика: {n}: {before} KB → {after} KB
+Compression options	Опције компресије
+Connect Shapes	Повежи облике
+Connection Sites	Места за повезивање
+Connector: Curved	Конектор: закривљен
+Connector: Elbow	Конектор: лакат
+Connector: Elbow (one bend)	Конектор: лакат (један прелом)
+Content	Садржај
+Content with Caption	Садржај са натписом
+Continuous Block Process	Континуални блок процес
+Continuous Cycle	Континуални циклус
+Contour	Контура
+Contract	Уговор
+Contrast	Контраст
+Contrast {n}%	Контраст {n}%
+Contrasting	Контрастно
+Convert	Претвори
+Convert to Diagram	Претвори у дијаграм
+Convert to Shapes	Претвори у облике
+Convert to Text	Претвори у текст
+Convex	Конвексно
+Conveyor	Транспортер
+Cool slant	Хладан нагиб
+Copied the path	Путања је копирана
+Copies:	Примерци:
+Copy	Копирај
+Copy path	Копирај путању
+Coral Reef	Корални гребен
+Corner Point	Угаона тачка
+Corner Tabs: Quarter Circles	Угаони табулатори: четвртине кругова
+Corner Tabs: Squares	Угаони табулатори: квадрати
+Corner Tabs: Triangles	Угаони табулатори: троуглови
+Correct TWo INitial CApitals	Исправи ДВа ПОчетна велика слова
+Correct accidental use of cAPS LOCK key	Исправи случајно коришћење тастера CAPS LOCK
+Corrections	Исправке
+Couldn't create a private print preview: {e}	Није могуће направити приватни преглед штампања: {e}
+Couldn't save AutoRecover information: {e}	Није могуће сачувати податке за аутоматски опоравак: {e}
+Couldn't save {name}: {e}	Није могуће сачувати {name}: {e}
+Counterclockwise	У смеру супротном од казаљке на сату
+Cover	Насловна страна
+Create	Направи
+Create Handouts	Направи штампане материјале
+Create New Theme Colors	Направи нове боје теме
+Create New Theme Fonts	Направи нове фонтове теме
+Create PDF	Направи PDF
+Create PDF Document	Направи PDF документ
+Create a PDF Document	Направите PDF документ
+Crescent Moon	Полумесец
+Crisp	Јасно
+Crop	Исеци
+Crop 10% each side	Исеци по 10% са сваке стране
+Crop 20% each side	Исеци по 20% са сваке стране
+Crop to Shape	Исеци у облик
+Cross	Крст
+Crush	Згњечење
+Cube	Коцка
+Currency	Валута
+Curtains	Завесе
+Curve	Крива
+Curve Down	Крива надоле
+Curve Up	Крива нагоре
+Curved Segment	Закривљени сегмент
+Curved Square	Закривљени квадрат
+Custom	Прилагођено
+Custom\nShow	Прилагођени\nприказ
+Custom Path	Прилагођена путања
+Custom Range	Прилагођени опсег
+Custom Show	Прилагођени приказ
+Custom Show 1	Прилагођени приказ 1
+Custom Shows	Прилагођени прикази
+Custom Show…	Прилагођени приказ…
+Custom Slide Show	Прилагођена пројекција слајдова
+Custom character:	Прилагођени знак:
+Custom width	Прилагођена ширина
+Customize Colors…	Прилагоди боје…
+Customize Fonts…	Прилагоди фонтове…
+Customize Quick Access Toolbar	Прилагоди траку за брзи приступ
+Cut	Исеци
+Cutout	Исечак
+Cycle	Циклус
+Cycle Matrix	Матрица циклуса
+Cylinder	Цилиндар
+Dark	Тамна
+Dark\nMode	Тамни\nрежим
+Dark Blue	Тамноплава
+Dark Mode	Тамни режим
+Dark Red	Тамноцрвена
+Dark Style 1	Тамни стил 1
+Dark downward diagonal	Тамна дијагонала надоле
+Dark horizontal	Тамна хоризонтална
+Dark upward diagonal	Тамна дијагонала нагоре
+Dark vertical	Тамна вертикална
+Darken	Затамни
+Darker 10%	Тамније за 10%
+Darker 15%	Тамније за 15%
+Darker 25%	Тамније за 25%
+Darker 35%	Тамније за 35%
+Darker 5%	Тамније за 5%
+Darker 50%	Тамније за 50%
+Darker 75%	Тамније за 75%
+Darker 90%	Тамније за 90%
+Dash	Цртица
+Dash Dot	Црта-тачка
+Dashed downward diagonal	Испрекидана дијагонала надоле
+Dashed horizontal	Испрекидана хоризонтална
+Dashed upward diagonal	Испрекидана дијагонала нагоре
+Dashed vertical	Испрекидана вертикална
+Dashes	Црте
+Date	Датум
+Date &\nTime	Датум и\nвреме
+Date & Time	Датум и време
+Date and Time	Датум и време
+Date and time	Датум и време
+Decagon	Декагон
+Decaying Wave	Опадајући талас
+Decimal Tab	Децимални табулатор
+Decorative Text	Декоративни текст
+Decorative Text style {n}	Декоративни стил текста {n}
+Decrease Font Size	Смањи величину фонта
+Decrease List Level	Смањи ниво листе
+Decrease {label}	Смањи {label}
+Default Printer	Подразумевани штампач
+Default tab stops (in):	Подразумеване позиције табулатора (in):
+Deflate	Издувавање
+Deflate Bottom	Спласни доле
+Deflate Inflate	Спласни надувај
+Deflate Inflate Deflate	Спласни надувај спласни
+Deflate Top	Спласни горе
+Delay	Кашњење
+Delay:	Кашњење:
+Delete	Обриши
+Delete Columns	Обриши колоне
+Delete Comment	Обриши коментар
+Delete Guide	Обриши водилицу
+Delete Layout	Обриши распоред
+Delete Point	Обриши тачку
+Delete Repeated Word	Обриши поновљену реч
+Delete Rows	Обриши редове
+Delete Segment	Обриши сегмент
+Delete Slide	Обриши слајд
+Delete Surrounding Text	Обриши околни текст
+Delete Table	Обриши табелу
+Delete Text	Обриши текст
+Delete cropped areas of pictures	Обриши исечене делове слика
+Demote	Спусти ниво
+Depth	Дубина
+Desaturate	Смањи засићеност
+Deselect	Поништи избор
+Design	Дизајн
+Design\nIdeas	Идеје\nза дизајн
+Design Ideas	Идеје за дизајн
+Diagonal Down Border	Дијагонална ивица надоле
+Diagonal Down Right	Дијагонала надоле удесно
+Diagonal Stripe	Дијагонална пруга
+Diagonal Up Border	Дијагонална ивица нагоре
+Diagonal Up Right	Дијагонала нагоре удесно
+Diagonal brick	Дијагонална цигла
+Diagonal cross	Дијагонални крст
+Diagram	Дијаграм
+Diagram Design	Дизајн дијаграма
+Diagram Styles	Стилови дијаграма
+Diagram items	Ставке дијаграма
+Diagram text	Текст дијаграма
+Diamond	Ромб
+Diamond In	Ромб унутра
+Diamond Out	Ромб напоље
+Diamonds From Bottom	Ромбови одоздо
+Diamonds From Left	Ромбови слева
+Diamonds From Right	Ромбови здесна
+Diamonds From Top	Ромбови одозго
+Dictionary: {name}	Речник: {name}
+Direction	Смер
+Disappear	Нестајање
+Discard Recovered Presentations	Одбаци опорављене презентације
+Display	Приказ
+Display drawing guides on screen	Прикажи водилице за цртање на екрану
+Display grid on screen	Прикажи мрежу на екрану
+Display theme	Тема приказа
+Display theme:	Тема приказа:
+Dissolve	Растварање
+Dissolve In	Растварање унутра
+Dissolve Out	Растварање напоље
+Distance	Растојање
+Distance from ground	Растојање од земље
+Distribute	Расподели
+Distribute Columns	Равномерно размести колоне
+Distribute Horizontally	Распореди равномерно по хоризонтали
+Distribute Rows	Равномерно размести редове
+Distribute Vertically	Распореди равномерно по вертикали
+Distributed	Расподељено
+Division Sign	Знак дељења
+Divot	Удубљење
+Dk edge	Тамна ивица
+Do not Autofit	Не прилагођавај аутоматски
+Do not check spelling or grammar	Не проверавај правопис ни граматику
+Do you want to save the changes you made to {what}?	Да ли желите да сачувате измене направљене у {what}?
+Do you want to save the changes you made to “{name}”?	Желите ли да сачувате измене које сте направили у „{name}“?
+Document	Документ
+Dodecagon	Дванаестоугао
+Don't Save	Не чувај
+Don't show on title slide	Не приказуј на насловном слајду
+Done	Готово
+Donut	Крофна
+Doors	Врата
+Dot	Тачка
+Dotted	Тачкасто
+Dotted diamond	Тачкасти ромб
+Dotted grid	Тачкаста мрежа
+Double	Двострука
+Double Brace	Двострука витичаста заграда
+Double Bracket	Двострука угласта заграда
+Double Frame, Black	Двоструки оквир, црни
+Double Left	Двострука улево
+Double Right	Двострука удесно
+Double Wave	Двоструки талас
+Double Wave 1	Двоструки талас 1
+Doughnut	Крофна
+Down	Надоле
+Download	Преузми
+Download the file	Преузми датотеку
+Downward diagonal	Дијагонала надоле
+Drape	Драперија
+Draw	Цртај
+Draw Table	Нацртај табелу
+Drop Shadow Rectangle	Правоугаоник са падајућом сенком
+Duplicate	Дуплирај
+Duplicate Selected Slides	Дуплирај изабране слајдове
+Duplicate Slide	Дуплирај слајд
+Duration	Трајање
+Duration handle {n}	Ручица трајања {n}
+Duration:	Трајање:
+Dusk	Сумрак
+Dynamic Content	Динамички садржај
+E-mail (96 ppi): minimise document size for sharing	Е-пошта (96 ppi): смањите величину документа за дељење
+Each row is a series	Сваки ред је серија
+Edit	Уреди
+Edit\nData	Уреди\nподатке
+Edit\nShape	Уреди\nоблик
+Edit Alt Text…	Уреди алтернативни текст…
+Edit Data	Уреди податке
+Edit Diagram Text	Уреди текст дијаграма
+Edit Header & Footer	Уреди заглавље и подножје
+Edit Photo Album…	Уреди фото-албум…
+Edit Points	Уреди тачке
+Edit Text	Уреди текст
+Edit the data: first row = series names, first column = categories.	Уредите податке: први ред = називи серија, прва колона = категорије.
+Editing	Уређивање
+Effect\nOptions	Опције\nефекта
+Effect Options	Опције ефекта
+Effects	Ефекти
+Email Address	Адреса е-поште
+Email address:	Адреса е-поште:
+Ember	Жар
+Emphasis	Наглашавање
+End	Крај
+End\nReview	Заврши\nпреглед
+End Review	Заврши преглед
+End Show	Заврши приказ
+End arrow	Стрелица на крају
+End of slide show	Крај пројекције слајдова
+End of slide show, click to exit.	Крај пројекције слајдова, кликните за излаз.
+End size	Величина краја
+End trim (s):	Крај исецања (s):
+English	English
+English (Australia)	Енглески (Аустралија)
+English (Canada)	Енглески (Канада)
+English (United Kingdom)	Енглески (Велика Британија)
+English (United States)	Енглески (САД)
+Enter	Enter
+Enter a scheme name.	Унесите назив шеме.
+Enter a zoom percent	Унесите проценат увећања
+Entrance	Улаз
+Equals	Једнако
+Equation	Једначина
+Equation Shapes	Облици једначина
+Erase	Обриши
+Eraser	Гумица
+Escape	Esc
+Exactly	Тачно
+Exciting	Узбудљива
+Exit	Изађи
+Exit Edit Points	Изађи из уређивања тачака
+Expand	Прошири
+Explosion: 14 Points	Експлозија: 14 тачака
+Explosion: 8 Points	Експлозија: 8 тачака
+Export	Извези
+Export the presentation as:	Извези презентацију као:
+Exported {path}	Извезено: {path}
+Export…	Извези…
+Extra Large (1920 px wide)	Врло велика (ширина 1920 px)
+Eyedropper	Пипета
+Eyedropper: click the slide (Esc cancels)	Пипета: кликните слајд (Esc отказује)
+Facet	Фасета
+Fade	Затамњење
+Fade Down	Затамњење надоле
+Fade Left	Затамњење улево
+Fade Right	Затамњење удесно
+Fade Up	Затамњење нагоре
+Fade in (s):	Појављивање (s):
+Fade out (s):	Нестајање (s):
+Fall Over	Пад
+Ferris Wheel	Ферис точак
+File	Датотека
+File (Alt+F)	Датотека (Alt+F)
+File › {page} needs an open presentation	Датотека › {page} захтева отворену презентацију
+Files	Датотеке
+Fill	Попуна
+Fill & Line	Попуна и линија
+Fill Color	Боја попуне
+Filled Radar	Попуњени радар
+Film Grain	Филмско зрно
+Find	Пронађи
+Find Next	Пронађи следеће
+Find and Replace	Пронађи и замени
+Find what could be hard to read before you share it.	Пронађите шта би могло бити тешко за читање пре дељења.
+Find what:	Пронађи:
+Find whole words only	Само целе речи
+Find…	Пронађи…
+First	Први
+First Column	Прва колона
+First Slide	Први слајд
+First line	Први ред
+First {n} slides	Првих {n} слајдова
+Fit	Прилагоди
+Fit slide to current window	Прилагоди слајд тренутном прозору
+Fit to\nWindow	Прилагоди\nпрозору
+Fit to Window	Прилагоди прозору
+Fit to slide	Прилагоди слајду
+Flag	Застава
+Flash	Блиц
+Flat	Равно
+Flip	Окрени
+Flip Horizontal	Окрени хоризонтално
+Flip Vertical	Окрени вертикално
+Float In	Лебдење унутра
+Float Out	Лебдење напоље
+Flood	Поплава
+Flowchart	Дијаграм тока
+Flowchart: Alternate Process	Дијаграм тока: алтернативни процес
+Flowchart: Card	Дијаграм тока: картица
+Flowchart: Collate	Дијаграм тока: сортирање
+Flowchart: Connector	Дијаграм тока: конектор
+Flowchart: Data	Дијаграм тока: подаци
+Flowchart: Decision	Дијаграм тока: одлука
+Flowchart: Delay	Дијаграм тока: кашњење
+Flowchart: Direct Access Storage	Дијаграм тока: меморија директног приступа
+Flowchart: Display	Дијаграм тока: приказ
+Flowchart: Document	Дијаграм тока: документ
+Flowchart: Extract	Дијаграм тока: издвајање
+Flowchart: Internal Storage	Дијаграм тока: унутрашња меморија
+Flowchart: Magnetic Disk	Дијаграм тока: магнетни диск
+Flowchart: Manual Input	Дијаграм тока: ручни унос
+Flowchart: Manual Operation	Дијаграм тока: ручна операција
+Flowchart: Merge	Дијаграм тока: спајање
+Flowchart: Multidocument	Дијаграм тока: више докумената
+Flowchart: Off-page Connector	Дијаграм тока: конектор ван странице
+Flowchart: Offline Storage	Дијаграм тока: ван мреже меморија
+Flowchart: Or	Дијаграм тока: или
+Flowchart: Predefined Process	Дијаграм тока: предефинисани процес
+Flowchart: Preparation	Дијаграм тока: припрема
+Flowchart: Process	Дијаграм тока: процес
+Flowchart: Punched Tape	Дијаграм тока: перфорисана трака
+Flowchart: Sequential Access Storage	Дијаграм тока: меморија секвенцијалног приступа
+Flowchart: Sort	Дијаграм тока: сортирање
+Flowchart: Stored Data	Дијаграм тока: ускладиштени подаци
+Flowchart: Summing Junction	Дијаграм тока: сабирни чвор
+Flowchart: Terminator	Дијаграм тока: завршетак
+Fly In	Улетање
+Fly Out	Излетање
+Fly Through	Прелетање
+Folded Corner	Савијен угао
+Folder	Фасцикла
+Follow Path	Прати путању
+Follow the layout	Прати распоред
+Followed Hyperlink	Посећена хипервеза
+Font	Фонт
+Font Color	Боја фонта
+Font Size	Величина фонта
+Font name	Назив фонта
+Font size	Величина фонта
+Font size must be a number	Величина фонта мора бити број
+Fonts	Фонтови
+Fonts in Presentation	Фонтови у презентацији
+Font…	Фонт…
+Football	Фудбал
+Footer	Подножје
+Footers	Подножја
+For rectangles and rounded rectangles	За правоугаонике и правоугаонике са заобљеним ивицама
+Foreground	Први план
+Forest	Шума
+Format	Формат
+Format\nBackground	Формат\nпозадине
+Format\nPane	Окно\nформата
+Format Background	Формат позадине
+Format Background…	Формат позадине…
+Format Painter	Копирање формата
+Format Painter (double-click to keep it on)	Kopiraj oblikovanje (dupli klik da ostane uključeno)
+Format Shape	Формат облика
+Format Shape…	Форматирај облик…
+Formatting State	Стање форматирања
+Forward 0.25 seconds	Напред 0,25 секунди
+Fracture	Раскол
+Frame	Оквир
+Frame Slides	Слајдови са оквиром
+Frame shape	Облик оквира
+Framed picture beside the title	Слика са оквиром поред наслова
+Freeform	Слободни облик
+Freeform: Scribble	Слободни облик: шаркање
+Freeform: Shape	Слободни облик: облик
+Freezing	Замрзавање
+French (France)	Француски (Француска)
+Friendly	Пријатељски
+From	Од
+From\nBeginning	Од\nпочетка
+From\nCurrent Slide	Од\nтекућег слајда
+From 	Од
+From Bottom	Одоздо
+From Bottom-Left	Одоздо-лево
+From Bottom-Right	Одоздо-десно
+From Left	Слева
+From Right	Здесна
+From Spreadsheet…	Из табеле…
+From Top	Одозго
+From Top-Left	Одозго-лево
+From Top-Right	Одозго-десно
+From bottom left	Одоздо-лево
+From bottom right	Одоздо-десно
+From center	Из центра
+From slide:	Од слајда:
+From the top-left corner of the slide	Из горњег левог угла слајда
+From top left	Одозго-лево
+From top right	Одозго-десно
+Full	Пун
+Full Page Slides	Слајдови на целој страници
+Full-bleed picture, title on a band	Слика до ивице, наслов на траци
+Funnel	Левак
+GIF encoding failed: {e}	Кодирање GIF-а није успело: {e}
+Gallery	Галерија
+Gazette	Гласник
+Gear	Зупчаник
+Gear: 6 Teeth	Зупчаник: 6 зубаца
+Gear: 9 Teeth	Зупчаник: 9 зубаца
+Geometric	Геометријски
+German (Germany)	Немачки (Немачка)
+Get Text	Преузми текст
+Glitter	Блистање
+Globe	Глобус
+Glow	Сјај
+Glow Edges	Ивице са сјајем
+Go to	Иди на
+Go to Slide	Иди на слајд
+Go to slide {n}	Иди на слајд {n}
+Gradient Range - Accent 1	Опсег градијента - акценат 1
+Gradient Range - Accent 2	Опсег градијента - акценат 2
+Gradient Range - Accent 3	Опсег градијента - акценат 3
+Gradient Range - Accent 4	Опсег градијента - акценат 4
+Gradient Range - Accent 5	Опсег градијента - акценат 5
+Gradient Range - Accent 6	Опсег градијента - акценат 6
+Gradient bar	Трака градијента
+Gradient fill	Преливајућа попуна
+Gradient stop {n}	Тачка прелаза градијента {n}
+Gradient stops	Тачке прелаза градијента
+Gradient…	Градијент…
+Grayscale	Нијансе сиве
+Greek	Грчки
+Green	Зелена
+Grid\nOptions	Опције\nмреже
+Grid Matrix	Мрежна матрица
+Grid Options	Опције мреже
+Grid Options…	Опције мреже…
+Grid and Guides	Мрежа и водилице
+Grid spacing	Размак мреже
+Gridlines	Линије мреже
+Group	Групиши
+Group Objects	Групиши објекте
+Grow & Turn	Увећај и окрени
+Grow/Shrink	Увећај/смањи
+Guides	Водилице
+HD (330 ppi): good quality for high-definition displays	HD (330 ppi): добар квалитет за екране високе резолуције
+Half	Половина
+Half Circle Organization Chart	Полукружни организациони графикон
+Half Frame	Половични оквир
+Hand	Рука
+Handout\nMaster	Мастер\nштампаних материјала
+Handout Master	Мастер штампаних материјала
+Handout Placeholders	Места штампаних материјала
+Handouts (1 slide per page)	Штампани материјали (1 слајд по страни)
+Handouts (2 slides per page)	Штампани материјали (2 слајда по страни)
+Handouts (3 slides per page)	Штампани материјали (3 слајда по страни)
+Handouts (4 slides per page)	Штампани материјали (4 слајда по страни)
+Handouts (6 slides per page)	Штампани материјали (6 слајдова по страни)
+Handouts (9 slides per page)	Штампани материјали (9 слајдова по страни)
+Hanging	Висећи
+Harbor	Лука
+Hard edge	Оштра ивица
+Hard-to-read text contrast (	Контраст текста тешког за читање (
+Hard-to-read text contrast ({ratio}:1)	Контраст текста тешког за читање ({ratio}:1)
+Harsh	Оштро
+Header	Заглавље
+Header &\nFooter	Zaglavlje i\npodnožje
+Header Row	Ред заглавља
+Header and Footer	Заглавље и подножје
+Header and Footer…	Заглавље и подножје…
+Heading and body fonts for this presentation.	Фонтови наслова и основног текста за ову презентацију.
+Heading font	Фонт наслова
+Heading sample  {font}	Узорак наслова  {font}
+Heading:	Наслов:
+Heart	Срце
+Heartbeat	Откуцај срца
+Heavy	Тешка
+Height	Висина
+Height (in):	Висина (in):
+Height ({abbr}):	Висина ({abbr}):
+Height:	Висина:
+Help	Помоћ
+Heptagon	Седмоугао
+Hexagon	Шестоугао
+Hexagons From Bottom	Шестоуглови одоздо
+Hexagons From Left	Шестоуглови слева
+Hexagons From Right	Шестоуглови здесна
+Hexagons From Top	Шестоуглови одозго
+Hidden	Сакривено
+Hidden slides	Сакривени слајдови
+Hide	Сакриј
+Hide\nSlide	Сакриј\nслајд
+Hide All	Сакриј све
+Hide Background Graphics	Сакриј графику позадине
+Hide During Show	Сакриј током приказа
+Hide Slide	Сакриј слајд
+Hide background graphics	Сакриј графику позадине
+Hierarchy	Хијерархија
+High	Високо
+Highlight click	Истицање клика
+Highlighter	Маркер
+Histogram	Хистограм
+Home	Почетна
+Honeycomb	Саће
+Horizontal (in):	Хоризонтално (in):
+Horizontal Bullet List	Хоризонтална листа са ознакама
+Horizontal Figure 8	Хоризонтална осмица
+Horizontal Hierarchy	Хоризонтална хијерархија
+Horizontal In	Хоризонтално унутра
+Horizontal Out	Хоризонтално напоље
+Horizontal Picture List	Хоризонтална листа слика
+Horizontal brick	Хоризонтална цигла
+Hourglass	Пешчани сат
+How would you describe this object and its context to someone who is blind or has low vision?	Како бисте описали овај објекат и његов контекст некоме ко је слеп или слабовид?
+Humanist	Хуманистички
+Hyperlink	Хипервеза
+Hyperlink to:	Хипервеза на:
+Icon Gallery	Галерија икона
+Icons	Иконе
+Idea	Идеја
+Ignore All	Занемари све
+In	Унутра
+In with Bounce	Унутра са одскакањем
+Inches	Инчи
+Include hidden slides	Укључи сакривене слајдове
+Includes work by other open-source authors (see NOTICE).	Укључује радове других аутора отвореног кода (видети NOTICE).
+Increase Font Size	Повећај величину фонта
+Increase List Level	Повећај ниво листе
+Increase {label}	Повећај {label}
+Indent after text must be a number of inches	Увлачење после текста мора бити број инча
+Indent before text must be a number of inches	Увлачење пре текста мора бити број инча
+Indentation	Увлачење
+Inflate	Надувавање
+Inflate Bottom	Надувај доле
+Inflate Top	Надувај горе
+Info	Подаци
+Ink to\nMath	Рукопис у\nформулу
+Ink to\nShape	Мастило у\nоблик
+Ink to\nText	Мастило у\nтекст
+Ink to Math (coming soon)	Мастило у математику (ускоро)
+Ink to Shape	Рукопис у облик
+Ink to Shape: turn drawn lines, rectangles, ovals and triangles into shapes	Мастило у облик: претвара нацртане линије, правоугаонике, овале и троуглове у облике
+Ink to Text (coming soon)	Мастило у текст (ускоро)
+Inner	Унутрашња
+Inner shadow	Унутрашња сенка
+Insert	Уметни
+Insert\nAbove	Уметни\nизнад
+Insert\nBelow	Уметни\nиспод
+Insert\nLayout	Уметни\nраспоред
+Insert\nLeft	Уметни\nлево
+Insert\nPlaceholder	Уметни\nместо за садржај
+Insert\nRight	Уметни\nдесно
+Insert Above	Уметни изнад
+Insert Below	Уметни испод
+Insert Hyperlink	Уметни хипервезу
+Insert Layout	Уметни распоред
+Insert Left	Уметни лево
+Insert Picture	Уметни слику
+Insert Picture in Diagram	Уметни слику у дијаграм
+Insert Picture in Diagram…	Уметни слику у дијаграм…
+Insert Placeholder	Уметни место за садржај
+Insert Right	Уметни десно
+Insert Synonym	Уметни синоним
+Insert Table	Уметни табелу
+Insert Table…	Уметни табелу…
+Insert picture from file…	Уметни слику из датотеке…
+Insert slides from {name} after the current slide:	Уметни слајдове из {name} после текућег слајда:
+Inserted {n} slides	Уметнуто слајдова: {n}
+Insert…	Уметни…
+Inset	Увлачење
+Inside Borders	Унутрашње ивице
+Inside Horizontal Border	Унутрашња хоризонтална ивица
+Inside Vertical Border	Унутрашња вертикална ивица
+Inspect Shape	Провери облик
+Inspect Slide	Провери слајд
+Inspect Slide Actions	Провери радње слајда
+Intense Effect	Јак ефекат
+Interface language	Језик интерфејса
+Interface language:	Језик интерфејса:
+Interface size	Величина интерфејса
+Interface size:	Величина интерфејса:
+Inverted Chevron	Обрнути шеврон
+Inverted Pyramid	Обрнута пирамида
+Inverted Triangle	Обрнути троугао
+Isometric bottom down	Изометријски доле надоле
+Isometric bottom up	Изометријски доле нагоре
+Isometric left down	Изометријски лево надоле
+Isometric left up	Изометријски лево нагоре
+Isometric right down	Изометријски десно надоле
+Isometric right up	Изометријски десно нагоре
+Isometric top down	Изометријски горе надоле
+Isometric top up	Изометријски горе нагоре
+Isosceles Triangle	Једнакокраки троугао
+It was opened as a repaired copy; save it under a new name to keep the original file.	Документ је отворен као поправљена копија; сачувајте га под новим именом да бисте задржали оригиналну датотеку.
+Italian (Italy)	Италијански (Италија)
+Italic	Курзив
+JPEG image (current slide)	JPEG слика (текући слајд)
+Japanese	Јапански
+Join type	Врста спајања
+Justify	Обострано
+Justify low	Обострано ниско
+Keep Mouse Cursor Visible	Задржи видљивост показивача миша
+Keep Source Formatting	Задржи изворно форматирање
+Keep Text Only	Задржи само текст
+Keep mouse cursor visible	Задржи видљивост показивача миша
+Keep source formatting	Задржи изворно форматирање
+Keeps the layout, fonts and pictures	Задржава распоред, фонтове и слике
+Key	Кључ
+Keyboard Shortcuts	Prečice na tastaturi
+Keyboard shortcuts	Пречице на тастатури
+L-Shape	L-облик
+Landscape	Пејзаж
+Landscape Orientation	Хоризонтална оријентација
+Language	Језик
+Language for All Text	Језик за сав текст
+Language:	Језик:
+Large	Велика
+Large (1280 px wide)	Велика (ширина 1280 px)
+Large checkerboard	Велика шаховска табла
+Large confetti	Велики конфети
+Large grid	Велика мрежа
+Last	Последње
+Last Column	Задња колона
+Last Slide	Последњи слајд
+Last Slide Viewed	Последњи приказани слајд
+Layout	Распоред
+Layout Placeholders	Места за садржај распореда
+Layouts	Распореди
+Learn\nMore	Сазнајте\nвише
+Leave the slide background out: only what is on the slide is drawn	Изостави позадину слајда: црта се само оно што је на слајду
+Ledger Paper (11x17 in)	Папир Ledger (11x17 in)
+Left	Лево
+Left Border	Лева ивица
+Left Brace	Лева витичаста заграда
+Left Bracket	Лева угласта заграда
+Left Down	Лево надоле
+Left Tab	Леви табулатор
+Left Up	Лево нагоре
+Legacy wireframe	Наслеђена жичана мрежа
+Less Brightness	Мања осветљеност
+Less Contrast	Мањи контраст
+Letter	Letter
+Letter (8.5 × 11 in)	Letter (8,5 × 11 in)
+Letter Paper (8.5x11 in)	Папир Letter (8,5x11 in)
+Licence: MIT OR Apache-2.0	Лиценца: MIT OR Apache-2.0
+Lift	Подизање
+Light	Светла
+Light Blue	Светлоплава
+Light Green	Светлозелена
+Light Style 1	Светли стил 1
+Light Style 2	Светли стил 2
+Light downward diagonal	Светла дијагонала надоле
+Light horizontal	Светла хоризонтална
+Light upward diagonal	Светла дијагонала нагоре
+Light vertical	Светла вертикална
+Lighten	Посветли
+Lighter 10%	Светлије за 10%
+Lighter 15%	Светлије за 15%
+Lighter 25%	Светлије за 25%
+Lighter 35%	Светлије за 35%
+Lighter 40%	Светлије за 40%
+Lighter 5%	Светлије за 5%
+Lighter 50%	Светлије за 50%
+Lighter 60%	Светлије за 60%
+Lighter 75%	Светлије за 75%
+Lighter 80%	Светлије за 80%
+Lighter 90%	Светлије за 90%
+Lighting	Осветљење
+Lightning Bolt	Муња
+Line	Линија
+Line Color	Боја линије
+Line Drawing	Цртеж линијама
+Line Spacing	Проређеност
+Line Spacing Options…	Опције проређености…
+Line spacing	Проређеност
+Line spacing must be a number	Размак између редова мора бити број
+Line with Markers	Linija sa oznakama
+Line: Rising	Линија: узлазна
+Linear	Линеарна
+Linear Venn	Линеарни Венов
+Lines	Линије
+Link	Веза
+Link…	Веза…
+List	Листа
+List Commands	Команде листе
+List Printers	Листа штампача
+List Slides to Reuse	Листа слајдова за поновну употребу
+Location	Локација
+Lock	Закључај
+Lock aspect ratio	Закључај однос ширине и висине
+Long Dash	Дугачка црта
+Long Dash Dot	Дугачка црта-тачка
+Look up	Потражи
+Looking for printers…	Тражење штампача…
+Loop Until Next Sound	Понављај до следећег звука
+Loop continuously until 'Esc'	Понављај непрекидно док се не притисне „Esc“
+Loop de Loop	Петља
+Loop forever	Понављај заувек
+Loop until Stopped	Понављај до заустављања
+Loops	Петље
+Loose	Опуштено
+Low	Ниско
+Lámina can't export “{format}”	Lámina не може да извезе „{format}“
+Lámina can't find “{text}”.	Lámina не може да пронађе „{text}“.
+Lámina prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	Lámina штампа преко PDF-а: преузима се, спреман за штампу из прегледача или PDF читача.
+Lámina prints through a PDF: it opens in your PDF viewer, where you choose the printer.	Lámina штампа преко PDF-а: отвара се у PDF читачу, где бирате штампач.
+Mail	Пошта
+Main menu	Главни мени
+Map	Мапа
+Margins (pt)	Маргине (pt)
+Mark all text in the presentation as:	Означи сав текст у презентацији као:
+Mark as decorative	Означи као декоративно
+Mark selected text as:	Означи изабрани текст као:
+Marks	Ознаке
+Match case	Подударање великих и малих слова
+Match {n} of {total} on slide {slide}{where_}.	Подударање {n} од {total} на слајду {slide}{where_}.
+Math	Математика
+Matrix	Матрица
+Matte	Мат
+Maximize	Увећај
+Maximize content (else ensure fit)	Увећај садржај (иначе обезбеди прилагођавање)
+Meadow	Ливада
+Measurement units	Јединице мере
+Measurement units:	Јединице мере:
+Media	Медији
+Media Info	Подаци о медијима
+Media control	Контрола медија
+Media position	Положај медија
+Medium	Средња
+Medium (960 px wide)	Средња (ширина 960 px)
+Medium Style 2	Средњи стил 2
+Medium Style 4	Средњи стил 4
+Megaphone	Мегафон
+Mention	Помињање
+Merge\nCells	Споји\nћелије
+Merge\nShapes	Споји\nоблике
+Merge Cells	Споји ћелије
+Merge Shapes	Споји облике
+Message	Порука
+Metal Frame	Метални оквир
+Metal Oval	Метални овал
+Metal Rounded Rectangle	Метални правоугаоник са заобљеним ивицама
+Middle	Средина
+Minimize	Умањи
+Minus	Минус
+Minus Sign	Знак минус
+Mirror	Огледало
+Mirror type	Врста огледала
+Missing alternative text	Недостаје алтернативни текст
+Missing slide title	Недостаје наслов слајда
+Miter	Оштар спој
+Moderate Frame, Black	Умерен оквир, црни
+Moderate Frame, White	Умерен оквир, бели
+Month names are listed for English, Spanish, French, German, Italian and Portuguese. Other languages list the numeric date and 24-hour time.	Називи месеци су наведени за енглески, шпански, француски, немачки, италијански и португалски. Остали језици приказују бројчани датум и 24-часовно време.
+Moon	Месец
+More Brightness	Већа осветљеност
+More Colors… #	Још боја… #
+More Columns…	Још колона…
+More Contrast	Већи контраст
+More Picture Styles	Још стилова слике
+More presentations	Још презентација
+More themes and templates	Још тема и шаблона
+Morning	Јутро
+Morph	Морф
+Mosaic	Мозаик
+Motion	Кретање
+Motion Paths	Путање кретања
+Mouse Click	Клик мишем
+Mouse Over	Прелазак мишем
+Move	Премести
+Move Down	Премести надоле
+Move Guide	Премести водилицу
+Move Handle	Ручица за премештање
+Move Insertion Point	Премести тачку уметања
+Move Point	Премести тачку
+Move Section	Премести одељак
+Move Section Down	Премести одељак надоле
+Move Section Up	Премести одељак нагоре
+Move Slide	Премести слајд
+Move Up	Премести нагоре
+Multidirectional Cycle	Вишесмерни циклус
+Multiple	Више
+Multiplication Sign	Знак множења
+Music	Музика
+Mute	Искључи звук
+Name	Назив
+Name and Title Organization Chart	Организациони графикон са именом и функцијом
+Name:	Назив:
+Narrow	Уска
+Narrow horizontal	Уска хоризонтална
+Narrow vertical	Уска вертикална
+Nested Target	Угњеждена мета
+Neutral	Неутрално
+Neutron	Неутрон
+New	Ново
+New\nComment	Нови\nкоментар
+New\nSlide	Нови\nслајд
+New\nWindow	Нови\nпрозор
+New Comment	Нови коментар
+New Photo Album…	Нови фото-албум…
+New Presentation	Нова презентација
+New Slide	Нови слајд
+New Slide (⇧⌘N)	Нови слајд (⇧⌘N)
+New Text Box	Нови текстни оквир
+New Window	Нови прозор
+New Window needs a slide	Новом прозору је потребан слајд
+New Window needs an open presentation	Новом прозору је потребна отворена презентација
+New show name:	Назив новог приказа:
+Next	Следеће
+Next Comment	Следећи коментар
+Next Page	Следећа страница
+Next Slide	Следећи слајд
+Next Window	Следећи прозор
+Next ▶	Следеће ▶
+No Border	Без ивице
+No Color	Без боје
+No Fill	Без попуне
+No Glow	Без сјаја
+No Outline	Без контуре
+No Recolor	Без поновног бојења
+No Reflection	Без одраза
+No Shadow	Без сенке
+No Soft Edges	Без меких ивица
+No Style, No Grid	Без стила, без мреже
+No Style, Table Grid	Без стила, мрежа табеле
+No Transform	Без трансформације
+No accessibility issues found. People with disabilities should not have difficulty reading this document.	Нису пронађени проблеми са приступачношћу. Особе са инвалидитетом не би требало да имају потешкоће при читању овог документа.
+No comments.	Нема коментара.
+No differences left.	Нема више разлика.
+No fill	Без попуне
+No glow	Без сјаја
+No icons match.	Ниједна икона не одговара.
+No line	Без линије
+No notes.	Нема белешки.
+No pictures yet	Још нема слика
+No presentation is open.	Ниједна презентација није отворена.
+No printer found: Lámina prints through a PDF, which opens in your PDF viewer.	Штампач није пронађен: Lámina штампа преко PDF-а, који се отвара у PDF читачу.
+No recent presentations match “{query}”.	Ниједна скорашња презентација не одговара „{query}“.
+No shadow	Без сенке
+No slides.	Нема слајдова.
+No soft edges	Без меких ивица
+No sound: {err}	Нема звука: {err}
+No synonyms for "{word}".	Нема синонима за „{word}“.
+No themes or templates match “{query}”.	Ниједна тема или шаблон не одговара „{query}“.
+No {lang} dictionary is installed, so only common misspellings are found. Put a Hunspell .aff/.dic pair in {folder}.	Речник за {lang} није инсталиран, па се проналазе само уобичајене грешке у куцању. Ставите пар Hunspell .aff/.dic у {folder}.
+Nocturne	Ноктурно
+None	Ниједан
+Not Equal	Није једнако
+Not a copy of this presentation: slides are matched by position.	Није копија ове презентације: слајдови се упаривају по положају.
+Not saved yet	Још није сачувано
+Notes	Белешке
+Notes\nMaster	Мастер\nбелешки
+Notes\nPage	Страница\nбелешки
+Notes Master	Мастер белешки
+Notes Page	Страница белешки
+Notes Pages	Странице белешки
+Notes Placeholders	Места за белешке
+Nothing to print: every slide in the range is hidden.	Нема ничега за штампање: сви слајдови у опсегу су сакривени.
+Nudge	Помери
+Number must be a whole number from 1 to 16	Број мора бити цео број од 1 до 16
+Number of columns:	Број колона:
+Number of rows:	Број редова:
+Number:	Број:
+Numbered	Нумерисано
+Numbering	Нумерација
+OK	OK
+Object Color	Боја објекта
+Objects	Објекти
+Oblique bottom left	Косо доле лево
+Oblique bottom right	Косо доле десно
+Oblique top left	Косо горе лево
+Oblique top right	Косо горе десно
+Ocean	Океан
+Octagon	Осмоугао
+Office Compatible	Компатибилно са Office-ом
+Offset X	Померај X
+Offset Y	Померај Y
+Offset bottom	Померај доле
+Offset left	Померај лево
+Offset of duplicates and pasted objects	Померај дупликата и налепљених објеката
+Offset right	Померај десно
+Offset top	Померај горе
+On Click	По клику
+On Click of {name}	По клику на {name}
+On Click of… (none)	По клику на… (нема)
+On Mouse Click	По клику мишем
+On-screen Show (16:10)	Приказ на екрану (16:10)
+Open	Отвори
+Open Arrow	Отворена стрелица
+Open Data	Отвори податке
+Open Dialog	Отвори дијалог
+Open Path	Отворена путања
+Open Recovered Presentations	Отвори опорављене презентације
+Open a presentation from a folder (Ctrl+O)	Отвори презентацију из фасцикле (Ctrl+O)
+Open another window on this presentation	Отвори још један прозор ове презентације
+Open as PDF Instead	Отвори уместо тога као PDF
+Open file location	Отвори локацију датотеке
+Opened the presentation as a PDF to print	Презентација је отворена као PDF за штампање
+Opening {name}…	Отварање: {name}…
+Opens in PowerPoint and other presentation apps	Отвара се у PowerPoint-у и другим апликацијама за презентације
+Opens on any device with a PDF viewer	Отвара се на сваком уређају са PDF читачем
+Open…	Отвори…
+Options	Опције
+Orange	Наранџаста
+Orbit	Орбита
+Order Objects	Редослед објеката
+Ordinals (1st) with superscript	Редни бројеви (1.) са експонентом
+Organization Chart	Организациони графикон
+Orientation	Оријентација
+Orientation:	Оријентација:
+Origami	Оригами
+Orthographic front	Ортографски спреда
+Other Sound…	Други звук…
+Out	Напоље
+Out with Bounce	Напоље са одскакањем
+Outer	Спољашња
+Outer shadow	Спољна сенка
+Outline	Контура
+Outline\nView	Приказ\nструктуре
+Outline (*.txt)	Структура (*.txt)
+Outline (.txt)	Структура (.txt)
+Outline View	Приказ структуре
+Outline/RTF (*.rtf)	Структура/RTF (*.rtf)
+Outline/RTF (.rtf)	Структура/RTF (.rtf)
+Outlined diamond	Ромб са контуром
+Outside Borders	Спољашње ивице
+Oval	Овал
+Oval ends	Овални крајеви
+Overhead	Изнад
+PDF document (.pdf)	PDF документ (.pdf)
+PNG images (all slides)	PNG слике (сви слајдови)
+PNG images (current slide)	PNG слике (текући слајд)
+Page Curl	Савијање странице
+Page Number	Број стране
+Page Setup…	Подешавање странице…
+PageDown	PgDn
+PageUp	PgUp
+Pan	Померање
+Pane	Окно
+Paper	Папир
+Paper size	Величина папира
+Paragraph	Пасус
+Paragraph…	Пасус…
+Parallelogram	Паралелограм
+Part of Nodalia	Deo Nodalia
+Part of Nodalia. Open source under MIT OR Apache-2.0.	Део Nodalia. Отвореног кода под лиценцом MIT OR Apache-2.0.
+Partial Circle	Делимични круг
+Particles In	Честице унутра
+Particles Out	Честице напоље
+Pass pictures to insert.photoAlbum	Проследите слике за insert.photoAlbum
+Paste	Налепи
+Paste (⌘V)	Налепи (⌘V)
+Paste Formatting	Налепи форматирање
+Paste Special	Специјално лепљење
+Paste Special…	Посебно налепи…
+Paste and Match Formatting	Налепи и прилагоди форматирање
+Paste or type an outline. Unindented lines become slide titles; tab-indented lines become bullets.	Налепите или откуцајте структуру. Редови без увлачења постају наслови слајдова; редови увучени табулатором постају ознаке.
+Path	Путања
+Pattern	Шара
+Pattern fill	Попуна шаблоном
+Pause	Паузирај
+Pause animated GIF	Паузирај анимирани GIF
+Peanut	Кикирики
+Peek In	Вирење унутра
+Peek Out	Вирење напоље
+Peel Off	Одлепљивање
+Pen	Перо
+Pen Color	Боја оловке
+Pen Style	Стил оловке
+Pen Weight	Дебљина оловке
+Pencil	Оловка
+Pencil Grayscale	Оловка у нијансама сиве
+Pentagon	Петоугао
+People	Људи
+Percent:	Проценат:
+Perspective	Перспектива
+Perspective Shadow, White	Перспективна сенка, бела
+Perspective above	Перспектива одозго
+Perspective above left facing	Перспектива одозго, окренуто лево
+Perspective above right facing	Перспектива одозго, окренуто десно
+Perspective below	Перспектива одоздо
+Perspective contrasting left facing	Контрастна перспектива, окренуто лево
+Perspective contrasting right facing	Контрастна перспектива, окренуто десно
+Perspective front	Перспектива спреда
+Perspective heroic extreme left facing	Херојска перспектива, крајње лево
+Perspective heroic extreme right facing	Херојска перспектива, крајње десно
+Perspective heroic left facing	Херојска перспектива, окренуто лево
+Perspective heroic right facing	Херојска перспектива, окренуто десно
+Perspective left	Перспектива лево
+Perspective relaxed	Опуштена перспектива
+Perspective relaxed moderately	Умерено опуштена перспектива
+Perspective right	Перспектива десно
+Perspective shadow	Перспективна сенка
+Phone	Телефон
+Photo\nAlbum	Фото-\nалбум
+Photo Album	Фото-албум
+Photo Album options	Опције фото-албума
+Photo Album…	Фото-албум…
+Photocopy	Фотокопија
+Pick a design for this slide. Ideas are generated on your device.	Изаберите дизајн за овај слајд. Идеје се генеришу на вашем уређају.
+Pick a graphic; type one item per line.	Изаберите графику; укуцајте по једну ставку у реду.
+Picture	Слика
+Picture (PNG)	Слика (PNG)
+Picture Accent Process	Процес са сликама и акцентом
+Picture Border	Ивица слике
+Picture Caption List	Листа слика са натписима
+Picture Format	Формат слике
+Picture Style Gallery	Галерија стилова слике
+Picture Styles	Стилови слике
+Picture from File…	Слика из датотеке…
+Picture layout	Распоред са сликом
+Picture left, text right	Слика лево, текст десно
+Picture or texture fill	Попуна сликом или текстуром
+Picture right, text left	Слика десно, текст лево
+Picture source	Извор слике
+Picture with Caption	Слика са натписом
+Pictures	Слике
+Pictures are already at or below that resolution	Слике су већ на тој резолуцији или нижој
+Pictures in album	Слике у албуму
+Pie	Кружни
+Pie chart	Кружни графикон
+Pin	Закачи
+Pixels	Пиксели
+Placeholder colour	Боја места за садржај
+Places	Места
+Plaid	Каре
+Plain	Једноставно
+Plan\nBuild\nLaunch	Планирај\nГради\nПокрени
+Plaque	Плоча
+Plastic	Пластика
+Play	Пусти
+Play Across Slides	Пусти преко слајдова
+Play Full Screen	Пусти преко целог екрана
+Play Narrations	Пусти нарације
+Play animated GIF	Пусти анимирани GIF
+Play from\nCurrent Slide	Пусти од\nтекућег слајда
+Play from\nStart	Пусти од\nпочетка
+Play from Current Slide	Пусти од текућег слајда
+Play from Start	Пусти од почетка
+Play or pause media	Пусти или паузирај медије
+Play the shape's media	Пусти медије облика
+Play this slide's animations on the canvas	Пусти анимације овог слајда на платну
+Play this slide's transition	Пусти прелаз овог слајда
+Play/Pause	Пусти/паузирај
+Play/Pause GIF	Пусти/паузирај GIF
+Playback	Репродукција
+Plus	Плус
+Plus In	Плус унутра
+Plus Out	Плус напоље
+Plus Sign	Знак плус
+Point Type	Врста тачке
+Points	Тачке
+Polished	Углађено
+Portrait	Портрет
+Portrait (9:16)	Портрет (9:16)
+Portrait Orientation	Усправна оријентација
+Portuguese (Brazil)	Португалски (Бразил)
+Position	Положај
+Position Objects	Постави објекте
+Position and Size	Положај и величина
+Post	Пост
+Poster Frame	Кадар постера
+Powder	Прах
+PowerPoint Presentation (*.pptx)	PowerPoint презентација (*.pptx)
+PowerPoint Presentation (.pptx)	PowerPoint презентација (.pptx)
+Preferences	Поставке
+Preferences…	Подешавања…
+Present	Прикажи
+Presentation	Презентација
+Presentations	Презентације
+Presentations and slide shows, in pure Rust.	Презентације и пројекције слајдова, у чистом Rust-у.
+Presentations you open show up here. Use Open to browse for one.	Презентације које отворите појавиће се овде. Користите Отвори да бисте прегледали.
+Presented by a speaker (full screen)	Презентовано од стране говорника (преко целог екрана)
+Presenter	Говорник
+Presenter\nView	Приказ\nговорника
+Presenter View	Приказ говорника
+Preserve	Задржи
+Preset gradients	Унапред задати преливи
+Presets	Унапред подешено
+Prestige	Престиж
+Preview	Преглед
+Preview Animations	Прегледај анимације
+Previewing animations	Преглед анимација
+Previous	Претходно
+Previous Comment	Претходни коментар
+Previous Page	Претходна страница
+Previous Slide	Претходни слајд
+Print	Штампај
+Print (220 ppi): excellent quality on most printers and screens	Штампање (220 ppi): одлични квалитет на већини штампача и екрана
+Print All Slides	Штампај све слајдове
+Print Current Slide	Штампај текући слајд
+Print Hidden Slides	Штампај сакривене слајдове
+Print layout	Распоред штампе
+Print layout:	Распоред штампе:
+Print on Both Sides (long edge)	Штампај с обе стране (дуга ивица)
+Print on Both Sides (short edge)	Штампај с обе стране (кратка ивица)
+Print on One Side	Штампај са једне стране
+Print range	Опсег штампања
+Print them for your audience	Одштампајте их за публику
+Print to Printer	Штампај на штампач
+Printer	Штампач
+Printer's Own Setting	Сопствена подешавања штампача
+Print…	Штампај…
+Process	Процес
+Product Information	Informacije o proizvodu
+Program:	Програм:
+Promote	Повиси ниво
+Proofing	Провера писања
+Properties	Својства
+Pulse	Пулс
+Punctuation	Интерпункција
+Purple	Љубичаста
+Push	Гурање
+Put a picture in the selected node's picture placeholder	Ставите слику у место за слику изабраног чвора
+Pyramid	Пирамида
+Quarter Wedge	Четвртина клина
+Quick\nStyles	Брзи\nстилови
+Quick Access Toolbar	Трака за брзи приступ
+Quick Styles	Брзи стилови
+Quit	Изађи
+Radar	Радар
+Random	Насумично
+Random Bars	Насумичне траке
+Range, such as A1:D9 (optional):	Опсег, на пример A1:D9 (необавезно):
+Reading\nView	Приказ\nчитања
+Reading View	Приказ читања
+Reading the file: {n} s	Читам датотеку: {n} с
+Recent	Недавно
+Recolor	Поново обој
+Recolor Gallery	Галерија поновног бојења
+Record	Сними
+Recording narration needs audio capture (coming soon)	Снимање нарације захтева снимање звука (ускоро)
+Recover Unsaved Presentations	Опорави несачуване презентације
+Recovered Presentations	Опорављене презентације
+Rectangle	Правоугаоник
+Rectangle: Diagonal Corners Rounded	Правоугаоник: заобљени дијагонални углови
+Rectangle: Diagonal Corners Snipped	Правоугаоник: засечени дијагонални углови
+Rectangle: Rounded Corners	Правоугаоник: заобљени углови
+Rectangle: Single Corner Rounded	Правоугаоник: један заобљени угао
+Rectangle: Single Corner Snipped	Правоугаоник: један засечени угао
+Rectangle: Top Corners One Rounded and One Snipped	Правоугаоник: горњи углови, један заобљен, један засечен
+Rectangle: Top Corners Rounded	Правоугаоник: горњи заобљени углови
+Rectangle: Top Corners Snipped	Правоугаоник: горњи засечени углови
+Rectangles	Правоугаоници
+Red	Црвена
+Red Pen	Црвена оловка
+Redo	Понови
+Reflected Bevel, White	Одражено скошење, бело
+Reflected Rounded Rectangle	Одражени правоугаоник са заобљеним угловима
+Reflection	Одраз
+Refresh	Освежи
+Regroup	Поново групиши
+Regular	Обично
+Regular Pentagon	Правилни петоугао
+Rehearse\nTimings	Пробај\nвреме
+Reject	Одбиј
+Reject All ({n})	Одбиј све ({n})
+Reject Revision	Одбиј измену
+Relationship	Однос
+Relaxed inset	Опуштено увлачење
+Remove	Уклони
+Remove\nBackground	Уклони\nпозадину
+Remove All Animations	Уклони све анимације
+Remove All Sections	Уклони све одељке
+Remove Animation	Уклони анимацију
+Remove Background	Уклони позадину
+Remove Less (tighter)	Уклони мање (ужи)
+Remove More (looser)	Уклони више (лабавији)
+Remove Section	Уклони одељак
+Remove Section & Slides	Уклони одељак и слајдове
+Remove Shape	Уклони облик
+Remove bullets and numbering	Уклони ознаке и нумерацију
+Remove from Quick Access Toolbar	Уклони са траке са алаткама за брзи приступ
+Remove from Recent	Уклони из скорашњих
+Remove stop	Уклони тачку прелаза
+Remove the picture style	Уклони стил слике
+Rename	Преименуј
+Rename Layout	Преименуј распоред
+Rename Section	Преименуј одељак
+Rename Section…	Преименуј одељак…
+Rename Slide	Преименуј слајд
+Render Slide	Изради слајд
+Reopen	Поново отвори
+Reorder Animation	Промени редослед анимације
+Reorder Objects	Промени редослед објеката
+Repeated word	Поновљена реч
+Replace	Замени
+Replace All	Замени све
+Replace Font	Замени фонт
+Replace Fonts	Замени фонтове
+Replace Fonts…	Замени фонтове…
+Replace fractions (1/2) with fraction characters (½)	Замени разломке (1/2) знаковима за разломке (½)
+Replace straight quotes with smart quotes	Замени праве наводнике паметним наводницима
+Replace text as you type	Замени текст док куцаш
+Replace with:	Замени са:
+Replace:	Замени:
+Replaced {n} occurrence(s).	Замењено је {n} појава.
+Replaced “{from}” with “{to}”.	„{from}“ је замењено са „{to}“.
+Replace…	Замени…
+Reply	Одговори
+Reply…	Одговори…
+Report a problem or suggest an idea	Пријави проблем или предложи идеју
+Rescan Installed Fonts	Поново скенирај инсталиране фонтове
+Reset	Поништи
+Reset 3-D	Поништи 3-D
+Reset Background	Поништи позадину
+Reset Crop	Поништи исецање
+Reset Effects	Поништи ефекте
+Reset Picture	Ресетуј слику
+Reset Slide	Поништи слајд
+Reset Slide Background	Поништи позадину слајда
+Reset Style	Поништи стил
+Reset to Defaults	Врати на подразумеване
+Resize shape to fit text	Промени величину облика према тексту
+Resolution	Резолуција
+Resolve	Реши
+Resolve Thread	Реши нит
+Restore	Врати
+Resume	Настави
+Reuse Slides	Поново употреби слајдове
+Reuse Slides (Keep Source Formatting)…	Поново употреби слајдове (задржи изворно форматирање)…
+Reuse Slides needs the desktop app	Поновна употреба слајдова захтева апликацију за рачунар
+Reuse Slides…	Поново употреби слајдове…
+Reveal	Откриј
+Revert	Врати
+Review	Преглед
+Revisions	Измене
+Rewind after Playing	Превиј после пуштања
+Ribbon Tab	Картица траке
+Ribbon: Curved and Tilted Down	Трака: закривљена и нагнута надоле
+Ribbon: Curved and Tilted Up	Трака: закривљена и нагнута нагоре
+Ribbon: Left-Right Fold	Трака: савијена лево-десно
+Ribbon: Tilted Down	Трака: нагнута надоле
+Ribbon: Tilted Up	Трака: нагнута нагоре
+Riblet	Ребро
+Right	Десно
+Right Border	Десна ивица
+Right Brace	Десна витичаста заграда
+Right Bracket	Десна угласта заграда
+Right Down	Десно надоле
+Right Tab	Десни табулатор
+Right Triangle	Правоугли троугао
+Right Up	Десно нагоре
+Right-click any ribbon button to add it.	Десним кликом на било које дугме траке додајте га.
+Right-to-Left Text Direction	Смер текста са десна на лево
+Ring Inside	Прстен унутра
+Ring Outside	Прстен напоље
+Ripple	Таласање
+Rise Up	Подизање нагоре
+Rotate	Ротирај
+Rotate Left	Ротирај улево
+Rotate Left 90°	Ротирај улево за 90°
+Rotate Right	Ротирај удесно
+Rotate Right 90°	Ротирај удесно за 90°
+Rotate all text 270°	Ротирај сав текст за 270°
+Rotate all text 90°	Ротирај сав текст за 90°
+Rotate with shape	Ротирај са обликом
+Rotated, White	Ротирано, бело
+Rotation	Ротација
+Rotation (°):	Ротација (°):
+Rotation {rot}°, brightness {brightness}, contrast {contrast}	Ротација {rot}°, осветљеност {brightness}, контраст {contrast}
+Round	Округло
+Round Dot	Округла тачка
+Rounded	Заобљено
+Rounded Diagonal Corner, White	Заобљен дијагонални угао, бео
+Ruler	Лењир
+Run program:	Покрени програм:
+S Curve 1	S-крива 1
+S Curve 2	S-крива 2
+Sample deck: Northern Lights	Пример презентације: Северно светло
+Sandstone	Пешчар
+Saturation	Засићеност
+Saturation {n}%	Засићеност {n}%
+Save	Сачувај
+Save As	Сачувај као
+Save As…	Сачувај као…
+Save AutoRecover Information	Сачувај податке за аутоматски опоравак
+Save AutoRecover information every	Сачувај податке за аутоматски опоравак сваких
+Save as Template…	Сачувај као шаблон…
+Save as type	Сачувај као врсту
+Save to Data	Сачувај у податке
+Save to the page	Сачувај на страницу
+Saved	Сачувано
+Saved {name}	Сачувано: {name}
+Saved {path}	Сачувано: {path}
+Saving a copy needs a file picker, which this window doesn't have.	Чување копије захтева бирач датотека, којег овај прозор нема.
+Scale Height	Размери висину
+Scale Width	Размери ширину
+Scale X	Размера X
+Scale Y	Размера Y
+Scale height	Размера висине
+Scale height (%):	Размера висине (%):
+Scale width	Размера ширине
+Scale width (%):	Размера ширине (%):
+Scatter	Расути
+Scheme name	Назив шеме
+ScreenTip:	Савет на екрану:
+Screenshot	Снимак екрана
+Screenshot (not available yet)	Снимак екрана (још није доступно)
+Scribble	Шаркање
+Scroll ribbon left	Помери траку лево
+Scroll ribbon right	Помери траку десно
+Scroll: Horizontal	Померање: хоризонтално
+Scroll: Vertical	Померање: вертикално
+Search	Претрага
+Search commands	Претражи команде
+Search commands  Ctrl+Shift+P	Претражи команде  Ctrl+Shift+P
+Search commands  ⇧⌘P	Претражи команде  ⇧⌘P
+Search commands…	Претражи команде…
+Search for a file	Потражи датотеку
+Search for a word	Потражи реч
+Search for themes and templates	Потражи теме и шаблоне
+Search icons	Претражи иконице
+Search shortcuts	Претражи пречице
+Seconds per slide:	Секунди по слајду:
+Seconds per slide: enter {min} to {max}	Секунди по слајду: унесите од {min} до {max}
+Section	Одељак
+Section Header	Заглавље одељка
+Section Zoom	Увећање одељка
+Seek	Тражи
+Segment Type	Врста сегмента
+Segmented Cycle	Сегментирани циклус
+Segmented Pyramid	Сегментирана пирамида
+Select	Изабери
+Select All	Изабери све
+Select All Text	Изабери сав текст
+Select Cells	Изабери ћелије
+Select None	Поништи избор
+Select Objects	Изабери објекте
+Select Paragraph	Изабери пасус
+Select Slide Range	Изабери опсег слајдова
+Select Slides	Изабери слајдове
+Select Text	Изабери текст
+Select Word	Изабери реч
+Select a Diagram graphic to edit its text.	Изаберите графику дијаграма да бисте уредили њен текст.
+Select a chart first.	Prvo izaberi grafikon.
+Select a picture to rotate it or change brightness and contrast	Изаберите слику да бисте је ротирали или променили осветљеност и контраст
+Select a shape to format it.	Изаберите облик да бисте га форматирали.
+Select a word on the slide, or type one above.	Изаберите реч на слајду или укуцајте је изнад.
+Select an object on the slide and add an animation from the Animations tab.	Изаберите објекат на слајду и додајте анимацију са картице Анимације.
+Selected text	Изабрани текст
+Selection	Избор
+Selection\nPane	Окно\nизбора
+Selection Pane…	Окно избора…
+Send\nBackward	Пошаљи\nнатраг
+Send Backward	Пошаљи натраг
+Send to Back	Пошаљи у позадину
+Sent to the default printer	Послато на подразумевани штампач
+Sent to {printer}	Послато на {printer}
+Sentence case.	Велико слово на почетку реченице.
+Sepia	Сепија
+Set	Постави
+Set Text	Постави текст
+Set Transparent Color	Постави провидну боју
+Set Transparent Color: click the colour in the picture (Esc cancels)	Постави провидну боју: кликните боју на слици (Esc отказује)
+Set Up\nSlide Show	Подеси\nпројекцију
+Set Up Show…	Подеси приказ…
+Set Up Slide Show	Подеси пројекцију слајдова
+Set Up Slide Show…	Подеси пројекцију слајдова…
+Set Zoom	Постави увећање
+Set as Default Shape	Постави као подразумевани облик
+Settings	Подешавања
+Several slides on each page of a PDF	Више слајдова на свакој страници PDF-а
+Shading	Сенчење
+Shadow	Сенка
+Shape	Облик
+Shape\nStyles	Стилови\nоблика
+Shape Effects	Ефекти облика
+Shape Fill	Попуна облика
+Shape Format	Формат облика
+Shape Gallery	Галерија облика
+Shape Outline	Контура облика
+Shape {n}	Облик {n}
+Shapes	Облици
+Share	Дели
+Sheet (optional):	Табела (необавезно):
+Shingle	Шиндра
+Show	Прикажи
+Show\nComments	Прикажи\nкоментаре
+Show All	Прикажи све
+Show Media Controls	Прикажи контроле медија
+Show Slide	Прикажи слајд
+Show smart guides	Прикажи паметне водилице
+Show the Start screen when Lámina starts	Прикажи почетни екран када се Lámina покрене
+Show thumbnails of recent files	Прикажи сличице недавних датотека
+Show type	Врста приказа
+Show without animation	Прикажи без анимације
+Show without narration	Прикажи без нарације
+Show/Hide	Прикажи/сакриј
+Shred	Исецкај
+Shrink & Turn	Смањи и окрени
+Shrink text on overflow	Смањи текст при прелажењу
+Sides	Странице
+Simple Fill	Једноставна попуна
+Simple Frame, Black	Једноставан оквир, црни
+Simple Frame, White	Једноставан оквир, бели
+Simple, white	Једноставно, бело
+Sine Wave	Синусни талас
+Single	Једноструки
+Single Left	Једноструки лево
+Single Right	Једноструки десно
+Sink Down	Спуштање надоле
+Size	Величина
+Size & Properties	Величина и својства
+Size (% of text):	Величина (% текста):
+Size and Position	Величина и положај
+Size and Position…	Величина и положај…
+Size:	Величина:
+Slant Down	Нагиб надоле
+Slant Up	Нагиб нагоре
+Slate	Шкриљац
+Slide	Слајд
+Slide\nMaster	Слајд-\nмастер
+Slide\nNumber	Број\nслајда
+Slide\nSize	Величина\nслајда
+Slide\nSorter	Сортер\nслајдова
+Slide Image	Слика слајда
+Slide Master	Слајд-мастер
+Slide Number	Број слајда
+Slide Show	Пројекција слајдова
+Slide Size	Величина слајда
+Slide Sorter	Сортер слајдова
+Slide Zoom	Увећање слајда
+Slide background fill	Попуна позадине слајда
+Slide inserted after {slide}	Слајд је уметнут после {slide}
+Slide number	Број слајда
+Slide text	Текст слајда
+Slide timings recorded.	Време слајдова је снимљено.
+Slide title	Наслов слајда
+Slide {n}	Слајд {n}
+Slide {n} changed	Слајд {n} је измењен
+Slide {n} deleted	Слајд {n} је обрисан
+Slide {n} of {total}	Слајд {n} од {total}
+Slide {n}: {issue}{name}	Слајд {n}: {issue}{name}
+Slide {n}: “{word}”	Слајд {n}: „{word}“
+Slide {slide}   Total {total}	Слајд {slide}   Укупно {total}
+Slides	Слајдови
+Slides (e.g. 1,3,5):	Слајдови (нпр. 1,3,5):
+Slides Per\nPage: {n}	Слајдова по\nстрани: {n}
+Slides from Outline	Слајдови из структуре
+Slides from Outline…	Слајдови из структуре…
+Slides per page	Слајдова по страни
+Slides sized for:	Величина слајдова за:
+Slides:	Слајдови:
+Slides: choose a range from 1 to {n}	Слајдови: изаберите опсег од 1 до {n}
+Slide…	Слајд…
+Slope	Нагиб
+Small	Мала
+Small (640 px wide)	Мала (ширина 640 px)
+Small caps	Мала велика слова
+Small checkerboard	Мала шаховска табла
+Small confetti	Мали конфети
+Small grid	Мала мрежа
+SmartArt Design	SmartArt дизајн
+Smiley Face	Насмејано лице
+Smooth Corners	Углађени углови
+Smooth Point	Углађена тачка
+Smoothly	Глатко
+Smoothly From Left	Глатко слева
+Smoothly From Right	Глатко здесна
+Snap	Привлачење
+Snap objects to grid	Привлачи објекте за мрежу
+Snap objects to other objects	Привлачи објекте за друге објекте
+Snip Diagonal Corner, White	Засечен дијагонални угао, бео
+Soft	Меко
+Soft Edge Oval	Овал са меким ивицама
+Soft Edge Rectangle	Правоугаоник са меким ивицама
+Soft Edges	Меке ивице
+Soft edge	Мека ивица
+Soft round	Меко округло
+Softmetal	Меки метал
+Solid	Чврста
+Solid diamond	Чврсти ромб
+Solid fill	Једнобојна попуна
+Solid line	Пуна линија
+Sound	Звук
+Sound:	Звук:
+Source code	Изворни код
+Source on GitHub	Извор на GitHub-у
+Space	Размак
+Spacing	Размак
+Spacing (in):	Размак (in):
+Spacing (pt):	Размак (пт):
+Spacing after	Размак после
+Spacing after must be a number	Размак после мора бити број
+Spacing before	Размак пре
+Spacing before must be a number	Размак пре мора бити број
+Spacing must be from 0 to 22 inches	Размак мора бити од 0 до 22 инча
+Spanish (Mexico)	Шпански (Мексико)
+Spanish (Spain)	Шпански (Шпанија)
+Special	Посебно
+Special indent must be a number of inches	Посебно увлачење мора бити број инча
+Specify the company	Наведите компанију
+Specify the subject	Наведите тему
+Speech Bubble: Oval	Облачић говора: овал
+Speech Bubble: Rectangle	Облачић говора: правоугаоник
+Speech Bubble: Rectangle with Corners Rounded	Облачић говора: правоугаоник са заобљеним угловима
+Spelling	Правопис
+Spelling Dictionary	Речник за правопис
+Spelling is checked for languages marked (dictionary).	Правопис се проверава за језике означене (речник).
+Sphere	Сфера
+Spin	Окретање
+Spinner	Спинер
+Spiral Left	Спирала лево
+Spiral Right	Спирала десно
+Split	Подели
+Split\nCells	Подели\nћелије
+Split Cells	Подели ћелије
+Spreadsheet file:	Датотека табеле:
+Spring	Опруга
+Square	Квадрат
+Square (1:1)	Квадрат (1:1)
+Square Dot	Квадратна тачка
+Stacked	Слагано
+Stacked Area	Слагано површински
+Stacked Bar	Слагани линијски
+Stacked Column	Слагани стубићи
+Stacked Line	Слагани линијски графикон
+Stacked Venn	Слагани Венов
+Stairs Down	Степенице надоле
+Standard (4:3)	Стандардни (4:3)
+Standard Colors	Стандардне боје
+Star	Звезда
+Star: 10 Points	Звезда: 10 крака
+Star: 12 Points	Звезда: 12 кракова
+Star: 16 Points	Звезда: 16 кракова
+Star: 24 Points	Звезда: 24 крака
+Star: 32 Points	Звезда: 32 крака
+Star: 4 Points	Звезда: 4 крака
+Star: 5 Points	Звезда: 5 кракова
+Star: 6 Points	Звезда: 6 кракова
+Star: 7 Points	Звезда: 7 кракова
+Star: 8 Points	Звезда: 8 кракова
+Stars and Banners	Звезде и траке
+Start	Почетак
+Start After Previous	Почни после претходног
+Start Automatically	Почни аутоматски
+Start On Click	Почни на клик
+Start With Previous	Почни заједно са претходним
+Start at:	Почни од:
+Start from Beginning	Почни од почетка
+Start time (s):	Време почетка (s):
+Start:	Почетак:
+Start: {start}s, End: {end}s	Почетак: {start} s, крај: {end} s
+Starter Templates	Почетни шаблони
+Stealth	Невидљиво
+Stealth end	Крај невидљивог
+Step Up Process	Процес степеница
+Still opening {name}	Још се отвара {name}
+Stock	Берзански
+Stop	Заустави
+Stop Editing Text	Прекини уређивање текста
+Stop color	Боја тачке прелаза
+Stopped opening {name}	Отварање {name} је прекинуто
+Straight Point	Права тачка
+Straight Segment	Прав сегмент
+Strikethrough	Прецртано
+Strips	Траке
+Strips In	Траке унутра
+Strips Out	Траке напоље
+Style {n}	Стил {n}
+Subject	Тема
+Subscript	Индекс
+Subtle	Суптилно
+Subtle Effect	Суптилан ефекат
+Summary Zoom	Увећање сажетка
+Sun	Сунце
+Sunburst	Сунчев рафал
+Sunrise	Излазак сунца
+Sunset	Залазак сунца
+Superscript	Експонент
+Surface	Површина
+Swedish	Шведски
+Switch	Прекидач
+Swivel	Окрет
+Swoosh	Замах
+Symbol	Симбол
+System	Систем
+Tab	Tab
+Tab stop position (in):	Положај табулатора (in):
+Tab stops:	Табулатори:
+Table	Табела
+Table Design	Дизајн табеле
+Table Eraser	Гумица за табелу
+Table List	Листа табела
+Table Style Options	Опције стила табеле
+Table Styles	Стилови табеле
+Table…	Табела…
+Tabs	Табулатори
+Tabs…	Табулатори…
+Tags	Ознаке
+Target	Циљ
+Task Pane	Окно задатака
+Teardrop	Суза
+Teeter	Љуљање
+Templates	Шаблони
+Terrazzo	Теразо
+Text	Текст
+Text\nBox	Текстни\nоквир
+Text\nPane	Окно\nтекста
+Text Box	Текстни оквир
+Text Box Margins	Маргине текстног оквира
+Text Cycle	Текстуални циклус
+Text Direction	Смер текста
+Text Effects	Ефекти текста
+Text Fill	Попуна текста
+Text Highlight Color	Боја истицања текста
+Text Options	Опције текста
+Text Outline	Контура текста
+Text Pane	Окно за текст
+Text Shadow	Сенка текста
+Text Transform	Трансформација текста
+Text Transparency	Провидност текста
+Text above, title at the foot	Текст изнад, наслов у подножју
+Text box:	Текстни оквир:
+Text boxes have no picture options	Текстни оквири немају опције слике
+Text color 2	Боја текста 2
+Text color 2 Dark	Боја текста 2, тамнија
+Text color 2 Light	Боја текста 2, светлија
+Text is longer than 400 characters	Текст је дужи од 400 знакова
+Text ruler	Лењир текста
+Text/Background - Dark 1	Текст/позадина - тамна 1
+Text/Background - Dark 2	Текст/позадина - тамна 2
+Text/Background - Light 1	Текст/позадина - светла 1
+Text/Background - Light 2	Текст/позадина - светла 2
+Text: {text}	Текст: {text}
+That file is empty	Та датотека је празна
+That picture is larger than 32 MB	Та слика је већа од 32 MB
+The Eyedropper takes colours from a slide	Пипета узима боје са слајда
+The current slide as a compressed picture	Текући слајд као компресована слика
+The current slide as a picture	Текући слајд као слика
+The picture list is invalid	Листа слика није исправна
+The presentation has no sections. Add one with Home › Section.	Презентација нема одељке. Додајте одељак преко Почетна › Одељак.
+The presentation keeps its own file	Презентација чува сопствену датотеку
+The slide titles and bullet text as plain text	Наслови слајдова и текст ознака као обичан текст
+The slide titles and bullet text for word processors	Наслови слајдова и текст ознака за текст процесоре
+The spelling check is complete. No issues found.	Провера правописа је завршена. Нису пронађени проблеми.
+The web build inserts album pictures from data passed to insert.photoAlbum	Веб верзија уметне слике албума из података прослеђених за insert.photoAlbum
+Theme Colors	Боје теме
+Theme Gallery	Галерија тема
+Themes	Теме
+Themes (whole presentation)	Теме (цела презентација)
+There are no unsaved changes.	Нема несачуваних измена.
+There are no unsaved presentations to recover	Нема несачуваних презентација за опоравак
+Thesaurus	Речник синонима
+Thick Matte, Black	Дебели матирани, црни
+Thick Thin	Дебело-танко
+Thin Thick	Танко-дебело
+This Document	Овај документ
+This presentation has never been saved.	Ова презентација никада није сачувана.
+This presentation has no custom shows (Slide Show ▸ Custom Slide Show).	Ова презентација нема прилагођене приказе (Пројекција слајдова ▸ Прилагођена пројекција слајдова).
+This presentation has unsaved changes. Revert goes back to the saved file.	Ова презентација има несачуване измене. Врати враћа сачувану датотеку.
+This slide has no animations	Овај слајд нема анимације
+Thought Bubble: Cloud	Облачић мисли: облак
+Three a page leaves lines for notes	Три по страни, са линијама за белешке
+Three pt	Три pt
+Through Black	Кроз црно
+Through Black From Left	Кроз црно слева
+Through Black From Right	Кроз црно здесна
+Thumbs up	Палац горе
+Tick at least one slide to insert	Означите бар један слајд за уметање
+Tight	Тесно
+Tile picture as texture	Поплочај слику као текстуру
+Time	Време
+Timer	Тајмер
+Timing	Тајминг
+Timing bar {n}	Трака тајминга {n}
+Title	Наслов
+Title Only	Само наслов
+Title Slide	Насловни слајд
+Title and Content	Наслов и садржај
+Title and Vertical Text	Наслов и вертикални текст
+Title column beside the text	Колона наслова поред текста
+Titled Matrix	Матрица са насловом
+To	До
+To Bottom	Надоле
+To Bottom-Left	Доле лево
+To Bottom-Right	Доле десно
+To Left	Улево
+To Right	Удесно
+To Top	Нагоре
+To Top-Left	Горе лево
+To Top-Right	Горе десно
+To slide:	Ка слајду:
+Top	Горе
+Top Border	Горња ивица
+Top Left	Горе лево
+Top Left Corner	Горњи леви угао
+Top Right	Горе десно
+Top bevel	Горње скошење
+Top left	Горе лево
+Top right	Горе десно
+Total Row	Ред укупно
+Transform	Трансформација
+Transition	Прелаз
+Transition Gallery	Галерија прелаза
+Transitions	Прелази
+Translate	Преведи
+Translation needs a language model (not bundled)	Превод захтева језички модел (није укључен)
+Translucent powder	Полупровидни прах
+Transparency	Провидност
+Transparent background	Провидна позадина
+Trapezoid	Трапез
+Trapezoid List	Листа трапеза
+Trapezoid: Uneven Sides	Трапез: неједнаке странице
+Treemap	Дрво
+Trellis	Решетка
+Trend	Тренд
+Triangle	Троугао
+Trigger	Окидач
+Trim	Исеци
+Trim Media	Исеци медије
+Triple	Троструко
+Turns	Окрети
+Two Content	Два садржаја
+Two pt	Два pt
+Type	Врста
+Type Text	Унеси текст
+Type an equation in linear form (e.g. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).	Укуцајте једначину у линеарном облику (нпр. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).
+Type and organise the diagram's text	Укуцајте и организујте текст дијаграма
+Type the text for the new text box	Укуцајте текст за нови текстни оквир
+Type your text here	Укуцајте текст овде
+UPPERCASE	ВЕЛИКА СЛОВА
+Uncover	Откривање
+Underline	Подвучено
+Undo	Опозови
+Undo levels	Нивои поништавања
+Ungroup	Раздвоји групу
+Unlock	Откључај
+Unsaved presentations are kept so they can be recovered after a crash.	Несачуване презентације се чувају да би могле да се опораве после пада.
+Up	Нагоре
+Update	Ажурирај
+Update automatically	Ажурирај аутоматски
+Update from\nSource	Ажурирај из\nизвора
+Update from Source	Ажурирај из извора
+Upward diagonal	Дијагонала нагоре
+Use Destination Theme	Користи тему одредишта
+Use Timings	Користи тајминг
+Use the desktop's	Koristi sistemske
+Use timings, if present	Користи тајминг, ако постоји
+User	Корисник
+Users	Корисници
+Variant Gallery	Галерија варијанти
+Variants	Варијанте
+Version {version}	Верзија {version}
+Version, links and licence.	Верзија, везе и лиценца.
+Vertical (in):	Вертикално (in):
+Vertical Box List	Вертикална листа кутија
+Vertical Bullet List	Вертикална листа са ознакама
+Vertical Figure 8	Вертикална осмица
+Vertical In	Вертикално унутра
+Vertical Out	Вертикално напоље
+Vertical Picture List	Вертикална листа слика
+Vertical Process	Вертикални процес
+Vertical Title and Text	Вертикални наслов и текст
+Vertical alignment	Вертикално поравнање
+Very Loose	Веома лабаво
+Very Tight	Веома збијено
+Very loose	Веома лабаво
+Very tight	Веома збијено
+Video	Видео
+Video from File…	Видео из датотеке…
+View	Приказ
+Volume	Јачина звука
+Vortex	Вртлог
+Warm matte	Топло матирано
+Warning	Упозорење
+Warp	Искривљење
+Washout	Избледело
+Waterfall	Водопад
+Wave	Талас
+Wave 1	Талас 1
+Wave 2	Талас 2
+Wave 4	Талас 4
+Wavy	Таласасто
+Weave	Плетење
+Web (150 ppi): good for web pages and projectors	Веб (150 ppi): добро за веб-странице и пројекторе
+Web Page or File	Веб-страница или датотека
+Wedge	Клин
+Weight	Дебљина
+Wheel	Точак
+White	Бела
+White Outline	Бели оквир
+White on	Бело на
+Whole presentation	Цела презентација
+Wide	Широко
+Wide downward diagonal	Широка дијагонала надоле
+Wide upward diagonal	Широка дијагонала нагоре
+Widescreen (13.333x7.5 in)	Широки екран (13,333x7,5 in)
+Widescreen (16:9)	Широки екран (16:9)
+Width	Ширина
+Width (in):	Ширина (in):
+Width (pixels):	Ширина (пиксели):
+Width ({abbr}):	Ширина ({abbr}):
+Width:	Ширина:
+Width: 	Ширина:
+Width: enter {min} to {max} pixels	Ширина: унесите од {min} до {max} пиксела
+Wind	Ветар
+Window	Прозор
+Window controls	Kontrole prozora
+Window controls:	Контроле прозора:
+Window title bar	Насловна трака прозора
+Wipe	Брисање
+With	Заједно
+With Previous	Заједно са претходним
+With:	Са:
+Words	Речи
+Wrap Text in Shape	Прелом текста у облику
+Wrap text in shape	Прелом текста у облику
+Writing {name} stopped unexpectedly	Уписивање датотеке {name} је неочекивано прекинуто
+X Rotation	X ротација
+Y Rotation	Y ротација
+Yellow	Жута
+Your changes will be lost if you don't save them.	Ваше измене ће бити изгубљене ако их не сачувате.
+Your name (comments)	Ваше име (коментари)
+Your name (comments):	Ваше име (коментари):
+Z Rotation	Z ротација
+Zenith	Зенит
+Zig zag	Цик-цак
+Zoom	Увећање
+Zoom In	Увећај
+Zoom Out	Умањи
+Zoom and Rotate	Увећање и ротација
+Zoom level	Ниво увећања
+Zoom on	Увећај на
+Zoom to	Увећај до
+Zoom…	Увећање…
+[No Sound]	[Без звука]
+[Stop Previous Sound]	[Заустави претходни звук]
+a GIF can have at most {n} slides	GIF може имати највише {n} слајдова
+a GIF can have at most {n} slides; choose a range	GIF може имати највише {n} слајдова; изаберите опсег
+a dictionaries folder	фасцикла са речницима
+a master needs at least one layout	мастер мора имати бар један распоред
+a photo album holds at most 48 pictures or text boxes	фотоалбум садржи највише 48 слика или текстуалних оквира
+a shape in a group can't be merged; ungroup it first	облик у групи не може да се споји; прво га раздвојите
+a shape in a group can't have its points edited; ungroup it first	облику у групи не могу да се мењају тачке; прво га раздвојите
+a template is not a blank presentation	шаблон није празна презентација
+a text box needs some text	текстни оквир мора садржати текст
+add at least one picture or text box	додајте бар једну слику или текстни оквир
+already at the top level	већ је на највишем нивоу
+an outline keeps at least two points	обрис задржава најмање две тачке
+animation preview plays the current slide	преглед анимације пушта текући слајд
+both shapes need connection sites (lines and groups have none)	оба облика морају имати места за везу (линије и групе их немају)
+can't be placed: the slide has no size	не може да се постави: слајд нема величину
+can't delete the last column	не може да се обрише последња колона
+can't delete the last row	не може да се обрише последњи ред
+can't merge those cells	те ћелије не могу да се споје
+choose the slides (or sections) to zoom to	изаберите слајдове (или одељке) за увећање
+command `{id}` is not available right now: {reason}	наредба `{id}` тренутно није доступна: {reason}
+copy applies to slides	копирање се односи на слајдове
+copy shapes first to paste them as a picture	прво копирајте облике да бисте их налепили као слику
+e.g. 1-3, 5	нпр. 1-3, 5
+groups can be nested at most {n} deep	групе могу бити уметнуте највише {n} нивоа дубоко
+insert failed	уметање није успело
+invalid parameters for `{id}`: {reason}	неисправни параметри за `{id}`: {reason}
+key:Backspace	Backspace
+key:Delete	Del
+key:End	End
+key:Enter	Enter
+key:Escape	Esc
+key:Home	Home
+key:PageDown	PgDn
+key:PageUp	PgUp
+key:Space	Размак
+lowercase	мала слова
+name is empty	назив је празан
+need at least two points	потребне су бар две тачке
+no active presentation	нема активне презентације
+no animated GIF on this slide	нема анимираног GIF-а на овом слајду
+no audio or video on this slide	на овом слајду нема звука или видеа
+no background found: select a picture whose edges show its background	позадина није пронађена: изаберите слику чије ивице показују позадину
+no border to erase there	овде нема ивице за брисање
+no comments	нема коментара
+no frame could be decoded there	овде није могао да се декодира кадар
+no handout master	нема мастера летка
+no master	нема мастера
+no matches	нема подударања
+no media	нема медија
+no more comments	нема више коментара
+no notes master	нема мастера белешки
+no poster frame: {e}	нема кадра за плакат: {e}
+no presentation	нема презентације
+no presentation is open	није отворена ниједна презентација
+no presentation open	није отворена презентација
+no recovery folder is set	фасцикла за опоравак није постављена
+no section	нема одељка
+no segment ends at that point	ниједан сегмент се не завршава у тој тачки
+no shape	нема облика
+no shapes selected	није изабран ниједан облик
+no slide	нема слајда
+no slide to mark	нема слајда за означавање
+no slide to preview	нема слајда за преглед
+no slides	нема слајдова
+no slides to export (they are all hidden, or the presentation is empty)	нема слајдова за извоз (сви су сакривени или је презентација празна)
+no such animation	нема такве анимације
+no such cell	нема такве ћелије
+no such comment	нема таквог коментара
+no such guide	нема таквог водича
+no such layout	нема таквог распореда
+no such line	нема такве линије
+no such master	нема таквог мастера
+no such node	нема таквог чвора
+no such path	нема такве путање
+no such point	нема такве тачке
+no such revision	нема такве ревизије
+no such section	нема таквог одељка
+no such segment	нема таквог сегмента
+no such shape	нема таквог облика
+no such slide	нема таквог слајда
+no table there	овде нема табеле
+no target shapes selected	није изабран циљни облик
+no text box	нема текстног оквира
+no text insertion point	нема места за уметање текста
+not a Diagram graphic	није графика дијаграма
+not a chart	није графикон
+not a font Lámina can read (or already added)	није фонт који Lámina може да чита (или је већ додат)
+not a freeform	није слободни облик
+not a media shape	није облик медија
+not a table	није табела
+not a theme or PowerPoint file	није тема нити PowerPoint датотека
+not an animated GIF	није анимирани GIF
+not comparing	не упоређује се
+not editing text	не уређује се текст
+not ink	није мастило
+nothing above to demote under	нема ничега изнад за спуштање нивоа
+nothing selected	ништа није изабрано
+nothing to draw	нема шта да се нацрта
+nothing to group	нема шта да се групише
+nothing to print: no presentation is open	нема шта да се штампа: није отворена презентација
+nothing to redo	нема шта да се понови
+nothing to regroup	нема шта да се поново групише
+nothing to undo	нема шта да се поништи
+only a segment of a closed outline can be deleted	може се обрисати само сегмент затвореног обриса
+only a shape with an outline has points to edit	само облик са обрисом има тачке за уређивање
+only videos have poster frames	само видео снимци имају кадрове за плакат
+open Slide Master view	отворите приказ мастера слајдова
+open View ▸ Handout Master first	прво отворите Приказ ▸ Мастер летка
+open View ▸ Notes Master first	прво отворите Приказ ▸ Мастер белешки
+open a presentation first	прво отворите презентацију
+open the presentation to compare first	прво отворите презентацију за поређење
+pick animations with the Animation Painter first	прво изаберите анимације помоћу Четкице за анимацију
+pick formatting with the Format Painter first	прво изаберите форматирање помоћу Четкице за формат
+picking a Diagram picture needs the desktop app	бирање слике дијаграма захтева апликацију за рачунар
+picture options need a picture background	опције слике захтевају позадину слике
+place the insertion point in text first	прво поставите место за уметање у текст
+printing isn't available on the web: export a PDF with file.export and print it	штампање није доступно на вебу: извезите PDF помоћу file.export и одштампајте га
+select a Diagram graphic	изаберите графику дијаграма
+select a layout in Slide Master view	изаберите распоред у приказу мастера слајдова
+select a picture	изаберите слику
+select a picture, or pass all: true	изаберите слику или проследите all: true
+select a shape	изаберите облик
+select a shape with text	изаберите облик са текстом
+select a table	изаберите табелу
+select a text box	изаберите текстни оквир
+select a text box on the slide	изаберите текстни оквир на слајду
+select an animated shape first	прво изаберите анимирани облик
+select one shape	изаберите један облик
+select text or a shape	изаберите текст или облик
+select two or more objects	изаберите два или више објеката
+select two or more objects on the slide	изаберите два или више објеката на слајду
+select two or more shapes (not lines, groups, tables or charts)	изаберите два или више облика (не линије, групе, табеле или графиконе)
+shape {id} has no animations to copy	облик {id} нема анимације за копирање
+size (pt)	величина (pt)
+slide background fill applies to shapes and text boxes	испуна позадине слајда се односи на облике и текстне оквире
+slides use this layout	слајдови користе овај распоред
+tOGGLE cASE	пРЕБАЦИ велика/мала
+text is longer than 400 characters	текст је дужи од 400 знакова
+that cell isn't merged	та ћелија није спојена
+that photo album is no longer in this presentation	тај фотоалбум више није у овој презентацији
+that range holds no numbers to chart	тај опсег не садржи бројеве за графикон
+that side of the point has no handle	та страна тачке нема ручицу
+that spot of the picture is already transparent	то место слике је већ провидно
+the album is larger than 64 MB	албум је већи од 64 MB
+the equation is longer than 2000 characters	једначина је дужа од 2000 знакова
+the graphic isn't at the top of the slide	графика није на врху слајда
+the layout it was chosen for was deleted	распоред за који је изабран обрисан је
+the line doesn't divide any cell	линија не дели ниједну ћелију
+the list is full	листа је пуна
+the media data is missing	подаци о медију недостају
+the object is locked	објекат је закључан
+the outline is closed already	обрис је већ затворен
+the outline is open already	обрис је већ отворен
+the pasted image is empty	налепљена слика је празна
+the pasted image is too large	налепљена слика је превелика
+the pasted image is {w}×{h} pixels; the limit is 16 megapixels	налепљена слика има {w}×{h} пиксела; ограничење је 16 мегапиксела
+the picture can't be read	слика не може да се прочита
+the picture was not inserted	слика није уметнута
+the picture's data is missing	подаци слике недостају
+the point is not on a selected picture	тачка није на изабраној слици
+the point is outside the slide	тачка је ван слајда
+the presentation has unsaved changes: save it first, or pass {"discard": true} to close it without saving	презентација има несачуване измене: прво је сачувајте или проследите {"discard": true} да бисте је затворили без чувања
+the presentation has used every object id and can hold no more	презентација је искористила све идентификаторе објеката и не може да прими више
+the presentation has {count} slides; “{part}” is outside them	презентација има {count} слајдова; „{part}” је ван њих
+the processed picture couldn't be stored	обрађена слика није могла да се сачува
+the selection is not in the text	избор није у тексту
+the shape has no position	облик нема положај
+the shape has no size of its own	облик нема сопствену величину
+the shape has no text	облик нема текст
+the shape is locked	облик је закључан
+the shapes could not be drawn	облици не могу да се нацртају
+the slide it was chosen for was deleted	слајд за који је изабран обрисан је
+the slide list is not shown while editing a master	листа слајдова није приказана док се уређује мастер
+the slide master it was chosen for was deleted	мастер слајдова за који је изабран обрисан је
+the table is at its {n}-cell limit	табела је на ограничењу од {n} ћелија
+the table is larger than {n} cells; edit refused	табела је већа од {n} ћелија; уређивање је одбијено
+the text being edited is gone	текст који се уређује више не постоји
+the word isn't there	речи нема
+the workbook can't be read: {e}	радна свеска не може да се прочита: {e}
+the workbook has no worksheet	радна свеска нема радни лист
+there are no slides to print: every slide in the range is hidden or the range is empty	нема слајдова за штампање: сви слајдови у опсегу су сакривени или је опсег празан
+there are no values in that range	у том опсегу нема вредности
+there was no slide to put it on	није било слајда на који би се ставило
+this album holds more than the editor can carry; editing it would delete the rest	овај албум садржи више него што уређивач може да понесе; уређивање би обрисало остатак
+this format isn't available in that language	овај формат није доступан на том језику
+this object doesn't hold text	овај објекат не садржи текст
+this picture's format can't be processed	формат ове слике не може да се обради
+this slide is not part of a photo album	овај слајд није део фотоалбума
+too long	предуго
+too many guides	превише водича
+transparency needs a solid or picture background	провидност захтева пуну или сликовну позадину
+unknown effect	непознат ефекат
+unknown layout	непознат распоред
+unknown style	непознат стил
+updates are handled by the browser: reload the page	ажурирањима управља прегледач: поново учитајте страницу
+{a} and {b}	{a} и {b}
+{a}, {b} and {c}	{a}, {b} и {c}
+{a}, {b}, {c} and {n} more	{a}, {b}, {c} и још {n}
+{cols}x{rows} Table	Табела {cols}x{rows}
+{count} presentations	{count} презентација
+{iw}×{ih} pixels is too large; compress the picture first	{iw}×{ih} пиксела је превелико; прво сажмите слику
+{label} hex	{label} хекс
+{label} must be a number	{label} мора бити број
+{label} value	вредност: {label}
+{names} aren't installed on this computer. Text that uses them is shown in a similar font.	{names} нису инсталирани на овом рачунару. Текст који их користи приказује се сличним фонтом.
+{names} isn't installed on this computer. Text that uses it is shown in a similar font.	{names} није инсталиран на овом рачунару. Текст који га користи приказује се сличним фонтом.
+{name}  (dictionary)	{name}  (речник)
+{name} (Body)	{name} (текст)
+{name} (Headings)	{name} (наслови)
+{name} ({n} slides)	{name} ({n} слајдова)
+{name} Slide Master	{name} мастер слајдова
+{name} color	боја: {name}
+{name} has no audio	{name} нема звук
+{name} has no slides to reuse	{name} нема слајдова за поновну употребу
+{name} has no video	{name} нема видео
+{name} is in a group; ungroup it first to merge it	{name} је у групи; прво га раздвојите да бисте га споји
+{name} is larger than 32 MB	{name} је већи од 32 MB
+{name} is not a picture	{name} није слика
+{name} is not a sound file ({ct})	{name} није звучна датотека ({ct})
+{name} is not a supported audio file ({ct})	{name} није подржана аудио датотека ({ct})
+{name} is not a supported video ({ct})	{name} није подржан видео ({ct})
+{name} is password-protected. Lámina can't open password-protected presentations yet.	{name} је заштићен лозинком. Lámina још не може да отвара презентације заштићене лозинком.
+{name} needs a colour like #RRGGBB.	{name} захтева боју у облику #RRGGBB.
+{name} options	Опције: {name}
+{name} was inserted, but it can't be played ({codec} isn't supported yet)	{name} је уметнут, али не може да се пусти ({codec} још није подржан)
+{name} was inserted, but it can't be played ({e})	{name} је уметнут, али не може да се пусти ({e})
+{name} was inserted, but its video can't be played ({codec} isn't supported yet); only the audio plays	{name} је уметнут, али његов видео не може да се пусти ({codec} још није подржан); пушта се само звук
+{name} was not applied: the presentation it was chosen for is closed	{name} није примењен: презентација за коју је изабран је затворена
+{name} was not applied: {e}	{name} није примењен: {e}
+{name}: Lámina can't open this kind of file	{name}: Lámina не може да отвори ову врсту датотеке
+{name}: not a presentation Lámina can read	{name}: није презентација коју Lámina може да чита
+{name}: reading the file stopped unexpectedly	{name}: читање датотеке неочекивано је прекинуто
+{name}: the picture can't be read	{name}: слика не може да се прочита
+{n} Column	{n} колона
+{n} Columns	{n} колона
+{n} of {total}	{n} од {total}
+{n} pictures or media files in this presentation couldn't be read and are empty.	{n} слика или медијских датотека у овој презентацији није могло да се прочита и празни су.
+{n} slides at {w}×{h} is too large for a GIF; choose a smaller size or fewer slides	{n} слајдова на {w}×{h} је превелико за GIF; изаберите мању величину или мање слајдова
+{n} slides in this file couldn't be read and were left out.	{n} слајдова у овој датотеци није могло да се прочита и изостављени су.
+{n} slides per page	{n} слајдова по страници
+{path} was not loaded	{path} није учитан
+{path} — this file can't be found	{path} — ова датотека није пронађена
+{path}: not a regular file	{path}: није обична датотека
+{r} pt glow	сјај {r} pt
+{r} pt soft edges	меке ивице {r} pt
+{style} - Accent {n}	{style} - Акценат {n}
+{tab} (click to change)	{tab} (кликните за промену)
+{when} · Resolved	{when} · Решено
+“{from}” isn't used explicitly.	„{from}” се не користи експлицитно.
+“{name}” is not available yet.	„{name}” још није доступан.
+“{text}” isn't a valid slide range: use numbers and ranges such as 1-3, 5	„{text}” није исправан опсег слајдова: користите бројеве и опсеге попут 1-3, 5
+■ Stop	■ Заустави
+▶ Play All	▶ Пусти све
+▶ Play From	▶ Пусти од

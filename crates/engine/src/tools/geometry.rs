@@ -305,20 +305,33 @@ impl Session {
 
     pub(super) fn erase_at(&mut self, p: Point, tol: f64) -> Result<Value> {
         let st = self.doc()?;
-        let Some(ink) = st.shapes().iter().rev().find(|s| matches!(s.kind, ShapeKind::Ink { .. })).map(|s| s.id) else { return Ok(Value::Null) };
-        let before = st.doc.clone();
-        let sel_before = st.selection.clone();
+        let touches = |s: &lamina_model::InkStroke| s.points.iter().any(|(x, y, _)| (Point::new(*x, *y) - p).hypot() <= tol * 2.0 + s.width);
+        let Some(ink) = st.shapes().iter().rev().find_map(|s| match &s.kind {
+            ShapeKind::Ink { strokes } => Some((s.id, strokes.iter().any(touches))),
+            _ => None,
+        }) else {
+            return Ok(Value::Null);
+        };
+        let (ink, true) = ink else { return Ok(Value::Null) };
+        // The rest of a drag joins the undo step of the first stroke it erased.
+        let first = !matches!(self.tool.drag, Some(Drag::Erase { erased: true }));
+        let undo = first.then(|| (st.doc.clone(), st.selection.clone()));
         self.edit(|doc, sel| {
             let list = crate::shapes_mut(doc, sel).ok_or_else(|| cmd::bad("ink", "no slide"))?;
             if let Some(sh) = lamina_model::find_shape_mut(list, ink)
                 && let ShapeKind::Ink { strokes } = &mut sh.kind
             {
-                strokes.retain(|s| !s.points.iter().any(|(x, y, _)| (Point::new(*x, *y) - p).hypot() <= tol * 2.0 + s.width));
+                strokes.retain(|s| !touches(s));
             }
             Ok(())
         })?;
         let vertex_kind = self.tool.vertex_kind.clone();
-        if let Some(st) = self.active_mut() {
+        if let Some(Drag::Erase { erased }) = &mut self.tool.drag {
+            *erased = true;
+        }
+        if let Some((before, sel_before)) = undo
+            && let Some(st) = self.active_mut()
+        {
             crate::push_undo(st, HistoryEntry { label: "Erase".into(), doc: before, selection: sel_before, vertex_kind });
         }
         Ok(Value::Null)

@@ -2,9 +2,7 @@ use super::clock::{monotonic_secs, now_ms};
 use super::desktop_theme;
 use super::ime_hooks::ime_in_ui_pass_key;
 use super::services::{InboxEvent, Services};
-use super::state::{
-    FilePlace, FilePurpose, ImeDescriptorKey, ImeDestination, ImeTerminalStamp, LocatedPlace, RECENT_MAX, UiState, ViewMode, WindowControls,
-};
+use super::state::{FilePlace, FilePurpose, ImeDescriptorKey, ImeDestination, ImeTerminalStamp, LocatedPlace, UiState, ViewMode, WindowControls};
 #[cfg(not(target_arch = "wasm32"))]
 use super::updates_ui;
 use super::{
@@ -66,6 +64,7 @@ impl SlideApp {
             media: media::MediaHost::new(audio_out),
             status: None,
             opening: None,
+            exporting: Vec::new(),
             toast: None,
             fonts_noted: Default::default(),
             perf: Perf { frame_ms: 0.0, render_ms: 0.0, fps: 0.0 },
@@ -167,7 +166,7 @@ impl SlideApp {
     pub fn fresh_status(&mut self) -> Option<String> {
         let (msg, at) = self.status.clone()?;
         if now_ms() - at < STATUS_LINGER_MS {
-            Some(crate::i18n::t(&msg).to_string())
+            Some(crate::i18n::message(&msg))
         } else {
             self.status = None;
             None
@@ -239,6 +238,7 @@ impl SlideApp {
         if !self.synthetic_batch_is_live(ctx) {
             self.drain_control(ctx);
             self.poll_opening();
+            self.poll_exports(ctx);
             #[cfg(not(target_arch = "wasm32"))]
             updates_ui::tick(self, ctx);
             // Inbox results are host file bytes and do not need fonts or a painted frame. A

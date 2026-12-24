@@ -1,6 +1,5 @@
 use super::{
-    FilePlace, FilePurpose, FileTarget, InboxEvent, LocatedPlace, PendingFile, RECENT_MAX, SlideApp, Target, UiRequest, Value, ViewMode, dialogs,
-    json, media,
+    FilePlace, FilePurpose, FileTarget, InboxEvent, LocatedPlace, PendingFile, SlideApp, Target, UiRequest, Value, ViewMode, dialogs, json, media,
 };
 
 #[derive(Default)]
@@ -18,7 +17,7 @@ impl PrintPreviews {
         Ok(dir.join(format!("{safe} (print).pdf")))
     }
 
-    fn discard(&mut self, path: &std::path::Path) {
+    pub(crate) fn discard(&mut self, path: &std::path::Path) {
         if let Some(dir) = path.parent() {
             let _ = std::fs::remove_dir_all(dir);
             self.0.retain(|owned| owned != dir);
@@ -201,7 +200,7 @@ impl SlideApp {
             "lamina" => ("lamina", "lamina", false),
             "gif" => ("gif", "gif", false),
             other => {
-                self.set_status(format!("Lámina can't export “{other}”"));
+                self.set_status(crate::i18n::tf("Lámina can't export “{format}”", &[("format", &other)]));
                 return false;
             }
         };
@@ -212,13 +211,7 @@ impl SlideApp {
             if let (Some(o), Some(x)) = (params.as_object_mut(), extra.as_object()) {
                 o.extend(x.clone());
             }
-            return match self.run("file.export", params) {
-                Ok(_) => {
-                    self.set_status(crate::i18n::tf("Exported {path}", &[("path", &path)]));
-                    true
-                }
-                Err(_) => false,
-            };
+            return self.start_export(params, None);
         }
         let Some(doc) = self.session.active().map(|d| d.doc.clone()) else { return false };
         let bytes = match format {
@@ -281,17 +274,7 @@ impl SlideApp {
             o.insert("path".into(), json!(path));
             o.insert("format".into(), json!("pdf"));
         }
-        match self.run("file.export", params) {
-            Ok(_) => {
-                self.open_url(&format!("file:///{}", path.replace('\\', "/").trim_start_matches('/')));
-                self.set_status("Opened the presentation as a PDF to print");
-                true
-            }
-            Err(_) => {
-                self.print_previews.discard(&preview_path);
-                false
-            }
-        }
+        self.start_export(params, Some(preview_path))
     }
 
     /// File › Print to a printer of the system's spooler: copies, sides and colour as the Print
@@ -355,7 +338,7 @@ impl SlideApp {
         self.recent_checked.remove(path);
         self.ui.recent.retain(|p| p != path);
         self.ui.recent.insert(0, path.to_string());
-        self.ui.recent.truncate(RECENT_MAX);
+        self.ui.recent.truncate(self.ui.recent_limit);
         self.ui.view = ViewMode::Normal;
     }
 

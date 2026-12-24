@@ -5762,6 +5762,27 @@ fn pen_pressure_is_kept_and_a_mouse_draws_at_full_width() {
 }
 
 #[test]
+fn a_pen_tap_leaves_a_dot_and_its_eraser_end_erases_in_one_undo_step() {
+    let mut s = session();
+    s.set_tool(tools::ToolKind::Ink { mode: "pen".into(), color: lamina_model::Rgba::rgb(20, 20, 20), width: 4.0 });
+    let ev = |kind, x, y| tools::PointerEvent { kind, x, y, mods: Mods::default(), tol: 3.0, pressure: Some(0.6) };
+    for y in [80.0, 120.0, 400.0] {
+        s.pointer(ev(PointerKind::Down, 40.0, y)).unwrap();
+        s.pointer(ev(PointerKind::Up, 40.0, y)).unwrap();
+    }
+    assert_eq!(ink_pressures(&s), vec![vec![0.6, 0.6]; 3]);
+    s.tool.eraser_end = true;
+    s.pointer(ev(PointerKind::Down, 40.0, 60.0)).unwrap();
+    for y in [80.0, 100.0, 120.0, 140.0] {
+        s.pointer(ev(PointerKind::Drag, 40.0, y)).unwrap();
+    }
+    s.pointer(ev(PointerKind::Up, 40.0, 140.0)).unwrap();
+    assert_eq!(ink_pressures(&s).len(), 1, "the dots on the way are gone");
+    s.execute("edit.undo", &json!({})).unwrap();
+    assert_eq!(ink_pressures(&s).len(), 3, "one drag, one undo step");
+}
+
+#[test]
 fn a_long_ink_stroke_is_extended_in_place_and_capped() {
     let mut s = session();
     s.set_tool(tools::ToolKind::Ink { mode: "pen".into(), color: lamina_model::Rgba::rgb(20, 20, 20), width: 4.0 });

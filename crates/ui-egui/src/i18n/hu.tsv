@@ -1,0 +1,2635 @@
+# Hungarian (hu) interface catalog. Format: english<TAB>translation, \n \t \\ are escapes.
+# Written from the meaning of the English source; product and technology names stay as they are.
+#
+   Height	Magasság
+   Width	Szélesség
+  Fixed date (empty = update automatically):	Rögzített dátum (üres = automatikus frissítés):
+  Footer text:	Élőláb szövege:
+  Format:	Formátum:
+ (Repaired)	(Javítva)
+ (centre)	(középre)
+ (not checked)	(nincs bejelölve)
+ (notes)	(jegyzetek)
+ above centre	középen felül
+ below centre	középen alul
+ left of centre	középtől balra
+ right of centre	középtől jobbra
+ — Edited	— Szerkesztve
+"Not Allowed" Symbol	„Nem engedélyezett” szimbólum
+(missing)	(hiányzik)
+(no spelling suggestions)	(nincs helyesírási javaslat)
+(no title)	(nincs cím)
+(none)	(nincs)
++ Add	+ Hozzáadás
++ New Comment	+ Új megjegyzés
++ New Slide	+ Új dia
++ Row	+ Sor
++ Series	+ Sorozat
+1 Spoke	1 küllő
+1 picture or media file in this presentation couldn't be read and is empty.	Ebben a bemutatóban 1 kép vagy médiafájl nem olvasható, ezért üres.
+1 slide in this file couldn't be read and was left out.	Ez a fájl egy diáját nem lehetett beolvasni, ezért kimaradt.
+100% Stacked Bar	100%-ban halmozott sáv
+100% Stacked Column	100%-ban halmozott oszlop
+2 Spokes	2 küllő
+3 Spokes	3 küllő
+3-D Format	3D-formátum
+3-D Rotation	3D-forgatás
+35mm Slides	35 mm-es diák
+4 Point Star	4 csúcsú csillag
+4 Spokes	4 küllő
+5 Point Star	5 csúcsú csillag
+6 Point Star	6 csúcsú csillag
+8 Point Star	8 csúcsú csillag
+8 Spokes	8 küllő
+A fixed copy that keeps its layout on any device	Rögzített másolat, amely minden eszközön megőrzi az elrendezését
+A photo album holds at most 48 pictures or text boxes	Egy fotóalbumba legfeljebb 48 kép vagy szövegdoboz férhet
+A3 Paper (297x420 mm)	A3-as papír (297x420 mm)
+A4 Paper (210x297 mm)	A4-es papír (210x297 mm)
+AI assistant	MI-asszisztens
+ALL pictures black and white	ÖSSZES kép fekete-fehéren
+About	Névjegy
+About this copy	A másolatról
+Accent 1	Kiemelés 1
+Accent 2	Kiemelés 2
+Accent 3	Kiemelés 3
+Accent 4	Kiemelés 4
+Accent 5	Kiemelés 5
+Accent 6	Kiemelés 6
+Accent Process	Kiemelt folyamat
+Accent color 1	Kiemelőszín 1
+Accent color 1 Dark	Kiemelőszín 1, sötét
+Accent color 1 Light	Kiemelőszín 1, világos
+Accent color 2	Kiemelőszín 2
+Accent color 2 Dark	Kiemelőszín 2, sötét
+Accent color 2 Light	Kiemelőszín 2, világos
+Accent color 3	Kiemelőszín 3
+Accent color 3 Dark	Kiemelőszín 3, sötét
+Accent color 3 Light	Kiemelőszín 3, világos
+Accent color 4	Kiemelőszín 4
+Accent color 4 Dark	Kiemelőszín 4, sötét
+Accent color 4 Light	Kiemelőszín 4, világos
+Accent color 5	Kiemelőszín 5
+Accent color 5 Dark	Kiemelőszín 5, sötét
+Accent color 5 Light	Kiemelőszín 5, világos
+Accent color 6	Kiemelőszín 6
+Accent color 6 Dark	Kiemelőszín 6, sötét
+Accent color 6 Light	Kiemelőszín 6, világos
+Accept	Elfogadás
+Accept\nAll	Összes\nelfogadása
+Accept All ({n})	Összes elfogadása ({n})
+Accept Revision	Változtatás elfogadása
+Accessibility Checker	Akadálymentesség ellenőrzése
+Account	Fiók
+Across	Keresztben
+Action	Művelet
+Action Button: Custom	Műveletgomb: egyéni
+Action Button: Document	Műveletgomb: dokumentum
+Action Button: Get Information	Műveletgomb: információ
+Action Button: Go Back	Műveletgomb: vissza
+Action Button: Go Back or Previous	Műveletgomb: vissza vagy előző
+Action Button: Go Forward or Next	Műveletgomb: előre vagy következő
+Action Button: Go Home	Műveletgomb: kezdőlap
+Action Button: Go to Beginning	Műveletgomb: ugrás az elejére
+Action Button: Go to End	Műveletgomb: ugrás a végére
+Action Button: Help	Műveletgomb: súgó
+Action Button: Sound	Műveletgomb: hang
+Action Button: Video	Műveletgomb: videó
+Action Button: {kind}	Műveletgomb: {kind}
+Action Buttons	Műveletgombok
+Action Settings	Művelet beállításai
+Action Settings…	Művelet beállításai…
+Action on click	Művelet kattintáskor
+Action on mouse over	Művelet egérmutatóval
+Add	Hozzáadás
+Add\nAnimation	Animáció\nhozzáadása
+Add Animation	Animáció hozzáadása
+Add Assistant	Asszisztens hozzáadása
+Add Font	Betűtípus hozzáadása
+Add Guide	Segédvonal hozzáadása
+Add Horizontal Guide	Vízszintes segédvonal hozzáadása
+Add Pictures…	Képek hozzáadása…
+Add Point	Pont hozzáadása
+Add Section	Szakasz hozzáadása
+Add Shape	Alakzat hozzáadása
+Add Shape Above	Alakzat hozzáadása fölé
+Add Shape After	Alakzat hozzáadása után
+Add Shape Before	Alakzat hozzáadása elé
+Add Shape Below	Alakzat hozzáadása alá
+Add Vertical Guide	Függőleges segédvonal hozzáadása
+Add a category	Kategória hozzáadása
+Add a picture or a text box first	Először adjon hozzá egy képet vagy szövegdobozt
+Add a tag	Címke hozzáadása
+Add a title	Cím hozzáadása
+Add a title with a picture or some text to get layout ideas.	Adjon hozzá címet képpel vagy szöveggel, hogy elrendezési ötleteket kapjon.
+Add an author	Szerző hozzáadása
+Add comments	Megjegyzések hozzáadása
+Add to Dictionary	Hozzáadás a szótárhoz
+Add to Quick Access Toolbar	Felvétel a gyorselérési eszköztárra
+Address:	Cím:
+Adjust Shape	Alakzat beállítása
+Advanced	Speciális
+After	Utána
+After Previous	Az előző után
+After text	Szöveg után
+After:	Utána:
+Airplane	Repülőgép
+Album theme	Album témája
+Alert	Figyelmeztetés
+Align	Igazítás
+Align Bottom	Igazítás alulra
+Align Cell Text	Cellaszöveg igazítása
+Align Center	Középre igazítás
+Align Left	Balra igazítás
+Align Middle	Középre igazítás függőlegesen
+Align Right	Jobbra igazítás
+Align Selected Objects	Kijelölt objektumok igazítása
+Align Text	Szöveg igazítása
+Align Top	Igazítás felülre
+Align text to the bottom of the cell	Szöveg igazítása a cella aljához
+Align text to the center of the cell	Szöveg igazítása a cella közepéhez
+Align text to the top of the cell	Szöveg igazítása a cella tetejéhez
+Align to Slide	Igazítás a diához
+Alignment	Igazítás
+Alignment:	Igazítás:
+All	Mind
+All Borders	Minden szegély
+All caps	Csupa nagybetű
+All slides	Összes dia
+All slides on	Összes dia bekapcsolva
+All themes	Összes téma
+Alt\nText	Helyettesítő\nszöveg
+Alt Text	Alternatív szöveg
+Alt text	Helyettesítő szöveg
+Angle	Szög
+Animated GIF (.gif)	Animált GIF (.gif)
+Animation\nPainter	Animációs\nformátummásoló
+Animation\nPane	Animációs\npanel
+Animation Gallery	Animációgaléria
+Animation Painter	Animációs formátummásoló
+Animation Painter (double-click to keep it on)	Animációs formátummásoló (dupla kattintás a bekapcsolva tartáshoz)
+Animation Pane	Animációs panel
+Animation Styles	Animációs stílusok
+Animations	Animációk
+Animations on Slide	Diák animációi
+Appear	Megjelenés
+Applies to this presentation's theme colours.	Ennek a bemutatónak a témaszíneire vonatkozik.
+Apply	Alkalmaz
+Apply\nTo All	Alkalmazás\nmindenre
+Apply Animation	Animáció alkalmazása
+Apply Design Idea	Tervezési ötlet alkalmazása
+Apply To All	Alkalmazás mindenre
+Apply only to this picture	Alkalmazás csak erre a képre
+Apply to All	Alkalmazás mindenre
+Apply to:	Alkalmazás erre:
+Arc	Ív
+Arch Down	Ív lefelé
+Arch Down Pour	Ív lefelé, öntés
+Arch Up	Ív felfelé
+Arch Up Pour	Ív felfelé, öntés
+Arcs	Ívek
+Area	Terület
+Arrange	Rendezés
+Arrow	Nyíl
+Arrow at end	Nyíl a végén
+Arrow at start	Nyíl az elején
+Arrow down	Lefelé mutató nyíl
+Arrow left	Balra mutató nyíl
+Arrow right	Jobbra mutató nyíl
+Arrow up	Felfelé mutató nyíl
+Arrow: Bent	Nyíl: hajlított
+Arrow: Bent-Up	Nyíl: hajlított felfelé
+Arrow: Chevron	Nyíl: chevron
+Arrow: Circular	Nyíl: körív
+Arrow: Circular Counter-clockwise	Nyíl: körív az óramutató járásával ellentétesen
+Arrow: Circular Two-headed	Nyíl: körív kétirányú
+Arrow: Curved Down	Nyíl: ívelt lefelé
+Arrow: Curved Left	Nyíl: ívelt balra
+Arrow: Curved Right	Nyíl: ívelt jobbra
+Arrow: Curved Up	Nyíl: ívelt felfelé
+Arrow: Down	Nyíl: lefelé
+Arrow: Left	Nyíl: balra
+Arrow: Left-Right	Nyíl: balra-jobbra
+Arrow: Left-Right-Up	Nyíl: balra-jobbra-felfelé
+Arrow: Left-Up	Nyíl: balra-felfelé
+Arrow: Notched Right	Nyíl: bemetszett jobbra
+Arrow: Pentagon	Nyíl: ötszög
+Arrow: Quad	Nyíl: négyirányú
+Arrow: Right	Nyíl: jobbra
+Arrow: Striped Right	Nyíl: csíkos jobbra
+Arrow: Swoosh	Nyíl: Swoosh
+Arrow: U-Turn	Nyíl: U-fordulat
+Arrow: Up	Nyíl: felfelé
+Arrow: Up-Down	Nyíl: fel-le
+ArrowLeft	Bal nyíl
+ArrowRight	Jobb nyíl
+Arrows	Nyilak
+Arrows at both ends	Nyilak mindkét végén
+Art deco	Art deco
+Artistic\nEffects	Művészi\nhatások
+Artistic Effects	Művészi effektusok
+As One Object	Egy objektumként
+As:	Mint:
+Assistant	Asszisztens
+At	Itt
+Attachment	Melléklet
+Audio from File…	Hang fájlból…
+Author	Szerző
+AutoCorrect	Automatikus javítás
+AutoCorrect Options	Automatikus javítás beállításai
+AutoCorrect Options…	Automatikus javítás beállításai…
+AutoCorrect as you type	Automatikus javítás gépelés közben
+Autofit	Automatikus illesztés
+Automatic	Automatikus
+Automatic bulleted and numbered lists	Automatikus felsorolások és számozott listák
+Available formats:	Elérhető formátumok:
+Award	Díj
+B4 (ISO) Paper (250x353 mm)	B4 (ISO) papír (250x353 mm)
+B5 (ISO) Paper (176x250 mm)	B5 (ISO) papír (176x250 mm)
+Back	Vissza
+Back 0.25 seconds	Vissza 0,25 másodperc
+Background	Háttér
+Background\nStyles	Háttérstílusok
+Backspace	Backspace
+Balanced	Kiegyensúlyozott
+Banded Columns	Sávos oszlopok
+Banded Rows	Sávos sorok
+Banner	Banner
+Bar chart	Sávdiagram
+Baseline	Alapvonal
+Basic Bending Process	Alap hajlított folyamat
+Basic Block List	Alap blokklista
+Basic Chevron Process	Alap chevron-folyamat
+Basic Cycle	Egyszerű körforgás
+Basic List	Egyszerű lista
+Basic Matrix	Egyszerű mátrix
+Basic Pie	Alap kördiagram
+Basic Process	Egyszerű folyamat
+Basic Pyramid	Egyszerű piramis
+Basic Radial	Egyszerű sugaras
+Basic Shapes	Alapvető alakzatok
+Basic Target	Alap célkereszt
+Basic Timeline	Alap idővonal
+Basic Venn	Egyszerű Venn-diagram
+Bean	Bab
+Before text	Szöveg előtt
+Begin arrow	Kezdő nyíl
+Begin size	Kezdő méret
+Bell	Harang
+Berry	Bogyó
+Bevel	Ferdítés
+Bevel Perspective	Ferdített perspektíva
+Bevel Rectangle	Ferdített téglalap
+Beveled Matte, White	Ferdített matt, fehér
+Beveled Oval, Black	Ferdített ellipszis, fekete
+Black	Fekete
+Black Pen	Fekete toll
+Black and White	Fekete-fehér
+Black and White: 25%	Fekete-fehér: 25%
+Black and White: 50%	Fekete-fehér: 50%
+Black and White: 75%	Fekete-fehér: 75%
+Black on	Fekete bekapcsolva
+Blank	Üres
+Blank Presentation	Üres bemutató
+Blinds	Redőny
+Block Arc	Blokkív
+Block Arrows	Blokknyilak
+Block Cycle	Blokkciklus
+Blue	Kék
+Blue Pen	Kék toll
+Blueprint	Tervrajz
+Blur	Elmosás
+Body	Törzsszöveg
+Body font	Törzsszöveg betűtípusa
+Body sample  {font}	Törzsszöveg-minta  {font}
+Body:	Törzsszöveg:
+Bold	Félkövér
+Bold Flash	Vastag villanás
+Bolt	Villám
+Bookmark	Könyvjelző
+Borders	Szegélyek
+Botanica	Botanica
+Both	Mindkettő
+Bottom	Alul
+Bottom Border	Alsó szegély
+Bottom Left	Bal alsó
+Bottom Right	Jobb alsó
+Bottom bevel	Alsó ferdítés
+Bottom left	Bal alsó
+Bottom right	Jobb alsó
+Bottom shadow	Alsó árnyék
+Bounce	Pattogás
+Bounce Left	Pattogás balra
+Bounce Right	Pattogás jobbra
+Box	Doboz
+Box In	Dobozba
+Box Out	Dobozból
+Box and Whisker	Doboz és bajusz
+Brick Scene	Téglajelenet
+Briefcase	Aktatáska
+Bright room	Világos szoba
+Brightness	Fényerő
+Brightness {n}%	Fényerő: {n}%
+Bring\nForward	Előre\nhozás
+Bring Forward	Előre hozás
+Bring to Front	Előtérbe hozás
+Browse	Tallózás
+Browse for Themes needs the desktop app for now	A témák böngészéséhez egyelőre az asztali alkalmazás szükséges
+Browse for Themes…	Témák böngészése…
+Browsed at a kiosk (full screen)	Információs pultnál megtekintve (teljes képernyő)
+Browsed by an individual (window)	Egyén által megtekintve (ablak)
+Bubble	Buborék
+Building	Épület
+Bullet	Felsorolásjel
+Bulleted	Felsorolásos
+Bullets	Felsorolásjelek
+Bullets and Numbering	Felsorolás és számozás
+Bullets and Numbering…	Felsorolásjelek és számozás…
+Button	Gomb
+Button Pour	Gomb, öntés
+By	Mértékkel
+By Paragraph	Bekezdésenként
+Calendar	Naptár
+Callout: Bent Line	Felirat: hajlított vonal
+Callout: Bent Line with Accent Bar	Felirat: hajlított vonal, kiemelő sáv
+Callout: Bent Line with Border and Accent Bar	Felirat: hajlított vonal, keret és kiemelő sáv
+Callout: Bent Line with No Border	Felirat: hajlított vonal, keret nélkül
+Callout: Double Bent Line	Felirat: dupla hajlított vonal
+Callout: Double Bent Line with Accent Bar	Felirat: dupla hajlított vonal, kiemelő sáv
+Callout: Double Bent Line with Border and Accent Bar	Felirat: dupla hajlított vonal, keret és kiemelő sáv
+Callout: Double Bent Line with No Border	Felirat: dupla hajlított vonal, keret nélkül
+Callout: Down Arrow	Felirat: lefelé nyíl
+Callout: Left Arrow	Felirat: balra nyíl
+Callout: Left-Right Arrow	Felirat: balra-jobbra nyíl
+Callout: Line	Felirat: vonal
+Callout: Line with Accent Bar	Felirat: vonal, kiemelő sáv
+Callout: Line with Border and Accent Bar	Felirat: vonal, keret és kiemelő sáv
+Callout: Line with No Border	Felirat: vonal, keret nélkül
+Callout: Quad Arrow	Felirat: négyirányú nyíl
+Callout: Right Arrow	Felirat: jobbra nyíl
+Callout: Up Arrow	Felirat: felfelé nyíl
+Callout: Up-Down Arrow	Felirat: fel-le nyíl
+Callouts	Feliratok
+Cameo	Kameó
+Camera	Kamera
+Camera capture is not available yet	A kamerarögzítés még nem érhető el
+Can Down	Henger lefelé
+Can Up	Henger felfelé
+Cancel	Mégse
+Cap type	Vég típusa
+Capitalize Each Word	Minden Szó Nagy Kezdőbetűs
+Capitalize first letter of sentences	Mondatok első betűjének nagybetűsítése
+Capitalize names of days	Napnevek nagybetűsítése
+Caps	Vonalvégek
+Captions under pictures	Feliratok a képek alatt
+Cartoon	Rajzfilm
+Cascade Down	Lépcsőzetesen lefelé
+Cascade Up	Lépcsőzetesen felfelé
+Categories	Kategóriák
+Cell Margins	Cellamargók
+Center	Középre
+Center Shadow Rectangle	Középső árnyékos téglalap
+Center Tab	Középre igazító tabulátor
+Centered	Középre igazított
+Centered shadow	Középre helyezett árnyék
+Centimeters	Centiméter
+Centred title over the text	Középre igazított cím a szöveg fölött
+Change\nChart Type	Diagramtípus\nmódosítása
+Change Case	Kis- és nagybetűk módosítása
+Change Chart Type	Diagramtípus módosítása
+Change Colors	Színek módosítása
+Change File Type	Fájltípus módosítása
+Change Layout	Elrendezés módosítása
+Change Picture	Kép cseréje
+Change Picture…	Kép cseréje…
+Change Shape	Alakzat cseréje
+Change Spelling	Helyesírás módosítása
+Change to:	Módosítás erre:
+Character Spacing	Betűköz
+Character spacing must be a number	A karakterköznek számnak kell lennie
+Characters	Karakterek
+Chart	Diagram
+Chart Data	Diagramadatok
+Chart Design	Diagramtervezés
+Chart Elements	Diagramelemek
+Chart Marker: Cross Lines	Diagramjelölő: keresztvonalak
+Chart Marker: Plus Lines	Diagramjelölő: pluszvonalak
+Chart Marker: Star Lines	Diagramjelölő: csillagvonalak
+Chart cell	Diagramcella
+Chart from Spreadsheet	Diagram táblázatból
+Chart from Spreadsheet…	Diagram táblázatból…
+Chart type:	Diagramtípus:
+Charts	Diagramok
+Chart…	Diagram…
+Check	Ellenőrzés
+Check\nAccessibility	Akadálymentesség\nellenőrzése
+Check Accessibility	Akadálymentesség ellenőrzése
+Check Design	Tervezés ellenőrzése
+Check circle	Pipás kör
+Check for Issues	Problémák keresése
+Check for Updates…	Frissítések keresése…
+Check for updates…	Frissítések keresése…
+Checkerboard	Sakktábla
+Chevron	Chevron
+Chilly	Hideg
+Choose a Diagram Graphic	Válasszon SmartArt-grafikát
+Choose a body font.	Válasszon törzsszöveg-betűtípust.
+Choose a font	Válasszon betűtípust
+Choose a heading font.	Válasszon címsor-betűtípust.
+Choose a slide to show it, or press G to return.	Válasszon egy diát a megjelenítéshez, vagy a visszatéréshez nyomja meg a G billentyűt.
+Choose a spreadsheet file first.	Először válasszon egy táblázatfájlt.
+Choose where to save	Válassza ki a mentés helyét
+Choose…	Kiválasztás…
+Choosing a presentation to reuse needs the desktop app	Újrafelhasználandó bemutató kiválasztásához az asztali alkalmazás szükséges
+Choosing a sound file needs the desktop app	Hangfájl kiválasztásához az asztali alkalmazás szükséges
+Chord	Húr
+Circle	Kör
+Circle In	Körbe
+Circle Out	Körből
+Circle Pour	Kör, öntés
+Clapperboard	Csapótábla
+Classic	Klasszikus
+Clear	Törlés
+Clear All	Összes törlése
+Clear All Formatting	Minden formázás törlése
+Clear material	Átlátszó anyag
+Clear the tab at {pos}"	A tabulátor törlése itt: {pos}"
+Clear thumbnail cache	Bélyegkép-gyorsítótár ürítése
+Click a colour in the picture to make it transparent	Kattintson a képen egy színre, hogy átlátszóvá tegye
+Click a symbol to insert it at the insertion point.	Kattintson egy szimbólumra, hogy beszúrja a beszúrási pontba.
+Click icon to add chart	Kattintson az ikonra diagram hozzáadásához
+Click icon to add diagram	Kattintson az ikonra SmartArt hozzáadásához
+Click icon to add media	Kattintson az ikonra média hozzáadásához
+Click icon to add picture	Kattintson az ikonra kép hozzáadásához
+Click icon to add table	Kattintson az ikonra táblázat hozzáadásához
+Click the preview to zoom.	Kattintson az előnézetre a nagyításhoz.
+Click the slide to take the colour under the pointer	Kattintson a diára a mutató alatti szín átvételéhez
+Click the slide to zoom in. Esc cancels.	Kattintson a diára a nagyításhoz. Az Esc megszakítja.
+Click to add first slide	Kattintson az első dia hozzáadásához
+Click to add notes	Kattintson a jegyzetek hozzáadásához
+Click to add subtitle	Kattintson az alcím hozzáadásához
+Click to add text	Kattints a szöveg hozzáadásához
+Click to add title	Kattintson a cím hozzáadásához
+Click to change this one; Shift-click to change all	Kattintson ennek a módosításához; Shift-kattintás az összes módosításához
+Clipboard	Vágólap
+Clock	Óra
+Clockwise	Óramutató járásával megegyező
+Close	Bezárás
+Close\nMaster View	Diamintanézet\nbezárása
+Close Master View	Mintanézet bezárása
+Close Path	Útvonal lezárása
+Close window	Ablak bezárása
+Cloud	Felhő
+Clustered Bar	Csoportosított sáv
+Clustered Column	Csoportosított oszlop
+Collapse	Összecsukás
+Collapse the Ribbon	Szalag összecsukása
+Collated	Sorrendben
+Color At	Szín itt
+Color Pulse	Színimpulzus
+Colorful	Színes
+Colorful Range - Accent Colors 2 to 3	Színes tartomány – kiemelőszínek 2–3
+Colorful Range - Accent Colors 3 to 4	Színes tartomány – kiemelőszínek 3–4
+Colorful Range - Accent Colors 4 to 5	Színes tartomány – kiemelőszínek 4–5
+Colorful Range - Accent Colors 5 to 6	Színes tartomány – kiemelőszínek 5–6
+Colors	Színek
+Column chart	Oszlopdiagram
+Columns	Oszlopok
+Columns…	Oszlopok…
+Comb	Fésű
+Combo	Kombinált
+Command Palette	Parancspaletta
+Comment	Megjegyzés
+Comments	Megjegyzések
+Commit Composition	Összeállítás rögzítése
+Communication	Kommunikáció
+Community Links	Közösségi hivatkozások
+Company	Cég
+Compare	Összehasonlítás
+Compare needs the desktop app for now	Az összehasonlításhoz egyelőre az asztali alkalmazás szükséges
+Compare this presentation with a revised copy from Review › Compare.	Hasonlítsa össze ezt a bemutatót a felülvizsgált másolatával: Véleményezés › Összehasonlítás.
+Compared with {name}	Összehasonlítva ezzel: {name}
+Compare…	Összehasonlítás…
+Comparison	Összehasonlítás
+Compass	Iránytű
+Complementary Color	Komplementer szín
+Compose Text	Szöveg szerkesztése
+Compound Frame, Black	Összetett keret, fekete
+Compound type	Összetett típus
+Compress	Tömörítés
+Compress Pictures	Képek tömörítése
+Compressed {n} picture(s): {before} KB → {after} KB	{n} kép tömörítve: {before} KB → {after} KB
+Compression options	Tömörítési beállítások
+Connect Shapes	Alakzatok összekötése
+Connection Sites	Csatlakozási pontok
+Connector: Curved	Összekötő: íves
+Connector: Elbow	Összekötő: törtvonalú
+Connector: Elbow (one bend)	Összekötő: törtvonalú (egy töréssel)
+Content	Tartalom
+Content with Caption	Tartalom felirattal
+Continuous Block Process	Folytonos blokkfolyamat
+Continuous Cycle	Folytonos ciklus
+Contour	Kontúr
+Contract	Szűkítés
+Contrast	Kontraszt
+Contrast {n}%	Kontraszt: {n}%
+Contrasting	Kontrasztos
+Convert	Átalakítás
+Convert to Diagram	Átalakítás SmartArt-grafikává
+Convert to Shapes	Átalakítás alakzattá
+Convert to Text	Átalakítás szöveggé
+Convex	Domború
+Conveyor	Szalag
+Cool slant	Hűvös ferdítés
+Copied the path	Útvonal másolva
+Copies:	Példányszám:
+Copy	Másolás
+Copy path	Útvonal másolása
+Coral Reef	Korallzátony
+Corner Point	Sarokpont
+Corner Tabs: Quarter Circles	Sarokfülek: negyedkörök
+Corner Tabs: Squares	Sarokfülek: négyzetek
+Corner Tabs: Triangles	Sarokfülek: háromszögek
+Correct TWo INitial CApitals	KÉt KEzdő NAgybetű javítása
+Correct accidental use of cAPS LOCK key	A CAPS LOCK billentyű véletlen használatának javítása
+Corrections	Korrekciók
+Couldn't create a private print preview: {e}	Nem sikerült privát nyomtatási előnézetet létrehozni: {e}
+Couldn't save AutoRecover information: {e}	Nem sikerült menteni az automatikus helyreállítási adatokat: {e}
+Couldn't save {name}: {e}	{name} mentése nem sikerült: {e}
+Counterclockwise	Az óramutató járásával ellentétes
+Cover	Borító
+Create	Létrehozás
+Create Handouts	Kiosztott anyagok létrehozása
+Create New Theme Colors	Új témaszínek létrehozása
+Create New Theme Fonts	Új témabetűtípusok létrehozása
+Create PDF	PDF létrehozása
+Create PDF Document	PDF-dokumentum létrehozása
+Create a PDF Document	PDF-dokumentum létrehozása
+Crescent Moon	Félhold
+Crisp	Tiszta
+Crop	Kivágás
+Crop 10% each side	Kivágás 10%-kal mindkét oldalon
+Crop 20% each side	Kivágás 20%-kal mindkét oldalon
+Crop to Shape	Kivágás alakzatra
+Cross	Kereszt
+Crush	Összenyomás
+Cube	Kocka
+Currency	Pénznem
+Curtains	Függönyök
+Curve	Görbe
+Curve Down	Ívelt lefelé
+Curve Up	Ívelt felfelé
+Curved Segment	Ívelt szakasz
+Curved Square	Ívelt négyzet
+Custom	Egyéni
+Custom\nShow	Egyéni\nbemutató
+Custom Path	Egyéni útvonal
+Custom Range	Egyéni tartomány
+Custom Show	Egyéni bemutató
+Custom Show 1	Egyéni bemutató 1
+Custom Shows	Egyéni bemutatók
+Custom Show…	Egyéni bemutató…
+Custom Slide Show	Egyéni diavetítés
+Custom character:	Egyéni karakter:
+Custom width	Egyéni szélesség
+Customize Colors…	Színek testreszabása…
+Customize Fonts…	Betűtípusok testreszabása…
+Customize Quick Access Toolbar	Gyorselérési eszköztár testreszabása
+Cut	Kivágás
+Cutout	Kivágás
+Cycle	Körforgás
+Cycle Matrix	Ciklusmátrix
+Cylinder	Henger
+Dark	Sötét
+Dark\nMode	Sötét\nmód
+Dark Blue	Sötétkék
+Dark Mode	Sötét mód
+Dark Red	Sötétpiros
+Dark Style 1	Sötét stílus 1
+Dark downward diagonal	Sötét lefelé átlós
+Dark horizontal	Sötét vízszintes
+Dark upward diagonal	Sötét felfelé átlós
+Dark vertical	Sötét függőleges
+Darken	Sötétítés
+Darker 10%	Sötétebb 10%
+Darker 15%	Sötétebb 15%
+Darker 25%	Sötétebb 25%
+Darker 35%	Sötétebb 35%
+Darker 5%	Sötétebb 5%
+Darker 50%	Sötétebb 50%
+Darker 75%	Sötétebb 75%
+Darker 90%	Sötétebb 90%
+Dash	Kötőjeles
+Dash Dot	Kötőjel-pont
+Dashed downward diagonal	Szaggatott lefelé átlós
+Dashed horizontal	Szaggatott vízszintes
+Dashed upward diagonal	Szaggatott felfelé átlós
+Dashed vertical	Szaggatott függőleges
+Dashes	Vonalkák
+Date	Dátum
+Date &\nTime	Dátum és\nidő
+Date & Time	Dátum és idő
+Date and Time	Dátum és idő
+Date and time	Dátum és idő
+Decagon	Tízszög
+Decaying Wave	Lecsengő hullám
+Decimal Tab	Tizedes tabulátor
+Decorative Text	Díszítő szöveg
+Decorative Text style {n}	Díszítőszöveg stílus {n}
+Decrease Font Size	Betűméret csökkentése
+Decrease List Level	Listaszint csökkentése
+Decrease {label}	{label} csökkentése
+Default Printer	Alapértelmezett nyomtató
+Default tab stops (in):	Alapértelmezett tabulátorok (hüvelyk):
+Deflate	Leeresztés
+Deflate Bottom	Összehúzás alul
+Deflate Inflate	Összehúzás, felfújás
+Deflate Inflate Deflate	Összehúzás, felfújás, összehúzás
+Deflate Top	Összehúzás felül
+Delay	Késleltetés
+Delay:	Késleltetés:
+Delete	Törlés
+Delete Columns	Oszlopok törlése
+Delete Comment	Megjegyzés törlése
+Delete Guide	Segédvonal törlése
+Delete Layout	Elrendezés törlése
+Delete Point	Pont törlése
+Delete Repeated Word	Ismétlődő szó törlése
+Delete Rows	Sorok törlése
+Delete Segment	Szakasz törlése
+Delete Slide	Dia törlése
+Delete Surrounding Text	Környező szöveg törlése
+Delete Table	Táblázat törlése
+Delete Text	Szöveg törlése
+Delete cropped areas of pictures	Képek kivágott területeinek törlése
+Demote	Lefokozás
+Depth	Mélység
+Desaturate	Telítettség csökkentése
+Deselect	Kijelölés megszüntetése
+Design	Tervezés
+Design\nIdeas	Tervezési\nötletek
+Design Ideas	Tervezési ötletek
+Diagonal Down Border	Átlós lefelé keret
+Diagonal Down Right	Átlós lefelé jobbra
+Diagonal Stripe	Átlós csík
+Diagonal Up Border	Átlós felfelé keret
+Diagonal Up Right	Átlós felfelé jobbra
+Diagonal brick	Átlós tégla
+Diagonal cross	Átlós kereszt
+Diagram	Diagram
+Diagram Design	Diagramtervezés
+Diagram Styles	Diagramstílusok
+Diagram items	SmartArt-elemek
+Diagram text	SmartArt-szöveg
+Diamond	Rombusz
+Diamond In	Rombuszba
+Diamond Out	Rombuszból
+Diamonds From Bottom	Rombuszok alulról
+Diamonds From Left	Rombuszok balról
+Diamonds From Right	Rombuszok jobbról
+Diamonds From Top	Rombuszok felülről
+Dictionary: {name}	Szótár: {name}
+Direction	Irány
+Disappear	Eltűnés
+Discard Recovered Presentations	Helyreállított bemutatók elvetése
+Display	Megjelenítés
+Display drawing guides on screen	Rajzsegédvonalak megjelenítése a képernyőn
+Display grid on screen	Rács megjelenítése a képernyőn
+Display theme	Megjelenítési téma
+Display theme:	Megjelenítési téma:
+Dissolve	Feloldódás
+Dissolve In	Feloldódás be
+Dissolve Out	Feloldódás ki
+Distance	Távolság
+Distance from ground	Távolság a talajtól
+Distribute	Elosztás
+Distribute Columns	Oszlopok egyenletes elosztása
+Distribute Horizontally	Vízszintes elosztás
+Distribute Rows	Sorok egyenletes elosztása
+Distribute Vertically	Függőleges elosztás
+Distributed	Egyenletesen elosztott
+Division Sign	Osztásjel
+Divot	Gödör
+Dk edge	Sötét szegély
+Do not Autofit	Ne illesszen automatikusan
+Do not check spelling or grammar	Nincs helyesírás- és nyelvhelyesség-ellenőrzés
+Do you want to save the changes you made to {what}?	Menti a(z) {what} fájlon végzett módosításokat?
+Do you want to save the changes you made to “{name}”?	Mented a módosításokat ebben: „{name}”?
+Document	Dokumentum
+Dodecagon	Tizenkétszög
+Don't Save	Ne mentse
+Don't show on title slide	Ne jelenjen meg a címdián
+Done	Kész
+Donut	Gyűrű
+Doors	Ajtók
+Dot	Pont
+Dotted	Pontozott
+Dotted diamond	Pontozott rombusz
+Dotted grid	Pontozott rács
+Double	Dupla
+Double Brace	Dupla kapcsos zárójel
+Double Bracket	Dupla szögletes zárójel
+Double Frame, Black	Dupla keret, fekete
+Double Left	Dupla balra
+Double Right	Dupla jobbra
+Double Wave	Dupla hullám
+Double Wave 1	Dupla hullám 1
+Doughnut	Gyűrű
+Down	Le
+Download	Letöltés
+Download the file	Fájl letöltése
+Downward diagonal	Lefelé átlós
+Drape	Drapéria
+Draw	Rajzolás
+Draw Table	Táblázat rajzolása
+Drop Shadow Rectangle	Árnyékos téglalap
+Duplicate	Kettőzés
+Duplicate Selected Slides	Kijelölt diák duplikálása
+Duplicate Slide	Dia duplikálása
+Duration	Időtartam
+Duration handle {n}	Időtartam-fogantyú {n}
+Duration:	Időtartam:
+Dusk	Alkony
+Dynamic Content	Dinamikus tartalom
+E-mail (96 ppi): minimise document size for sharing	E-mail (96 ppi): a dokumentum méretének minimalizálása megosztáshoz
+Each row is a series	Minden sor egy sorozat
+Edit	Szerkesztés
+Edit\nData	Adatok\nszerkesztése
+Edit\nShape	Alakzat\nszerkesztése
+Edit Alt Text…	Alternatív szöveg szerkesztése…
+Edit Data	Adatok szerkesztése
+Edit Diagram Text	SmartArt-szöveg szerkesztése
+Edit Header & Footer	Élőfej és élőláb szerkesztése
+Edit Photo Album…	Fotóalbum szerkesztése…
+Edit Points	Pontok szerkesztése
+Edit Text	Szöveg szerkesztése
+Edit the data: first row = series names, first column = categories.	Szerkessze az adatokat: az első sor = sorozatnevek, az első oszlop = kategóriák.
+Editing	Szerkesztés
+Effect\nOptions	Effektus\nbeállításai
+Effect Options	Effektus beállításai
+Effects	Effektusok
+Email Address	E-mail-cím
+Email address:	E-mail-cím:
+Ember	Ember
+Emphasis	Hangsúlyos
+End	Vége
+End\nReview	Véleményezés\nbefejezése
+End Review	Véleményezés befejezése
+End Show	Bemutató vége
+End arrow	Befejező nyíl
+End of slide show	A diavetítés vége
+End of slide show, click to exit.	A diavetítés vége, kilépéshez kattintson.
+End size	Befejező méret
+End trim (s):	Befejező vágás (s):
+English	English
+English (Australia)	Angol (Ausztrália)
+English (Canada)	Angol (Kanada)
+English (United Kingdom)	Angol (Egyesült Királyság)
+English (United States)	Angol (Egyesült Államok)
+Enter	Enter
+Enter a scheme name.	Adjon meg egy sémanevet.
+Enter a zoom percent	Adjon meg egy nagyítási százalékot
+Entrance	Megjelenés
+Equals	Egyenlő
+Equation	Egyenlet
+Equation Shapes	Egyenletalakzatok
+Erase	Radír
+Eraser	Radír
+Escape	Esc
+Exactly	Pontosan
+Exciting	Izgalmas
+Exit	Kilépés
+Exit Edit Points	Pontszerkesztés befejezése
+Expand	Kibontás
+Explosion: 14 Points	Robbanás: 14 csúcsú
+Explosion: 8 Points	Robbanás: 8 csúcsú
+Export	Exportálás
+Export the presentation as:	A bemutató exportálása ilyen formátumban:
+Exported {path}	Exportálva: {path}
+Export…	Exportálás…
+Extra Large (1920 px wide)	Extra nagy (1920 px széles)
+Eyedropper	Pipetta
+Eyedropper: click the slide (Esc cancels)	Színmintavevő: kattintson a diára (Esc megszakítja)
+Facet	Lapolás
+Fade	Elhalványítás
+Fade Down	Elhalványítás lefelé
+Fade Left	Elhalványítás balra
+Fade Right	Elhalványítás jobbra
+Fade Up	Elhalványítás felfelé
+Fade in (s):	Elhalványítás be (s):
+Fade out (s):	Elhalványítás ki (s):
+Fall Over	Felborulás
+Ferris Wheel	Óriáskerék
+File	Fájl
+File (Alt+F)	Fájl (Alt+F)
+File › {page} needs an open presentation	Fájl › {page}: nyitott bemutató szükséges
+Files	Fájlok
+Fill	Kitöltés
+Fill & Line	Kitöltés és vonal
+Fill Color	Kitöltőszín
+Filled Radar	Kitöltött radar
+Film Grain	Filmszemcse
+Find	Keresés
+Find Next	Következő keresése
+Find and Replace	Keresés és csere
+Find what could be hard to read before you share it.	Keresse meg, mi lehet nehezen olvasható, mielőtt megosztja.
+Find what:	Keresés erre:
+Find whole words only	Csak teljes szavak
+Find…	Keresés…
+First	Első
+First Column	Első oszlop
+First Slide	Első dia
+First line	Első sor
+First {n} slides	Első {n} dia
+Fit	Illesztés
+Fit slide to current window	Dia illesztése az aktuális ablakhoz
+Fit to\nWindow	Illesztés\nablakhoz
+Fit to Window	Ablakhoz igazítás
+Fit to slide	Illesztés a diához
+Flag	Zászló
+Flash	Vaku
+Flat	Lapos
+Flip	Tükrözés
+Flip Horizontal	Vízszintes tükrözés
+Flip Vertical	Függőleges tükrözés
+Float In	Lebegve be
+Float Out	Lebegve ki
+Flood	Áradás
+Flowchart	Folyamatábra
+Flowchart: Alternate Process	Folyamatábra: alternatív folyamat
+Flowchart: Card	Folyamatábra: kártya
+Flowchart: Collate	Folyamatábra: rendezés
+Flowchart: Connector	Folyamatábra: összekötő
+Flowchart: Data	Folyamatábra: adat
+Flowchart: Decision	Folyamatábra: döntés
+Flowchart: Delay	Folyamatábra: késleltetés
+Flowchart: Direct Access Storage	Folyamatábra: közvetlen elérésű tároló
+Flowchart: Display	Folyamatábra: megjelenítés
+Flowchart: Document	Folyamatábra: dokumentum
+Flowchart: Extract	Folyamatábra: kivonat
+Flowchart: Internal Storage	Folyamatábra: belső tároló
+Flowchart: Magnetic Disk	Folyamatábra: mágneslemez
+Flowchart: Manual Input	Folyamatábra: kézi bevitel
+Flowchart: Manual Operation	Folyamatábra: kézi művelet
+Flowchart: Merge	Folyamatábra: egyesítés
+Flowchart: Multidocument	Folyamatábra: többdokumentumos
+Flowchart: Off-page Connector	Folyamatábra: oldalon kívüli összekötő
+Flowchart: Offline Storage	Folyamatábra: offline tároló
+Flowchart: Or	Folyamatábra: vagy
+Flowchart: Predefined Process	Folyamatábra: előre definiált folyamat
+Flowchart: Preparation	Folyamatábra: előkészítés
+Flowchart: Process	Folyamatábra: folyamat
+Flowchart: Punched Tape	Folyamatábra: lyukszalag
+Flowchart: Sequential Access Storage	Folyamatábra: szekvenciális elérésű tároló
+Flowchart: Sort	Folyamatábra: rendezés
+Flowchart: Stored Data	Folyamatábra: tárolt adat
+Flowchart: Summing Junction	Folyamatábra: összegző csomópont
+Flowchart: Terminator	Folyamatábra: lezáró
+Fly In	Berepülés
+Fly Out	Kirepülés
+Fly Through	Átrepülés
+Folded Corner	Hajtott sarok
+Folder	Mappa
+Follow Path	Útvonal követése
+Follow the layout	Kövesse az elrendezést
+Followed Hyperlink	Megnyitott hivatkozás
+Font	Betűtípus
+Font Color	Betűszín
+Font Size	Betűméret
+Font name	Betűtípus neve
+Font size	Betűméret
+Font size must be a number	A betűméretnek számnak kell lennie
+Fonts	Betűtípusok
+Fonts in Presentation	Betűtípusok a bemutatóban
+Font…	Betűtípus…
+Football	Amerikai futball
+Footer	Élőláb
+Footers	Élőlábak
+For rectangles and rounded rectangles	Téglalapokhoz és lekerekített téglalapokhoz
+Foreground	Előtérszín
+Forest	Erdő
+Format	Formátum
+Format\nBackground	Háttér\nformázása
+Format\nPane	Formázási\npanel
+Format Background	Háttér formázása
+Format Background…	Háttér formázása…
+Format Painter	Formátummásoló
+Format Painter (double-click to keep it on)	Formátummásoló (dupla kattintás a bekapcsolva tartáshoz)
+Format Shape	Alakzat formázása
+Format Shape…	Alakzat formázása…
+Formatting State	Formázási állapot
+Forward 0.25 seconds	Előre 0,25 másodperc
+Fracture	Töredezés
+Frame	Keret
+Frame Slides	Diakeretek
+Frame shape	Keretalakzat
+Framed picture beside the title	Keretezett kép a cím mellett
+Freeform	Szabadkézi
+Freeform: Scribble	Szabadkézi: firka
+Freeform: Shape	Szabadkézi: alakzat
+Freezing	Fagyos
+French (France)	Francia (Franciaország)
+Friendly	Barátságos
+From	Ettől
+From\nBeginning	Elejétől\nkezdve
+From\nCurrent Slide	Aktuális diától\nkezdve
+From 	Ettől
+From Bottom	Alulról
+From Bottom-Left	Balra alulról
+From Bottom-Right	Jobbra alulról
+From Left	Balról
+From Right	Jobbról
+From Spreadsheet…	Táblázatból…
+From Top	Felülről
+From Top-Left	Balra felülről
+From Top-Right	Jobbra felülről
+From bottom left	Balra alulról
+From bottom right	Jobbra alulról
+From center	Középről
+From slide:	Diától:
+From the top-left corner of the slide	A dia bal felső sarkából
+From top left	Balra felülről
+From top right	Jobbra felülről
+Full	Teljes
+Full Page Slides	Teljes oldalas diák
+Full-bleed picture, title on a band	Széles, szegélymentes kép, cím sávon
+Funnel	Tölcsér
+GIF encoding failed: {e}	A GIF kódolása sikertelen: {e}
+Gallery	Galéria
+Gazette	Gazette
+Gear	Fogaskerék
+Gear: 6 Teeth	Fogaskerék: 6 fog
+Gear: 9 Teeth	Fogaskerék: 9 fog
+Geometric	Geometrikus
+German (Germany)	Német (Németország)
+Get Text	Szöveg lekérése
+Glitter	Csillogás
+Globe	Földgömb
+Glow	Fénylés
+Glow Edges	Izzó szélek
+Go to	Ugrás
+Go to Slide	Ugrás diára
+Go to slide {n}	Ugrás a(z) {n}. diára
+Gradient Range - Accent 1	Színátmenet-tartomány – kiemelés 1
+Gradient Range - Accent 2	Színátmenet-tartomány – kiemelés 2
+Gradient Range - Accent 3	Színátmenet-tartomány – kiemelés 3
+Gradient Range - Accent 4	Színátmenet-tartomány – kiemelés 4
+Gradient Range - Accent 5	Színátmenet-tartomány – kiemelés 5
+Gradient Range - Accent 6	Színátmenet-tartomány – kiemelés 6
+Gradient bar	Színátmenetsáv
+Gradient fill	Színátmenetes kitöltés
+Gradient stop {n}	Színátmenet-határoló {n}
+Gradient stops	Színátmenet-határolók
+Gradient…	Színátmenet…
+Grayscale	Szürkeárnyalatos
+Greek	Görög
+Green	Zöld
+Grid\nOptions	Rács\nbeállításai
+Grid Matrix	Rácsmátrix
+Grid Options	Rácsbeállítások
+Grid Options…	Rácsbeállítások…
+Grid and Guides	Rács és segédvonalak
+Grid spacing	Rácstávolság
+Gridlines	Rácsvonalak
+Group	Csoport
+Group Objects	Objektumok csoportosítása
+Grow & Turn	Növelés és forgatás
+Grow/Shrink	Növelés/csökkentés
+Guides	Segédvonalak
+HD (330 ppi): good quality for high-definition displays	HD (330 ppi): jó minőség nagy felbontású kijelzőkhöz
+Half	Fél
+Half Circle Organization Chart	Félkörös szervezeti ábra
+Half Frame	Félkeret
+Hand	Kéz
+Handout\nMaster	Kiosztott\nanyag mintája
+Handout Master	Kiosztott anyag mintája
+Handout Placeholders	Kiosztott anyag helyőrzői
+Handouts (1 slide per page)	Kiosztott anyagok (1 dia oldalanként)
+Handouts (2 slides per page)	Kiosztott anyagok (2 dia oldalanként)
+Handouts (3 slides per page)	Kiosztott anyagok (3 dia oldalanként)
+Handouts (4 slides per page)	Kiosztott anyagok (4 dia oldalanként)
+Handouts (6 slides per page)	Kiosztott anyagok (6 dia oldalanként)
+Handouts (9 slides per page)	Kiosztott anyagok (9 dia oldalanként)
+Hanging	Függő
+Harbor	Harbor
+Hard edge	Éles szél
+Hard-to-read text contrast (	Nehezen olvasható szöveg kontrasztja (
+Hard-to-read text contrast ({ratio}:1)	Nehezen olvasható szöveg kontrasztja ({ratio}:1)
+Harsh	Kemény
+Header	Élőfej
+Header &\nFooter	Élőfej és\nélőláb
+Header Row	Fejlécsor
+Header and Footer	Élőfej és élőláb
+Header and Footer…	Élőfej és élőláb…
+Heading and body fonts for this presentation.	A bemutató címsor- és törzsszöveg-betűtípusai.
+Heading font	Címsor betűtípusa
+Heading sample  {font}	Címsor-minta  {font}
+Heading:	Címsor:
+Heart	Szív
+Heartbeat	Szívdobbanás
+Heavy	Vastag
+Height	Magasság
+Height (in):	Magasság (hüvelyk):
+Height ({abbr}):	Magasság ({abbr}):
+Height:	Magasság:
+Help	Súgó
+Heptagon	Hétszög
+Hexagon	Hatszög
+Hexagons From Bottom	Hatszögek alulról
+Hexagons From Left	Hatszögek balról
+Hexagons From Right	Hatszögek jobbról
+Hexagons From Top	Hatszögek felülről
+Hidden	Rejtett
+Hidden slides	Rejtett diák
+Hide	Elrejtés
+Hide\nSlide	Dia\nelrejtése
+Hide All	Összes elrejtése
+Hide Background Graphics	Háttérgrafika elrejtése
+Hide During Show	Elrejtés a diavetítés alatt
+Hide Slide	Dia elrejtése
+Hide background graphics	Háttérgrafika elrejtése
+Hierarchy	Hierarchia
+High	Magas
+Highlight click	Kattintás kiemelése
+Highlighter	Szövegkiemelő
+Histogram	Hisztogram
+Home	Kezdőlap
+Honeycomb	Méhsejt
+Horizontal (in):	Vízszintes (hüvelyk):
+Horizontal Bullet List	Vízszintes felsorolás
+Horizontal Figure 8	Vízszintes nyolcas
+Horizontal Hierarchy	Vízszintes hierarchia
+Horizontal In	Vízszintesen be
+Horizontal Out	Vízszintesen ki
+Horizontal Picture List	Vízszintes képlista
+Horizontal brick	Vízszintes tégla
+Hourglass	Homokóra
+How would you describe this object and its context to someone who is blind or has low vision?	Hogyan írná le ezt az objektumot és környezetét egy vak vagy gyengén látó személynek?
+Humanist	Humanista
+Hyperlink	Link
+Hyperlink to:	Hivatkozás ide:
+Icon Gallery	Ikongaléria
+Icons	Ikonok
+Idea	Ötlet
+Ignore All	Összes mellőzése
+In	Be
+In with Bounce	Be pattogva
+Inches	Hüvelyk
+Include hidden slides	Rejtett diák belefoglalása
+Includes work by other open-source authors (see NOTICE).	Más nyílt forráskódú szerzők munkáját is tartalmazza (lásd: NOTICE).
+Increase Font Size	Betűméret növelése
+Increase List Level	Listaszint növelése
+Increase {label}	{label} növelése
+Indent after text must be a number of inches	A szöveg utáni behúzásnak hüvelykben megadott számnak kell lennie
+Indent before text must be a number of inches	A szöveg előtti behúzásnak hüvelykben megadott számnak kell lennie
+Indentation	Behúzás
+Inflate	Felfújás
+Inflate Bottom	Felfúvás alul
+Inflate Top	Felfúvás felül
+Info	Információ
+Ink to\nMath	Tintából\nképlet
+Ink to\nShape	Tintából\nalakzat
+Ink to\nText	Tinta\nszöveggé
+Ink to Math (coming soon)	Tinta matematikai képletté (hamarosan)
+Ink to Shape	Tintából alakzat
+Ink to Shape: turn drawn lines, rectangles, ovals and triangles into shapes	Tinta alakzattá: a rajzolt vonalak, téglalapok, ellipszisek és háromszögek alakzatokká alakítása
+Ink to Text (coming soon)	Tinta szöveggé (hamarosan)
+Inner	Belső
+Inner shadow	Belső árnyék
+Insert	Beszúrás
+Insert\nAbove	Beszúrás\nfölé
+Insert\nBelow	Beszúrás\nalá
+Insert\nLayout	Elrendezés\nbeszúrása
+Insert\nLeft	Beszúrás\nbalra
+Insert\nPlaceholder	Helyőrző\nbeszúrása
+Insert\nRight	Beszúrás\njobbra
+Insert Above	Beszúrás fölé
+Insert Below	Beszúrás alá
+Insert Hyperlink	Link beszúrása
+Insert Layout	Elrendezés beszúrása
+Insert Left	Beszúrás balra
+Insert Picture	Kép beszúrása
+Insert Picture in Diagram	Kép beszúrása SmartArt-grafikába
+Insert Picture in Diagram…	Kép beszúrása SmartArt-grafikába…
+Insert Placeholder	Helyőrző beszúrása
+Insert Right	Beszúrás jobbra
+Insert Synonym	Szinonima beszúrása
+Insert Table	Táblázat beszúrása
+Insert Table…	Táblázat beszúrása…
+Insert picture from file…	Kép beszúrása fájlból…
+Insert slides from {name} after the current slide:	Diák beszúrása ebből: {name}, az aktuális dia után:
+Inserted {n} slides	{n} dia beszúrva
+Insert…	Beszúrás…
+Inset	Behúzás
+Inside Borders	Belső szegélyek
+Inside Horizontal Border	Belső vízszintes szegély
+Inside Vertical Border	Belső függőleges szegély
+Inspect Shape	Alakzat ellenőrzése
+Inspect Slide	Dia ellenőrzése
+Inspect Slide Actions	Diaműveletek ellenőrzése
+Intense Effect	Erőteljes hatás
+Interface language	Felület nyelve
+Interface language:	Felület nyelve:
+Interface size	Felület mérete
+Interface size:	Felület mérete:
+Inverted Chevron	Fordított chevron
+Inverted Pyramid	Fordított piramis
+Inverted Triangle	Fordított háromszög
+Isometric bottom down	Izometrikus alul lefelé
+Isometric bottom up	Izometrikus alul felfelé
+Isometric left down	Izometrikus balra lefelé
+Isometric left up	Izometrikus balra felfelé
+Isometric right down	Izometrikus jobbra lefelé
+Isometric right up	Izometrikus jobbra felfelé
+Isometric top down	Izometrikus felül lefelé
+Isometric top up	Izometrikus felül felfelé
+Isosceles Triangle	Egyenlő szárú háromszög
+It was opened as a repaired copy; save it under a new name to keep the original file.	Javított másolatként nyílt meg; az eredeti fájl megtartásához mentse új névvel.
+Italian (Italy)	Olasz (Olaszország)
+Italic	Dőlt
+JPEG image (current slide)	JPEG-kép (aktuális dia)
+Japanese	Japán
+Join type	Csatlakozás típusa
+Justify	Sorkizárt
+Justify low	Alacsony sorkizárás
+Keep Mouse Cursor Visible	Egérkurzor láthatóságának megtartása
+Keep Source Formatting	Forrásformázás megtartása
+Keep Text Only	Csak a szöveg megtartása
+Keep mouse cursor visible	Egérkurzor láthatóságának megtartása
+Keep source formatting	Forrásformázás megtartása
+Keeps the layout, fonts and pictures	Megtartja az elrendezést, a betűtípusokat és a képeket
+Key	Kulcs
+Keyboard Shortcuts	Billentyűparancsok
+Keyboard shortcuts	Billentyűparancsok
+L-Shape	L-alakzat
+Landscape	Fekvő
+Landscape Orientation	Fekvő tájolás
+Language	Nyelv
+Language for All Text	Nyelv az összes szöveghez
+Language:	Nyelv:
+Large	Nagy
+Large (1280 px wide)	Nagy (1280 px széles)
+Large checkerboard	Nagy sakktábla
+Large confetti	Nagy konfetti
+Large grid	Nagy rács
+Last	Utolsó
+Last Column	Utolsó oszlop
+Last Slide	Utolsó dia
+Last Slide Viewed	Utoljára megtekintett dia
+Layout	Elrendezés
+Layout Placeholders	Elrendezés helyőrzői
+Layouts	Elrendezések
+Learn\nMore	Tudjon\nmeg többet
+Leave the slide background out: only what is on the slide is drawn	Hagyja ki a dia hátterét: csak a dián lévő elemek jelennek meg
+Ledger Paper (11x17 in)	Ledger-papír (11x17 hüvelyk)
+Left	Balra
+Left Border	Bal szegély
+Left Brace	Bal kapcsos zárójel
+Left Bracket	Bal szögletes zárójel
+Left Down	Balra le
+Left Tab	Balra igazító tabulátor
+Left Up	Balra fel
+Legacy wireframe	Régi drótváz
+Less Brightness	Kevesebb fényerő
+Less Contrast	Kevesebb kontraszt
+Letter	Letter
+Letter (8.5 × 11 in)	Letter (8,5 × 11 hüvelyk)
+Letter Paper (8.5x11 in)	Letter-papír (8,5x11 hüvelyk)
+Licence: MIT OR Apache-2.0	Licenc: MIT OR Apache-2.0
+Lift	Emelés
+Light	Világos
+Light Blue	Világoskék
+Light Green	Világoszöld
+Light Style 1	Világos stílus 1
+Light Style 2	Világos stílus 2
+Light downward diagonal	Világos lefelé átlós
+Light horizontal	Világos vízszintes
+Light upward diagonal	Világos felfelé átlós
+Light vertical	Világos függőleges
+Lighten	Világosítás
+Lighter 10%	Világosabb 10%
+Lighter 15%	Világosabb 15%
+Lighter 25%	Világosabb 25%
+Lighter 35%	Világosabb 35%
+Lighter 40%	Világosabb 40%
+Lighter 5%	Világosabb 5%
+Lighter 50%	Világosabb 50%
+Lighter 60%	Világosabb 60%
+Lighter 75%	Világosabb 75%
+Lighter 80%	Világosabb 80%
+Lighter 90%	Világosabb 90%
+Lighting	Megvilágítás
+Lightning Bolt	Villámcsapás
+Line	Vonal
+Line Color	Vonalszín
+Line Drawing	Vonalrajz
+Line Spacing	Sorköz
+Line Spacing Options…	Sorköz beállításai…
+Line spacing	Sorköz
+Line spacing must be a number	A sortávolságnak számnak kell lennie
+Line with Markers	Vonal jelölőkkel
+Line: Rising	Vonal: emelkedő
+Linear	Lineáris
+Linear Venn	Lineáris Venn
+Lines	Vonalak
+Link	Hivatkozás
+Link…	Link…
+List	Lista
+List Commands	Listaparancsok
+List Printers	Nyomtatók listázása
+List Slides to Reuse	Újrafelhasználható diák listázása
+Location	Hely
+Lock	Zárolás
+Lock aspect ratio	Méretarány zárolása
+Long Dash	Hosszú kötőjel
+Long Dash Dot	Hosszú kötőjel-pont
+Look up	Keresés
+Looking for printers…	Nyomtatók keresése…
+Loop Until Next Sound	Ismétlés a következő hangig
+Loop continuously until 'Esc'	Folyamatos ismétlés, amíg meg nem nyomja az „Esc” billentyűt
+Loop de Loop	Hurok a hurokban
+Loop forever	Ismétlés örökké
+Loop until Stopped	Ismétlés leállításig
+Loops	Hurkok
+Loose	Laza
+Low	Alacsony
+Lámina can't export “{format}”	A Lámina nem tudja exportálni ezt: „{format}”
+Lámina can't find “{text}”.	A Lámina nem találja ezt: „{text}”.
+Lámina prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	A Lámina PDF-en keresztül nyomtat: a fájl letöltődik, és a böngészőből vagy a PDF-megjelenítőből nyomtatható.
+Lámina prints through a PDF: it opens in your PDF viewer, where you choose the printer.	A Lámina PDF-en keresztül nyomtat: a fájl a PDF-megjelenítőben nyílik meg, ahol kiválasztja a nyomtatót.
+Mail	Levelezés
+Main menu	Főmenü
+Map	Térkép
+Margins (pt)	Margók (pt)
+Mark all text in the presentation as:	A bemutató összes szövegének megjelölése:
+Mark as decorative	Megjelölés díszítőelemként
+Mark selected text as:	A kijelölt szöveg nyelve:
+Marks	Jelek
+Match case	Kis- és nagybetűk megkülönböztetése
+Match {n} of {total} on slide {slide}{where_}.	{n}. találat a(z) {total} közül a(z) {slide}. dián{where_}.
+Math	Matematika
+Matrix	Mátrix
+Matte	Matt
+Maximize	Teljes méret
+Maximize content (else ensure fit)	Tartalom maximalizálása (ellenkező esetben illesztés)
+Meadow	Rét
+Measurement units	Mértékegységek
+Measurement units:	Mértékegység:
+Media	Média
+Media Info	Médiainformáció
+Media control	Médiavezérlés
+Media position	Médiapozíció
+Medium	Közepes
+Medium (960 px wide)	Közepes (960 px széles)
+Medium Style 2	Közepes stílus 2
+Medium Style 4	Közepes stílus 4
+Megaphone	Megafon
+Mention	Megemlítés
+Merge\nCells	Cellák\negyesítése
+Merge\nShapes	Alakzatok\negyesítése
+Merge Cells	Cellák egyesítése
+Merge Shapes	Alakzatok egyesítése
+Message	Üzenet
+Metal Frame	Fémkeret
+Metal Oval	Fém ellipszis
+Metal Rounded Rectangle	Fém lekerekített téglalap
+Middle	Közép
+Minimize	Kicsinyítés
+Minus	Mínusz
+Minus Sign	Mínuszjel
+Mirror	Tükör
+Mirror type	Tükör típusa
+Missing alternative text	Hiányzó alternatív szöveg
+Missing slide title	Hiányzó diacím
+Miter	Hegyes
+Moderate Frame, Black	Közepes keret, fekete
+Moderate Frame, White	Közepes keret, fehér
+Month names are listed for English, Spanish, French, German, Italian and Portuguese. Other languages list the numeric date and 24-hour time.	A hónapnevek angol, spanyol, francia, német, olasz és portugál nyelven szerepelnek. Más nyelveken a számszerű dátum és a 24 órás idő jelenik meg.
+Moon	Hold
+More Brightness	Több fényerő
+More Colors… #	További színek… #
+More Columns…	További hasábok…
+More Contrast	Több kontraszt
+More Picture Styles	További képstílusok
+More presentations	További bemutatók
+More themes and templates	További témák és sablonok
+Morning	Reggel
+Morph	Morph
+Mosaic	Mozaik
+Motion	Mozgókép
+Motion Paths	Mozgási útvonalak
+Mouse Click	Egérkattintás
+Mouse Over	Egér fölé
+Move	Áthelyezés
+Move Down	Mozgatás lefelé
+Move Guide	Segédvonal áthelyezése
+Move Handle	Fogantyú mozgatása
+Move Insertion Point	Beszúrási pont mozgatása
+Move Point	Pont mozgatása
+Move Section	Szakasz mozgatása
+Move Section Down	Szakasz mozgatása lefelé
+Move Section Up	Szakasz mozgatása felfelé
+Move Slide	Dia mozgatása
+Move Up	Mozgatás felfelé
+Multidirectional Cycle	Többirányú ciklus
+Multiple	Több
+Multiplication Sign	Szorzásjel
+Music	Zene
+Mute	Némítás
+Name	Név
+Name and Title Organization Chart	Név és beosztás szervezeti ábra
+Name:	Név:
+Narrow	Keskeny
+Narrow horizontal	Keskeny vízszintes
+Narrow vertical	Keskeny függőleges
+Nested Target	Beágyazott célpont
+Neutral	Semleges
+Neutron	Neutron
+New	Új
+New\nComment	Új\nmegjegyzés
+New\nSlide	Új\ndia
+New\nWindow	Új\nablak
+New Comment	Új megjegyzés
+New Photo Album…	Új fotóalbum…
+New Presentation	Új bemutató
+New Slide	Új dia
+New Slide (⇧⌘N)	Új dia (⇧⌘N)
+New Text Box	Új szövegdoboz
+New Window	Új ablak
+New Window needs a slide	Az új ablakhoz dia szükséges
+New Window needs an open presentation	Az új ablakhoz nyitott bemutató szükséges
+New show name:	Új bemutató neve:
+Next	Következő
+Next Comment	Következő megjegyzés
+Next Page	Következő oldal
+Next Slide	Következő dia
+Next Window	Következő ablak
+Next ▶	Következő ▶
+No Border	Nincs szegély
+No Color	Nincs szín
+No Fill	Nincs kitöltés
+No Glow	Nincs ragyogás
+No Outline	Nincs körvonal
+No Recolor	Nincs újraszínezés
+No Reflection	Nincs tükröződés
+No Shadow	Nincs árnyék
+No Soft Edges	Nincsenek lágy szélek
+No Style, No Grid	Nincs stílus, nincs rács
+No Style, Table Grid	Nincs stílus, táblázatrács
+No Transform	Nincs átalakítás
+No accessibility issues found. People with disabilities should not have difficulty reading this document.	Nem találtunk akadálymentességi problémát. A fogyatékkal élő személyek számára ez a dokumentum olvasható.
+No comments.	Nincs megjegyzés.
+No differences left.	Nem maradt eltérés.
+No fill	Nincs kitöltés
+No glow	Nincs izzás
+No icons match.	Nincs egyező ikon.
+No line	Nincs vonal
+No notes.	Nincsenek jegyzetek.
+No pictures yet	Még nincs kép
+No presentation is open.	Nincs megnyitott bemutató.
+No printer found: Lámina prints through a PDF, which opens in your PDF viewer.	Nem található nyomtató: a Lámina PDF-en keresztül nyomtat, amely a PDF-megjelenítőben nyílik meg.
+No recent presentations match “{query}”.	Nincs a(z) „{query}” kifejezésnek megfelelő, nemrég használt bemutató.
+No shadow	Nincs árnyék
+No slides.	Nincsenek diák.
+No soft edges	Nincs lágy szél
+No sound: {err}	Nincs hang: {err}
+No synonyms for "{word}".	Nincs szinonima a(z) „{word}” szóhoz.
+No themes or templates match “{query}”.	Nincs a(z) „{query}” kifejezésnek megfelelő téma vagy sablon.
+No {lang} dictionary is installed, so only common misspellings are found. Put a Hunspell .aff/.dic pair in {folder}.	Nincs telepítve {lang} szótár, ezért csak a gyakori elírások találhatók meg. Helyezzen egy Hunspell .aff/.dic párt a(z) {folder} mappába.
+Nocturne	Nocturne
+None	Nincs
+Not Equal	Nem egyenlő
+Not a copy of this presentation: slides are matched by position.	Nem ennek a bemutatónak a másolata: a diák pozíció alapján párosulnak.
+Not saved yet	Még nincs mentve
+Notes	Jegyzetek
+Notes\nMaster	Jegyzetek\nmintája
+Notes\nPage	Jegyzetek\noldala
+Notes Master	Jegyzetminta
+Notes Page	Jegyzetoldal
+Notes Pages	Jegyzetoldalak
+Notes Placeholders	Jegyzetek helyőrzői
+Nothing to print: every slide in the range is hidden.	Nincs mit nyomtatni: a tartomány minden diája rejtett.
+Nudge	Eltolás
+Number must be a whole number from 1 to 16	A számnak 1 és 16 közötti egész számnak kell lennie
+Number of columns:	Oszlopok száma:
+Number of rows:	Sorok száma:
+Number:	Szám:
+Numbered	Számozott
+Numbering	Számozás
+OK	OK
+Object Color	Objektum színe
+Objects	Objektumok
+Oblique bottom left	Ferde, bal alsó
+Oblique bottom right	Ferde, jobb alsó
+Oblique top left	Ferde, bal felső
+Oblique top right	Ferde, jobb felső
+Ocean	Ocean
+Octagon	Nyolcszög
+Office Compatible	Office-kompatibilis
+Offset X	X eltolás
+Offset Y	Y-eltolás
+Offset bottom	Eltolás lent
+Offset left	Eltolás balra
+Offset of duplicates and pasted objects	Másolatok és beillesztett objektumok eltolása
+Offset right	Eltolás jobbra
+Offset top	Eltolás fent
+On Click	Kattintásra
+On Click of {name}	{name} kattintásakor
+On Click of… (none)	Kattintáskor… (nincs)
+On Mouse Click	Egérkattintásra
+On-screen Show (16:10)	Képernyős vetítés (16:10)
+Open	Megnyitás
+Open Arrow	Nyitott nyíl
+Open Data	Adatok megnyitása
+Open Dialog	Megnyitás párbeszédpanel
+Open Path	Nyitott útvonal
+Open Recovered Presentations	Helyreállított bemutatók megnyitása
+Open a presentation from a folder (Ctrl+O)	Bemutató megnyitása mappából (Ctrl+O)
+Open another window on this presentation	Újabb ablak megnyitása ehhez a bemutatóhoz
+Open as PDF Instead	Megnyitás inkább PDF-ként
+Open file location	Fájl helye megnyitása
+Opened the presentation as a PDF to print	A bemutató nyomtatáshoz PDF-ként megnyitva
+Opening {name}…	{name} megnyitása…
+Opens in PowerPoint and other presentation apps	PowerPointban és más bemutatóalkalmazásokban nyílik meg
+Opens on any device with a PDF viewer	Bármely eszközön megnyílik, amelyen van PDF-megjelenítő
+Open…	Megnyitás…
+Options	Beállítások
+Orange	Narancs
+Orbit	Körbejárás
+Order Objects	Objektumok sorrendje
+Ordinals (1st) with superscript	Sorszámok (1.) felsőindexszel
+Organization Chart	Szervezeti ábra
+Orientation	Tájolás
+Orientation:	Tájolás:
+Origami	Origami
+Orthographic front	Ortografikus elöl
+Other Sound…	Más hang…
+Out	Kifelé
+Out with Bounce	Kifelé pattogással
+Outer	Külső
+Outer shadow	Külső árnyék
+Outline	Vázlat
+Outline\nView	Vázlat\nnézet
+Outline (*.txt)	Vázlat (*.txt)
+Outline (.txt)	Vázlat (.txt)
+Outline View	Vázlatnézet
+Outline/RTF (*.rtf)	Vázlat/RTF (*.rtf)
+Outline/RTF (.rtf)	Vázlat/RTF (.rtf)
+Outlined diamond	Körvonalas rombusz
+Outside Borders	Külső szegélyek
+Oval	Ovális
+Oval ends	Ovális végek
+Overhead	Felülnézet
+PDF document (.pdf)	PDF-dokumentum (.pdf)
+PNG images (all slides)	PNG-képek (összes dia)
+PNG images (current slide)	PNG-képek (aktuális dia)
+Page Curl	Lapsarok
+Page Number	Oldalszám
+Page Setup…	Oldalbeállítás…
+PageDown	Page Down
+PageUp	Page Up
+Pan	Pásztázás
+Pane	Panel
+Paper	Papír
+Paper size	Papírméret
+Paragraph	Bekezdés
+Paragraph…	Bekezdés…
+Parallelogram	Paralelogramma
+Part of Nodalia	A Nodalia része
+Part of Nodalia. Open source under MIT OR Apache-2.0.	A Nodalia része. Nyílt forráskódú, MIT VAGY Apache-2.0 licenc alatt.
+Partial Circle	Körív
+Particles In	Részecskék befelé
+Particles Out	Részecskék kifelé
+Pass pictures to insert.photoAlbum	Képek átadása az insert.photoAlbum parancsnak
+Paste	Beillesztés
+Paste (⌘V)	Beillesztés (⌘V)
+Paste Formatting	Formázás beillesztése
+Paste Special	Speciális beillesztés
+Paste Special…	Irányított beillesztés…
+Paste and Match Formatting	Beillesztés és formázás egyeztetése
+Paste or type an outline. Unindented lines become slide titles; tab-indented lines become bullets.	Illesszen be vagy írjon be vázlatot. A behúzás nélküli sorok diacímek lesznek, a tabulátorral behúzott sorok felsorolási pontok.
+Path	Útvonal
+Pattern	Mintázat
+Pattern fill	Mintás kitöltés
+Pause	Szünet
+Pause animated GIF	Animált GIF szüneteltetése
+Peanut	Peanut
+Peek In	Bepillantás
+Peek Out	Kilátás
+Peel Off	Lehúzás
+Pen	Toll
+Pen Color	Toll színe
+Pen Style	Toll stílusa
+Pen Weight	Toll vastagsága
+Pencil	Ceruza
+Pencil Grayscale	Ceruza szürkeárnyalatos
+Pentagon	Ötszög
+People	Emberek
+Percent:	Százalék:
+Perspective	Perspektíva
+Perspective Shadow, White	Perspektivikus árnyék, fehér
+Perspective above	Perspektíva felülről
+Perspective above left facing	Perspektíva felülről, balra néző
+Perspective above right facing	Perspektíva felülről, jobbra néző
+Perspective below	Perspektíva alulról
+Perspective contrasting left facing	Perspektíva, ellentétes, balra néző
+Perspective contrasting right facing	Perspektíva, ellentétes, jobbra néző
+Perspective front	Perspektíva elölről
+Perspective heroic extreme left facing	Perspektíva, hősies, szélsőségesen balra néző
+Perspective heroic extreme right facing	Perspektíva, hősies, szélsőségesen jobbra néző
+Perspective heroic left facing	Perspektíva, hősies, balra néző
+Perspective heroic right facing	Perspektíva, hősies, jobbra néző
+Perspective left	Perspektíva balra
+Perspective relaxed	Perspektíva, lazított
+Perspective relaxed moderately	Perspektíva, mérsékelten lazított
+Perspective right	Perspektíva jobbra
+Perspective shadow	Perspektivikus árnyék
+Phone	Telefon
+Photo\nAlbum	Fotó\nalbum
+Photo Album	Fotóalbum
+Photo Album options	Fotóalbum beállításai
+Photo Album…	Fotóalbum…
+Photocopy	Fénymásolat
+Pick a design for this slide. Ideas are generated on your device.	Válasszon tervezést ehhez a diához. Az ötleteket az eszközén hozzuk létre.
+Pick a graphic; type one item per line.	Válasszon grafikát; soronként egy elemet írjon be.
+Picture	Kép
+Picture (PNG)	Kép (PNG)
+Picture Accent Process	Képkiemelő folyamat
+Picture Border	Kép szegélye
+Picture Caption List	Képaláírásos lista
+Picture Format	Képformátum
+Picture Style Gallery	Képstílus-galéria
+Picture Styles	Képstílusok
+Picture from File…	Kép fájlból…
+Picture layout	Képelrendezés
+Picture left, text right	Kép balra, szöveg jobbra
+Picture or texture fill	Kép vagy textúrakitöltés
+Picture right, text left	Kép jobbra, szöveg balra
+Picture source	Kép forrása
+Picture with Caption	Kép feliratozással
+Pictures	Képek
+Pictures are already at or below that resolution	A képek már ezen a felbontáson vagy annál alacsonyabban vannak
+Pictures in album	Képek az albumban
+Pie	Kör
+Pie chart	Kördiagram
+Pin	Rögzítés
+Pixels	Pixel
+Placeholder colour	Helyőrző színe
+Places	Helyek
+Plaid	Kockás
+Plain	Egyszerű
+Plan\nBuild\nLaunch	Tervezés\nKészítés\nIndítás
+Plaque	Tábla
+Plastic	Műanyag
+Play	Lejátszás
+Play Across Slides	Lejátszás diákon át
+Play Full Screen	Lejátszás teljes képernyőn
+Play Narrations	Narrációk lejátszása
+Play animated GIF	Animált GIF lejátszása
+Play from\nCurrent Slide	Lejátszás\naktuális diától
+Play from\nStart	Lejátszás\nelejétől
+Play from Current Slide	Lejátszás az aktuális diától
+Play from Start	Lejátszás elejétől
+Play or pause media	Média lejátszása vagy szüneteltetése
+Play the shape's media	Az alakzat médiájának lejátszása
+Play this slide's animations on the canvas	Ennek a dia animációinak lejátszása a vásznon
+Play this slide's transition	Ennek a dia átmenetének lejátszása
+Play/Pause	Lejátszás/szünet
+Play/Pause GIF	GIF lejátszása/szüneteltetése
+Playback	Lejátszás
+Plus	Plusz
+Plus In	Pluszjel befelé
+Plus Out	Pluszjel kifelé
+Plus Sign	Pluszjel
+Point Type	Pontos típus
+Points	Pontok
+Polished	Csiszolt
+Portrait	Álló
+Portrait (9:16)	Álló (9:16)
+Portrait Orientation	Álló tájolás
+Portuguese (Brazil)	Portugál (Brazília)
+Position	Pozíció
+Position Objects	Objektumok elhelyezése
+Position and Size	Pozíció és méret
+Post	Küldés
+Poster Frame	Poszterkép
+Powder	Por
+PowerPoint Presentation (*.pptx)	PowerPoint-bemutató (*.pptx)
+PowerPoint Presentation (.pptx)	PowerPoint-bemutató (.pptx)
+Preferences	Beállítások
+Preferences…	Beállítások…
+Present	Bemutatás
+Presentation	Bemutató
+Presentations	Bemutatók
+Presentations and slide shows, in pure Rust.	Bemutatók és diavetítések, tiszta Rustban.
+Presentations you open show up here. Use Open to browse for one.	A megnyitott bemutatók itt jelennek meg. A Megnyitás gombbal tallózhat.
+Presented by a speaker (full screen)	Előadó tartja (teljes képernyő)
+Presenter	Előadó
+Presenter\nView	Előadói\nnézet
+Presenter View	Előadói nézet
+Preserve	Megőrzés
+Preset gradients	Előre beállított színátmenetek
+Presets	Előbeállítások
+Prestige	Prestige
+Preview	Előnézet
+Preview Animations	Animációk előnézete
+Previewing animations	Animációk előnézete folyamatban
+Previous	Előző
+Previous Comment	Előző megjegyzés
+Previous Page	Előző oldal
+Previous Slide	Előző dia
+Print	Nyomtatás
+Print (220 ppi): excellent quality on most printers and screens	Nyomtatás (220 ppi): kiváló minőség a legtöbb nyomtatón és képernyőn
+Print All Slides	Összes dia nyomtatása
+Print Current Slide	Aktuális dia nyomtatása
+Print Hidden Slides	Rejtett diák nyomtatása
+Print layout	Nyomtatási elrendezés
+Print layout:	Nyomtatási elrendezés:
+Print on Both Sides (long edge)	Kétoldalas nyomtatás (hosszú oldal)
+Print on Both Sides (short edge)	Kétoldalas nyomtatás (rövid oldal)
+Print on One Side	Egyoldalas nyomtatás
+Print range	Nyomtatási tartomány
+Print them for your audience	Nyomtassa ki a közönségnek
+Print to Printer	Nyomtatás nyomtatóra
+Printer	Nyomtató
+Printer's Own Setting	A nyomtató saját beállítása
+Print…	Nyomtatás…
+Process	Folyamat
+Product Information	Termékinformáció
+Program:	Program:
+Promote	Előléptetés
+Proofing	Nyelvi ellenőrzés
+Properties	Tulajdonságok
+Pulse	Impulzus
+Punctuation	Írásjelek
+Purple	Lila
+Push	Tolás
+Put a picture in the selected node's picture placeholder	Kép elhelyezése a kijelölt csomópont képhelyőrzőjében
+Pyramid	Piramis
+Quarter Wedge	Negyedék
+Quick\nStyles	Gyors\nstílusok
+Quick Access Toolbar	Gyorselérési eszköztár
+Quick Styles	Gyorsstílusok
+Quit	Kilépés
+Radar	Radar
+Random	Véletlenszerű
+Random Bars	Véletlen sávok
+Range, such as A1:D9 (optional):	Tartomány, például A1:D9 (nem kötelező):
+Reading\nView	Olvasási\nnézet
+Reading View	Olvasási nézet
+Reading the file: {n} s	Fájl olvasása: {n} s
+Recent	Legutóbbiak
+Recolor	Átszínezés
+Recolor Gallery	Újraszínezési galéria
+Record	Rögzítés
+Recording narration needs audio capture (coming soon)	A narráció rögzítéséhez hangrögzítés szükséges (hamarosan)
+Recover Unsaved Presentations	Mentetlen bemutatók helyreállítása
+Recovered Presentations	Helyreállított bemutatók
+Rectangle	Téglalap
+Rectangle: Diagonal Corners Rounded	Téglalap: átlós sarkok lekerekítve
+Rectangle: Diagonal Corners Snipped	Téglalap: átlós sarkok levágva
+Rectangle: Rounded Corners	Téglalap: lekerekített sarkok
+Rectangle: Single Corner Rounded	Téglalap: egy sarok lekerekítve
+Rectangle: Single Corner Snipped	Téglalap: egy sarok levágva
+Rectangle: Top Corners One Rounded and One Snipped	Téglalap: felső sarkok, egy lekerekítve, egy levágva
+Rectangle: Top Corners Rounded	Téglalap: felső sarkok lekerekítve
+Rectangle: Top Corners Snipped	Téglalap: felső sarkok levágva
+Rectangles	Téglalapok
+Red	Piros
+Red Pen	Piros toll
+Redo	Újra
+Reflected Bevel, White	Tükrözött élszegély, fehér
+Reflected Rounded Rectangle	Tükrözött lekerekített téglalap
+Reflection	Tükröződés
+Refresh	Frissítés
+Regroup	Csoportosítás újra
+Regular	Normál
+Regular Pentagon	Szabályos ötszög
+Rehearse\nTimings	Próba-\nidőzítés
+Reject	Elutasítás
+Reject All ({n})	Összes elutasítása ({n})
+Reject Revision	Módosítás elutasítása
+Relationship	Kapcsolat
+Relaxed inset	Laza belső margó
+Remove	Eltávolítás
+Remove\nBackground	Háttér\neltávolítása
+Remove All Animations	Összes animáció eltávolítása
+Remove All Sections	Összes szakasz eltávolítása
+Remove Animation	Animáció eltávolítása
+Remove Background	Háttér eltávolítása
+Remove Less (tighter)	Kevesebb eltávolítása (szűkebb)
+Remove More (looser)	Több eltávolítása (lazább)
+Remove Section	Szakasz eltávolítása
+Remove Section & Slides	Szakasz és diái eltávolítása
+Remove Shape	Alakzat eltávolítása
+Remove bullets and numbering	Felsorolás és számozás eltávolítása
+Remove from Quick Access Toolbar	Eltávolítás a gyorselérési eszköztárról
+Remove from Recent	Eltávolítás a legutóbbiak közül
+Remove stop	Megálló eltávolítása
+Remove the picture style	A kép stílusának eltávolítása
+Rename	Átnevezés
+Rename Layout	Elrendezés átnevezése
+Rename Section	Szakasz átnevezése
+Rename Section…	Szakasz átnevezése…
+Rename Slide	Dia átnevezése
+Render Slide	Dia renderelése
+Reopen	Újbóli megnyitás
+Reorder Animation	Animáció sorrendjének módosítása
+Reorder Objects	Objektumok átrendezése
+Repeated word	Ismételt szó
+Replace	Csere
+Replace All	Összes cseréje
+Replace Font	Betűtípus cseréje
+Replace Fonts	Betűtípusok cseréje
+Replace Fonts…	Betűtípusok cseréje…
+Replace fractions (1/2) with fraction characters (½)	Törtek (1/2) cseréje tört karakterekre (½)
+Replace straight quotes with smart quotes	Egyenes idézőjelek cseréje tipográfiai idézőjelekre
+Replace text as you type	Szöveg cseréje gépelés közben
+Replace with:	Csere erre:
+Replace:	Csere:
+Replaced {n} occurrence(s).	{n} előfordulás lecserélve.
+Replaced “{from}” with “{to}”.	“{from}” lecserélve “{to}” értékre.
+Replace…	Csere…
+Reply	Válasz
+Reply…	Válasz…
+Report a problem or suggest an idea	Hiba bejelentése vagy ötlet beküldése
+Rescan Installed Fonts	Telepített betűtípusok újravizsgálása
+Reset	Alaphelyzet
+Reset 3-D	3D alaphelyzet
+Reset Background	Háttér alaphelyzetbe
+Reset Crop	Kivágás alaphelyzetbe
+Reset Effects	Effektusok alaphelyzetbe
+Reset Picture	Kép visszaállítása
+Reset Slide	Dia alaphelyzetbe
+Reset Slide Background	Dia hátterének alaphelyzetbe állítása
+Reset Style	Stílus alaphelyzetbe
+Reset to Defaults	Alapértékek visszaállítása
+Resize shape to fit text	Alakzat átméretezése a szöveghez
+Resolution	Felbontás
+Resolve	Megoldva
+Resolve Thread	Szál megoldottnak jelölése
+Restore	Visszaállítás
+Resume	Folytatás
+Reuse Slides	Diák újrafelhasználása
+Reuse Slides (Keep Source Formatting)…	Diák újrafelhasználása (forrásformázás megtartásával)…
+Reuse Slides needs the desktop app	A diák újrafelhasználásához az asztali alkalmazás szükséges
+Reuse Slides…	Diák újrafelhasználása…
+Reveal	Felfedés
+Revert	Visszaállítás
+Review	Véleményezés
+Revisions	Módosítások
+Rewind after Playing	Visszatekerés lejátszás után
+Ribbon Tab	Szalagfül
+Ribbon: Curved and Tilted Down	Szalag: ívelt, lefelé döntött
+Ribbon: Curved and Tilted Up	Szalag: ívelt, felfelé döntött
+Ribbon: Left-Right Fold	Szalag: balra-jobbra hajtott
+Ribbon: Tilted Down	Szalag: lefelé döntött
+Ribbon: Tilted Up	Szalag: felfelé döntött
+Riblet	Bordázat
+Right	Jobbra
+Right Border	Jobb szegély
+Right Brace	Jobb kapcsos zárójel
+Right Bracket	Jobb szögletes zárójel
+Right Down	Jobbra le
+Right Tab	Jobb tabulátor
+Right Triangle	Derékszögű háromszög
+Right Up	Jobbra fel
+Right-click any ribbon button to add it.	Kattintson a jobb gombbal bármely szalaggombra a hozzáadáshoz.
+Right-to-Left Text Direction	Jobbról balra írás
+Ring Inside	Gyűrű befelé
+Ring Outside	Gyűrű kifelé
+Ripple	Fodrozódás
+Rise Up	Felemelkedés
+Rotate	Forgatás
+Rotate Left	Forgatás balra
+Rotate Left 90°	Forgatás balra 90°-kal
+Rotate Right	Forgatás jobbra
+Rotate Right 90°	Forgatás jobbra 90°-kal
+Rotate all text 270°	Teljes szöveg elforgatása 270°-kal
+Rotate all text 90°	Teljes szöveg elforgatása 90°-kal
+Rotate with shape	Forgatás az alakzattal
+Rotated, White	Elforgatott, fehér
+Rotation	Elforgatás
+Rotation (°):	Forgatás (°):
+Rotation {rot}°, brightness {brightness}, contrast {contrast}	Forgatás {rot}°, fényerő {brightness}, kontraszt {contrast}
+Round	Lekerekített
+Round Dot	Kerek pont
+Rounded	Lekerekített
+Rounded Diagonal Corner, White	Lekerekített átlós sarok, fehér
+Ruler	Vonalzó
+Run program:	Program futtatása:
+S Curve 1	S-görbe 1
+S Curve 2	S-görbe 2
+Sample deck: Northern Lights	Mintabemutató: Északi fények
+Sandstone	Homokkő
+Saturation	Telítettség
+Saturation {n}%	Telítettség {n}%
+Save	Mentés
+Save As	Mentés másként
+Save As…	Mentés másként…
+Save AutoRecover Information	Automatikus helyreállítási adatok mentése
+Save AutoRecover information every	Automatikus helyreállítási adatok mentése ennyi percenként:
+Save as Template…	Mentés sablonként…
+Save as type	Mentés típusként
+Save to Data	Mentés az adatokhoz
+Save to the page	Mentés az oldalra
+Saved	Mentve
+Saved {name}	{name} mentve
+Saved {path}	Mentve: {path}
+Saving a copy needs a file picker, which this window doesn't have.	Másolat mentéséhez fájlválasztó szükséges, amely ebben az ablakban nem érhető el.
+Scale Height	Magasság méretezése
+Scale Width	Szélesség méretezése
+Scale X	X méretezése
+Scale Y	Y méretezése
+Scale height	Magasság méretezése
+Scale height (%):	Magasság méretezése (%):
+Scale width	Szélesség méretezése
+Scale width (%):	Szélesség méretezése (%):
+Scatter	Szórt
+Scheme name	Séma neve
+ScreenTip:	Képernyőtipp:
+Screenshot	Képernyőkép
+Screenshot (not available yet)	Képernyőkép (még nem érhető el)
+Scribble	Firka
+Scroll ribbon left	Menüszalag görgetése balra
+Scroll ribbon right	Menüszalag görgetése jobbra
+Scroll: Horizontal	Görgetés: vízszintes
+Scroll: Vertical	Görgetés: függőleges
+Search	Keresés
+Search commands	Parancsok keresése
+Search commands  Ctrl+Shift+P	Parancsok keresése  Ctrl+Shift+P
+Search commands  ⇧⌘P	Parancsok keresése  ⇧⌘P
+Search commands…	Parancsok keresése…
+Search for a file	Fájl keresése
+Search for a word	Szó keresése
+Search for themes and templates	Témák és sablonok keresése
+Search icons	Ikonok keresése
+Search shortcuts	Gyorsbillentyűk keresése
+Seconds per slide:	Másodperc diánként:
+Seconds per slide: enter {min} to {max}	Másodperc diánként: adjon meg {min} és {max} közötti értéket
+Section	Szakasz
+Section Header	Szakaszfejléc
+Section Zoom	Szakasznagyítás
+Seek	Keresés
+Segment Type	Szakasz típusa
+Segmented Cycle	Szegmentált ciklus
+Segmented Pyramid	Szegmentált piramis
+Select	Kijelölés
+Select All	Összes kijelölése
+Select All Text	Összes szöveg kijelölése
+Select Cells	Cellák kijelölése
+Select None	Semmi kijelölése
+Select Objects	Objektumok kijelölése
+Select Paragraph	Bekezdés kijelölése
+Select Slide Range	Diatartomány kijelölése
+Select Slides	Diák kijelölése
+Select Text	Szöveg kijelölése
+Select Word	Szó kijelölése
+Select a Diagram graphic to edit its text.	Jelöljön ki egy diagramgrafikát a szövegének szerkesztéséhez.
+Select a chart first.	Előbb jelöljön ki egy diagramot.
+Select a picture to rotate it or change brightness and contrast	Jelöljön ki egy képet a forgatáshoz vagy a fényerő és kontraszt módosításához
+Select a shape to format it.	Jelöljön ki egy alakzatot a formázáshoz.
+Select a word on the slide, or type one above.	Jelöljön ki egy szót a dián, vagy írjon be egyet fent.
+Select an object on the slide and add an animation from the Animations tab.	Jelöljön ki egy objektumot a dián, és adjon hozzá animációt az Animációk lapon.
+Selected text	Kijelölt szöveg
+Selection	Kijelölés
+Selection\nPane	Kijelölési\npanel
+Selection Pane…	Kijelölési panel…
+Send\nBackward	Hátrébb\nküldés
+Send Backward	Hátrébb küldés
+Send to Back	Hátulra küldés
+Sent to the default printer	Az alapértelmezett nyomtatóra küldve
+Sent to {printer}	Elküldve ide: {printer}
+Sentence case.	Mondatkezdő nagybetű.
+Sepia	Szépia
+Set	Beállítás
+Set Text	Szöveg beállítása
+Set Transparent Color	Átlátszó szín beállítása
+Set Transparent Color: click the colour in the picture (Esc cancels)	Átlátszó szín beállítása: kattintson a képen lévő színre (Esc megszakítja)
+Set Up\nSlide Show	Diavetítés\nbeállítása
+Set Up Show…	Bemutató beállítása…
+Set Up Slide Show	Diavetítés beállítása
+Set Up Slide Show…	Diavetítés beállítása…
+Set Zoom	Nagyítás beállítása
+Set as Default Shape	Alapértelmezett alakzatként beállítás
+Settings	Beállítások
+Several slides on each page of a PDF	Több dia oldalanként a PDF-ben
+Shading	Árnyékolás
+Shadow	Árnyék
+Shape	Alakzat
+Shape\nStyles	Alakzat\nstílusai
+Shape Effects	Alakzateffektusok
+Shape Fill	Alakzat kitöltése
+Shape Format	Alakzatformátum
+Shape Gallery	Alakzatgaléria
+Shape Outline	Alakzat körvonala
+Shape {n}	{n}. alakzat
+Shapes	Alakzatok
+Share	Megosztás
+Sheet (optional):	Lap (nem kötelező):
+Shingle	Zsindely
+Show	Megjelenítés
+Show\nComments	Megjegyzések\nmegjelenítése
+Show All	Összes megjelenítése
+Show Media Controls	Médiavezérlők megjelenítése
+Show Slide	Dia megjelenítése
+Show smart guides	Okos segédvonalak megjelenítése
+Show the Start screen when Lámina starts	Kezdőképernyő megjelenítése a Lámina indításakor
+Show thumbnails of recent files	A legutóbbi fájlok bélyegképeinek megjelenítése
+Show type	Típus megjelenítése
+Show without animation	Megjelenítés animáció nélkül
+Show without narration	Megjelenítés narráció nélkül
+Show/Hide	Megjelenítés/elrejtés
+Shred	Darabolás
+Shrink & Turn	Összehúzás és forgatás
+Shrink text on overflow	Szöveg zsugorítása túlcsordulásnál
+Sides	Oldalak
+Simple Fill	Egyszerű kitöltés
+Simple Frame, Black	Egyszerű keret, fekete
+Simple Frame, White	Egyszerű keret, fehér
+Simple, white	Egyszerű, fehér
+Sine Wave	Szinuszhullám
+Single	Szimpla
+Single Left	Egyszeres balra
+Single Right	Egyszeres jobbra
+Sink Down	Lesüllyedés
+Size	Méret
+Size & Properties	Méret és tulajdonságok
+Size (% of text):	Méret (szöveg %-ában):
+Size and Position	Méret és pozíció
+Size and Position…	Méret és pozíció…
+Size:	Méret:
+Slant Down	Dőlés lefelé
+Slant Up	Dőlés felfelé
+Slate	Pala
+Slide	Dia
+Slide\nMaster	Dia-\nminta
+Slide\nNumber	Dia-\nszám
+Slide\nSize	Dia-\nméret
+Slide\nSorter	Dia-\nrendező
+Slide Image	Diakép
+Slide Master	Diaminta
+Slide Number	Diaszám
+Slide Show	Diavetítés
+Slide Size	Diaméret
+Slide Sorter	Diarendező
+Slide Zoom	Dianagyítás
+Slide background fill	Dia háttérkitöltése
+Slide inserted after {slide}	Dia beszúrva {slide} után
+Slide number	Diaszám
+Slide text	Diaszöveg
+Slide timings recorded.	Diaidőzítések rögzítve.
+Slide title	Diacím
+Slide {n}	{n}. dia
+Slide {n} changed	{n}. dia megváltozott
+Slide {n} deleted	{n}. dia törölve
+Slide {n} of {total}	{n}. dia, összesen: {total}
+Slide {n}: {issue}{name}	{n}. dia: {issue}{name}
+Slide {n}: “{word}”	{n}. dia: “{word}”
+Slide {slide}   Total {total}	{slide} dia   Összesen: {total}
+Slides	Diák
+Slides (e.g. 1,3,5):	Diák (pl. 1,3,5):
+Slides Per\nPage: {n}	Diák\noldalanként: {n}
+Slides from Outline	Diák vázlatból
+Slides from Outline…	Diák vázlatból…
+Slides per page	Diák oldalanként
+Slides sized for:	Diák mérete ehhez:
+Slides:	Diák:
+Slides: choose a range from 1 to {n}	Diák: válasszon tartományt 1 és {n} között
+Slide…	Dia…
+Slope	Lejtő
+Small	Kicsi
+Small (640 px wide)	Kicsi (640 px széles)
+Small caps	Kiskapitális
+Small checkerboard	Kis sakktábla
+Small confetti	Kis konfetti
+Small grid	Kis rács
+SmartArt Design	SmartArt-tervezés
+Smiley Face	Mosolygó arc
+Smooth Corners	Lekerekített sarkok
+Smooth Point	Sima pont
+Smoothly	Simán
+Smoothly From Left	Simán balról
+Smoothly From Right	Simán jobbról
+Snap	Illesztés
+Snap objects to grid	Objektumok igazítása a rácshoz
+Snap objects to other objects	Objektumok igazítása más objektumokhoz
+Snip Diagonal Corner, White	Levágott átlós sarok, fehér
+Soft	Lágy
+Soft Edge Oval	Lágy szélű ovál
+Soft Edge Rectangle	Lágy szélű téglalap
+Soft Edges	Lágy szélek
+Soft edge	Lágy szél
+Soft round	Lágy kerek
+Softmetal	Lágy fém
+Solid	Tömör
+Solid diamond	Tömör rombusz
+Solid fill	Egyszínű kitöltés
+Solid line	Folytonos vonal
+Sound	Hang
+Sound:	Hang:
+Source code	Forráskód
+Source on GitHub	Forrás a GitHubon
+Space	Szóköz
+Spacing	Térköz
+Spacing (in):	Térköz (hüvelyk):
+Spacing (pt):	Térköz (pt):
+Spacing after	Térköz utána
+Spacing after must be a number	A térköz utána számnak kell lennie
+Spacing before	Térköz előtte
+Spacing before must be a number	A térköz előtte számnak kell lennie
+Spacing must be from 0 to 22 inches	A térköznek 0 és 22 hüvelyk közöttinek kell lennie
+Spanish (Mexico)	Spanyol (Mexikó)
+Spanish (Spain)	Spanyol (Spanyolország)
+Special	Speciális
+Special indent must be a number of inches	A speciális behúzásnak hüvelykben megadott számnak kell lennie
+Specify the company	Adja meg a céget
+Specify the subject	Adja meg a tárgyat
+Speech Bubble: Oval	Beszédbuborék: ovális
+Speech Bubble: Rectangle	Beszédbuborék: téglalap
+Speech Bubble: Rectangle with Corners Rounded	Beszédbuborék: lekerekített sarkú téglalap
+Spelling	Helyesírás
+Spelling Dictionary	Helyesírási szótár
+Spelling is checked for languages marked (dictionary).	A helyesírás-ellenőrzés a (szótár) jelöléssel ellátott nyelvekre terjed ki.
+Sphere	Gömb
+Spin	Forgás
+Spinner	Forgó
+Spiral Left	Spirál balra
+Spiral Right	Spirál jobbra
+Split	Felosztás
+Split\nCells	Cellák\nfelosztása
+Split Cells	Cellák felosztása
+Spreadsheet file:	Táblázatkezelő fájl:
+Spring	Rugó
+Square	Négyzet
+Square (1:1)	Négyzet (1:1)
+Square Dot	Négyzet pontok
+Stacked	Egymásra halmozott
+Stacked Area	Halmozott terület
+Stacked Bar	Halmozott sáv
+Stacked Column	Halmozott oszlop
+Stacked Line	Halmozott vonal
+Stacked Venn	Halmozott Venn
+Stairs Down	Lépcső lefelé
+Standard (4:3)	Szabványos (4:3)
+Standard Colors	Alapszínek
+Star	Csillag
+Star: 10 Points	Csillag: 10 csúcsú
+Star: 12 Points	Csillag: 12 csúcsú
+Star: 16 Points	Csillag: 16 csúcsú
+Star: 24 Points	Csillag: 24 csúcsú
+Star: 32 Points	Csillag: 32 csúcsú
+Star: 4 Points	Csillag: 4 csúcsú
+Star: 5 Points	Csillag: 5 csúcsú
+Star: 6 Points	Csillag: 6 csúcsú
+Star: 7 Points	Csillag: 7 csúcsú
+Star: 8 Points	Csillag: 8 csúcsú
+Stars and Banners	Csillagok és szalagok
+Start	Indítás
+Start After Previous	Indítás az előző után
+Start Automatically	Automatikus indítás
+Start On Click	Indítás kattintásra
+Start With Previous	Indítás az előzővel
+Start at:	Kezdőérték:
+Start from Beginning	Indítás az elejétől
+Start time (s):	Kezdési idő (mp):
+Start:	Kezdet:
+Start: {start}s, End: {end}s	Kezdés: {start} mp, vége: {end} mp
+Starter Templates	Kezdő sablonok
+Stealth	Lopakodó
+Stealth end	Lopakodó vége
+Step Up Process	Lépcsőzetes folyamat felfelé
+Still opening {name}	{name} megnyitása folyamatban
+Stock	Részvény
+Stop	Leállítás
+Stop Editing Text	Szerkesztés befejezése
+Stop color	Megálló színe
+Stopped opening {name}	{name} megnyitása megszakítva
+Straight Point	Egyenes pont
+Straight Segment	Egyenes szakasz
+Strikethrough	Áthúzás
+Strips	Csíkok
+Strips In	Csíkok befelé
+Strips Out	Csíkok kifelé
+Style {n}	{n}. stílus
+Subject	Tárgy
+Subscript	Alsó index
+Subtle	Finom
+Subtle Effect	Finom effektus
+Summary Zoom	Összefoglaló nagyítás
+Sun	Nap
+Sunburst	Napsugár
+Sunrise	Napkelte
+Sunset	Naplemente
+Superscript	Felső index
+Surface	Felület
+Swedish	Svéd
+Switch	Váltás
+Swivel	Forgatás
+Swoosh	Suhanás
+Symbol	Szimbólum
+System	Rendszer
+Tab	Tabulátor
+Tab stop position (in):	Tabulátor pozíciója (hüvelyk):
+Tab stops:	Tabulátorok:
+Table	Táblázat
+Table Design	Táblázattervezés
+Table Eraser	Táblázatradír
+Table List	Táblázatlista
+Table Style Options	Táblázatstílus beállításai
+Table Styles	Táblázatstílusok
+Table…	Táblázat…
+Tabs	Tabulátorok
+Tabs…	Tabulátorok…
+Tags	Címkék
+Target	Cél
+Task Pane	Feladatpanel
+Teardrop	Könnycsepp
+Teeter	Billegés
+Templates	Sablonok
+Terrazzo	Terrazzo
+Text	Szöveg
+Text\nBox	Szövegdoboz
+Text\nPane	Szövegpanel
+Text Box	Szövegdoboz
+Text Box Margins	Szövegdoboz margói
+Text Cycle	Szövegciklus
+Text Direction	Szövegirány
+Text Effects	Szövegeffektusok
+Text Fill	Szövegkitöltés
+Text Highlight Color	Kiemelés színe
+Text Options	Szövegbeállítások
+Text Outline	Szöveg körvonala
+Text Pane	Szöveg panel
+Text Shadow	Szövegárnyék
+Text Transform	Szöveg átalakítása
+Text Transparency	Szöveg átlátszósága
+Text above, title at the foot	Szöveg felül, cím lent
+Text box:	Szövegdoboz:
+Text boxes have no picture options	A szövegdobozoknak nincsenek képbeállításai
+Text color 2	2. szövegszín
+Text color 2 Dark	2. szövegszín, sötét
+Text color 2 Light	2. szövegszín, világos
+Text is longer than 400 characters	A szöveg hosszabb 400 karakternél
+Text ruler	Szövegvonalzó
+Text/Background - Dark 1	Szöveg/Háttér – 1. sötét
+Text/Background - Dark 2	Szöveg/Háttér – 2. sötét
+Text/Background - Light 1	Szöveg/Háttér – 1. világos
+Text/Background - Light 2	Szöveg/Háttér – 2. világos
+Text: {text}	Szöveg: {text}
+That file is empty	Ez a fájl üres
+That picture is larger than 32 MB	Ez a kép nagyobb 32 MB-nál
+The Eyedropper takes colours from a slide	A pipetta színeket vesz át a diáról
+The current slide as a compressed picture	Az aktuális dia tömörített képként
+The current slide as a picture	Az aktuális dia képként
+The picture list is invalid	A képlista érvénytelen
+The presentation has no sections. Add one with Home › Section.	A bemutatóban nincsenek szakaszok. Adjon hozzá egyet a Kezdőlap › Szakasz menüponttal.
+The presentation keeps its own file	A bemutató megtartja a saját fájlját
+The slide titles and bullet text as plain text	A diacímek és a felsorolás szövege egyszerű szövegként
+The slide titles and bullet text for word processors	A diacímek és a felsorolás szövege szövegszerkesztőknek
+The spelling check is complete. No issues found.	A helyesírás-ellenőrzés befejeződött. Nem találtunk hibát.
+The web build inserts album pictures from data passed to insert.photoAlbum	A webes verzió az insert.photoAlbum-nak átadott adatokból szúrja be a képalbum képeit
+Theme Colors	Témaszínek
+Theme Gallery	Témagaléria
+Themes	Témák
+Themes (whole presentation)	Témák (a teljes bemutatóra)
+There are no unsaved changes.	Nincsenek nem mentett változások.
+There are no unsaved presentations to recover	Nincsenek visszaállítható, nem mentett bemutatók
+Thesaurus	Szinonimaszótár
+Thick Matte, Black	Vastag matt, fekete
+Thick Thin	Vastag vékony
+Thin Thick	Vékony vastag
+This Document	Ez a dokumentum
+This presentation has never been saved.	Ez a bemutató még nincs mentve.
+This presentation has no custom shows (Slide Show ▸ Custom Slide Show).	Ebben a bemutatóban nincsenek egyéni bemutatók (Diavetítés ▸ Egyéni diavetítés).
+This presentation has unsaved changes. Revert goes back to the saved file.	Ennek a bemutatónak vannak nem mentett változásai. A Visszaállítás a mentett fájlt állítja vissza.
+This slide has no animations	Ennek a diának nincsenek animációi
+Thought Bubble: Cloud	Gondolatbuborék: felhő
+Three a page leaves lines for notes	Oldalanként három, jegyzetsorokkal
+Three pt	3 pt
+Through Black	Átmenet feketén keresztül
+Through Black From Left	Átmenet feketén keresztül balról
+Through Black From Right	Átmenet feketén keresztül jobbról
+Thumbs up	Hüvelykujj felfelé
+Tick at least one slide to insert	Jelöljön be legalább egy diát a beszúráshoz
+Tight	Szoros
+Tile picture as texture	Kép csempézése textúraként
+Time	Idő
+Timer	Időzítő
+Timing	Időzítés
+Timing bar {n}	Időzítősáv {n}
+Title	Cím
+Title Only	Csak cím
+Title Slide	Címdia
+Title and Content	Cím és tartalom
+Title and Vertical Text	Cím és függőleges szöveg
+Title column beside the text	Címoszlop a szöveg mellett
+Titled Matrix	Címes mátrix
+To	Ide
+To Bottom	Lefelé
+To Bottom-Left	Balra le
+To Bottom-Right	Jobbra le
+To Left	Balra
+To Right	Jobbra
+To Top	Felfelé
+To Top-Left	Balra fel
+To Top-Right	Jobbra fel
+To slide:	Diára:
+Top	Felül
+Top Border	Felső szegély
+Top Left	Bal felső
+Top Left Corner	Bal felső sarok
+Top Right	Jobb felső
+Top bevel	Felső lekerekítés
+Top left	Bal felső
+Top right	Jobb felső
+Total Row	Összegsor
+Transform	Átalakítás
+Transition	Átmenet
+Transition Gallery	Átmenetgaléria
+Transitions	Átmenetek
+Translate	Fordítás
+Translation needs a language model (not bundled)	A fordításhoz nyelvi modell szükséges (nincs mellékelve)
+Translucent powder	Áttetsző por
+Transparency	Átlátszóság
+Transparent background	Átlátszó háttér
+Trapezoid	Trapéz
+Trapezoid List	Trapéz lista
+Trapezoid: Uneven Sides	Trapéz: egyenetlen oldalak
+Treemap	Fatérkép
+Trellis	Rács
+Trend	Trend
+Triangle	Háromszög
+Trigger	Indító
+Trim	Levágás
+Trim Media	Média vágása
+Triple	Hármas
+Turns	Fordulatok
+Two Content	Két tartalom
+Two pt	2 pt
+Type	Típus
+Type Text	Szöveg begépelése
+Type an equation in linear form (e.g. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).	Írjon be egyenletet lineáris alakban (pl. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).
+Type and organise the diagram's text	Írja be és rendezze a diagram szövegét
+Type the text for the new text box	Írja be a szöveget az új szövegdobozba
+Type your text here	Írja be ide a szöveget
+UPPERCASE	NAGYBETŰS
+Uncover	Leleplezés
+Underline	Aláhúzás
+Undo	Visszavonás
+Undo levels	Visszavonási szintek
+Ungroup	Csoportbontás
+Unlock	Zárolás feloldása
+Unsaved presentations are kept so they can be recovered after a crash.	A nem mentett bemutatók megmaradnak, hogy összeomlás után visszaállíthatók legyenek.
+Up	Felfelé
+Update	Frissítés
+Update automatically	Automatikus frissítés
+Update from\nSource	Frissítés a\nforrásból
+Update from Source	Frissítés a forrásból
+Upward diagonal	Felfelé ívelő átló
+Use Destination Theme	Célkénti téma használata
+Use Timings	Időzítések használata
+Use the desktop's	Az asztali alkalmazás
+Use timings, if present	Időzítések használata, ha vannak
+User	Felhasználói
+Users	Felhasználók
+Variant Gallery	Változatgaléria
+Variants	Változatok
+Version {version}	Verzió: {version}
+Version, links and licence.	Verzió, hivatkozások és licenc.
+Vertical (in):	Függőleges (hüvelyk):
+Vertical Box List	Függőleges dobozlista
+Vertical Bullet List	Függőleges felsorolás
+Vertical Figure 8	Függőleges 8-as
+Vertical In	Befelé függőlegesen
+Vertical Out	Kifelé függőlegesen
+Vertical Picture List	Függőleges képlista
+Vertical Process	Függőleges folyamat
+Vertical Title and Text	Függőleges cím és szöveg
+Vertical alignment	Függőleges igazítás
+Very Loose	Nagyon laza
+Very Tight	Nagyon szoros
+Very loose	Nagyon laza
+Very tight	Nagyon szoros
+Video	Videó
+Video from File…	Videó fájlból…
+View	Nézet
+Volume	Hangerő
+Vortex	Örvény
+Warm matte	Meleg matt
+Warning	Figyelmeztetés
+Warp	Hajlítás
+Washout	Kifakult
+Waterfall	Vízesés
+Wave	Hullám
+Wave 1	Hullám 1
+Wave 2	Hullám 2
+Wave 4	Hullám 4
+Wavy	Hullámos
+Weave	Fonat
+Web (150 ppi): good for web pages and projectors	Web (150 ppi): webes oldalakhoz és vetítőkhöz jó
+Web Page or File	Weboldal vagy fájl
+Wedge	Ék
+Weight	Vastagság
+Wheel	Kerék
+White	Fehér
+White Outline	Fehér körvonal
+White on	Fehér alapon
+Whole presentation	Teljes bemutató
+Wide	Széles
+Wide downward diagonal	Széles lefelé ívelő átló
+Wide upward diagonal	Széles felfelé ívelő átló
+Widescreen (13.333x7.5 in)	Szélesvásznú (13,333×7,5 hüvelyk)
+Widescreen (16:9)	Szélesvásznú (16:9)
+Width	Szélesség
+Width (in):	Szélesség (hüvelyk):
+Width (pixels):	Szélesség (pixel):
+Width ({abbr}):	Szélesség ({abbr}):
+Width:	Szélesség:
+Width: 	Szélesség:
+Width: enter {min} to {max} pixels	Szélesség: adjon meg {min} és {max} közötti pixelértéket
+Wind	Szél
+Window	Ablak
+Window controls	Ablakvezérlők
+Window controls:	Ablakvezérlők:
+Window title bar	Ablak címsora
+Wipe	Törlés
+With	Azzal egyidejűleg
+With Previous	Az előzővel együtt
+With:	Mire:
+Words	Szavak
+Wrap Text in Shape	Szöveg tördelése alakzaton belül
+Wrap text in shape	Szöveg tördelése alakzaton belül
+Writing {name} stopped unexpectedly	A(z) {name} írása váratlanul leállt
+X Rotation	X forgatás
+Y Rotation	Y forgatás
+Yellow	Sárga
+Your changes will be lost if you don't save them.	Ha nem menti, a módosításai elvesznek.
+Your name (comments)	Az Ön neve (megjegyzések)
+Your name (comments):	Az Ön neve (megjegyzések):
+Z Rotation	Z forgatás
+Zenith	Zenit
+Zig zag	Cikk-cakk
+Zoom	Nagyítás
+Zoom In	Nagyítás
+Zoom Out	Kicsinyítés
+Zoom and Rotate	Nagyítás és forgatás
+Zoom level	Nagyítási szint
+Zoom on	Nagyítás ezen
+Zoom to	Nagyítás erre
+Zoom…	Nagyítás…
+[No Sound]	[Nincs hang]
+[Stop Previous Sound]	[Előző hang leállítása]
+a GIF can have at most {n} slides	a GIF legfeljebb {n} diát tartalmazhat
+a GIF can have at most {n} slides; choose a range	a GIF legfeljebb {n} diát tartalmazhat; válasszon tartományt
+a dictionaries folder	szótárak mappája
+a master needs at least one layout	a mesterhez legalább egy elrendezés szükséges
+a photo album holds at most 48 pictures or text boxes	a fotóalbum legfeljebb 48 képet vagy szövegdobozt tartalmazhat
+a shape in a group can't be merged; ungroup it first	a csoportban lévő alakzat nem egyesíthető; előbb bontsa fel a csoportot
+a shape in a group can't have its points edited; ungroup it first	a csoportban lévő alakzat pontjai nem szerkeszthetők; előbb bontsa fel a csoportot
+a template is not a blank presentation	a sablon nem üres bemutató
+a text box needs some text	a szövegdobozhoz szöveg kell
+add at least one picture or text box	adjon hozzá legalább egy képet vagy szövegdobozt
+already at the top level	már a legfelső szinten van
+an outline keeps at least two points	a körvonal legalább két pontot tartalmaz
+animation preview plays the current slide	az animáció előnézete az aktuális diát játssza le
+both shapes need connection sites (lines and groups have none)	mindkét alakzatnak kell csatlakozási pont (vonalaknak és csoportoknak nincs)
+can't be placed: the slide has no size	nem helyezhető el: a dián nincs méret
+can't delete the last column	az utolsó oszlop nem törölhető
+can't delete the last row	az utolsó sor nem törölhető
+can't merge those cells	ezek a cellák nem egyesíthetők
+choose the slides (or sections) to zoom to	válassza ki a diákat (vagy szakaszokat), amelyekre nagyítani szeretne
+command `{id}` is not available right now: {reason}	a(z) `{id}` parancs jelenleg nem érhető el: {reason}
+copy applies to slides	a másolás diákra vonatkozik
+copy shapes first to paste them as a picture	előbb másolja az alakzatokat, hogy képként illeszthesse be
+e.g. 1-3, 5	pl. 1-3, 5
+groups can be nested at most {n} deep	a csoportok legfeljebb {n} szintig ágyazhatók egymásba
+insert failed	a beszúrás sikertelen
+invalid parameters for `{id}`: {reason}	érvénytelen paraméterek a(z) `{id}` parancshoz: {reason}
+key:Backspace	Backspace
+key:Delete	Delete
+key:End	End
+key:Enter	Enter
+key:Escape	Esc
+key:Home	Home
+key:PageDown	PgDn
+key:PageUp	PgUp
+key:Space	Szóköz
+lowercase	kisbetűs
+name is empty	a név üres
+need at least two points	legalább két pont szükséges
+no active presentation	nincs aktív bemutató
+no animated GIF on this slide	nincs animált GIF ezen a dián
+no audio or video on this slide	nincs hang vagy videó ezen a dián
+no background found: select a picture whose edges show its background	nem található háttér: jelöljön ki olyan képet, amelynek szélei mutatják a hátteret
+no border to erase there	nincs ott törölhető szegély
+no comments	nincsenek megjegyzések
+no frame could be decoded there	ott nem lehet képkockát dekódolni
+no handout master	nincs nyomtatványminta
+no master	nincs minta
+no matches	nincs találat
+no media	nincs média
+no more comments	nincs több megjegyzés
+no notes master	nincs jegyzetminta
+no poster frame: {e}	nincs borítókép: {e}
+no presentation	nincs bemutató
+no presentation is open	nincs megnyitott bemutató
+no presentation open	nincs megnyitott bemutató
+no recovery folder is set	nincs helyreállítási mappa beállítva
+no section	nincs szakasz
+no segment ends at that point	egyetlen szakasz sem ér véget ezen a ponton
+no shape	nincs alakzat
+no shapes selected	nincs kijelölt alakzat
+no slide	nincs dia
+no slide to mark	nincs jelölendő dia
+no slide to preview	nincs előnézeti dia
+no slides	nincsenek diák
+no slides to export (they are all hidden, or the presentation is empty)	nincs exportálható dia (mind rejtett, vagy a bemutató üres)
+no such animation	nincs ilyen animáció
+no such cell	nincs ilyen cella
+no such comment	nincs ilyen megjegyzés
+no such guide	nincs ilyen segédvonal
+no such layout	nincs ilyen elrendezés
+no such line	nincs ilyen vonal
+no such master	nincs ilyen minta
+no such node	nincs ilyen csomópont
+no such path	nincs ilyen útvonal
+no such point	nincs ilyen pont
+no such revision	nincs ilyen módosítás
+no such section	nincs ilyen szakasz
+no such segment	nincs ilyen szegmens
+no such shape	nincs ilyen alakzat
+no such slide	nincs ilyen dia
+no table there	ott nincs táblázat
+no target shapes selected	nincs kijelölt célalakzat
+no text box	nincs szövegdoboz
+no text insertion point	nincs szövegbeszúrási pont
+not a Diagram graphic	nem diagramgrafika
+not a chart	nem diagram
+not a font Lámina can read (or already added)	nem olyan betűtípus, amelyet a Lámina beolvasni tud (vagy már hozzá van adva)
+not a freeform	nem szabadkézi alakzat
+not a media shape	nem médiaalakzat
+not a table	nem táblázat
+not a theme or PowerPoint file	nem témafájl vagy PowerPoint-fájl
+not an animated GIF	nem animált GIF
+not comparing	nincs összehasonlítás folyamatban
+not editing text	nincs szövegszerkesztés folyamatban
+not ink	nem tollas rajz
+nothing above to demote under	nincs fölötte olyan elem, amely alá lehetne süllyeszteni
+nothing selected	nincs kijelölés
+nothing to draw	nincs mit rajzolni
+nothing to group	nincs mit csoportosítani
+nothing to print: no presentation is open	nincs mit nyomtatni: nincs megnyitott bemutató
+nothing to redo	nincs mit megismételni
+nothing to regroup	nincs mit újracsoportosítani
+nothing to undo	nincs mit visszavonni
+only a segment of a closed outline can be deleted	zárt körvonalból csak egy szakasz törölhető
+only a shape with an outline has points to edit	csak körvonallal rendelkező alakzatnak vannak szerkeszthető pontjai
+only videos have poster frames	csak a videóknak van borítókép-kockájuk
+open Slide Master view	nyissa meg a diaminta nézetet
+open View ▸ Handout Master first	nyissa meg előbb a Nézet ▸ Nyomtatványminta menüpontot
+open View ▸ Notes Master first	nyissa meg előbb a Nézet ▸ Jegyzetminta menüpontot
+open a presentation first	nyisson meg előbb egy bemutatót
+open the presentation to compare first	nyissa meg előbb az összehasonlítandó bemutatót
+pick animations with the Animation Painter first	előbb válasszon animációkat az Animációs formátummásolóval
+pick formatting with the Format Painter first	előbb válasszon formázást a Formátummásolóval
+picking a Diagram picture needs the desktop app	diagramkép kiválasztásához az asztali alkalmazás szükséges
+picture options need a picture background	a képbeállításokhoz képháttér szükséges
+place the insertion point in text first	helyezze előbb a beszúrási pontot a szövegbe
+printing isn't available on the web: export a PDF with file.export and print it	nyomtatás nem érhető el a weben: exportáljon PDF-et a file.export paranccsal, és nyomtassa ki
+select a Diagram graphic	jelöljön ki egy diagramgrafikát
+select a layout in Slide Master view	jelöljön ki egy elrendezést a diaminta nézetben
+select a picture	jelöljön ki egy képet
+select a picture, or pass all: true	jelöljön ki egy képet, vagy adja meg az all: true értéket
+select a shape	jelöljön ki egy alakzatot
+select a shape with text	jelöljön ki szöveggel rendelkező alakzatot
+select a table	jelöljön ki egy táblázatot
+select a text box	jelöljön ki egy szövegdobozt
+select a text box on the slide	jelöljön ki egy szövegdobozt a dián
+select an animated shape first	előbb jelöljön ki egy animált alakzatot
+select one shape	jelöljön ki egy alakzatot
+select text or a shape	jelöljön ki szöveget vagy alakzatot
+select two or more objects	jelöljön ki két vagy több objektumot
+select two or more objects on the slide	jelöljön ki két vagy több objektumot a dián
+select two or more shapes (not lines, groups, tables or charts)	jelöljön ki két vagy több alakzatot (nem vonalakat, csoportokat, táblázatokat vagy diagramokat)
+shape {id} has no animations to copy	a(z) {id} alakzatnak nincs másolható animációja
+size (pt)	méret (pt)
+slide background fill applies to shapes and text boxes	a dia háttérkitöltése alakzatokra és szövegdobozokra vonatkozik
+slides use this layout	a diák ezt az elrendezést használják
+tOGGLE cASE	kIS-nAGYBETŰ cSERE
+text is longer than 400 characters	a szöveg hosszabb 400 karakternél
+that cell isn't merged	ez a cella nincs egyesítve
+that photo album is no longer in this presentation	ez a fotóalbum már nincs ebben a bemutatóban
+that range holds no numbers to chart	ez a tartomány nem tartalmaz diagramba illeszthető számokat
+that side of the point has no handle	a pont ezen oldalán nincs fogantyú
+that spot of the picture is already transparent	a kép ezen pontja már átlátszó
+the album is larger than 64 MB	az album nagyobb 64 MB-nál
+the equation is longer than 2000 characters	az egyenlet hosszabb 2000 karakternél
+the graphic isn't at the top of the slide	a grafika nem a dia tetején van
+the layout it was chosen for was deleted	a hozzá választott elrendezés törlődött
+the line doesn't divide any cell	a vonal egyetlen cellát sem oszt fel
+the list is full	a lista megtelt
+the media data is missing	a médiaadatok hiányoznak
+the object is locked	az objektum zárolva van
+the outline is closed already	a körvonal már zárva van
+the outline is open already	a körvonal már nyitva van
+the pasted image is empty	a beillesztett kép üres
+the pasted image is too large	a beillesztett kép túl nagy
+the pasted image is {w}×{h} pixels; the limit is 16 megapixels	a beillesztett kép {w}×{h} pixel; a korlát 16 megapixel
+the picture can't be read	a képet nem lehet beolvasni
+the picture was not inserted	a kép nem lett beszúrva
+the picture's data is missing	a kép adatai hiányoznak
+the point is not on a selected picture	a pont nincs kijelölt képen
+the point is outside the slide	a pont a dián kívül van
+the presentation has unsaved changes: save it first, or pass {"discard": true} to close it without saving	a bemutatónak vannak nem mentett változásai: mentse előbb, vagy adja meg a {"discard": true} értéket a mentés nélküli bezáráshoz
+the presentation has used every object id and can hold no more	a bemutató minden objektumazonosítót felhasznált, többet nem tud tárolni
+the presentation has {count} slides; “{part}” is outside them	a bemutatónak {count} diája van; a “{part}” ezeken kívül esik
+the processed picture couldn't be stored	a feldolgozott képet nem lehetett tárolni
+the selection is not in the text	a kijelölés nincs a szövegben
+the shape has no position	az alakzatnak nincs pozíciója
+the shape has no size of its own	az alakzatnak nincs saját mérete
+the shape has no text	az alakzatban nincs szöveg
+the shape is locked	az alakzat zárolva van
+the shapes could not be drawn	az alakzatokat nem lehetett megrajzolni
+the slide it was chosen for was deleted	a hozzá választott dia törlődött
+the slide list is not shown while editing a master	a diák listája mintaszerkesztés közben nem látható
+the slide master it was chosen for was deleted	a hozzá választott diaminta törlődött
+the table is at its {n}-cell limit	a táblázat elérte a {n} cellás korlátját
+the table is larger than {n} cells; edit refused	a táblázat nagyobb {n} cellánál; a szerkesztés megtagadva
+the text being edited is gone	a szerkesztett szöveg már nincs meg
+the word isn't there	a szó nincs ott
+the workbook can't be read: {e}	a munkafüzetet nem lehet beolvasni: {e}
+the workbook has no worksheet	a munkafüzetben nincs munkalap
+there are no slides to print: every slide in the range is hidden or the range is empty	nincs nyomtatható dia: a tartomány minden diája rejtett, vagy a tartomány üres
+there are no values in that range	nincsenek értékek ebben a tartományban
+there was no slide to put it on	nem volt dia, amelyre elhelyezhette volna
+this album holds more than the editor can carry; editing it would delete the rest	ez az album több elemet tartalmaz, mint amennyit a szerkesztő kezelni tud; szerkesztése törölné a többit
+this format isn't available in that language	ez a formátum ezen a nyelven nem érhető el
+this object doesn't hold text	ez az objektum nem tartalmaz szöveget
+this picture's format can't be processed	ennek a képnek a formátuma nem dolgozható fel
+this slide is not part of a photo album	ez a dia nem része fotóalbumnak
+too long	túl hosszú
+too many guides	túl sok segédvonal
+transparency needs a solid or picture background	az átlátszósághoz tömör vagy képháttér szükséges
+unknown effect	ismeretlen effektus
+unknown layout	ismeretlen elrendezés
+unknown style	ismeretlen stílus
+updates are handled by the browser: reload the page	a frissítéseket a böngésző kezeli: töltse újra az oldalt
+{a} and {b}	{a} és {b}
+{a}, {b} and {c}	{a}, {b} és {c}
+{a}, {b}, {c} and {n} more	{a}, {b}, {c} és még {n}
+{cols}x{rows} Table	{cols}x{rows} táblázat
+{count} presentations	{count} bemutató
+{iw}×{ih} pixels is too large; compress the picture first	{iw}×{ih} pixel túl nagy; tömörítse előbb a képet
+{label} hex	{label} hexadecimális
+{label} must be a number	a(z) {label} számnak kell legyen
+{label} value	{label} érték
+{names} aren't installed on this computer. Text that uses them is shown in a similar font.	A(z) {names} nincs telepítve ezen a számítógépen. Az ezeket használó szöveg hasonló betűtípussal jelenik meg.
+{names} isn't installed on this computer. Text that uses it is shown in a similar font.	A(z) {names} nincs telepítve ezen a számítógépen. Az ezt használó szöveg hasonló betűtípussal jelenik meg.
+{name}  (dictionary)	{name}  (szótár)
+{name} (Body)	{name} (törzs)
+{name} (Headings)	{name} (címek)
+{name} ({n} slides)	{name} ({n} dia)
+{name} Slide Master	{name} diaminta
+{name} color	{name} szín
+{name} has no audio	a(z) {name} nem tartalmaz hangot
+{name} has no slides to reuse	a(z) {name} nem tartalmaz újrafelhasználható diát
+{name} has no video	a(z) {name} nem tartalmaz videót
+{name} is in a group; ungroup it first to merge it	a(z) {name} csoportban van; egyesítés előtt bontsa fel a csoportot
+{name} is larger than 32 MB	a(z) {name} nagyobb 32 MB-nál
+{name} is not a picture	a(z) {name} nem kép
+{name} is not a sound file ({ct})	a(z) {name} nem hangfájl ({ct})
+{name} is not a supported audio file ({ct})	a(z) {name} nem támogatott hangfájl ({ct})
+{name} is not a supported video ({ct})	a(z) {name} nem támogatott videó ({ct})
+{name} is password-protected. Lámina can't open password-protected presentations yet.	A(z) {name} jelszóval védett. A Lámina még nem tud jelszóval védett bemutatókat megnyitni.
+{name} needs a colour like #RRGGBB.	A(z) {name} színt igényel, például #RRGGBB formában.
+{name} options	{name} beállításai
+{name} was inserted, but it can't be played ({codec} isn't supported yet)	a(z) {name} beszúrva, de nem játszható le ({codec} még nem támogatott)
+{name} was inserted, but it can't be played ({e})	a(z) {name} beszúrva, de nem játszható le ({e})
+{name} was inserted, but its video can't be played ({codec} isn't supported yet); only the audio plays	a(z) {name} beszúrva, de a videója nem játszható le ({codec} még nem támogatott); csak a hang szól
+{name} was not applied: the presentation it was chosen for is closed	a(z) {name} nem lett alkalmazva: a hozzá választott bemutató be van zárva
+{name} was not applied: {e}	a(z) {name} nem lett alkalmazva: {e}
+{name}: Lámina can't open this kind of file	{name}: a Lámina nem tudja megnyitni ezt a fájltípust
+{name}: not a presentation Lámina can read	{name}: nem olyan bemutató, amelyet a Lámina be tudna olvasni
+{name}: reading the file stopped unexpectedly	{name}: a fájl olvasása váratlanul leállt
+{name}: the picture can't be read	{name}: a képet nem lehet beolvasni
+{n} Column	{n}. oszlop
+{n} Columns	{n} oszlop
+{n} of {total}	{n} / {total}
+{n} pictures or media files in this presentation couldn't be read and are empty.	Ebben a bemutatóban {n} kép vagy médiafájl nem olvasható, ezért üres.
+{n} slides at {w}×{h} is too large for a GIF; choose a smaller size or fewer slides	{n} dia {w}×{h} méretben túl nagy egy GIF-hez; válasszon kisebb méretet vagy kevesebb diát
+{n} slides in this file couldn't be read and were left out.	Ebben a fájlban {n} dia nem olvasható, ezért kimaradt.
+{n} slides per page	{n} dia oldalanként
+{path} was not loaded	a(z) {path} nem töltődött be
+{path} — this file can't be found	{path} — ez a fájl nem található
+{path}: not a regular file	{path}: nem szabályos fájl
+{r} pt glow	{r} pt izzás
+{r} pt soft edges	{r} pt lágy szél
+{style} - Accent {n}	{style} – hangsúly {n}
+{tab} (click to change)	{tab} (kattintson a módosításhoz)
+{when} · Resolved	{when} · megoldva
+“{from}” isn't used explicitly.	A(z) “{from}” nincs kifejezetten használva.
+“{name}” is not available yet.	A(z) “{name}” még nem érhető el.
+“{text}” isn't a valid slide range: use numbers and ranges such as 1-3, 5	A “{text}” nem érvényes diatartomány: használjon számokat és tartományokat, például 1-3, 5
+■ Stop	■ Leállítás
+▶ Play All	▶ Összes lejátszása
+▶ Play From	▶ Lejátszás innen

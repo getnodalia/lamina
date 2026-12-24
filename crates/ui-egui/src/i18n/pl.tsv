@@ -1,0 +1,2635 @@
+# Polish (pl) interface catalog. Format: english<TAB>translation, \n \t \\ are escapes.
+# Written from the meaning of the English source; product and technology names stay as they are.
+#
+   Height	Wysokość
+   Width	Szerokość
+  Fixed date (empty = update automatically):	Stała data (puste = aktualizuj automatycznie):
+  Footer text:	Tekst stopki:
+  Format:	Format:
+ (Repaired)	(naprawiono)
+ (centre)	(środek)
+ (not checked)	(niezaznaczone)
+ (notes)	(notatki)
+ above centre	powyżej środka
+ below centre	poniżej środka
+ left of centre	na lewo od środka
+ right of centre	na prawo od środka
+ — Edited	— Edytowano
+"Not Allowed" Symbol	Symbol „Niedozwolone”
+(missing)	(brak)
+(no spelling suggestions)	(brak sugestii pisowni)
+(no title)	(bez tytułu)
+(none)	(brak)
++ Add	+ Dodaj
++ New Comment	+ Nowy komentarz
++ New Slide	+ Nowy slajd
++ Row	+ Wiersz
++ Series	+ Seria
+1 Spoke	1 szprycha
+1 picture or media file in this presentation couldn't be read and is empty.	Nie można odczytać 1 obrazu lub pliku multimedialnego w tej prezentacji; jest pusty.
+1 slide in this file couldn't be read and was left out.	Nie można odczytać 1 slajdu w tym pliku; został pominięty.
+100% Stacked Bar	Słupkowy 100% skumulowany
+100% Stacked Column	Kolumnowy 100% skumulowany
+2 Spokes	2 szprychy
+3 Spokes	3 szprychy
+3-D Format	Format 3-W
+3-D Rotation	Obrót 3-W
+35mm Slides	Slajdy 35 mm
+4 Point Star	Gwiazda 4-punktowa
+4 Spokes	4 szprychy
+5 Point Star	Gwiazda 5-punktowa
+6 Point Star	Gwiazda 6-punktowa
+8 Point Star	Gwiazda 8-punktowa
+8 Spokes	8 szprych
+A fixed copy that keeps its layout on any device	Stała kopia, która zachowuje układ na każdym urządzeniu
+A photo album holds at most 48 pictures or text boxes	Album fotograficzny może zawierać najwyżej 48 obrazów lub pól tekstowych
+A3 Paper (297x420 mm)	Papier A3 (297x420 mm)
+A4 Paper (210x297 mm)	Papier A4 (210x297 mm)
+AI assistant	Asystent AI
+ALL pictures black and white	WSZYSTKIE obrazy czarno-białe
+About	Informacje
+About this copy	Informacje o tej kopii
+Accent 1	Akcent 1
+Accent 2	Akcent 2
+Accent 3	Akcent 3
+Accent 4	Akcent 4
+Accent 5	Akcent 5
+Accent 6	Akcent 6
+Accent Process	Proces z akcentem
+Accent color 1	Kolor akcentu 1
+Accent color 1 Dark	Kolor akcentu 1 ciemny
+Accent color 1 Light	Kolor akcentu 1 jasny
+Accent color 2	Kolor akcentu 2
+Accent color 2 Dark	Kolor akcentu 2 ciemny
+Accent color 2 Light	Kolor akcentu 2 jasny
+Accent color 3	Kolor akcentu 3
+Accent color 3 Dark	Kolor akcentu 3 ciemny
+Accent color 3 Light	Kolor akcentu 3 jasny
+Accent color 4	Kolor akcentu 4
+Accent color 4 Dark	Kolor akcentu 4 ciemny
+Accent color 4 Light	Kolor akcentu 4 jasny
+Accent color 5	Kolor akcentu 5
+Accent color 5 Dark	Kolor akcentu 5 ciemny
+Accent color 5 Light	Kolor akcentu 5 jasny
+Accent color 6	Kolor akcentu 6
+Accent color 6 Dark	Kolor akcentu 6 ciemny
+Accent color 6 Light	Kolor akcentu 6 jasny
+Accept	Akceptuj
+Accept\nAll	Akceptuj\nwszystkie
+Accept All ({n})	Akceptuj wszystkie ({n})
+Accept Revision	Zaakceptuj poprawkę
+Accessibility Checker	Sprawdzanie dostępności
+Account	Konto
+Across	W poprzek
+Action	Akcja
+Action Button: Custom	Przycisk akcji: niestandardowy
+Action Button: Document	Przycisk akcji: dokument
+Action Button: Get Information	Przycisk akcji: informacje
+Action Button: Go Back	Przycisk akcji: wstecz
+Action Button: Go Back or Previous	Przycisk akcji: wstecz lub poprzedni
+Action Button: Go Forward or Next	Przycisk akcji: dalej lub następny
+Action Button: Go Home	Przycisk akcji: strona główna
+Action Button: Go to Beginning	Przycisk akcji: początek
+Action Button: Go to End	Przycisk akcji: koniec
+Action Button: Help	Przycisk akcji: pomoc
+Action Button: Sound	Przycisk akcji: dźwięk
+Action Button: Video	Przycisk akcji: wideo
+Action Button: {kind}	Przycisk akcji: {kind}
+Action Buttons	Przyciski akcji
+Action Settings	Ustawienia akcji
+Action Settings…	Ustawienia akcji…
+Action on click	Akcja po kliknięciu
+Action on mouse over	Akcja po najechaniu myszą
+Add	Dodaj
+Add\nAnimation	Dodaj\nanimację
+Add Animation	Dodaj animację
+Add Assistant	Dodaj asystenta
+Add Font	Dodaj czcionkę
+Add Guide	Dodaj linię pomocniczą
+Add Horizontal Guide	Dodaj prowadnicę poziomą
+Add Pictures…	Dodaj obrazy…
+Add Point	Dodaj punkt
+Add Section	Dodaj sekcję
+Add Shape	Dodaj kształt
+Add Shape Above	Dodaj kształt powyżej
+Add Shape After	Dodaj kształt za
+Add Shape Before	Dodaj kształt przed
+Add Shape Below	Dodaj kształt poniżej
+Add Vertical Guide	Dodaj prowadnicę pionową
+Add a category	Dodaj kategorię
+Add a picture or a text box first	Najpierw dodaj obraz lub pole tekstowe
+Add a tag	Dodaj znacznik
+Add a title	Dodaj tytuł
+Add a title with a picture or some text to get layout ideas.	Dodaj tytuł z obrazem lub tekstem, aby uzyskać propozycje układu.
+Add an author	Dodaj autora
+Add comments	Dodaj komentarze
+Add to Dictionary	Dodaj do słownika
+Add to Quick Access Toolbar	Dodaj do paska narzędzi Szybki dostęp
+Address:	Adres:
+Adjust Shape	Dopasuj kształt
+Advanced	Zaawansowane
+After	Po
+After Previous	Po poprzednim
+After text	Po tekście
+After:	Po:
+Airplane	Samolot
+Album theme	Motyw albumu
+Alert	Alarm
+Align	Wyrównaj
+Align Bottom	Wyrównaj do dołu
+Align Cell Text	Wyrównaj tekst w komórce
+Align Center	Wyrównaj do środka
+Align Left	Wyrównaj do lewej
+Align Middle	Wyrównaj do środka
+Align Right	Wyrównaj do prawej
+Align Selected Objects	Wyrównaj zaznaczone obiekty
+Align Text	Wyrównaj tekst
+Align Top	Wyrównaj do góry
+Align text to the bottom of the cell	Wyrównaj tekst do dołu komórki
+Align text to the center of the cell	Wyrównaj tekst do środka komórki
+Align text to the top of the cell	Wyrównaj tekst do góry komórki
+Align to Slide	Wyrównaj do slajdu
+Alignment	Wyrównanie
+Alignment:	Wyrównanie:
+All	Wszystkie
+All Borders	Wszystkie krawędzie
+All caps	Wersaliki
+All slides	Wszystkie slajdy
+All slides on	Wszystkie slajdy: włączone
+All themes	Wszystkie motywy
+Alt\nText	Tekst\nalternatywny
+Alt Text	Tekst alternatywny
+Alt text	Tekst alternatywny
+Angle	Kąt
+Animated GIF (.gif)	Animowany GIF (.gif)
+Animation\nPainter	Malarz\nanimacji
+Animation\nPane	Panel\nanimacji
+Animation Gallery	Galeria animacji
+Animation Painter	Malarz animacji
+Animation Painter (double-click to keep it on)	Malarz animacji (kliknij dwukrotnie, aby utrzymać)
+Animation Pane	Panel animacji
+Animation Styles	Style animacji
+Animations	Animacje
+Animations on Slide	Animacje na slajdzie
+Appear	Pojawienie się
+Applies to this presentation's theme colours.	Dotyczy kolorów motywu tej prezentacji.
+Apply	Zastosuj
+Apply\nTo All	Zastosuj\ndo wszystkich
+Apply Animation	Zastosuj animację
+Apply Design Idea	Zastosuj pomysł projektu
+Apply To All	Zastosuj do wszystkich
+Apply only to this picture	Zastosuj tylko do tego obrazu
+Apply to All	Zastosuj do wszystkich
+Apply to:	Zastosuj do:
+Arc	Łuk
+Arch Down	Łuk w dół
+Arch Down Pour	Łuk w dół, wylanie
+Arch Up	Łuk w górę
+Arch Up Pour	Łuk w górę, wylanie
+Arcs	Łuki
+Area	Warstwowy
+Arrange	Uporządkuj
+Arrow	Strzałka
+Arrow at end	Strzałka na końcu
+Arrow at start	Strzałka na początku
+Arrow down	Strzałka w dół
+Arrow left	Strzałka w lewo
+Arrow right	Strzałka w prawo
+Arrow up	Strzałka w górę
+Arrow: Bent	Strzałka: zagięta
+Arrow: Bent-Up	Strzałka: zagięta w górę
+Arrow: Chevron	Strzałka: szewron
+Arrow: Circular	Strzałka: okrągła
+Arrow: Circular Counter-clockwise	Strzałka: okrągła przeciwnie do ruchu wskazówek zegara
+Arrow: Circular Two-headed	Strzałka: okrągła dwukierunkowa
+Arrow: Curved Down	Strzałka: zakrzywiona w dół
+Arrow: Curved Left	Strzałka: zakrzywiona w lewo
+Arrow: Curved Right	Strzałka: zakrzywiona w prawo
+Arrow: Curved Up	Strzałka: zakrzywiona w górę
+Arrow: Down	Strzałka: w dół
+Arrow: Left	Strzałka: w lewo
+Arrow: Left-Right	Strzałka: w lewo i w prawo
+Arrow: Left-Right-Up	Strzałka: w lewo, w prawo i w górę
+Arrow: Left-Up	Strzałka: w lewo i w górę
+Arrow: Notched Right	Strzałka: wcięta w prawo
+Arrow: Pentagon	Strzałka: pięciokąt
+Arrow: Quad	Strzałka: poczwórna
+Arrow: Right	Strzałka: w prawo
+Arrow: Striped Right	Strzałka: w prawo w paski
+Arrow: Swoosh	Strzałka: smuga
+Arrow: U-Turn	Strzałka: zawrotka
+Arrow: Up	Strzałka: w górę
+Arrow: Up-Down	Strzałka: w górę i w dół
+ArrowLeft	Strzałka w lewo
+ArrowRight	Strzałka w prawo
+Arrows	Strzałki
+Arrows at both ends	Strzałki na obu końcach
+Art deco	Art deco
+Artistic\nEffects	Efekty\nartystyczne
+Artistic Effects	Efekty artystyczne
+As One Object	Jako jeden obiekt
+As:	Jako:
+Assistant	Asystent
+At	W
+Attachment	Załącznik
+Audio from File…	Dźwięk z pliku…
+Author	Autor
+AutoCorrect	Autokorekta
+AutoCorrect Options	Opcje autokorekty
+AutoCorrect Options…	Opcje autokorekty…
+AutoCorrect as you type	Autokorekta podczas pisania
+Autofit	Autodopasowanie
+Automatic	Automatycznie
+Automatic bulleted and numbered lists	Automatyczne listy punktowane i numerowane
+Available formats:	Dostępne formaty:
+Award	Nagroda
+B4 (ISO) Paper (250x353 mm)	Papier B4 (ISO) (250x353 mm)
+B5 (ISO) Paper (176x250 mm)	Papier B5 (ISO) (176x250 mm)
+Back	Wstecz
+Back 0.25 seconds	Wstecz 0,25 s
+Background	Tło
+Background\nStyles	Style\ntła
+Backspace	Backspace
+Balanced	Zrównoważony
+Banded Columns	Kolumny naprzemienne
+Banded Rows	Wiersze naprzemienne
+Banner	Baner
+Bar chart	Wykres słupkowy
+Baseline	Linia bazowa
+Basic Bending Process	Podstawowy proces zginania
+Basic Block List	Podstawowa lista bloków
+Basic Chevron Process	Podstawowy proces szewronowy
+Basic Cycle	Cykl podstawowy
+Basic List	Lista podstawowa
+Basic Matrix	Macierz podstawowa
+Basic Pie	Podstawowy wykres kołowy
+Basic Process	Proces podstawowy
+Basic Pyramid	Piramida podstawowa
+Basic Radial	Promieniowy podstawowy
+Basic Shapes	Podstawowe kształty
+Basic Target	Podstawowy cel
+Basic Timeline	Podstawowa oś czasu
+Basic Venn	Diagram Venna podstawowy
+Bean	Fasola
+Before text	Przed tekstem
+Begin arrow	Strzałka początkowa
+Begin size	Rozmiar początkowy
+Bell	Dzwonek
+Berry	Jagoda
+Bevel	Ścięte
+Bevel Perspective	Perspektywa ze ścięciem
+Bevel Rectangle	Prostokąt ze ścięciem
+Beveled Matte, White	Ścięty matowy, biały
+Beveled Oval, Black	Owal ze ścięciem, czarny
+Black	Czarny
+Black Pen	Czarne pióro
+Black and White	Czarno-biały
+Black and White: 25%	Czarno-biały: 25%
+Black and White: 50%	Czarno-biały: 50%
+Black and White: 75%	Czarno-biały: 75%
+Black on	Czarny: wł.
+Blank	Pusty
+Blank Presentation	Pusta prezentacja
+Blinds	Żaluzje
+Block Arc	Łuk blokowy
+Block Arrows	Strzałki blokowe
+Block Cycle	Cykl blokowy
+Blue	Niebieski
+Blue Pen	Niebieskie pióro
+Blueprint	Plan
+Blur	Rozmycie
+Body	Treść
+Body font	Czcionka treści
+Body sample  {font}	Próbka treści  {font}
+Body:	Treść:
+Bold	Pogrubienie
+Bold Flash	Pogrubiony błysk
+Bolt	Piorun
+Bookmark	Zakładka
+Borders	Obramowania
+Botanica	Botanica
+Both	Oba
+Bottom	Dół
+Bottom Border	Krawędź dolna
+Bottom Left	Lewy dolny
+Bottom Right	Prawy dolny
+Bottom bevel	Dolne ścięcie
+Bottom left	Lewy dolny
+Bottom right	Prawy dolny
+Bottom shadow	Dolny cień
+Bounce	Odbicie
+Bounce Left	Odbicie w lewo
+Bounce Right	Odbicie w prawo
+Box	Pudełko
+Box In	Pudełko do środka
+Box Out	Pudełko na zewnątrz
+Box and Whisker	Pudełkowy z wąsami
+Brick Scene	Scena z cegieł
+Briefcase	Teczka
+Bright room	Jasne pomieszczenie
+Brightness	Jasność
+Brightness {n}%	Jasność {n}%
+Bring\nForward	Przesuń\ndo przodu
+Bring Forward	Przesuń do przodu
+Bring to Front	Przenieś na wierzch
+Browse	Przeglądaj
+Browse for Themes needs the desktop app for now	Przeglądanie motywów wymaga na razie aplikacji na komputer
+Browse for Themes…	Przeglądaj motywy…
+Browsed at a kiosk (full screen)	Przeglądany na kiosku (pełny ekran)
+Browsed by an individual (window)	Przeglądany przez osobę (okno)
+Bubble	Dymek
+Building	Budynek
+Bullet	Punktor
+Bulleted	Punktowane
+Bullets	Punktory
+Bullets and Numbering	Punktory i numerowanie
+Bullets and Numbering…	Punktory i numeracja…
+Button	Przycisk
+Button Pour	Wylanie przycisku
+By	Według
+By Paragraph	Według akapitu
+Calendar	Kalendarz
+Callout: Bent Line	Objaśnienie: zagięta linia
+Callout: Bent Line with Accent Bar	Objaśnienie: zagięta linia z paskiem akcentu
+Callout: Bent Line with Border and Accent Bar	Objaśnienie: zagięta linia z obramowaniem i paskiem akcentu
+Callout: Bent Line with No Border	Objaśnienie: zagięta linia bez obramowania
+Callout: Double Bent Line	Objaśnienie: podwójnie zagięta linia
+Callout: Double Bent Line with Accent Bar	Objaśnienie: podwójnie zagięta linia z paskiem akcentu
+Callout: Double Bent Line with Border and Accent Bar	Objaśnienie: podwójnie zagięta linia z obramowaniem i paskiem akcentu
+Callout: Double Bent Line with No Border	Objaśnienie: podwójnie zagięta linia bez obramowania
+Callout: Down Arrow	Objaśnienie: strzałka w dół
+Callout: Left Arrow	Objaśnienie: strzałka w lewo
+Callout: Left-Right Arrow	Objaśnienie: strzałka w lewo i w prawo
+Callout: Line	Objaśnienie: linia
+Callout: Line with Accent Bar	Objaśnienie: linia z paskiem akcentu
+Callout: Line with Border and Accent Bar	Objaśnienie: linia z obramowaniem i paskiem akcentu
+Callout: Line with No Border	Objaśnienie: linia bez obramowania
+Callout: Quad Arrow	Objaśnienie: strzałka poczwórna
+Callout: Right Arrow	Objaśnienie: strzałka w prawo
+Callout: Up Arrow	Objaśnienie: strzałka w górę
+Callout: Up-Down Arrow	Objaśnienie: strzałka w górę i w dół
+Callouts	Objaśnienia
+Cameo	Kamea
+Camera	Aparat
+Camera capture is not available yet	Przechwytywanie z aparatu nie jest jeszcze dostępne
+Can Down	Walec w dół
+Can Up	Walec w górę
+Cancel	Anuluj
+Cap type	Typ zakończenia
+Capitalize Each Word	Każdy Wyraz Wielką Literą
+Capitalize first letter of sentences	Zaczynaj zdania wielką literą
+Capitalize names of days	Pisz nazwy dni wielką literą
+Caps	Zakończenia
+Captions under pictures	Podpisy pod obrazami
+Cartoon	Kreskówka
+Cascade Down	Kaskada w dół
+Cascade Up	Kaskada w górę
+Categories	Kategorie
+Cell Margins	Marginesy komórki
+Center	Środek
+Center Shadow Rectangle	Prostokąt ze środkowym cieniem
+Center Tab	Tabulator środkowy
+Centered	Wyśrodkowany
+Centered shadow	Wyśrodkowany cień
+Centimeters	Centymetry
+Centred title over the text	Wyśrodkowany tytuł nad tekstem
+Change\nChart Type	Zmień\ntyp wykresu
+Change Case	Zmień wielkość liter
+Change Chart Type	Zmień typ wykresu
+Change Colors	Zmień kolory
+Change File Type	Zmień typ pliku
+Change Layout	Zmień układ
+Change Picture	Zmień obraz
+Change Picture…	Zmień obraz…
+Change Shape	Zmień kształt
+Change Spelling	Zmień pisownię
+Change to:	Zmień na:
+Character Spacing	Odstępy między znakami
+Character spacing must be a number	Odstęp między znakami musi być liczbą
+Characters	Znaki
+Chart	Wykres
+Chart Data	Dane wykresu
+Chart Design	Projekt wykresu
+Chart Elements	Elementy wykresu
+Chart Marker: Cross Lines	Znacznik wykresu: linie krzyżyka
+Chart Marker: Plus Lines	Znacznik wykresu: linie plus
+Chart Marker: Star Lines	Znacznik wykresu: linie gwiazdy
+Chart cell	Komórka wykresu
+Chart from Spreadsheet	Wykres z arkusza kalkulacyjnego
+Chart from Spreadsheet…	Wykres z arkusza kalkulacyjnego…
+Chart type:	Typ wykresu:
+Charts	Wykresy
+Chart…	Wykres…
+Check	Sprawdź
+Check\nAccessibility	Sprawdź ułatwienia\ndostępu
+Check Accessibility	Sprawdź ułatwienia dostępu
+Check Design	Sprawdź projekt
+Check circle	Kółko z zaznaczeniem
+Check for Issues	Sprawdź problemy
+Check for Updates…	Sprawdź aktualizacje…
+Check for updates…	Sprawdź aktualizacje…
+Checkerboard	Szachownica
+Chevron	Szewron
+Chilly	Chłodny
+Choose a Diagram Graphic	Wybierz grafikę diagramu
+Choose a body font.	Wybierz czcionkę treści.
+Choose a font	Wybierz czcionkę
+Choose a heading font.	Wybierz czcionkę nagłówków.
+Choose a slide to show it, or press G to return.	Wybierz slajd, aby go pokazać, lub naciśnij G, aby wrócić.
+Choose a spreadsheet file first.	Najpierw wybierz plik arkusza kalkulacyjnego.
+Choose where to save	Wybierz miejsce zapisu
+Choose…	Wybierz…
+Choosing a presentation to reuse needs the desktop app	Wybieranie prezentacji do ponownego użycia wymaga aplikacji na komputer
+Choosing a sound file needs the desktop app	Wybieranie pliku dźwiękowego wymaga aplikacji na komputer
+Chord	Wycinek koła
+Circle	Koło
+Circle In	Koło do środka
+Circle Out	Koło na zewnątrz
+Circle Pour	Koło, wylanie
+Clapperboard	Klaps
+Classic	Klasyczny
+Clear	Wyczyść
+Clear All	Wyczyść wszystko
+Clear All Formatting	Wyczyść całe formatowanie
+Clear material	Przezroczysty materiał
+Clear the tab at {pos}"	Usuń tabulator na pozycji {pos}"
+Clear thumbnail cache	Wyczyść pamięć podręczną miniatur
+Click a colour in the picture to make it transparent	Kliknij kolor na obrazie, aby uczynić go przezroczystym
+Click a symbol to insert it at the insertion point.	Kliknij symbol, aby wstawić go w punkcie wstawiania.
+Click icon to add chart	Kliknij ikonę, aby dodać wykres
+Click icon to add diagram	Kliknij ikonę, aby dodać diagram
+Click icon to add media	Kliknij ikonę, aby dodać multimedia
+Click icon to add picture	Kliknij ikonę, aby dodać obraz
+Click icon to add table	Kliknij ikonę, aby dodać tabelę
+Click the preview to zoom.	Kliknij podgląd, aby powiększyć.
+Click the slide to take the colour under the pointer	Kliknij slajd, aby pobrać kolor pod wskaźnikiem
+Click the slide to zoom in. Esc cancels.	Kliknij slajd, aby przybliżyć. Esc anuluje.
+Click to add first slide	Kliknij, aby dodać pierwszy slajd
+Click to add notes	Kliknij, aby dodać notatki
+Click to add subtitle	Kliknij, aby dodać podtytuł
+Click to add text	Kliknij, aby dodać tekst
+Click to add title	Kliknij, aby dodać tytuł
+Click to change this one; Shift-click to change all	Kliknij, aby zmienić ten element; Shift+kliknięcie, aby zmienić wszystkie
+Clipboard	Schowek
+Clock	Zegar
+Clockwise	Zgodnie z ruchem wskazówek zegara
+Close	Zamknij
+Close\nMaster View	Zamknij\nwidok wzorca
+Close Master View	Zamknij widok wzorca
+Close Path	Zamknij ścieżkę
+Close window	Zamknij okno
+Cloud	Chmura
+Clustered Bar	Słupkowy grupowany
+Clustered Column	Kolumnowy grupowany
+Collapse	Zwiń
+Collapse the Ribbon	Zwiń wstążkę
+Collated	Sortowane
+Color At	Kolor w punkcie
+Color Pulse	Pulsujący kolor
+Colorful	Kolorowy
+Colorful Range - Accent Colors 2 to 3	Kolorowy zakres - kolory akcentu 2 do 3
+Colorful Range - Accent Colors 3 to 4	Kolorowy zakres - kolory akcentu 3 do 4
+Colorful Range - Accent Colors 4 to 5	Kolorowy zakres - kolory akcentu 4 do 5
+Colorful Range - Accent Colors 5 to 6	Kolorowy zakres - kolory akcentu 5 do 6
+Colors	Kolory
+Column chart	Wykres kolumnowy
+Columns	Kolumny
+Columns…	Kolumny…
+Comb	Grzebień
+Combo	Kombinacja
+Command Palette	Paleta poleceń
+Comment	Komentarz
+Comments	Komentarze
+Commit Composition	Zatwierdź kompozycję
+Communication	Komunikacja
+Community Links	Linki społeczności
+Company	Firma
+Compare	Porównaj
+Compare needs the desktop app for now	Porównywanie wymaga na razie aplikacji na komputer
+Compare this presentation with a revised copy from Review › Compare.	Porównaj tę prezentację z poprawioną kopią za pomocą Recenzja › Porównaj.
+Compared with {name}	Porównano z {name}
+Compare…	Porównaj…
+Comparison	Porównanie
+Compass	Kompas
+Complementary Color	Kolor dopełniający
+Compose Text	Utwórz tekst
+Compound Frame, Black	Złożona ramka, czarna
+Compound type	Typ linii złożonej
+Compress	Kompresuj
+Compress Pictures	Kompresuj obrazy
+Compressed {n} picture(s): {before} KB → {after} KB	Skompresowano obrazy ({n}): {before} KB → {after} KB
+Compression options	Opcje kompresji
+Connect Shapes	Połącz kształty
+Connection Sites	Punkty połączeń
+Connector: Curved	Łącznik: zakrzywiony
+Connector: Elbow	Łącznik: łamany
+Connector: Elbow (one bend)	Łącznik: łamany (jedno zgięcie)
+Content	Zawartość
+Content with Caption	Treść z podpisem
+Continuous Block Process	Ciągły proces blokowy
+Continuous Cycle	Ciągły cykl
+Contour	Kontur
+Contract	Zwęź
+Contrast	Kontrast
+Contrast {n}%	Kontrast {n}%
+Contrasting	Kontrastowy
+Convert	Konwertuj
+Convert to Diagram	Konwertuj na diagram
+Convert to Shapes	Konwertuj na kształty
+Convert to Text	Konwertuj na tekst
+Convex	Wypukły
+Conveyor	Przenośnik
+Cool slant	Chłodne pochylenie
+Copied the path	Skopiowano ścieżkę
+Copies:	Kopie:
+Copy	Kopiuj
+Copy path	Kopiuj ścieżkę
+Coral Reef	Rafa koralowa
+Corner Point	Punkt narożny
+Corner Tabs: Quarter Circles	Zakładki narożne: ćwiartki kół
+Corner Tabs: Squares	Zakładki narożne: kwadraty
+Corner Tabs: Triangles	Zakładki narożne: trójkąty
+Correct TWo INitial CApitals	Poprawiaj DWie POczątkowe WIelkie litery
+Correct accidental use of cAPS LOCK key	Popraw przypadkowe użycie klawisza CAPS LOCK
+Corrections	Korekty
+Couldn't create a private print preview: {e}	Nie można utworzyć prywatnego podglądu wydruku: {e}
+Couldn't save AutoRecover information: {e}	Nie można zapisać informacji o autoodzyskiwaniu: {e}
+Couldn't save {name}: {e}	Nie można zapisać {name}: {e}
+Counterclockwise	Przeciwnie do ruchu wskazówek zegara
+Cover	Okładka
+Create	Utwórz
+Create Handouts	Utwórz materiały dla słuchaczy
+Create New Theme Colors	Utwórz nowe kolory motywu
+Create New Theme Fonts	Utwórz nowe czcionki motywu
+Create PDF	Utwórz plik PDF
+Create PDF Document	Utwórz dokument PDF
+Create a PDF Document	Utwórz dokument PDF
+Crescent Moon	Półksiężyc
+Crisp	Wyraźne
+Crop	Przytnij
+Crop 10% each side	Przytnij po 10% z każdej strony
+Crop 20% each side	Przytnij po 20% z każdej strony
+Crop to Shape	Przytnij do kształtu
+Cross	Krzyż
+Crush	Zgniecenie
+Cube	Sześcian
+Currency	Walutowy
+Curtains	Kurtyny
+Curve	Krzywa
+Curve Down	Krzywa w dół
+Curve Up	Krzywa w górę
+Curved Segment	Wycinek łuku
+Curved Square	Zakrzywiony kwadrat
+Custom	Niestandardowy
+Custom\nShow	Pokaz\nniestandardowy
+Custom Path	Ścieżka niestandardowa
+Custom Range	Zakres niestandardowy
+Custom Show	Pokaz niestandardowy
+Custom Show 1	Pokaz niestandardowy 1
+Custom Shows	Pokazy niestandardowe
+Custom Show…	Pokaz niestandardowy…
+Custom Slide Show	Pokaz niestandardowy
+Custom character:	Znak niestandardowy:
+Custom width	Szerokość niestandardowa
+Customize Colors…	Dostosuj kolory…
+Customize Fonts…	Dostosuj czcionki…
+Customize Quick Access Toolbar	Dostosuj pasek narzędzi szybkiego dostępu
+Cut	Wytnij
+Cutout	Wycinanka
+Cycle	Cykl
+Cycle Matrix	Macierz cykliczna
+Cylinder	Walec
+Dark	Ciemny
+Dark\nMode	Tryb\nciemny
+Dark Blue	Ciemnoniebieski
+Dark Mode	Tryb ciemny
+Dark Red	Ciemnoczerwony
+Dark Style 1	Ciemny styl 1
+Dark downward diagonal	Ciemne ukośne w dół
+Dark horizontal	Ciemne poziome
+Dark upward diagonal	Ciemne ukośne w górę
+Dark vertical	Ciemne pionowe
+Darken	Przyciemnij
+Darker 10%	Ciemniejszy 10%
+Darker 15%	Ciemniejszy 15%
+Darker 25%	Ciemniejszy 25%
+Darker 35%	Ciemniejszy 35%
+Darker 5%	Ciemniejszy 5%
+Darker 50%	Ciemniejszy 50%
+Darker 75%	Ciemniejszy 75%
+Darker 90%	Ciemniejszy 90%
+Dash	Kreska
+Dash Dot	Kreska kropka
+Dashed downward diagonal	Przerywane ukośne w dół
+Dashed horizontal	Przerywane poziome
+Dashed upward diagonal	Przerywane ukośne w górę
+Dashed vertical	Przerywane pionowe
+Dashes	Kreski
+Date	Data
+Date &\nTime	Data i\ngodzina
+Date & Time	Data i godzina
+Date and Time	Data i godzina
+Date and time	Data i godzina
+Decagon	Dziesięciokąt
+Decaying Wave	Zanikająca fala
+Decimal Tab	Tabulator dziesiętny
+Decorative Text	Tekst ozdobny
+Decorative Text style {n}	Styl tekstu dekoracyjnego {n}
+Decrease Font Size	Zmniejsz rozmiar czcionki
+Decrease List Level	Zmniejsz poziom listy
+Decrease {label}	Zmniejsz: {label}
+Default Printer	Drukarka domyślna
+Default tab stops (in):	Domyślne tabulatory (cale):
+Deflate	Wklęsły
+Deflate Bottom	Zwężenie do dołu
+Deflate Inflate	Zwężenie, rozszerzenie
+Deflate Inflate Deflate	Zwężenie, rozszerzenie, zwężenie
+Deflate Top	Zwężenie do góry
+Delay	Opóźnienie
+Delay:	Opóźnienie:
+Delete	Usuń
+Delete Columns	Usuń kolumny
+Delete Comment	Usuń komentarz
+Delete Guide	Usuń linię pomocniczą
+Delete Layout	Usuń układ
+Delete Point	Usuń punkt
+Delete Repeated Word	Usuń powtórzone słowo
+Delete Rows	Usuń wiersze
+Delete Segment	Usuń segment
+Delete Slide	Usuń slajd
+Delete Surrounding Text	Usuń otaczający tekst
+Delete Table	Usuń tabelę
+Delete Text	Usuń tekst
+Delete cropped areas of pictures	Usuń przycięte obszary obrazów
+Demote	Obniż poziom
+Depth	Głębokość
+Desaturate	Usuń nasycenie
+Deselect	Odznacz
+Design	Projektowanie
+Design\nIdeas	Pomysły\nprojektowe
+Design Ideas	Pomysły projektowe
+Diagonal Down Border	Ukośne obramowanie w dół
+Diagonal Down Right	Ukośnie w dół w prawo
+Diagonal Stripe	Ukośne paski
+Diagonal Up Border	Ukośne obramowanie w górę
+Diagonal Up Right	Ukośnie w górę w prawo
+Diagonal brick	Ukośna cegiełka
+Diagonal cross	Ukośny krzyż
+Diagram	Diagram
+Diagram Design	Projektowanie diagramu
+Diagram Styles	Style diagramu
+Diagram items	Elementy diagramu
+Diagram text	Tekst diagramu
+Diamond	Romb
+Diamond In	Romb do środka
+Diamond Out	Romb na zewnątrz
+Diamonds From Bottom	Romby od dołu
+Diamonds From Left	Romby od lewej
+Diamonds From Right	Romby od prawej
+Diamonds From Top	Romby od góry
+Dictionary: {name}	Słownik: {name}
+Direction	Kierunek
+Disappear	Zniknięcie
+Discard Recovered Presentations	Odrzuć odzyskane prezentacje
+Display	Wyświetlanie
+Display drawing guides on screen	Wyświetlaj prowadnice rysowania na ekranie
+Display grid on screen	Wyświetlaj siatkę na ekranie
+Display theme	Motyw wyświetlania
+Display theme:	Motyw wyświetlania:
+Dissolve	Rozpuszczenie
+Dissolve In	Rozpuszczenie w
+Dissolve Out	Rozpuszczanie na zewnątrz
+Distance	Odległość
+Distance from ground	Odległość od podłoża
+Distribute	Rozmieść
+Distribute Columns	Rozłóż kolumny
+Distribute Horizontally	Rozmieść w poziomie
+Distribute Rows	Rozłóż wiersze
+Distribute Vertically	Rozmieść w pionie
+Distributed	Rozproszone
+Division Sign	Znak dzielenia
+Divot	Wgłębienie
+Dk edge	Ciemna krawędź
+Do not Autofit	Nie dopasowuj automatycznie
+Do not check spelling or grammar	Nie sprawdzaj pisowni ani gramatyki
+Do you want to save the changes you made to {what}?	Czy chcesz zapisać zmiany wprowadzone w: {what}?
+Do you want to save the changes you made to “{name}”?	Czy zapisać zmiany wprowadzone w „{name}”?
+Document	Dokument
+Dodecagon	Dwunastokąt
+Don't Save	Nie zapisuj
+Don't show on title slide	Nie pokazuj na slajdzie tytułowym
+Done	Gotowe
+Donut	Pierścień
+Doors	Drzwi
+Dot	Kropka
+Dotted	Kropkowane
+Dotted diamond	Kropkowany romb
+Dotted grid	Kropkowana siatka
+Double	Podwójne
+Double Brace	Podwójna klamra
+Double Bracket	Podwójny nawias
+Double Frame, Black	Podwójna ramka, czarna
+Double Left	Podwójnie w lewo
+Double Right	Podwójnie w prawo
+Double Wave	Podwójna fala
+Double Wave 1	Podwójna fala 1
+Doughnut	Pierścieniowy
+Down	W dół
+Download	Pobierz
+Download the file	Pobierz plik
+Downward diagonal	Ukośne w dół
+Drape	Draperia
+Draw	Rysuj
+Draw Table	Rysuj tabelę
+Drop Shadow Rectangle	Prostokąt z cieniem
+Duplicate	Duplikuj
+Duplicate Selected Slides	Duplikuj zaznaczone slajdy
+Duplicate Slide	Duplikuj slajd
+Duration	Czas trwania
+Duration handle {n}	Uchwyt czasu trwania {n}
+Duration:	Czas trwania:
+Dusk	Zmierzch
+Dynamic Content	Zawartość dynamiczna
+E-mail (96 ppi): minimise document size for sharing	E-mail (96 ppi): zmniejsz rozmiar dokumentu do udostępniania
+Each row is a series	Każdy wiersz to seria
+Edit	Edycja
+Edit\nData	Edytuj\ndane
+Edit\nShape	Edytuj\nkształt
+Edit Alt Text…	Edytuj tekst alternatywny…
+Edit Data	Edytuj dane
+Edit Diagram Text	Edytuj tekst diagramu
+Edit Header & Footer	Edytuj nagłówek i stopkę
+Edit Photo Album…	Edytuj album fotograficzny…
+Edit Points	Edytuj punkty
+Edit Text	Edytuj tekst
+Edit the data: first row = series names, first column = categories.	Edytuj dane: pierwszy wiersz = nazwy serii, pierwsza kolumna = kategorie.
+Editing	Edytowanie
+Effect\nOptions	Opcje\nefektu
+Effect Options	Opcje efektu
+Effects	Efekty
+Email Address	Adres e-mail
+Email address:	Adres e-mail:
+Ember	Żar
+Emphasis	Wyróżnienie
+End	Koniec
+End\nReview	Zakończ\nrecenzję
+End Review	Zakończ recenzję
+End Show	Zakończ pokaz
+End arrow	Strzałka końcowa
+End of slide show	Koniec pokazu slajdów
+End of slide show, click to exit.	Koniec pokazu slajdów, kliknij, aby wyjść.
+End size	Rozmiar końcowy
+End trim (s):	Przycięcie końca (s):
+English	Angielski
+English (Australia)	Angielski (Australia)
+English (Canada)	Angielski (Kanada)
+English (United Kingdom)	Angielski (Wielka Brytania)
+English (United States)	Angielski (Stany Zjednoczone)
+Enter	Enter
+Enter a scheme name.	Wpisz nazwę schematu.
+Enter a zoom percent	Wpisz procent powiększenia
+Entrance	Wejście
+Equals	Równa się
+Equation	Równanie
+Equation Shapes	Kształty równań
+Erase	Wymaż
+Eraser	Gumka
+Escape	Esc
+Exactly	Dokładnie
+Exciting	Ekscytujący
+Exit	Zakończ
+Exit Edit Points	Zakończ edycję punktów
+Expand	Rozwiń
+Explosion: 14 Points	Wybuch: 14 punktów
+Explosion: 8 Points	Wybuch: 8 punktów
+Export	Eksportuj
+Export the presentation as:	Eksportuj prezentację jako:
+Exported {path}	Wyeksportowano {path}
+Export…	Eksportuj…
+Extra Large (1920 px wide)	Bardzo duży (szerokość 1920 px)
+Eyedropper	Pipeta
+Eyedropper: click the slide (Esc cancels)	Pipeta: kliknij slajd (Esc anuluje)
+Facet	Fasetki
+Fade	Zanikanie
+Fade Down	Zanikanie w dół
+Fade Left	Zanikanie w lewo
+Fade Right	Zanikanie w prawo
+Fade Up	Zanikanie w górę
+Fade in (s):	Wejście z zanikaniem (s):
+Fade out (s):	Wyjście z zanikaniem (s):
+Fall Over	Przewrócenie
+Ferris Wheel	Diabelski młyn
+File	Plik
+File (Alt+F)	Plik (Alt+F)
+File › {page} needs an open presentation	Plik › {page} wymaga otwartej prezentacji
+Files	Pliki
+Fill	Wypełnienie
+Fill & Line	Wypełnienie i linia
+Fill Color	Kolor wypełnienia
+Filled Radar	Radar wypełniony
+Film Grain	Ziarno filmowe
+Find	Znajdź
+Find Next	Znajdź następny
+Find and Replace	Znajdź i zamień
+Find what could be hard to read before you share it.	Znajdź elementy, które mogą być trudne do odczytania, zanim udostępnisz prezentację.
+Find what:	Znajdź:
+Find whole words only	Tylko całe wyrazy
+Find…	Znajdź…
+First	Pierwszy
+First Column	Pierwsza kolumna
+First Slide	Pierwszy slajd
+First line	Pierwszy wiersz
+First {n} slides	Pierwsze {n} slajdów
+Fit	Dopasuj
+Fit slide to current window	Dopasuj slajd do bieżącego okna
+Fit to\nWindow	Dopasuj do\nokna
+Fit to Window	Dopasuj do okna
+Fit to slide	Dopasuj do slajdu
+Flag	Flaga
+Flash	Lampa błyskowa
+Flat	Płaski
+Flip	Odwróć
+Flip Horizontal	Odwróć poziomo
+Flip Vertical	Odwróć pionowo
+Float In	Unoszenie w
+Float Out	Unoszenie na zewnątrz
+Flood	Zalanie
+Flowchart	Schemat blokowy
+Flowchart: Alternate Process	Schemat blokowy: proces alternatywny
+Flowchart: Card	Schemat blokowy: karta
+Flowchart: Collate	Schemat blokowy: sortowanie
+Flowchart: Connector	Schemat blokowy: łącznik
+Flowchart: Data	Schemat blokowy: dane
+Flowchart: Decision	Schemat blokowy: decyzja
+Flowchart: Delay	Schemat blokowy: opóźnienie
+Flowchart: Direct Access Storage	Schemat blokowy: pamięć z bezpośrednim dostępem
+Flowchart: Display	Schemat blokowy: wyświetlacz
+Flowchart: Document	Schemat blokowy: dokument
+Flowchart: Extract	Schemat blokowy: wyodrębnienie
+Flowchart: Internal Storage	Schemat blokowy: pamięć wewnętrzna
+Flowchart: Magnetic Disk	Schemat blokowy: dysk magnetyczny
+Flowchart: Manual Input	Schemat blokowy: wprowadzanie ręczne
+Flowchart: Manual Operation	Schemat blokowy: operacja ręczna
+Flowchart: Merge	Schemat blokowy: scalanie
+Flowchart: Multidocument	Schemat blokowy: wiele dokumentów
+Flowchart: Off-page Connector	Schemat blokowy: łącznik stronicowy
+Flowchart: Offline Storage	Schemat blokowy: pamięć offline
+Flowchart: Or	Schemat blokowy: lub
+Flowchart: Predefined Process	Schemat blokowy: proces predefiniowany
+Flowchart: Preparation	Schemat blokowy: przygotowanie
+Flowchart: Process	Schemat blokowy: proces
+Flowchart: Punched Tape	Schemat blokowy: taśma perforowana
+Flowchart: Sequential Access Storage	Schemat blokowy: pamięć o dostępie sekwencyjnym
+Flowchart: Sort	Schemat blokowy: sortowanie
+Flowchart: Stored Data	Schemat blokowy: dane zapisane
+Flowchart: Summing Junction	Schemat blokowy: sumator
+Flowchart: Terminator	Schemat blokowy: terminator
+Fly In	Wlot
+Fly Out	Wylot
+Fly Through	Przelot
+Folded Corner	Zagięty róg
+Folder	Folder
+Follow Path	Ścieżka ruchu
+Follow the layout	Zachowaj układ
+Followed Hyperlink	Odwiedzone hiperłącze
+Font	Czcionka
+Font Color	Kolor czcionki
+Font Size	Rozmiar czcionki
+Font name	Nazwa czcionki
+Font size	Rozmiar czcionki
+Font size must be a number	Rozmiar czcionki musi być liczbą
+Fonts	Czcionki
+Fonts in Presentation	Czcionki w prezentacji
+Font…	Czcionka…
+Football	Piłka nożna
+Footer	Stopka
+Footers	Stopki
+For rectangles and rounded rectangles	Dla prostokątów i prostokątów zaokrąglonych
+Foreground	Pierwszy plan
+Forest	Las
+Format	Format
+Format\nBackground	Formatuj\ntło
+Format\nPane	Panel\nformatowania
+Format Background	Formatuj tło
+Format Background…	Formatuj tło…
+Format Painter	Pędzel formatowania
+Format Painter (double-click to keep it on)	Malarz formatów (kliknij dwukrotnie, aby pozostał włączony)
+Format Shape	Formatowanie kształtu
+Format Shape…	Formatuj kształt…
+Formatting State	Stan formatowania
+Forward 0.25 seconds	Do przodu 0,25 s
+Fracture	Pęknięcie
+Frame	Ramka
+Frame Slides	Slajdy z ramką
+Frame shape	Kształt ramki
+Framed picture beside the title	Obraz w ramce obok tytułu
+Freeform	Dowolny kształt
+Freeform: Scribble	Dowolny kształt: bazgroły
+Freeform: Shape	Dowolny kształt: kształt
+Freezing	Mrożenie
+French (France)	Francuski (Francja)
+Friendly	Przyjazny
+From	Od
+From\nBeginning	Od\npoczątku
+From\nCurrent Slide	Od\nbieżącego slajdu
+From 	Od
+From Bottom	Od dołu
+From Bottom-Left	Od lewego dolnego rogu
+From Bottom-Right	Od prawego dolnego rogu
+From Left	Z lewej
+From Right	Z prawej
+From Spreadsheet…	Z arkusza kalkulacyjnego…
+From Top	Od góry
+From Top-Left	Od lewego górnego rogu
+From Top-Right	Od prawego górnego rogu
+From bottom left	Od lewego dolnego rogu
+From bottom right	Od prawego dolnego rogu
+From center	Od środka
+From slide:	Od slajdu:
+From the top-left corner of the slide	Od lewego górnego rogu slajdu
+From top left	Od lewego górnego rogu
+From top right	Od prawego górnego rogu
+Full	Pełna
+Full Page Slides	Slajdy na całą stronę
+Full-bleed picture, title on a band	Obraz na całą szerokość, tytuł na pasie
+Funnel	Lejek
+GIF encoding failed: {e}	Kodowanie GIF nie powiodło się: {e}
+Gallery	Galeria
+Gazette	Gazeta
+Gear	Koło zębate
+Gear: 6 Teeth	Koło zębate: 6 zębów
+Gear: 9 Teeth	Koło zębate: 9 zębów
+Geometric	Geometryczny
+German (Germany)	Niemiecki (Niemcy)
+Get Text	Pobierz tekst
+Glitter	Błyszczenie
+Globe	Kula ziemska
+Glow	Poświata
+Glow Edges	Poświata krawędzi
+Go to	Przejdź do
+Go to Slide	Przejdź do slajdu
+Go to slide {n}	Przejdź do slajdu {n}
+Gradient Range - Accent 1	Zakres gradientu - akcent 1
+Gradient Range - Accent 2	Zakres gradientu - akcent 2
+Gradient Range - Accent 3	Zakres gradientu - akcent 3
+Gradient Range - Accent 4	Zakres gradientu - akcent 4
+Gradient Range - Accent 5	Zakres gradientu - akcent 5
+Gradient Range - Accent 6	Zakres gradientu - akcent 6
+Gradient bar	Pasek gradientu
+Gradient fill	Wypełnienie gradientowe
+Gradient stop {n}	Punkt przejścia gradientu {n}
+Gradient stops	Punkty gradientu
+Gradient…	Gradient…
+Grayscale	Skala szarości
+Greek	Grecki
+Green	Zielony
+Grid\nOptions	Opcje\nsiatki
+Grid Matrix	Macierz siatki
+Grid Options	Opcje siatki
+Grid Options…	Opcje siatki…
+Grid and Guides	Siatka i prowadnice
+Grid spacing	Odstęp siatki
+Gridlines	Linie siatki
+Group	Grupuj
+Group Objects	Grupuj obiekty
+Grow & Turn	Powiększ i obróć
+Grow/Shrink	Powiększ/zmniejsz
+Guides	Prowadnice
+HD (330 ppi): good quality for high-definition displays	HD (330 ppi): dobra jakość dla ekranów wysokiej rozdzielczości
+Half	Połowa
+Half Circle Organization Chart	Półkolisty schemat organizacyjny
+Half Frame	Półramka
+Hand	Rączka
+Handout\nMaster	Wzorzec\nmateriałów
+Handout Master	Wzorzec materiałów dla słuchaczy
+Handout Placeholders	Symbole zastępcze materiałów
+Handouts (1 slide per page)	Materiały dla słuchaczy (1 slajd na stronie)
+Handouts (2 slides per page)	Materiały dla słuchaczy (2 slajdy na stronie)
+Handouts (3 slides per page)	Materiały dla słuchaczy (3 slajdy na stronie)
+Handouts (4 slides per page)	Materiały dla słuchaczy (4 slajdy na stronie)
+Handouts (6 slides per page)	Materiały dla słuchaczy (6 slajdów na stronie)
+Handouts (9 slides per page)	Materiały dla słuchaczy (9 slajdów na stronie)
+Hanging	Wiszący
+Harbor	Port
+Hard edge	Ostra krawędź
+Hard-to-read text contrast (	Kontrast tekstu trudny do odczytania (
+Hard-to-read text contrast ({ratio}:1)	Kontrast tekstu trudny do odczytania ({ratio}:1)
+Harsh	Ostry
+Header	Nagłówek
+Header &\nFooter	Nagłówek\ni stopka
+Header Row	Wiersz nagłówka
+Header and Footer	Nagłówek i stopka
+Header and Footer…	Nagłówek i stopka…
+Heading and body fonts for this presentation.	Czcionki nagłówków i treści dla tej prezentacji.
+Heading font	Czcionka nagłówków
+Heading sample  {font}	Próbka nagłówka  {font}
+Heading:	Nagłówek:
+Heart	Serce
+Heartbeat	Puls
+Heavy	Gruby
+Height	Wysokość
+Height (in):	Wysokość (cale):
+Height ({abbr}):	Wysokość ({abbr}):
+Height:	Wysokość:
+Help	Pomoc
+Heptagon	Siedmiokąt
+Hexagon	Sześciokąt
+Hexagons From Bottom	Sześciokąty od dołu
+Hexagons From Left	Sześciokąty od lewej
+Hexagons From Right	Sześciokąty od prawej
+Hexagons From Top	Sześciokąty od góry
+Hidden	Ukryty
+Hidden slides	Ukryte slajdy
+Hide	Ukryj
+Hide\nSlide	Ukryj\nslajd
+Hide All	Ukryj wszystko
+Hide Background Graphics	Ukryj grafikę tła
+Hide During Show	Ukryj podczas pokazu
+Hide Slide	Ukryj slajd
+Hide background graphics	Ukryj grafikę tła
+Hierarchy	Hierarchia
+High	Wysoka
+Highlight click	Podświetlenie kliknięciem
+Highlighter	Zakreślacz
+Histogram	Histogram
+Home	Start
+Honeycomb	Plaster miodu
+Horizontal (in):	Poziomo (cale):
+Horizontal Bullet List	Pozioma lista punktowana
+Horizontal Figure 8	Poziomy znak 8
+Horizontal Hierarchy	Hierarchia pozioma
+Horizontal In	Poziomo do środka
+Horizontal Out	Poziomo na zewnątrz
+Horizontal Picture List	Pozioma lista obrazów
+Horizontal brick	Pozioma cegiełka
+Hourglass	Klepsydra
+How would you describe this object and its context to someone who is blind or has low vision?	Jak opisałbyś ten obiekt i jego kontekst osobie niewidomej lub słabowidzącej?
+Humanist	Humanistyczna
+Hyperlink	Hiperłącze
+Hyperlink to:	Hiperłącze do:
+Icon Gallery	Galeria ikon
+Icons	Ikony
+Idea	Pomysł
+Ignore All	Ignoruj wszystkie
+In	Wejście
+In with Bounce	Wejście z odbiciem
+Inches	Cale
+Include hidden slides	Uwzględnij ukryte slajdy
+Includes work by other open-source authors (see NOTICE).	Zawiera prace innych autorów open source (zob. NOTICE).
+Increase Font Size	Zwiększ rozmiar czcionki
+Increase List Level	Zwiększ poziom listy
+Increase {label}	Zwiększ: {label}
+Indent after text must be a number of inches	Wcięcie za tekstem musi być liczbą cali
+Indent before text must be a number of inches	Wcięcie przed tekstem musi być liczbą cali
+Indentation	Wcięcia
+Inflate	Rozszerzenie
+Inflate Bottom	Rozszerzenie do dołu
+Inflate Top	Rozszerzenie do góry
+Info	Informacje
+Ink to\nMath	Pismo odręczne\nna równanie
+Ink to\nShape	Pismo odręczne\nna kształt
+Ink to\nText	Pismo odręczne\ndo tekstu
+Ink to Math (coming soon)	Pismo odręczne na wzór (wkrótce)
+Ink to Shape	Pismo odręczne na kształt
+Ink to Shape: turn drawn lines, rectangles, ovals and triangles into shapes	Pismo odręczne na kształt: zamienia narysowane linie, prostokąty, owale i trójkąty w kształty
+Ink to Text (coming soon)	Pismo odręczne na tekst (wkrótce)
+Inner	Wewnętrzny
+Inner shadow	Wewnętrzny cień
+Insert	Wstaw
+Insert\nAbove	Wstaw\npowyżej
+Insert\nBelow	Wstaw\nponiżej
+Insert\nLayout	Wstaw\nukład
+Insert\nLeft	Wstaw\nz lewej
+Insert\nPlaceholder	Wstaw\nsymbol zastępczy
+Insert\nRight	Wstaw\nz prawej
+Insert Above	Wstaw powyżej
+Insert Below	Wstaw poniżej
+Insert Hyperlink	Wstaw hiperłącze
+Insert Layout	Wstaw układ
+Insert Left	Wstaw z lewej
+Insert Picture	Wstaw obraz
+Insert Picture in Diagram	Wstaw obraz w diagramie
+Insert Picture in Diagram…	Wstaw obraz w diagramie…
+Insert Placeholder	Wstaw symbol zastępczy
+Insert Right	Wstaw z prawej
+Insert Synonym	Wstaw synonim
+Insert Table	Wstaw tabelę
+Insert Table…	Wstaw tabelę…
+Insert picture from file…	Wstaw obraz z pliku…
+Insert slides from {name} after the current slide:	Wstaw slajdy z {name} po bieżącym slajdzie:
+Inserted {n} slides	Wstawiono slajdy: {n}
+Insert…	Wstaw…
+Inset	Wcięcie
+Inside Borders	Krawędzie wewnętrzne
+Inside Horizontal Border	Wewnętrzna krawędź pozioma
+Inside Vertical Border	Wewnętrzna krawędź pionowa
+Inspect Shape	Sprawdź kształt
+Inspect Slide	Sprawdź slajd
+Inspect Slide Actions	Sprawdź akcje slajdu
+Intense Effect	Intensywny efekt
+Interface language	Język interfejsu
+Interface language:	Język interfejsu:
+Interface size	Rozmiar interfejsu
+Interface size:	Rozmiar interfejsu:
+Inverted Chevron	Odwrócony szewron
+Inverted Pyramid	Odwrócona piramida
+Inverted Triangle	Odwrócony trójkąt
+Isometric bottom down	Izometryczny, dół w dół
+Isometric bottom up	Izometryczny, dół w górę
+Isometric left down	Izometryczny, lewo w dół
+Isometric left up	Izometryczny, lewo w górę
+Isometric right down	Izometryczny, prawo w dół
+Isometric right up	Izometryczny, prawo w górę
+Isometric top down	Izometryczny, góra w dół
+Isometric top up	Izometryczny, góra w górę
+Isosceles Triangle	Trójkąt równoramienny
+It was opened as a repaired copy; save it under a new name to keep the original file.	Otwarto jako naprawioną kopię; zapisz ją pod nową nazwą, aby zachować oryginalny plik.
+Italian (Italy)	Włoski (Włochy)
+Italic	Kursywa
+JPEG image (current slide)	Obraz JPEG (bieżący slajd)
+Japanese	Japoński
+Join type	Typ połączenia
+Justify	Wyjustuj
+Justify low	Wyjustuj nisko
+Keep Mouse Cursor Visible	Zachowaj widoczność kursora myszy
+Keep Source Formatting	Zachowaj formatowanie źródłowe
+Keep Text Only	Zachowaj tylko tekst
+Keep mouse cursor visible	Zachowaj widoczność kursora myszy
+Keep source formatting	Zachowaj formatowanie źródłowe
+Keeps the layout, fonts and pictures	Zachowuje układ, czcionki i obrazy
+Key	Klucz
+Keyboard Shortcuts	Skróty klawiaturowe
+Keyboard shortcuts	Skróty klawiaturowe
+L-Shape	Kształt L
+Landscape	Pozioma
+Landscape Orientation	Orientacja pozioma
+Language	Język
+Language for All Text	Język całego tekstu
+Language:	Język:
+Large	Duży
+Large (1280 px wide)	Duży (szerokość 1280 px)
+Large checkerboard	Duża szachownica
+Large confetti	Duże konfetti
+Large grid	Duża siatka
+Last	Ostatni
+Last Column	Ostatnia kolumna
+Last Slide	Ostatni slajd
+Last Slide Viewed	Ostatnio oglądany slajd
+Layout	Układ
+Layout Placeholders	Symbole zastępcze układu
+Layouts	Układy
+Learn\nMore	Dowiedz\nsię więcej
+Leave the slide background out: only what is on the slide is drawn	Pomiń tło slajdu: rysowane jest tylko to, co znajduje się na slajdzie
+Ledger Paper (11x17 in)	Papier księgowy (11x17 cali)
+Left	Lewy
+Left Border	Krawędź lewa
+Left Brace	Lewa klamra
+Left Bracket	Lewy nawias
+Left Down	W lewo i w dół
+Left Tab	Tabulator lewy
+Left Up	W lewo i w górę
+Legacy wireframe	Stary szkielet
+Less Brightness	Mniejsza jasność
+Less Contrast	Mniejszy kontrast
+Letter	Letter
+Letter (8.5 × 11 in)	Letter (8,5 × 11 cala)
+Letter Paper (8.5x11 in)	Papier Letter (8,5x11 cala)
+Licence: MIT OR Apache-2.0	Licencja: MIT OR Apache-2.0
+Lift	Podniesienie
+Light	Jasny
+Light Blue	Jasnoniebieski
+Light Green	Jasnozielony
+Light Style 1	Jasny styl 1
+Light Style 2	Jasny styl 2
+Light downward diagonal	Jasne ukośne w dół
+Light horizontal	Jasne poziome
+Light upward diagonal	Jasne ukośne w górę
+Light vertical	Jasne pionowe
+Lighten	Rozjaśnij
+Lighter 10%	Jaśniejszy 10%
+Lighter 15%	Jaśniejszy 15%
+Lighter 25%	Jaśniejszy 25%
+Lighter 35%	Jaśniejszy 35%
+Lighter 40%	Jaśniejszy 40%
+Lighter 5%	Jaśniejszy 5%
+Lighter 50%	Jaśniejszy 50%
+Lighter 60%	Jaśniejszy 60%
+Lighter 75%	Jaśniejszy 75%
+Lighter 80%	Jaśniejszy 80%
+Lighter 90%	Jaśniejszy 90%
+Lighting	Oświetlenie
+Lightning Bolt	Błyskawica
+Line	Linia
+Line Color	Kolor linii
+Line Drawing	Rysunek liniowy
+Line Spacing	Interlinia
+Line Spacing Options…	Opcje interlinii…
+Line spacing	Interlinia
+Line spacing must be a number	Interlinia musi być liczbą
+Line with Markers	Liniowy ze znacznikami
+Line: Rising	Linia: rosnąca
+Linear	Liniowy
+Linear Venn	Liniowy diagram Venna
+Lines	Linie
+Link	Łącze
+Link…	Łącze…
+List	Lista
+List Commands	Polecenia listy
+List Printers	Wyświetl drukarki
+List Slides to Reuse	Wypisz slajdy do ponownego użycia
+Location	Lokalizacja
+Lock	Zablokuj
+Lock aspect ratio	Zablokuj proporcje
+Long Dash	Długa kreska
+Long Dash Dot	Długa kreska kropka
+Look up	Wyszukaj
+Looking for printers…	Wyszukiwanie drukarek…
+Loop Until Next Sound	Zapętl do następnego dźwięku
+Loop continuously until 'Esc'	Zapętl w nieskończoność do naciśnięcia „Esc”
+Loop de Loop	Pętla
+Loop forever	Zapętl bez końca
+Loop until Stopped	Zapętl do zatrzymania
+Loops	Pętle
+Loose	Luźny
+Low	Niska
+Lámina can't export “{format}”	Lámina nie może wyeksportować „{format}”
+Lámina can't find “{text}”.	Lámina nie może znaleźć „{text}”.
+Lámina prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	Lámina drukuje przez PDF: plik zostanie pobrany i będzie gotowy do wydruku z przeglądarki lub przeglądarki PDF.
+Lámina prints through a PDF: it opens in your PDF viewer, where you choose the printer.	Lámina drukuje przez PDF: plik otworzy się w przeglądarce PDF, gdzie wybierzesz drukarkę.
+Mail	Poczta
+Main menu	Menu główne
+Map	Mapa
+Margins (pt)	Marginesy (pt)
+Mark all text in the presentation as:	Oznacz cały tekst w prezentacji jako:
+Mark as decorative	Oznacz jako dekoracyjny
+Mark selected text as:	Oznacz zaznaczony tekst jako:
+Marks	Znaczniki
+Match case	Uwzględniaj wielkość liter
+Match {n} of {total} on slide {slide}{where_}.	Dopasowanie {n} z {total} na slajdzie {slide}{where_}.
+Math	Matematyka
+Matrix	Macierz
+Matte	Matowy
+Maximize	Maksymalizuj
+Maximize content (else ensure fit)	Maksymalizuj zawartość (w przeciwnym razie dopasuj)
+Meadow	Łąka
+Measurement units	Jednostki miary
+Measurement units:	Jednostki miary:
+Media	Multimedia
+Media Info	Informacje o multimediach
+Media control	Sterowanie multimediami
+Media position	Pozycja multimediów
+Medium	Średni
+Medium (960 px wide)	Średni (szerokość 960 px)
+Medium Style 2	Średni styl 2
+Medium Style 4	Średni styl 4
+Megaphone	Megafon
+Mention	Wzmianka
+Merge\nCells	Scal\nkomórki
+Merge\nShapes	Połącz\nkształty
+Merge Cells	Scal komórki
+Merge Shapes	Połącz kształty
+Message	Komunikat
+Metal Frame	Metalowa ramka
+Metal Oval	Metalowy owal
+Metal Rounded Rectangle	Metalowy prostokąt zaokrąglony
+Middle	Środek
+Minimize	Minimalizuj
+Minus	Minus
+Minus Sign	Znak minus
+Mirror	Lustro
+Mirror type	Typ lustra
+Missing alternative text	Brak tekstu alternatywnego
+Missing slide title	Brak tytułu slajdu
+Miter	Ostre
+Moderate Frame, Black	Umiarkowana ramka, czarna
+Moderate Frame, White	Umiarkowana ramka, biała
+Month names are listed for English, Spanish, French, German, Italian and Portuguese. Other languages list the numeric date and 24-hour time.	Nazwy miesięcy są podawane dla języków: angielskiego, hiszpańskiego, francuskiego, niemieckiego, włoskiego i portugalskiego. Dla innych języków podawana jest data liczbowa i czas 24-godzinny.
+Moon	Księżyc
+More Brightness	Większa jasność
+More Colors… #	Więcej kolorów… #
+More Columns…	Więcej kolumn…
+More Contrast	Większy kontrast
+More Picture Styles	Więcej stylów obrazów
+More presentations	Więcej prezentacji
+More themes and templates	Więcej motywów i szablonów
+Morning	Poranek
+Morph	Morf
+Mosaic	Mozaika
+Motion	Ruch
+Motion Paths	Ścieżki ruchu
+Mouse Click	Kliknięcie myszą
+Mouse Over	Najechanie myszą
+Move	Przesuń
+Move Down	Przenieś w dół
+Move Guide	Przesuń linię pomocniczą
+Move Handle	Uchwyt przenoszenia
+Move Insertion Point	Przenieś punkt wstawiania
+Move Point	Przenieś punkt
+Move Section	Przenieś sekcję
+Move Section Down	Przenieś sekcję w dół
+Move Section Up	Przenieś sekcję w górę
+Move Slide	Przenieś slajd
+Move Up	Przenieś w górę
+Multidirectional Cycle	Cykl wielokierunkowy
+Multiple	Wielokrotne
+Multiplication Sign	Znak mnożenia
+Music	Muzyka
+Mute	Wycisz
+Name	Nazwa
+Name and Title Organization Chart	Schemat organizacyjny z nazwiskiem i tytułem
+Name:	Nazwa:
+Narrow	Wąski
+Narrow horizontal	Wąskie poziome
+Narrow vertical	Wąskie pionowe
+Nested Target	Zagnieżdżony cel
+Neutral	Neutralny
+Neutron	Neutron
+New	Nowy
+New\nComment	Nowy\nkomentarz
+New\nSlide	Nowy\nslajd
+New\nWindow	Nowe\nokno
+New Comment	Nowy komentarz
+New Photo Album…	Nowy album fotograficzny…
+New Presentation	Nowa prezentacja
+New Slide	Nowy slajd
+New Slide (⇧⌘N)	Nowy slajd (⇧⌘N)
+New Text Box	Nowe pole tekstowe
+New Window	Nowe okno
+New Window needs a slide	Nowe okno wymaga slajdu
+New Window needs an open presentation	Nowe okno wymaga otwartej prezentacji
+New show name:	Nazwa nowego pokazu:
+Next	Dalej
+Next Comment	Następny komentarz
+Next Page	Następna strona
+Next Slide	Następny slajd
+Next Window	Następne okno
+Next ▶	Dalej ▶
+No Border	Bez obramowania
+No Color	Bez koloru
+No Fill	Brak wypełnienia
+No Glow	Bez poświaty
+No Outline	Brak konturu
+No Recolor	Bez zmiany kolorów
+No Reflection	Bez odbicia
+No Shadow	Bez cienia
+No Soft Edges	Bez zmiękczonych krawędzi
+No Style, No Grid	Bez stylu, bez siatki
+No Style, Table Grid	Bez stylu, siatka tabeli
+No Transform	Bez przekształcenia
+No accessibility issues found. People with disabilities should not have difficulty reading this document.	Nie znaleziono problemów z dostępnością. Osoby z niepełnosprawnościami nie powinny mieć trudności z odczytaniem tego dokumentu.
+No comments.	Brak komentarzy.
+No differences left.	Nie pozostały żadne różnice.
+No fill	Bez wypełnienia
+No glow	Bez poświaty
+No icons match.	Brak pasujących ikon.
+No line	Bez linii
+No notes.	Brak notatek.
+No pictures yet	Brak obrazów
+No presentation is open.	Nie jest otwarta żadna prezentacja.
+No printer found: Lámina prints through a PDF, which opens in your PDF viewer.	Nie znaleziono drukarki: Lámina drukuje przez PDF, który otwiera się w przeglądarce PDF.
+No recent presentations match “{query}”.	Żadne ostatnie prezentacje nie pasują do „{query}”.
+No shadow	Bez cienia
+No slides.	Brak slajdów.
+No soft edges	Bez miękkich krawędzi
+No sound: {err}	Brak dźwięku: {err}
+No synonyms for "{word}".	Brak synonimów dla "{word}".
+No themes or templates match “{query}”.	Żadne motywy ani szablony nie pasują do „{query}”.
+No {lang} dictionary is installed, so only common misspellings are found. Put a Hunspell .aff/.dic pair in {folder}.	Nie zainstalowano słownika języka {lang}, więc wykrywane są tylko częste błędy pisowni. Umieść parę Hunspell .aff/.dic w folderze {folder}.
+Nocturne	Nocturne
+None	Brak
+Not Equal	Nierówne
+Not a copy of this presentation: slides are matched by position.	To nie jest kopia tej prezentacji: slajdy są dopasowywane według położenia.
+Not saved yet	Jeszcze niezapisany
+Notes	Notatki
+Notes\nMaster	Wzorzec\nnotatek
+Notes\nPage	Strona\nnotatek
+Notes Master	Wzorzec notatek
+Notes Page	Strona notatek
+Notes Pages	Strony notatek
+Notes Placeholders	Symbole zastępcze notatek
+Nothing to print: every slide in the range is hidden.	Nic do wydrukowania: wszystkie slajdy w zakresie są ukryte.
+Nudge	Przesunięcie
+Number must be a whole number from 1 to 16	Liczba musi być liczbą całkowitą od 1 do 16
+Number of columns:	Liczba kolumn:
+Number of rows:	Liczba wierszy:
+Number:	Liczba:
+Numbered	Numerowane
+Numbering	Numerowanie
+OK	OK
+Object Color	Kolor obiektu
+Objects	Obiekty
+Oblique bottom left	Ukośnie: lewy dół
+Oblique bottom right	Ukośnie: prawy dół
+Oblique top left	Ukośnie: lewa góra
+Oblique top right	Ukośnie: prawa góra
+Ocean	Ocean
+Octagon	Ośmiokąt
+Office Compatible	Zgodny z pakietem Office
+Offset X	Przesunięcie X
+Offset Y	Przesunięcie Y
+Offset bottom	Przesunięcie w dół
+Offset left	Przesunięcie w lewo
+Offset of duplicates and pasted objects	Przesunięcie duplikatów i wklejonych obiektów
+Offset right	Przesunięcie w prawo
+Offset top	Przesunięcie w górę
+On Click	Po kliknięciu
+On Click of {name}	Po kliknięciu: {name}
+On Click of… (none)	Po kliknięciu… (brak)
+On Mouse Click	Po kliknięciu myszą
+On-screen Show (16:10)	Pokaz na ekranie (16:10)
+Open	Otwórz
+Open Arrow	Otwarta strzałka
+Open Data	Otwórz dane
+Open Dialog	Otwórz okno dialogowe
+Open Path	Otwarta ścieżka
+Open Recovered Presentations	Otwórz odzyskane prezentacje
+Open a presentation from a folder (Ctrl+O)	Otwórz prezentację z folderu (Ctrl+O)
+Open another window on this presentation	Otwórz kolejne okno tej prezentacji
+Open as PDF Instead	Otwórz zamiast tego jako PDF
+Open file location	Otwórz lokalizację pliku
+Opened the presentation as a PDF to print	Otwarto prezentację jako PDF do wydruku
+Opening {name}…	Otwieranie {name}…
+Opens in PowerPoint and other presentation apps	Otwiera się w programie PowerPoint i innych aplikacjach do prezentacji
+Opens on any device with a PDF viewer	Otwiera się na każdym urządzeniu z przeglądarką PDF
+Open…	Otwórz…
+Options	Opcje
+Orange	Pomarańczowy
+Orbit	Orbita
+Order Objects	Kolejność obiektów
+Ordinals (1st) with superscript	Porządkowe (1.) z indeksem górnym
+Organization Chart	Schemat organizacyjny
+Orientation	Orientacja
+Orientation:	Orientacja:
+Origami	Origami
+Orthographic front	Ortograficzny przód
+Other Sound…	Inny dźwięk…
+Out	Na zewnątrz
+Out with Bounce	Na zewnątrz z odbiciem
+Outer	Zewnętrzny
+Outer shadow	Zewnętrzny cień
+Outline	Kontur
+Outline\nView	Widok\nkonspektu
+Outline (*.txt)	Konspekt (*.txt)
+Outline (.txt)	Konspekt (.txt)
+Outline View	Widok konspektu
+Outline/RTF (*.rtf)	Konspekt/RTF (*.rtf)
+Outline/RTF (.rtf)	Konspekt/RTF (.rtf)
+Outlined diamond	Romb z konturem
+Outside Borders	Krawędzie zewnętrzne
+Oval	Owal
+Oval ends	Zakończenia owalne
+Overhead	Nad głową
+PDF document (.pdf)	Dokument PDF (.pdf)
+PNG images (all slides)	Obrazy PNG (wszystkie slajdy)
+PNG images (current slide)	Obraz PNG (bieżący slajd)
+Page Curl	Zwinięcie rogu
+Page Number	Numer strony
+Page Setup…	Ustawienia strony…
+PageDown	PgDn
+PageUp	PgUp
+Pan	Przesunięcie
+Pane	Panel
+Paper	Papier
+Paper size	Rozmiar papieru
+Paragraph	Akapit
+Paragraph…	Akapit…
+Parallelogram	Równoległobok
+Part of Nodalia	Część Nodalia
+Part of Nodalia. Open source under MIT OR Apache-2.0.	Część Nodalia. Oprogramowanie open source na licencji MIT OR Apache-2.0.
+Partial Circle	Częściowe koło
+Particles In	Cząstki do środka
+Particles Out	Cząstki na zewnątrz
+Pass pictures to insert.photoAlbum	Przekaż obrazy do insert.photoAlbum
+Paste	Wklej
+Paste (⌘V)	Wklej (⌘V)
+Paste Formatting	Wklej formatowanie
+Paste Special	Wklej specjalnie
+Paste Special…	Wklej specjalnie…
+Paste and Match Formatting	Wklej i dopasuj formatowanie
+Paste or type an outline. Unindented lines become slide titles; tab-indented lines become bullets.	Wklej lub wpisz konspekt. Wiersze bez wcięcia stają się tytułami slajdów; wiersze z wcięciem tabulatorem stają się punktami.
+Path	Ścieżka
+Pattern	Wzór
+Pattern fill	Wypełnienie wzorem
+Pause	Wstrzymaj
+Pause animated GIF	Wstrzymaj animowany GIF
+Peanut	Orzeszek
+Peek In	Zajrzenie do środka
+Peek Out	Zajrzenie na zewnątrz
+Peel Off	Odklejenie
+Pen	Pióro
+Pen Color	Kolor pióra
+Pen Style	Styl pióra
+Pen Weight	Grubość pióra
+Pencil	Ołówek
+Pencil Grayscale	Ołówek w skali szarości
+Pentagon	Pięciokąt
+People	Ludzie
+Percent:	Procent:
+Perspective	Perspektywa
+Perspective Shadow, White	Cień perspektywy, biały
+Perspective above	Perspektywa z góry
+Perspective above left facing	Perspektywa z góry, zwrot w lewo
+Perspective above right facing	Perspektywa z góry, zwrot w prawo
+Perspective below	Perspektywa z dołu
+Perspective contrasting left facing	Perspektywa kontrastowa, zwrot w lewo
+Perspective contrasting right facing	Perspektywa kontrastowa, zwrot w prawo
+Perspective front	Perspektywa z przodu
+Perspective heroic extreme left facing	Perspektywa heroiczna ekstremalna, zwrot w lewo
+Perspective heroic extreme right facing	Perspektywa heroiczna ekstremalna, zwrot w prawo
+Perspective heroic left facing	Perspektywa heroiczna, zwrot w lewo
+Perspective heroic right facing	Perspektywa heroiczna, zwrot w prawo
+Perspective left	Perspektywa z lewej
+Perspective relaxed	Perspektywa swobodna
+Perspective relaxed moderately	Perspektywa swobodna, umiarkowana
+Perspective right	Perspektywa z prawej
+Perspective shadow	Cień perspektywy
+Phone	Telefon
+Photo\nAlbum	Album\nfotograficzny
+Photo Album	Album fotograficzny
+Photo Album options	Opcje albumu fotograficznego
+Photo Album…	Album fotograficzny…
+Photocopy	Fotokopia
+Pick a design for this slide. Ideas are generated on your device.	Wybierz projekt dla tego slajdu. Pomysły są generowane na Twoim urządzeniu.
+Pick a graphic; type one item per line.	Wybierz grafikę; wpisz jedną pozycję w wierszu.
+Picture	Obraz
+Picture (PNG)	Obraz (PNG)
+Picture Accent Process	Proces z obrazem i akcentem
+Picture Border	Obramowanie obrazu
+Picture Caption List	Lista obrazów z podpisami
+Picture Format	Formatowanie obrazu
+Picture Style Gallery	Galeria stylów obrazów
+Picture Styles	Style obrazu
+Picture from File…	Obraz z pliku…
+Picture layout	Układ obrazu
+Picture left, text right	Obraz z lewej, tekst z prawej
+Picture or texture fill	Wypełnienie obrazem lub teksturą
+Picture right, text left	Obraz z prawej, tekst z lewej
+Picture source	Źródło obrazu
+Picture with Caption	Obraz z podpisem
+Pictures	Obrazy
+Pictures are already at or below that resolution	Obrazy mają już tę rozdzielczość lub niższą
+Pictures in album	Obrazy w albumie
+Pie	Kołowy
+Pie chart	Wykres kołowy
+Pin	Przypnij
+Pixels	Piksele
+Placeholder colour	Kolor symbolu zastępczego
+Places	Lokalizacje
+Plaid	Krata
+Plain	Zwykły
+Plan\nBuild\nLaunch	Plan\nBudowa\nStart
+Plaque	Tabliczka
+Plastic	Plastik
+Play	Odtwórz
+Play Across Slides	Odtwarzaj przez slajdy
+Play Full Screen	Odtwarzaj na pełnym ekranie
+Play Narrations	Odtwarzaj narracje
+Play animated GIF	Odtwórz animowany GIF
+Play from\nCurrent Slide	Odtwórz od\nbieżącego slajdu
+Play from\nStart	Odtwórz od\nstartu
+Play from Current Slide	Odtwórz od bieżącego slajdu
+Play from Start	Odtwórz od początku
+Play or pause media	Odtwórz lub wstrzymaj multimedia
+Play the shape's media	Odtwórz multimedia kształtu
+Play this slide's animations on the canvas	Odtwórz animacje tego slajdu na obszarze roboczym
+Play this slide's transition	Odtwórz przejście tego slajdu
+Play/Pause	Odtwórz/wstrzymaj
+Play/Pause GIF	Odtwórz/wstrzymaj GIF
+Playback	Odtwarzanie
+Plus	Plus
+Plus In	Plus do środka
+Plus Out	Plus na zewnątrz
+Plus Sign	Znak plus
+Point Type	Typ punktu
+Points	Punkty
+Polished	Wypolerowany
+Portrait	Pionowa
+Portrait (9:16)	Pionowy (9:16)
+Portrait Orientation	Orientacja pionowa
+Portuguese (Brazil)	Portugalski (Brazylia)
+Position	Położenie
+Position Objects	Ustaw położenie obiektów
+Position and Size	Położenie i rozmiar
+Post	Opublikuj
+Poster Frame	Klatka plakatu
+Powder	Puder
+PowerPoint Presentation (*.pptx)	Prezentacja programu PowerPoint (*.pptx)
+PowerPoint Presentation (.pptx)	Prezentacja programu PowerPoint (.pptx)
+Preferences	Preferencje
+Preferences…	Preferencje…
+Present	Prezentuj
+Presentation	Prezentacja
+Presentations	Prezentacje
+Presentations and slide shows, in pure Rust.	Prezentacje i pokazy slajdów, napisane w całości w języku Rust.
+Presentations you open show up here. Use Open to browse for one.	Otwarte prezentacje pojawią się tutaj. Użyj Otwórz, aby wybrać jedną z nich.
+Presented by a speaker (full screen)	Prezentowany przez prelegenta (pełny ekran)
+Presenter	Prezenter
+Presenter\nView	Widok\nprezentera
+Presenter View	Widok prezentera
+Preserve	Zachowaj
+Preset gradients	Gotowe gradienty
+Presets	Ustawienia wstępne
+Prestige	Prestiż
+Preview	Podgląd
+Preview Animations	Podgląd animacji
+Previewing animations	Podgląd animacji
+Previous	Poprzedni
+Previous Comment	Poprzedni komentarz
+Previous Page	Poprzednia strona
+Previous Slide	Poprzedni slajd
+Print	Drukuj
+Print (220 ppi): excellent quality on most printers and screens	Drukuj (220 ppi): doskonała jakość na większości drukarek i ekranów
+Print All Slides	Drukuj wszystkie slajdy
+Print Current Slide	Drukuj bieżący slajd
+Print Hidden Slides	Drukuj ukryte slajdy
+Print layout	Układ wydruku
+Print layout:	Układ wydruku:
+Print on Both Sides (long edge)	Drukuj dwustronnie (długa krawędź)
+Print on Both Sides (short edge)	Drukuj dwustronnie (krótka krawędź)
+Print on One Side	Drukuj jednostronnie
+Print range	Zakres wydruku
+Print them for your audience	Wydrukuj je dla publiczności
+Print to Printer	Drukuj na drukarce
+Printer	Drukarka
+Printer's Own Setting	Ustawienie drukarki
+Print…	Drukuj…
+Process	Proces
+Product Information	Informacje o produkcie
+Program:	Program:
+Promote	Podnieś poziom
+Proofing	Sprawdzanie
+Properties	Właściwości
+Pulse	Puls
+Punctuation	Interpunkcja
+Purple	Fioletowy
+Push	Wypychanie
+Put a picture in the selected node's picture placeholder	Umieść obraz w symbolu zastępczym obrazu zaznaczonego węzła
+Pyramid	Piramida
+Quarter Wedge	Ćwiartkowy klin
+Quick\nStyles	Szybkie\nstyle
+Quick Access Toolbar	Pasek narzędzi szybkiego dostępu
+Quick Styles	Szybkie style
+Quit	Zakończ
+Radar	Radar
+Random	Losowo
+Random Bars	Losowe paski
+Range, such as A1:D9 (optional):	Zakres, np. A1:D9 (opcjonalnie):
+Reading\nView	Widok\nczytania
+Reading View	Widok czytania
+Reading the file: {n} s	Odczytywanie pliku: {n} s
+Recent	Ostatnie
+Recolor	Zmień kolory
+Recolor Gallery	Galeria zmiany kolorów
+Record	Nagraj
+Recording narration needs audio capture (coming soon)	Nagrywanie narracji wymaga przechwytywania dźwięku (wkrótce)
+Recover Unsaved Presentations	Odzyskaj niezapisane prezentacje
+Recovered Presentations	Odzyskane prezentacje
+Rectangle	Prostokąt
+Rectangle: Diagonal Corners Rounded	Prostokąt: zaokrąglone przeciwległe rogi
+Rectangle: Diagonal Corners Snipped	Prostokąt: ścięte przeciwległe rogi
+Rectangle: Rounded Corners	Prostokąt: zaokrąglone rogi
+Rectangle: Single Corner Rounded	Prostokąt: jeden zaokrąglony róg
+Rectangle: Single Corner Snipped	Prostokąt: jeden ścięty róg
+Rectangle: Top Corners One Rounded and One Snipped	Prostokąt: górne rogi, jeden zaokrąglony i jeden ścięty
+Rectangle: Top Corners Rounded	Prostokąt: zaokrąglone górne rogi
+Rectangle: Top Corners Snipped	Prostokąt: ścięte górne rogi
+Rectangles	Prostokąty
+Red	Czerwony
+Red Pen	Czerwone pióro
+Redo	Ponów
+Reflected Bevel, White	Odbite ścięcie, białe
+Reflected Rounded Rectangle	Odbity prostokąt zaokrąglony
+Reflection	Odbicie
+Refresh	Odśwież
+Regroup	Zgrupuj ponownie
+Regular	Regularny
+Regular Pentagon	Regularny pięciokąt
+Rehearse\nTimings	Próba\nczasów
+Reject	Odrzuć
+Reject All ({n})	Odrzuć wszystkie ({n})
+Reject Revision	Odrzuć poprawkę
+Relationship	Relacja
+Relaxed inset	Swobodne wcięcie
+Remove	Usuń
+Remove\nBackground	Usuń\ntło
+Remove All Animations	Usuń wszystkie animacje
+Remove All Sections	Usuń wszystkie sekcje
+Remove Animation	Usuń animację
+Remove Background	Usuń tło
+Remove Less (tighter)	Usuń mniej (ciaśniej)
+Remove More (looser)	Usuń więcej (luźniej)
+Remove Section	Usuń sekcję
+Remove Section & Slides	Usuń sekcję i slajdy
+Remove Shape	Usuń kształt
+Remove bullets and numbering	Usuń punktory i numerowanie
+Remove from Quick Access Toolbar	Usuń z paska narzędzi Szybki dostęp
+Remove from Recent	Usuń z ostatnich
+Remove stop	Usuń punkt
+Remove the picture style	Usuń styl obrazu
+Rename	Zmień nazwę
+Rename Layout	Zmień nazwę układu
+Rename Section	Zmień nazwę sekcji
+Rename Section…	Zmień nazwę sekcji…
+Rename Slide	Zmień nazwę slajdu
+Render Slide	Renderuj slajd
+Reopen	Otwórz ponownie
+Reorder Animation	Zmień kolejność animacji
+Reorder Objects	Zmień kolejność obiektów
+Repeated word	Powtórzone słowo
+Replace	Zamień
+Replace All	Zamień wszystko
+Replace Font	Zastąp czcionkę
+Replace Fonts	Zamień czcionki
+Replace Fonts…	Zamień czcionki…
+Replace fractions (1/2) with fraction characters (½)	Zamień ułamki (1/2) na znaki ułamków (½)
+Replace straight quotes with smart quotes	Zamień proste cudzysłowy na typograficzne
+Replace text as you type	Zamieniaj tekst podczas pisania
+Replace with:	Zamień na:
+Replace:	Zamień na:
+Replaced {n} occurrence(s).	Zamieniono wystąpień: {n}.
+Replaced “{from}” with “{to}”.	Zamieniono „{from}” na „{to}”.
+Replace…	Zastąp…
+Reply	Odpowiedz
+Reply…	Odpowiedz…
+Report a problem or suggest an idea	Zgłoś problem lub zaproponuj pomysł
+Rescan Installed Fonts	Ponownie przeszukaj zainstalowane czcionki
+Reset	Resetuj
+Reset 3-D	Zresetuj 3-W
+Reset Background	Zresetuj tło
+Reset Crop	Zresetuj przycinanie
+Reset Effects	Zresetuj efekty
+Reset Picture	Resetuj obraz
+Reset Slide	Zresetuj slajd
+Reset Slide Background	Zresetuj tło slajdu
+Reset Style	Zresetuj styl
+Reset to Defaults	Przywróć domyślne
+Resize shape to fit text	Dopasuj kształt do tekstu
+Resolution	Rozdzielczość
+Resolve	Rozwiąż
+Resolve Thread	Oznacz wątek jako rozwiązany
+Restore	Przywróć
+Resume	Wznów
+Reuse Slides	Użyj ponownie slajdów
+Reuse Slides (Keep Source Formatting)…	Użyj ponownie slajdów (zachowaj formatowanie źródłowe)…
+Reuse Slides needs the desktop app	Ponowne użycie slajdów wymaga aplikacji na komputer
+Reuse Slides…	Użyj ponownie slajdów…
+Reveal	Odsłonięcie
+Revert	Przywróć
+Review	Recenzja
+Revisions	Poprawki
+Rewind after Playing	Przewiń na początek po odtworzeniu
+Ribbon Tab	Karta wstążki
+Ribbon: Curved and Tilted Down	Wstęga: zakrzywiona i pochylona w dół
+Ribbon: Curved and Tilted Up	Wstęga: zakrzywiona i pochylona w górę
+Ribbon: Left-Right Fold	Wstęga: składana w lewo i w prawo
+Ribbon: Tilted Down	Wstęga: pochylona w dół
+Ribbon: Tilted Up	Wstęga: pochylona w górę
+Riblet	Żeberko
+Right	W prawo
+Right Border	Krawędź prawa
+Right Brace	Prawy nawias klamrowy
+Right Bracket	Prawy nawias
+Right Down	W prawo i w dół
+Right Tab	Tabulator prawy
+Right Triangle	Trójkąt prostokątny
+Right Up	W prawo i w górę
+Right-click any ribbon button to add it.	Kliknij prawym przyciskiem dowolny przycisk wstążki, aby go dodać.
+Right-to-Left Text Direction	Kierunek tekstu od prawej do lewej
+Ring Inside	Pierścień do środka
+Ring Outside	Pierścień na zewnątrz
+Ripple	Zmarszczki
+Rise Up	Wznoszenie
+Rotate	Obróć
+Rotate Left	Obróć w lewo
+Rotate Left 90°	Obróć w lewo o 90°
+Rotate Right	Obróć w prawo
+Rotate Right 90°	Obróć w prawo o 90°
+Rotate all text 270°	Obróć cały tekst o 270°
+Rotate all text 90°	Obróć cały tekst o 90°
+Rotate with shape	Obracaj z kształtem
+Rotated, White	Obrócony, biały
+Rotation	Obrót
+Rotation (°):	Obrót (°):
+Rotation {rot}°, brightness {brightness}, contrast {contrast}	Obrót {rot}°, jasność {brightness}, kontrast {contrast}
+Round	Okrągły
+Round Dot	Okrągła kropka
+Rounded	Zaokrąglony
+Rounded Diagonal Corner, White	Zaokrąglony ukośny róg, biały
+Ruler	Linijka
+Run program:	Uruchom program:
+S Curve 1	Krzywa S 1
+S Curve 2	Krzywa S 2
+Sample deck: Northern Lights	Przykładowa prezentacja: Zorza polarna
+Sandstone	Piaskowiec
+Saturation	Nasycenie
+Saturation {n}%	Nasycenie {n}%
+Save	Zapisz
+Save As	Zapisz jako
+Save As…	Zapisz jako…
+Save AutoRecover Information	Zapisuj informacje o autoodzyskiwaniu
+Save AutoRecover information every	Zapisuj informacje o autoodzyskiwaniu co
+Save as Template…	Zapisz jako szablon…
+Save as type	Zapisz jako typ
+Save to Data	Zapisz w danych
+Save to the page	Zapisz na stronie
+Saved	Zapisano
+Saved {name}	Zapisano: {name}
+Saved {path}	Zapisano {path}
+Saving a copy needs a file picker, which this window doesn't have.	Zapisanie kopii wymaga okna wyboru pliku, którego to okno nie oferuje.
+Scale Height	Skaluj wysokość
+Scale Width	Skaluj szerokość
+Scale X	Skala X
+Scale Y	Skala Y
+Scale height	Skaluj wysokość
+Scale height (%):	Skala wysokości (%):
+Scale width	Skaluj szerokość
+Scale width (%):	Skala szerokości (%):
+Scatter	Punktowy
+Scheme name	Nazwa schematu
+ScreenTip:	Podpowiedź:
+Screenshot	Zrzut ekranu
+Screenshot (not available yet)	Zrzut ekranu (jeszcze niedostępny)
+Scribble	Bazgroły
+Scroll ribbon left	Przewiń wstążkę w lewo
+Scroll ribbon right	Przewiń wstążkę w prawo
+Scroll: Horizontal	Przewijanie: poziome
+Scroll: Vertical	Przewijanie: pionowe
+Search	Szukaj
+Search commands	Szukaj poleceń
+Search commands  Ctrl+Shift+P	Szukaj poleceń  Ctrl+Shift+P
+Search commands  ⇧⌘P	Szukaj poleceń  ⇧⌘P
+Search commands…	Szukaj poleceń…
+Search for a file	Szukaj pliku
+Search for a word	Szukaj wyrazu
+Search for themes and templates	Szukaj motywów i szablonów
+Search icons	Szukaj ikon
+Search shortcuts	Szukaj skrótów
+Seconds per slide:	Sekundy na slajd:
+Seconds per slide: enter {min} to {max}	Sekundy na slajd: wpisz od {min} do {max}
+Section	Sekcja
+Section Header	Nagłówek sekcji
+Section Zoom	Powiększenie sekcji
+Seek	Przewiń
+Segment Type	Typ segmentu
+Segmented Cycle	Cykl segmentowy
+Segmented Pyramid	Piramida segmentowa
+Select	Zaznacz
+Select All	Zaznacz wszystko
+Select All Text	Zaznacz cały tekst
+Select Cells	Zaznacz komórki
+Select None	Nie zaznaczaj niczego
+Select Objects	Zaznacz obiekty
+Select Paragraph	Zaznacz akapit
+Select Slide Range	Zaznacz zakres slajdów
+Select Slides	Zaznacz slajdy
+Select Text	Zaznacz tekst
+Select Word	Zaznacz słowo
+Select a Diagram graphic to edit its text.	Zaznacz grafikę diagramu, aby edytować jej tekst.
+Select a chart first.	Najpierw zaznacz wykres.
+Select a picture to rotate it or change brightness and contrast	Zaznacz obraz, aby go obrócić lub zmienić jasność i kontrast
+Select a shape to format it.	Zaznacz kształt, aby go sformatować.
+Select a word on the slide, or type one above.	Zaznacz wyraz na slajdzie lub wpisz go powyżej.
+Select an object on the slide and add an animation from the Animations tab.	Zaznacz obiekt na slajdzie i dodaj animację na karcie Animacje.
+Selected text	Zaznaczony tekst
+Selection	Zaznaczenie
+Selection\nPane	Panel\nzaznaczenia
+Selection Pane…	Panel zaznaczenia…
+Send\nBackward	Przesuń\ndo tyłu
+Send Backward	Przesuń do tyłu
+Send to Back	Przenieś na spód
+Sent to the default printer	Wysłano do drukarki domyślnej
+Sent to {printer}	Wysłano do {printer}
+Sentence case.	Jak w zdaniu.
+Sepia	Sepia
+Set	Ustaw
+Set Text	Ustaw tekst
+Set Transparent Color	Ustaw kolor przezroczysty
+Set Transparent Color: click the colour in the picture (Esc cancels)	Ustaw kolor przezroczysty: kliknij kolor na obrazie (Esc anuluje)
+Set Up\nSlide Show	Konfiguruj\npokaz slajdów
+Set Up Show…	Konfiguruj pokaz…
+Set Up Slide Show	Konfiguruj pokaz slajdów
+Set Up Slide Show…	Konfiguruj pokaz slajdów…
+Set Zoom	Ustaw powiększenie
+Set as Default Shape	Ustaw jako domyślny kształt
+Settings	Ustawienia
+Several slides on each page of a PDF	Kilka slajdów na stronie PDF
+Shading	Cieniowanie
+Shadow	Cień
+Shape	Kształt
+Shape\nStyles	Style\nkształtów
+Shape Effects	Efekty kształtów
+Shape Fill	Wypełnienie kształtu
+Shape Format	Formatowanie kształtu
+Shape Gallery	Galeria kształtów
+Shape Outline	Kontur kształtu
+Shape {n}	Kształt {n}
+Shapes	Kształty
+Share	Udostępnij
+Sheet (optional):	Arkusz (opcjonalnie):
+Shingle	Gont
+Show	Pokaż
+Show\nComments	Pokaż\nkomentarze
+Show All	Pokaż wszystko
+Show Media Controls	Pokaż elementy sterujące multimediów
+Show Slide	Pokaż slajd
+Show smart guides	Pokaż inteligentne prowadnice
+Show the Start screen when Lámina starts	Pokaż ekran startowy po uruchomieniu Lámina
+Show thumbnails of recent files	Pokaż miniatury ostatnich plików
+Show type	Typ pokazu
+Show without animation	Pokaż bez animacji
+Show without narration	Pokaż bez narracji
+Show/Hide	Pokaż/ukryj
+Shred	Rozdrobnienie
+Shrink & Turn	Pomniejsz i obróć
+Shrink text on overflow	Zmniejszaj tekst przy przepełnieniu
+Sides	Boki
+Simple Fill	Proste wypełnienie
+Simple Frame, Black	Prosta ramka, czarna
+Simple Frame, White	Prosta ramka, biała
+Simple, white	Prosty, biały
+Sine Wave	Fala sinusoidalna
+Single	Pojedyncze
+Single Left	Pojedynczo w lewo
+Single Right	Pojedynczo w prawo
+Sink Down	Opadanie
+Size	Rozmiar
+Size & Properties	Rozmiar i właściwości
+Size (% of text):	Rozmiar (% tekstu):
+Size and Position	Rozmiar i położenie
+Size and Position…	Rozmiar i położenie…
+Size:	Rozmiar:
+Slant Down	Nachylenie w dół
+Slant Up	Nachylenie w górę
+Slate	Łupek
+Slide	Slajd
+Slide\nMaster	Wzorzec\nslajdów
+Slide\nNumber	Numer\nslajdu
+Slide\nSize	Rozmiar\nslajdu
+Slide\nSorter	Sorter\nslajdów
+Slide Image	Obraz slajdu
+Slide Master	Wzorzec slajdów
+Slide Number	Numer slajdu
+Slide Show	Pokaz slajdów
+Slide Size	Rozmiar slajdu
+Slide Sorter	Sorter slajdów
+Slide Zoom	Powiększenie slajdu
+Slide background fill	Wypełnienie tła slajdu
+Slide inserted after {slide}	Slajd wstawiony po {slide}
+Slide number	Numer slajdu
+Slide text	Tekst slajdu
+Slide timings recorded.	Zarejestrowano czasy slajdów.
+Slide title	Tytuł slajdu
+Slide {n}	Slajd {n}
+Slide {n} changed	Zmieniono slajd {n}
+Slide {n} deleted	Usunięto slajd {n}
+Slide {n} of {total}	Slajd {n} z {total}
+Slide {n}: {issue}{name}	Slajd {n}: {issue}{name}
+Slide {n}: “{word}”	Slajd {n}: „{word}”
+Slide {slide}   Total {total}	Slajd {slide}   Razem {total}
+Slides	Slajdy
+Slides (e.g. 1,3,5):	Slajdy (np. 1,3,5):
+Slides Per\nPage: {n}	Slajdów na\nstronie: {n}
+Slides from Outline	Slajdy z konspektu
+Slides from Outline…	Slajdy z konspektu…
+Slides per page	Slajdy na stronie
+Slides sized for:	Rozmiar slajdów dla:
+Slides:	Slajdy:
+Slides: choose a range from 1 to {n}	Slajdy: wybierz zakres od 1 do {n}
+Slide…	Slajd…
+Slope	Pochylenie
+Small	Mały
+Small (640 px wide)	Mały (szerokość 640 px)
+Small caps	Kapitaliki
+Small checkerboard	Mała szachownica
+Small confetti	Małe konfetti
+Small grid	Mała siatka
+SmartArt Design	Projekt grafiki SmartArt
+Smiley Face	Uśmiechnięta twarz
+Smooth Corners	Wygładzone rogi
+Smooth Point	Punkt gładki
+Smoothly	Płynnie
+Smoothly From Left	Płynnie od lewej
+Smoothly From Right	Płynnie od prawej
+Snap	Przyciąganie
+Snap objects to grid	Przyciągaj obiekty do siatki
+Snap objects to other objects	Przyciągaj obiekty do innych obiektów
+Snip Diagonal Corner, White	Ścięty ukośny róg, biały
+Soft	Miękki
+Soft Edge Oval	Owal z miękkimi krawędziami
+Soft Edge Rectangle	Prostokąt z miękkimi krawędziami
+Soft Edges	Zmiękczone krawędzie
+Soft edge	Miękka krawędź
+Soft round	Miękki okrągły
+Softmetal	Miękki metal
+Solid	Jednolity
+Solid diamond	Pełny romb
+Solid fill	Wypełnienie pełne
+Solid line	Linia ciągła
+Sound	Dźwięk
+Sound:	Dźwięk:
+Source code	Kod źródłowy
+Source on GitHub	Kod źródłowy w serwisie GitHub
+Space	Spacja
+Spacing	Odstępy
+Spacing (in):	Odstęp (cale):
+Spacing (pt):	Odstępy (pt):
+Spacing after	Odstęp po
+Spacing after must be a number	Odstęp po musi być liczbą
+Spacing before	Odstęp przed
+Spacing before must be a number	Odstęp przed musi być liczbą
+Spacing must be from 0 to 22 inches	Odstęp musi wynosić od 0 do 22 cali
+Spanish (Mexico)	Hiszpański (Meksyk)
+Spanish (Spain)	Hiszpański (Hiszpania)
+Special	Specjalne
+Special indent must be a number of inches	Wcięcie specjalne musi być liczbą cali
+Specify the company	Podaj firmę
+Specify the subject	Podaj temat
+Speech Bubble: Oval	Dymek: owal
+Speech Bubble: Rectangle	Dymek: prostokąt
+Speech Bubble: Rectangle with Corners Rounded	Dymek: prostokąt z zaokrąglonymi rogami
+Spelling	Pisownia
+Spelling Dictionary	Słownik pisowni
+Spelling is checked for languages marked (dictionary).	Pisownia jest sprawdzana dla języków oznaczonych (słownik).
+Sphere	Kula
+Spin	Obrót
+Spinner	Wirnik
+Spiral Left	Spirala w lewo
+Spiral Right	Spirala w prawo
+Split	Podział
+Split\nCells	Podziel\nkomórki
+Split Cells	Podziel komórki
+Spreadsheet file:	Plik arkusza kalkulacyjnego:
+Spring	Sprężyna
+Square	Kwadrat
+Square (1:1)	Kwadrat (1:1)
+Square Dot	Kwadratowa kropka
+Stacked	Skumulowany
+Stacked Area	Warstwowy skumulowany
+Stacked Bar	Słupkowy skumulowany
+Stacked Column	Kolumnowy skumulowany
+Stacked Line	Liniowy skumulowany
+Stacked Venn	Skumulowany diagram Venna
+Stairs Down	Schody w dół
+Standard (4:3)	Standardowy (4:3)
+Standard Colors	Kolory standardowe
+Star	Gwiazda
+Star: 10 Points	Gwiazda: 10 punktów
+Star: 12 Points	Gwiazda: 12 punktów
+Star: 16 Points	Gwiazda: 16 punktów
+Star: 24 Points	Gwiazda: 24 punkty
+Star: 32 Points	Gwiazda: 32 punkty
+Star: 4 Points	Gwiazda: 4 punkty
+Star: 5 Points	Gwiazda: 5 punktów
+Star: 6 Points	Gwiazda: 6 punktów
+Star: 7 Points	Gwiazda: 7 punktów
+Star: 8 Points	Gwiazda: 8 punktów
+Stars and Banners	Gwiazdy i wstęgi
+Start	Start
+Start After Previous	Po poprzednim
+Start Automatically	Start automatycznie
+Start On Click	Rozpocznij po kliknięciu
+Start With Previous	Z poprzednim
+Start at:	Zacznij od:
+Start from Beginning	Rozpocznij od początku
+Start time (s):	Czas rozpoczęcia (s):
+Start:	Początek:
+Start: {start}s, End: {end}s	Początek: {start} s, koniec: {end} s
+Starter Templates	Szablony startowe
+Stealth	Dyskretny
+Stealth end	Dyskretne zakończenie
+Step Up Process	Proces schodkowy
+Still opening {name}	Trwa otwieranie: {name}
+Stock	Giełdowy
+Stop	Zatrzymaj
+Stop Editing Text	Zakończ edycję tekstu
+Stop color	Kolor zatrzymania
+Stopped opening {name}	Zatrzymano otwieranie: {name}
+Straight Point	Punkt prosty
+Straight Segment	Prosty segment
+Strikethrough	Przekreślenie
+Strips	Paski
+Strips In	Paski do środka
+Strips Out	Paski na zewnątrz
+Style {n}	Styl {n}
+Subject	Temat
+Subscript	Indeks dolny
+Subtle	Subtelny
+Subtle Effect	Subtelny efekt
+Summary Zoom	Powiększenie podsumowania
+Sun	Słońce
+Sunburst	Wybuch słońca
+Sunrise	Wschód słońca
+Sunset	Zachód słońca
+Superscript	Indeks górny
+Surface	Powierzchnia
+Swedish	Szwedzki
+Switch	Przełącznik
+Swivel	Obrót wokół osi
+Swoosh	Smuga
+Symbol	Symbol
+System	System
+Tab	Tabulator
+Tab stop position (in):	Położenie tabulatora (cale):
+Tab stops:	Tabulatory:
+Table	Tabela
+Table Design	Projekt tabeli
+Table Eraser	Gumka do tabel
+Table List	Lista tabel
+Table Style Options	Opcje stylu tabeli
+Table Styles	Style tabeli
+Table…	Tabela…
+Tabs	Tabulatory
+Tabs…	Tabulatory…
+Tags	Znaczniki
+Target	Cel
+Task Pane	Panel zadań
+Teardrop	Kropla
+Teeter	Chwianie
+Templates	Szablony
+Terrazzo	Lastryko
+Text	Tekst
+Text\nBox	Pole\ntekstowe
+Text\nPane	Panel\ntekstu
+Text Box	Pole tekstowe
+Text Box Margins	Marginesy pola tekstowego
+Text Cycle	Cykl tekstowy
+Text Direction	Kierunek tekstu
+Text Effects	Efekty tekstowe
+Text Fill	Wypełnienie tekstu
+Text Highlight Color	Kolor wyróżnienia tekstu
+Text Options	Opcje tekstu
+Text Outline	Kontur tekstu
+Text Pane	Okienko tekstu
+Text Shadow	Cień tekstu
+Text Transform	Przekształcanie tekstu
+Text Transparency	Przezroczystość tekstu
+Text above, title at the foot	Tekst powyżej, tytuł u dołu
+Text box:	Pole tekstowe:
+Text boxes have no picture options	Pola tekstowe nie mają opcji obrazu
+Text color 2	Kolor tekstu 2
+Text color 2 Dark	Kolor tekstu 2 ciemny
+Text color 2 Light	Kolor tekstu 2 jasny
+Text is longer than 400 characters	Tekst jest dłuższy niż 400 znaków
+Text ruler	Linijka tekstu
+Text/Background - Dark 1	Tekst/tło - ciemny 1
+Text/Background - Dark 2	Tekst/tło - ciemny 2
+Text/Background - Light 1	Tekst/tło - jasny 1
+Text/Background - Light 2	Tekst/tło - jasny 2
+Text: {text}	Tekst: {text}
+That file is empty	Ten plik jest pusty
+That picture is larger than 32 MB	Ten obraz jest większy niż 32 MB
+The Eyedropper takes colours from a slide	Pipeta pobiera kolory ze slajdu
+The current slide as a compressed picture	Bieżący slajd jako skompresowany obraz
+The current slide as a picture	Bieżący slajd jako obraz
+The picture list is invalid	Lista obrazów jest nieprawidłowa
+The presentation has no sections. Add one with Home › Section.	Prezentacja nie ma sekcji. Dodaj sekcję za pomocą Narzędzia główne › Sekcja.
+The presentation keeps its own file	Prezentacja zachowuje własny plik
+The slide titles and bullet text as plain text	Tytuły slajdów i tekst punktów jako zwykły tekst
+The slide titles and bullet text for word processors	Tytuły slajdów i tekst punktów dla edytorów tekstu
+The spelling check is complete. No issues found.	Sprawdzanie pisowni zakończone. Nie znaleziono problemów.
+The web build inserts album pictures from data passed to insert.photoAlbum	Wersja internetowa wstawia obrazy albumu z danych przekazanych do insert.photoAlbum
+Theme Colors	Kolory motywu
+Theme Gallery	Galeria motywów
+Themes	Motywy
+Themes (whole presentation)	Motywy (cała prezentacja)
+There are no unsaved changes.	Brak niezapisanych zmian.
+There are no unsaved presentations to recover	Brak niezapisanych prezentacji do odzyskania
+Thesaurus	Słownik synonimów
+Thick Matte, Black	Gruby matowy, czarny
+Thick Thin	Gruba i cienka
+Thin Thick	Cienka i gruba
+This Document	Ten dokument
+This presentation has never been saved.	Ta prezentacja nigdy nie została zapisana.
+This presentation has no custom shows (Slide Show ▸ Custom Slide Show).	Ta prezentacja nie ma pokazów niestandardowych (Pokaz slajdów ▸ Pokaz niestandardowy).
+This presentation has unsaved changes. Revert goes back to the saved file.	Ta prezentacja ma niezapisane zmiany. Przywróć wraca do zapisanego pliku.
+This slide has no animations	Ten slajd nie ma animacji
+Thought Bubble: Cloud	Dymek myśli: chmura
+Three a page leaves lines for notes	Trzy na stronie z liniami na notatki
+Three pt	Trzy pkt
+Through Black	Przez czerń
+Through Black From Left	Przez czerń od lewej
+Through Black From Right	Przez czerń od prawej
+Thumbs up	Kciuk w górę
+Tick at least one slide to insert	Zaznacz co najmniej jeden slajd do wstawienia
+Tight	Ciasne
+Tile picture as texture	Kafelkuj obraz jako teksturę
+Time	Czas
+Timer	Licznik czasu
+Timing	Czas operacji
+Timing bar {n}	Pasek czasu {n}
+Title	Tytuł
+Title Only	Tylko tytuł
+Title Slide	Slajd tytułowy
+Title and Content	Tytuł i zawartość
+Title and Vertical Text	Tytuł i tekst pionowy
+Title column beside the text	Kolumna tytułu obok tekstu
+Titled Matrix	Macierz z tytułem
+To	Do
+To Bottom	Do dołu
+To Bottom-Left	Do lewego dolnego rogu
+To Bottom-Right	Do prawego dolnego rogu
+To Left	W lewo
+To Right	W prawo
+To Top	Do góry
+To Top-Left	Do lewego górnego rogu
+To Top-Right	Do prawego górnego rogu
+To slide:	Do slajdu:
+Top	Góra
+Top Border	Krawędź górna
+Top Left	Lewy górny
+Top Left Corner	Lewy górny narożnik
+Top Right	Prawy górny
+Top bevel	Górne ścięcie
+Top left	Lewy górny
+Top right	Prawy górny
+Total Row	Wiersz sumy
+Transform	Przekształć
+Transition	Przejście
+Transition Gallery	Galeria przejść
+Transitions	Przejścia
+Translate	Przetłumacz
+Translation needs a language model (not bundled)	Tłumaczenie wymaga modelu językowego (nie jest dołączony)
+Translucent powder	Półprzezroczysty puder
+Transparency	Przezroczystość
+Transparent background	Przezroczyste tło
+Trapezoid	Trapez
+Trapezoid List	Lista trapezów
+Trapezoid: Uneven Sides	Trapez: nierówne boki
+Treemap	Mapa drzewa
+Trellis	Kratka
+Trend	Trend
+Triangle	Trójkąt
+Trigger	Wyzwalacz
+Trim	Przytnij
+Trim Media	Przytnij multimedia
+Triple	Potrójna
+Turns	Obroty
+Two Content	Dwie zawartości
+Two pt	Dwa pkt
+Type	Typ
+Type Text	Wpisz tekst
+Type an equation in linear form (e.g. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).	Wpisz równanie w postaci liniowej (np. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).
+Type and organise the diagram's text	Wpisz i uporządkuj tekst diagramu
+Type the text for the new text box	Wpisz tekst nowego pola tekstowego
+Type your text here	Wpisz tutaj tekst
+UPPERCASE	WIELKIE LITERY
+Uncover	Odsłonięcie
+Underline	Podkreślenie
+Undo	Cofnij
+Undo levels	Liczba cofnięć
+Ungroup	Rozgrupuj
+Unlock	Odblokuj
+Unsaved presentations are kept so they can be recovered after a crash.	Niezapisane prezentacje są zachowywane, aby można było je odzyskać po awarii.
+Up	W górę
+Update	Aktualizuj
+Update automatically	Aktualizuj automatycznie
+Update from\nSource	Aktualizuj z\nźródła
+Update from Source	Aktualizuj ze źródła
+Upward diagonal	Ukośne w górę
+Use Destination Theme	Użyj motywu docelowego
+Use Timings	Użyj czasów
+Use the desktop's	Te z pulpitu
+Use timings, if present	Użyj czasów, jeśli są dostępne
+User	Użytkownik
+Users	Użytkownicy
+Variant Gallery	Galeria wariantów
+Variants	Warianty
+Version {version}	Wersja {version}
+Version, links and licence.	Wersja, linki i licencja.
+Vertical (in):	Pionowo (cale):
+Vertical Box List	Pionowa lista pól
+Vertical Bullet List	Pionowa lista punktowana
+Vertical Figure 8	Pionowy znak 8
+Vertical In	Pionowo do środka
+Vertical Out	Pionowo na zewnątrz
+Vertical Picture List	Pionowa lista obrazów
+Vertical Process	Pionowy proces
+Vertical Title and Text	Tytuł pionowy i tekst
+Vertical alignment	Wyrównanie pionowe
+Very Loose	Bardzo luźno
+Very Tight	Bardzo ciasno
+Very loose	Bardzo luźno
+Very tight	Bardzo ciasno
+Video	Wideo
+Video from File…	Wideo z pliku…
+View	Widok
+Volume	Głośność
+Vortex	Wir
+Warm matte	Ciepły matowy
+Warning	Ostrzeżenie
+Warp	Wygięcie
+Washout	Wyblakłe
+Waterfall	Wodospad
+Wave	Fala
+Wave 1	Fala 1
+Wave 2	Fala 2
+Wave 4	Fala 4
+Wavy	Falisty
+Weave	Splot
+Web (150 ppi): good for web pages and projectors	Sieć (150 ppi): dobra do stron internetowych i projektorów
+Web Page or File	Strona internetowa lub plik
+Wedge	Klin
+Weight	Grubość
+Wheel	Koło
+White	Biały
+White Outline	Biały kontur
+White on	Biały: wł.
+Whole presentation	Cała prezentacja
+Wide	Szerokie
+Wide downward diagonal	Szerokie ukośne w dół
+Wide upward diagonal	Szerokie ukośne w górę
+Widescreen (13.333x7.5 in)	Panoramiczny (13,333x7,5 cala)
+Widescreen (16:9)	Panoramiczny (16:9)
+Width	Szerokość
+Width (in):	Szerokość (cale):
+Width (pixels):	Szerokość (piksele):
+Width ({abbr}):	Szerokość ({abbr}):
+Width:	Szerokość:
+Width: 	Szerokość:
+Width: enter {min} to {max} pixels	Szerokość: wpisz od {min} do {max} pikseli
+Wind	Wiatr
+Window	Okno
+Window controls	Przyciski okna
+Window controls:	Przyciski okna:
+Window title bar	Pasek tytułu okna
+Wipe	Wymazanie
+With	Z
+With Previous	Z poprzednim
+With:	Na:
+Words	Słowa
+Wrap Text in Shape	Zawijaj tekst w kształcie
+Wrap text in shape	Zawijaj tekst w kształcie
+Writing {name} stopped unexpectedly	Zapisywanie {name} nieoczekiwanie się zatrzymało
+X Rotation	Obrót X
+Y Rotation	Obrót Y
+Yellow	Żółty
+Your changes will be lost if you don't save them.	Twoje zmiany zostaną utracone, jeśli ich nie zapiszesz.
+Your name (comments)	Twoje imię (komentarze)
+Your name (comments):	Twoje imię (komentarze):
+Z Rotation	Obrót Z
+Zenith	Zenit
+Zig zag	Zygzak
+Zoom	Powiększenie
+Zoom In	Powiększ
+Zoom Out	Pomniejsz
+Zoom and Rotate	Powiększ i obróć
+Zoom level	Poziom powiększenia
+Zoom on	Powiększ do
+Zoom to	Powiększ do
+Zoom…	Powiększenie…
+[No Sound]	[Brak dźwięku]
+[Stop Previous Sound]	[Zatrzymaj poprzedni dźwięk]
+a GIF can have at most {n} slides	GIF może mieć najwyżej {n} slajdów
+a GIF can have at most {n} slides; choose a range	GIF może mieć najwyżej {n} slajdów; wybierz zakres
+a dictionaries folder	folder słowników
+a master needs at least one layout	wzorzec musi mieć co najmniej jeden układ
+a photo album holds at most 48 pictures or text boxes	album fotograficzny może zawierać najwyżej 48 obrazów lub pól tekstowych
+a shape in a group can't be merged; ungroup it first	kształtu w grupie nie można scalić; najpierw rozgrupuj go
+a shape in a group can't have its points edited; ungroup it first	punktów kształtu w grupie nie można edytować; najpierw rozgrupuj go
+a template is not a blank presentation	szablon nie jest pustą prezentacją
+a text box needs some text	pole tekstowe musi zawierać tekst
+add at least one picture or text box	dodaj co najmniej jeden obraz lub pole tekstowe
+already at the top level	już na najwyższym poziomie
+an outline keeps at least two points	kontur musi mieć co najmniej dwa punkty
+animation preview plays the current slide	podgląd animacji odtwarza bieżący slajd
+both shapes need connection sites (lines and groups have none)	obydwa kształty muszą mieć punkty połączeń (linie i grupy ich nie mają)
+can't be placed: the slide has no size	nie można umieścić: slajd nie ma rozmiaru
+can't delete the last column	nie można usunąć ostatniej kolumny
+can't delete the last row	nie można usunąć ostatniego wiersza
+can't merge those cells	nie można scalić tych komórek
+choose the slides (or sections) to zoom to	wybierz slajdy (lub sekcje), do których chcesz powiększyć
+command `{id}` is not available right now: {reason}	polecenie `{id}` jest teraz niedostępne: {reason}
+copy applies to slides	kopiowanie dotyczy slajdów
+copy shapes first to paste them as a picture	najpierw skopiuj kształty, aby wkleić je jako obraz
+e.g. 1-3, 5	np. 1-3, 5
+groups can be nested at most {n} deep	grupy mogą być zagnieżdżone najwyżej na {n} poziomów
+insert failed	wstawianie nie powiodło się
+invalid parameters for `{id}`: {reason}	nieprawidłowe parametry dla `{id}`: {reason}
+key:Backspace	Backspace
+key:Delete	Delete
+key:End	End
+key:Enter	Enter
+key:Escape	Esc
+key:Home	Home
+key:PageDown	PgDn
+key:PageUp	PgUp
+key:Space	Spacja
+lowercase	małe litery
+name is empty	nazwa jest pusta
+need at least two points	potrzebne są co najmniej dwa punkty
+no active presentation	brak aktywnej prezentacji
+no animated GIF on this slide	brak animowanego GIF-a na tym slajdzie
+no audio or video on this slide	brak dźwięku lub wideo na tym slajdzie
+no background found: select a picture whose edges show its background	nie znaleziono tła: zaznacz obraz, którego krawędzie pokazują tło
+no border to erase there	brak obramowania do wymazania w tym miejscu
+no comments	brak komentarzy
+no frame could be decoded there	nie można zdekodować klatki w tym miejscu
+no handout master	brak wzorca materiałów dla słuchaczy
+no master	brak wzorca
+no matches	brak dopasowań
+no media	brak multimediów
+no more comments	brak kolejnych komentarzy
+no notes master	brak wzorca notatek
+no poster frame: {e}	brak klatki plakatu: {e}
+no presentation	brak prezentacji
+no presentation is open	nie jest otwarta żadna prezentacja
+no presentation open	nie jest otwarta żadna prezentacja
+no recovery folder is set	nie ustawiono folderu odzyskiwania
+no section	brak sekcji
+no segment ends at that point	w tym punkcie nie kończy się żaden segment
+no shape	brak kształtu
+no shapes selected	nie zaznaczono kształtów
+no slide	brak slajdu
+no slide to mark	brak slajdu do oznaczenia
+no slide to preview	brak slajdu do podglądu
+no slides	brak slajdów
+no slides to export (they are all hidden, or the presentation is empty)	brak slajdów do wyeksportowania (wszystkie są ukryte lub prezentacja jest pusta)
+no such animation	nie ma takiej animacji
+no such cell	nie ma takiej komórki
+no such comment	nie ma takiego komentarza
+no such guide	nie ma takiej prowadnicy
+no such layout	nie ma takiego układu
+no such line	nie ma takiej linii
+no such master	nie ma takiego wzorca
+no such node	nie ma takiego węzła
+no such path	nie ma takiej ścieżki
+no such point	nie ma takiego punktu
+no such revision	nie ma takiej poprawki
+no such section	nie ma takiej sekcji
+no such segment	nie ma takiego segmentu
+no such shape	nie ma takiego kształtu
+no such slide	nie ma takiego slajdu
+no table there	tu nie ma tabeli
+no target shapes selected	nie zaznaczono kształtów docelowych
+no text box	brak pola tekstowego
+no text insertion point	brak punktu wstawiania tekstu
+not a Diagram graphic	to nie jest grafika diagramu
+not a chart	to nie jest wykres
+not a font Lámina can read (or already added)	Lámina nie może odczytać tej czcionki (lub jest już dodana)
+not a freeform	to nie jest dowolny kształt
+not a media shape	to nie jest kształt multimedialny
+not a table	to nie jest tabela
+not a theme or PowerPoint file	to nie jest motyw ani plik programu PowerPoint
+not an animated GIF	to nie jest animowany GIF
+not comparing	nie porównywano
+not editing text	nie edytowano tekstu
+not ink	to nie jest pismo odręczne
+nothing above to demote under	brak elementu powyżej, pod którym można obniżyć poziom
+nothing selected	nic nie zaznaczono
+nothing to draw	nic do narysowania
+nothing to group	nic do zgrupowania
+nothing to print: no presentation is open	nic do wydrukowania: nie jest otwarta żadna prezentacja
+nothing to redo	brak operacji do ponowienia
+nothing to regroup	nic do ponownego zgrupowania
+nothing to undo	brak operacji do cofnięcia
+only a segment of a closed outline can be deleted	można usunąć tylko segment zamkniętego konturu
+only a shape with an outline has points to edit	tylko kształt z konturem ma punkty do edycji
+only videos have poster frames	tylko filmy mają klatki plakatu
+open Slide Master view	otwórz widok wzorca slajdów
+open View ▸ Handout Master first	najpierw otwórz Widok ▸ Wzorzec materiałów dla słuchaczy
+open View ▸ Notes Master first	najpierw otwórz Widok ▸ Wzorzec notatek
+open a presentation first	najpierw otwórz prezentację
+open the presentation to compare first	najpierw otwórz prezentację do porównania
+pick animations with the Animation Painter first	najpierw wybierz animacje za pomocą Malarza animacji
+pick formatting with the Format Painter first	najpierw wybierz formatowanie za pomocą Malarza formatów
+picking a Diagram picture needs the desktop app	wybieranie obrazu diagramu wymaga aplikacji na komputer
+picture options need a picture background	opcje obrazu wymagają tła obrazowego
+place the insertion point in text first	najpierw umieść punkt wstawiania w tekście
+printing isn't available on the web: export a PDF with file.export and print it	drukowanie nie jest dostępne w sieci: wyeksportuj PDF za pomocą file.export i wydrukuj go
+select a Diagram graphic	zaznacz grafikę diagramu
+select a layout in Slide Master view	zaznacz układ w widoku wzorca slajdów
+select a picture	zaznacz obraz
+select a picture, or pass all: true	zaznacz obraz lub podaj all: true
+select a shape	zaznacz kształt
+select a shape with text	zaznacz kształt z tekstem
+select a table	zaznacz tabelę
+select a text box	zaznacz pole tekstowe
+select a text box on the slide	zaznacz pole tekstowe na slajdzie
+select an animated shape first	najpierw zaznacz animowany kształt
+select one shape	zaznacz jeden kształt
+select text or a shape	zaznacz tekst lub kształt
+select two or more objects	zaznacz co najmniej dwa obiekty
+select two or more objects on the slide	zaznacz co najmniej dwa obiekty na slajdzie
+select two or more shapes (not lines, groups, tables or charts)	zaznacz co najmniej dwa kształty (nie linie, grupy, tabele ani wykresy)
+shape {id} has no animations to copy	kształt {id} nie ma animacji do skopiowania
+size (pt)	rozmiar (pkt)
+slide background fill applies to shapes and text boxes	wypełnienie tła slajdu dotyczy kształtów i pól tekstowych
+slides use this layout	slajdy używają tego układu
+tOGGLE cASE	oDWRÓĆ wIELKOŚĆ lITER
+text is longer than 400 characters	tekst jest dłuższy niż 400 znaków
+that cell isn't merged	ta komórka nie jest scalona
+that photo album is no longer in this presentation	tego albumu fotograficznego nie ma już w tej prezentacji
+that range holds no numbers to chart	ten zakres nie zawiera liczb do wykresu
+that side of the point has no handle	ta strona punktu nie ma uchwytu
+that spot of the picture is already transparent	to miejsce obrazu jest już przezroczyste
+the album is larger than 64 MB	album jest większy niż 64 MB
+the equation is longer than 2000 characters	równanie jest dłuższe niż 2000 znaków
+the graphic isn't at the top of the slide	grafika nie znajduje się na górze slajdu
+the layout it was chosen for was deleted	układ, dla którego wybrano ten element, został usunięty
+the line doesn't divide any cell	linia nie dzieli żadnej komórki
+the list is full	lista jest pełna
+the media data is missing	brak danych multimediów
+the object is locked	obiekt jest zablokowany
+the outline is closed already	kontur jest już zamknięty
+the outline is open already	kontur jest już otwarty
+the pasted image is empty	wklejony obraz jest pusty
+the pasted image is too large	wklejony obraz jest zbyt duży
+the pasted image is {w}×{h} pixels; the limit is 16 megapixels	wklejony obraz ma {w}×{h} pikseli; limit to 16 megapikseli
+the picture can't be read	nie można odczytać obrazu
+the picture was not inserted	obraz nie został wstawiony
+the picture's data is missing	brak danych obrazu
+the point is not on a selected picture	punkt nie znajduje się na zaznaczonym obrazie
+the point is outside the slide	punkt znajduje się poza slajdem
+the presentation has unsaved changes: save it first, or pass {"discard": true} to close it without saving	prezentacja ma niezapisane zmiany: najpierw ją zapisz lub podaj {"discard": true}, aby zamknąć ją bez zapisywania
+the presentation has used every object id and can hold no more	prezentacja wykorzystała wszystkie identyfikatory obiektów i nie może pomieścić więcej
+the presentation has {count} slides; “{part}” is outside them	prezentacja ma {count} slajdów; „{part}” jest poza nimi
+the processed picture couldn't be stored	nie można zapisać przetworzonego obrazu
+the selection is not in the text	zaznaczenie nie znajduje się w tekście
+the shape has no position	kształt nie ma położenia
+the shape has no size of its own	kształt nie ma własnego rozmiaru
+the shape has no text	kształt nie ma tekstu
+the shape is locked	kształt jest zablokowany
+the shapes could not be drawn	nie można narysować kształtów
+the slide it was chosen for was deleted	slajd, dla którego wybrano ten element, został usunięty
+the slide list is not shown while editing a master	lista slajdów nie jest wyświetlana podczas edycji wzorca
+the slide master it was chosen for was deleted	wzorzec slajdów, dla którego wybrano ten element, został usunięty
+the table is at its {n}-cell limit	tabela osiągnęła limit {n} komórek
+the table is larger than {n} cells; edit refused	tabela ma więcej niż {n} komórek; edycja odrzucona
+the text being edited is gone	edytowany tekst zniknął
+the word isn't there	tego wyrazu tam nie ma
+the workbook can't be read: {e}	nie można odczytać skoroszytu: {e}
+the workbook has no worksheet	skoroszyt nie ma arkusza
+there are no slides to print: every slide in the range is hidden or the range is empty	brak slajdów do wydrukowania: wszystkie slajdy w zakresie są ukryte lub zakres jest pusty
+there are no values in that range	w tym zakresie nie ma wartości
+there was no slide to put it on	nie było slajdu, na którym można by to umieścić
+this album holds more than the editor can carry; editing it would delete the rest	ten album zawiera więcej, niż edytor może obsłużyć; edycja usunęłaby resztę
+this format isn't available in that language	ten format nie jest dostępny w tym języku
+this object doesn't hold text	ten obiekt nie zawiera tekstu
+this picture's format can't be processed	nie można przetworzyć formatu tego obrazu
+this slide is not part of a photo album	ten slajd nie należy do albumu fotograficznego
+too long	za długie
+too many guides	zbyt wiele prowadnic
+transparency needs a solid or picture background	przezroczystość wymaga jednolitego tła lub tła obrazowego
+unknown effect	nieznany efekt
+unknown layout	nieznany układ
+unknown style	nieznany styl
+updates are handled by the browser: reload the page	aktualizacjami zajmuje się przeglądarka: przeładuj stronę
+{a} and {b}	{a} i {b}
+{a}, {b} and {c}	{a}, {b} i {c}
+{a}, {b}, {c} and {n} more	{a}, {b}, {c} i jeszcze {n}
+{cols}x{rows} Table	Tabela {cols}x{rows}
+{count} presentations	{count} prezentacji
+{iw}×{ih} pixels is too large; compress the picture first	{iw}×{ih} pikseli to za dużo; najpierw skompresuj obraz
+{label} hex	{label} szesnastkowo
+{label} must be a number	{label} musi być liczbą
+{label} value	Wartość: {label}
+{names} aren't installed on this computer. Text that uses them is shown in a similar font.	{names} nie są zainstalowane na tym komputerze. Tekst, który ich używa, jest wyświetlany podobną czcionką.
+{names} isn't installed on this computer. Text that uses it is shown in a similar font.	{names} nie jest zainstalowana na tym komputerze. Tekst, który jej używa, jest wyświetlany podobną czcionką.
+{name}  (dictionary)	{name}  (słownik)
+{name} (Body)	{name} (treść)
+{name} (Headings)	{name} (nagłówki)
+{name} ({n} slides)	{name} ({n} slajdów)
+{name} Slide Master	Wzorzec slajdów: {name}
+{name} color	Kolor: {name}
+{name} has no audio	{name} nie ma dźwięku
+{name} has no slides to reuse	{name} nie ma slajdów do ponownego użycia
+{name} has no video	{name} nie ma wideo
+{name} is in a group; ungroup it first to merge it	{name} jest w grupie; najpierw rozgrupuj ją, aby ją scalić
+{name} is larger than 32 MB	{name} jest większy niż 32 MB
+{name} is not a picture	{name} nie jest obrazem
+{name} is not a sound file ({ct})	{name} nie jest plikiem dźwiękowym ({ct})
+{name} is not a supported audio file ({ct})	{name} nie jest obsługiwanym plikiem audio ({ct})
+{name} is not a supported video ({ct})	{name} nie jest obsługiwanym plikiem wideo ({ct})
+{name} is password-protected. Lámina can't open password-protected presentations yet.	{name} jest chroniony hasłem. Lámina nie może jeszcze otwierać prezentacji chronionych hasłem.
+{name} needs a colour like #RRGGBB.	{name} wymaga koloru w formacie #RRGGBB.
+{name} options	Opcje: {name}
+{name} was inserted, but it can't be played ({codec} isn't supported yet)	{name} został wstawiony, ale nie można go odtworzyć (kodek {codec} nie jest jeszcze obsługiwany)
+{name} was inserted, but it can't be played ({e})	{name} został wstawiony, ale nie można go odtworzyć ({e})
+{name} was inserted, but its video can't be played ({codec} isn't supported yet); only the audio plays	{name} został wstawiony, ale nie można odtworzyć jego wideo (kodek {codec} nie jest jeszcze obsługiwany); odtwarzany jest tylko dźwięk
+{name} was not applied: the presentation it was chosen for is closed	{name} nie został zastosowany: prezentacja, dla której go wybrano, jest zamknięta
+{name} was not applied: {e}	{name} nie został zastosowany: {e}
+{name}: Lámina can't open this kind of file	{name}: Lámina nie może otworzyć tego typu pliku
+{name}: not a presentation Lámina can read	{name}: to nie jest prezentacja, którą Lámina może odczytać
+{name}: reading the file stopped unexpectedly	{name}: odczytywanie pliku nieoczekiwanie się zatrzymało
+{name}: the picture can't be read	{name}: nie można odczytać obrazu
+{n} Column	{n} kolumna
+{n} Columns	{n} kolumn
+{n} of {total}	{n} z {total}
+{n} pictures or media files in this presentation couldn't be read and are empty.	Nie można odczytać {n} obrazów lub plików multimedialnych w tej prezentacji; są puste.
+{n} slides at {w}×{h} is too large for a GIF; choose a smaller size or fewer slides	{n} slajdów o rozmiarze {w}×{h} jest za dużych dla GIF-a; wybierz mniejszy rozmiar lub mniej slajdów
+{n} slides in this file couldn't be read and were left out.	Nie można odczytać {n} slajdów w tym pliku; zostały pominięte.
+{n} slides per page	{n} slajdów na stronie
+{path} was not loaded	{path} nie został wczytany
+{path} — this file can't be found	{path} — nie można znaleźć tego pliku
+{path}: not a regular file	{path}: to nie jest zwykły plik
+{r} pt glow	Poświata {r} pkt
+{r} pt soft edges	Miękkie krawędzie {r} pkt
+{style} - Accent {n}	{style} - akcent {n}
+{tab} (click to change)	{tab} (kliknij, aby zmienić)
+{when} · Resolved	{when} · Rozwiązano
+“{from}” isn't used explicitly.	„{from}” nie jest używany wprost.
+“{name}” is not available yet.	„{name}” nie jest jeszcze dostępny.
+“{text}” isn't a valid slide range: use numbers and ranges such as 1-3, 5	„{text}” nie jest prawidłowym zakresem slajdów: użyj liczb i zakresów, np. 1-3, 5
+■ Stop	■ Zatrzymaj
+▶ Play All	▶ Odtwórz wszystkie
+▶ Play From	▶ Odtwórz od

@@ -18,9 +18,13 @@ pub(crate) const MAX_GESTURE_POINTS: usize = 100_000;
 impl Session {
     /// Update the active drag interaction using the pointer position and modifiers.
     pub(super) fn drag(&mut self, p: Point, mods: Mods, tol: f64) -> Result<Value> {
-        if matches!(self.tool.drag, Some(Drag::Ink { .. })) {
-            self.extend_ink(p);
-            return Ok(Value::Null);
+        match self.tool.drag {
+            Some(Drag::Ink { .. }) => {
+                self.extend_ink(p);
+                return Ok(Value::Null);
+            }
+            Some(Drag::Erase { .. }) => return self.erase_at(p, tol),
+            _ => {}
         }
         let Some(drag) = self.tool.drag.clone() else { return Ok(Value::Null) };
         match drag {
@@ -199,7 +203,7 @@ impl Session {
                 self.tool.drag = Some(Drag::Freeform { mode, points, pressed });
             }
             // Handled above.
-            Drag::Ink { .. } => {}
+            Drag::Ink { .. } | Drag::Erase { .. } => {}
         }
         Ok(Value::Null)
     }

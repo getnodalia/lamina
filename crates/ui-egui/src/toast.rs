@@ -20,12 +20,16 @@ pub fn missing_fonts_message(fonts: &[String]) -> Option<String> {
     let names = match fonts {
         [] => return None,
         [a] => a.clone(),
-        [a, b] => format!("{a} and {b}"),
-        [a, b, c] => format!("{a}, {b} and {c}"),
-        [a, b, c, rest @ ..] => format!("{a}, {b}, {c} and {} more", rest.len()),
+        [a, b] => crate::i18n::tf("{a} and {b}", &[("a", a), ("b", b)]),
+        [a, b, c] => crate::i18n::tf("{a}, {b} and {c}", &[("a", a), ("b", b), ("c", c)]),
+        [a, b, c, rest @ ..] => crate::i18n::tf("{a}, {b}, {c} and {n} more", &[("a", a), ("b", b), ("c", c), ("n", &rest.len())]),
     };
-    let (it, them) = if fonts.len() == 1 { ("isn't", "it") } else { ("aren't", "them") };
-    Some(format!("{names} {it} installed on this computer. Text that uses {them} is shown in a similar font."))
+    let template = if fonts.len() == 1 {
+        "{names} isn't installed on this computer. Text that uses it is shown in a similar font."
+    } else {
+        "{names} aren't installed on this computer. Text that uses them is shown in a similar font."
+    };
+    Some(crate::i18n::tf(template, &[("names", &names)]))
 }
 
 /// Toast the active presentation's missing fonts, once per opened document.
@@ -59,7 +63,7 @@ pub fn show(app: &mut SlideApp, ctx: &egui::Context) {
             .show(ui, |ui| {
                 ui.set_max_width(520.0);
                 ui.horizontal(|ui| {
-                    ui.add(egui::Label::new(egui::RichText::new(&text).font(theme::font(13.0)).color(t.text)).wrap());
+                    ui.add(egui::Label::new(egui::RichText::new(crate::i18n::message(&text)).font(theme::font(13.0)).color(t.text)).wrap());
                     let (r, resp) = ui.allocate_exact_size(vec2(20.0, 20.0), egui::Sense::click());
                     resp.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, true, crate::i18n::t("Close")));
                     if resp.hovered() {
