@@ -104,3 +104,11 @@ rect, text}`, `shape.connect {from, to, preset}`, `shape.freeform {points, close
 `chart.*` (`chart.options {textColor}` colours a chart's title, axes, legend and labels), `table.*`, `file.export {path, layout}` (PDF) or `{path, width, secondsPerSlide, loop}`
 (GIF). `lamina-cli describe COMMAND` prints any
 command's parameters.
+
+## The open window: `lamina --mcp`
+
+The app itself is also an MCP server for the window that is open, with the tools of its own
+assistant. Turn on **Let agents on this computer work in Nodalia apps** in Preferences ›
+Assistant (off by default), then copy the MCP configuration shown there into your agent. The
+command is `lamina --mcp`. It listens on the loopback address only, with a new secret on each
+start, and it cannot open, save or export files.

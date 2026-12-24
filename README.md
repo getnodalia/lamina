@@ -78,7 +78,7 @@ cargo run --release -p lamina
 | Area | State |
 |---|---|
 | Package and binary names | Done: Lámina everywhere |
-| App icon | Done: portrait of Cicero |
+| App icon | Done: the face of Cicero, with two more drawings to choose in Preferences |
 | Nodalia interface | Done: NDL islands, icons, window controls, global menu on Linux |
 | Shared office resources | Done: File view, Home and Preferences shared with Letra and Celdas (nodalia-design) |
 | Installable packages | Linux, macOS and Windows, released automatically |

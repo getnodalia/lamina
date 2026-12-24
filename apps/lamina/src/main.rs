@@ -179,6 +179,7 @@ const USAGE: &str = "\
 Usage: lamina [--control PORT] [--sample] [--show] [FILE...]
 
   --control PORT  JSON control server on 127.0.0.1:PORT
+  --mcp           let an agent work in the open window (docs/mcp.md)
   --sample        open the sample presentation
   --show          start the slide show
   --help, -h      print this help and exit
@@ -214,14 +215,26 @@ fn startup(mut control_port: Option<u16>, args: impl IntoIterator<Item = String>
     Startup::Run { control_port, files, sample, show }
 }
 
-fn app_icon() -> Option<egui::IconData> {
-    let png: &[u8] = include_bytes!("../../../assets/app-icon/hicolor/256x256/apps/dev.danielmiguelt.Lamina.png");
-    eframe::icon_data::from_png_bytes(png).map_err(|e| log::warn!("app icon: {e}")).ok()
-}
-
 /// Install logging, parse startup arguments and environment, launch the native app, and
 /// propagate an eframe startup failure.
+/// `lamina --mcp`: an agent started this copy to reach the window that is open. It carries its
+/// messages between standard input and output, and opens no window.
+fn agent_pipe() {
+    if !nodalia_assistant::live::wanted() {
+        return;
+    }
+    let code = match nodalia_assistant::live::stdio("lamina", "Lámina") {
+        Ok(()) => 0,
+        Err(e) => {
+            let _ = std::io::Write::write_fmt(&mut std::io::stderr(), format_args!("lamina: {e}\n"));
+            1
+        }
+    };
+    std::process::exit(code);
+}
+
 fn main() -> eframe::Result {
+    agent_pipe();
     // First, so every start-up record (and the engine's panic hook, installed with the first
     // Session) is captured; see `logging`.
     let logger = logging::install();
@@ -266,9 +279,10 @@ fn main() -> eframe::Result {
         ..Default::default()
     };
     options.viewport = options.viewport.with_app_id(APP_ID);
-    if let Some(icon) = app_icon() {
-        options.viewport = options.viewport.with_icon(icon);
-    }
+    // The drawing the person chose in Preferences; the official one until they do.
+    let settings = config_dir().filter(|_| std::env::var_os("LAMINA_NO_PREFS").is_none());
+    let icon = nodalia_app_icon::Chooser::load(&nodalia_app_icon::apps::LAMINA, settings);
+    options.viewport = options.viewport.with_icon(icon.window_icon());
     #[cfg(all(unix, not(target_os = "macos")))]
     let x11 = match display::choose_from_env() {
         display::Choice::X11 => true,
@@ -312,6 +326,9 @@ fn main() -> eframe::Result {
         "Lámina",
         options,
         Box::new(move |cc| {
+            if let Err(e) = icon.install(&cc.egui_ctx) {
+                log::warn!("the app icon was not shown in the system: {e}");
+            }
             // Number fields and sliders follow the system's decimal mark.
             cc.egui_ctx.options_mut(|o| o.decimal_separator = nodalia_region::system().decimal);
             lamina_ui_egui::install_ime_pass_hooks(&cc.egui_ctx);
