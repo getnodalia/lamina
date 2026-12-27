@@ -3008,8 +3008,8 @@ dependencies = [
  "lamina-render",
  "lamina-text",
  "log",
+ "nodalia-base64",
  "nodalia-csv",
- "nodalia-mime",
  "nodalia-print",
  "nodalia-sheet",
  "nodalia-xlsx",
@@ -3559,6 +3559,11 @@ dependencies = [
 ]
 
 [[package]]
+name = "nodalia-base64"
+version = "1.0.0"
+source = "git+https://github.com/getnodalia/foundation?rev=7b47de9b20ae5e3fbd68cf1120fbf906c6847a29#7b47de9b20ae5e3fbd68cf1120fbf906c6847a29"
+
+[[package]]
 name = "nodalia-caption"
 version = "0.1.0-alpha.1"
 source = "git+https://github.com/getnodalia/nodalia-design?rev=e862fd8e6151bde3903a45d0f659fd0087652011#e862fd8e6151bde3903a45d0f659fd0087652011"
@@ -3760,16 +3765,6 @@ dependencies = [
  "image",
  "kurbo",
  "thiserror 2.0.21",
-]
-
-[[package]]
-name = "nodalia-mime"
-version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=049560c6017d516cd64ddd0c46d85a40f68067ef#049560c6017d516cd64ddd0c46d85a40f68067ef"
-dependencies = [
- "chrono",
- "encoding_rs",
- "nodalia-codepage 0.1.0",
 ]
 
 [[package]]

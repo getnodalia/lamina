@@ -28,6 +28,9 @@ Resolved: fonts, translations and the shared libraries come from getnodalia/foun
 
 ## Reusable Nodalia components
 
+The command engine uses Foundation’s `nodalia-base64`. The app strips data URL prefixes
+and retains the existing command alphabet and padding rules through `decode_compat`.
+
 getnodalia/foundation (vendored crates, fonts, reusable workflows); getnodalia/nodalia-design
 (theme, icons, `nodalia-update`).
 
