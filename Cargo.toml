@@ -64,21 +64,21 @@ nodalia-base64 = { git = "https://github.com/getnodalia/foundation", rev = "7b47
 # The .lamina package layer (identity, manifest, member names, bounded reads); crates/format maps the presentation onto it.
 nodalia-lamina-format = { git = "https://github.com/getnodalia/foundation", rev = "049560c6017d516cd64ddd0c46d85a40f68067ef", version = "=0.1.0" }
 nodalia-rtf = { git = "https://github.com/getnodalia/foundation", rev = "1c85e30828bc77f88e0e22a24cbc12ed63da1776", version = "=0.1.0" }
-nodalia-media = { git = "https://github.com/getnodalia/foundation", rev = "1c85e30828bc77f88e0e22a24cbc12ed63da1776", version = "=0.1.0", default-features = false }
-nodalia-audio = { git = "https://github.com/getnodalia/foundation", rev = "1c85e30828bc77f88e0e22a24cbc12ed63da1776", version = "=0.1.0", default-features = false, features = ["opus-decode"] }
+nodalia-media = { git = "https://github.com/getnodalia/foundation", rev = "46d6d9970a609c064cb7f632477d4cf68c7e4eb0", version = "=0.1.0", default-features = false }
+nodalia-audio = { git = "https://github.com/getnodalia/foundation", rev = "46d6d9970a609c064cb7f632477d4cf68c7e4eb0", version = "=0.1.0", default-features = false, features = ["opus-decode"] }
 # H.264, HEVC, VP9 and AV1 decoders.
-nodalia-video = { git = "https://github.com/getnodalia/foundation", rev = "1c85e30828bc77f88e0e22a24cbc12ed63da1776", version = "=0.1.0", default-features = false, features = ["h264-decode", "hevc-decode", "vp9-decode", "av1-decode", "threads"] }
+nodalia-video = { git = "https://github.com/getnodalia/foundation", rev = "46d6d9970a609c064cb7f632477d4cf68c7e4eb0", version = "=0.1.0", default-features = false, features = ["h264-decode", "hevc-decode", "vp9-decode", "av1-decode", "threads"] }
 # WMF, EMF and EMF+ reader.
-nodalia-metafile = { git = "https://github.com/getnodalia/foundation", rev = "1c85e30828bc77f88e0e22a24cbc12ed63da1776", version = "=0.1.0" }
+nodalia-metafile = { git = "https://github.com/getnodalia/foundation", rev = "46d6d9970a609c064cb7f632477d4cf68c7e4eb0", version = "=0.1.0" }
 # SVG pictures: the bounded parser and renderer (usvg and resvg at the one version the apps share),
 # spreadsheets and delimited text for charts that take their numbers from a sheet, and the system
 # print queue. They stay on one revision, which carries all four.
 nodalia-svg = { git = "https://github.com/getnodalia/foundation", rev = "06d57d8711cee716da79f4323fe6dcb58f53afc2", features = ["tree-render"] }
 nodalia-xlsx = { git = "https://github.com/getnodalia/foundation", rev = "06d57d8711cee716da79f4323fe6dcb58f53afc2" }
 nodalia-sheet = { git = "https://github.com/getnodalia/foundation", rev = "193e6f9096f6e3662bd0a4afe96cc72f748219bc", version = "=1.0.0" }
-nodalia-csv = { git = "https://github.com/getnodalia/foundation", rev = "06d57d8711cee716da79f4323fe6dcb58f53afc2" }
-nodalia-print = { git = "https://github.com/getnodalia/foundation", rev = "06d57d8711cee716da79f4323fe6dcb58f53afc2" }
-nodalia-pdf = { git = "https://github.com/getnodalia/foundation", rev = "1c85e30828bc77f88e0e22a24cbc12ed63da1776", version = "=0.1.0", default-features = false, features = ["write", "write-simple-text"] }
+nodalia-csv = { git = "https://github.com/getnodalia/foundation", rev = "91ab24c9fe626e44641f8ba42b2557728b114446" }
+nodalia-print = { git = "https://github.com/getnodalia/foundation", rev = "91ab24c9fe626e44641f8ba42b2557728b114446" }
+nodalia-pdf = { git = "https://github.com/getnodalia/foundation", rev = "46d6d9970a609c064cb7f632477d4cf68c7e4eb0", version = "=0.1.0", default-features = false, features = ["write", "write-simple-text"] }
 # In-app updates from this app's GitHub releases, with the update windows for egui.
 nodalia-caption = { git = "https://github.com/getnodalia/nodalia-design", rev = "e862fd8e6151bde3903a45d0f659fd0087652011" }
 nodalia-open = { git = "https://github.com/getnodalia/nodalia-design", rev = "9f6840e101ee411be1e8e2105f797dbe593b37fe" }
@@ -134,7 +134,7 @@ codegen-units = 16
 debug = 0
 
 [patch.crates-io]
-krilla = { git = "https://github.com/getnodalia/foundation", rev = "1c85e30828bc77f88e0e22a24cbc12ed63da1776", version = "=0.8.2" }
+krilla = { git = "https://github.com/getnodalia/foundation", rev = "46d6d9970a609c064cb7f632477d4cf68c7e4eb0", version = "=0.8.2" }
 ecolor = { git = "https://github.com/getnodalia/nodalia-ui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
 emath = { git = "https://github.com/getnodalia/nodalia-ui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
 epaint = { git = "https://github.com/getnodalia/nodalia-ui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }

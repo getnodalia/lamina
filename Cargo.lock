@@ -2899,7 +2899,7 @@ dependencies = [
 [[package]]
 name = "krilla"
 version = "0.8.2"
-source = "git+https://github.com/getnodalia/foundation?rev=1c85e30828bc77f88e0e22a24cbc12ed63da1776#1c85e30828bc77f88e0e22a24cbc12ed63da1776"
+source = "git+https://github.com/getnodalia/foundation?rev=46d6d9970a609c064cb7f632477d4cf68c7e4eb0#46d6d9970a609c064cb7f632477d4cf68c7e4eb0"
 dependencies = [
  "base64 0.22.1",
  "bumpalo",
@@ -3552,7 +3552,7 @@ dependencies = [
 [[package]]
 name = "nodalia-audio"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=1c85e30828bc77f88e0e22a24cbc12ed63da1776#1c85e30828bc77f88e0e22a24cbc12ed63da1776"
+source = "git+https://github.com/getnodalia/foundation?rev=46d6d9970a609c064cb7f632477d4cf68c7e4eb0#46d6d9970a609c064cb7f632477d4cf68c7e4eb0"
 dependencies = [
  "nodalia-media",
  "thiserror 2.0.21",
@@ -3585,7 +3585,7 @@ source = "git+https://github.com/getnodalia/foundation?rev=98a42a44e8260daa522c9
 [[package]]
 name = "nodalia-csv"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=06d57d8711cee716da79f4323fe6dcb58f53afc2#06d57d8711cee716da79f4323fe6dcb58f53afc2"
+source = "git+https://github.com/getnodalia/foundation?rev=91ab24c9fe626e44641f8ba42b2557728b114446#91ab24c9fe626e44641f8ba42b2557728b114446"
 dependencies = [
  "thiserror 2.0.21",
 ]
@@ -3715,7 +3715,7 @@ dependencies = [
 [[package]]
 name = "nodalia-media"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=1c85e30828bc77f88e0e22a24cbc12ed63da1776#1c85e30828bc77f88e0e22a24cbc12ed63da1776"
+source = "git+https://github.com/getnodalia/foundation?rev=46d6d9970a609c064cb7f632477d4cf68c7e4eb0#46d6d9970a609c064cb7f632477d4cf68c7e4eb0"
 dependencies = [
  "thiserror 2.0.21",
 ]
@@ -3735,7 +3735,7 @@ dependencies = [
 [[package]]
 name = "nodalia-metafile"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=1c85e30828bc77f88e0e22a24cbc12ed63da1776#1c85e30828bc77f88e0e22a24cbc12ed63da1776"
+source = "git+https://github.com/getnodalia/foundation?rev=46d6d9970a609c064cb7f632477d4cf68c7e4eb0#46d6d9970a609c064cb7f632477d4cf68c7e4eb0"
 dependencies = [
  "encoding_rs",
  "image",
@@ -3779,7 +3779,7 @@ dependencies = [
 [[package]]
 name = "nodalia-pdf"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=1c85e30828bc77f88e0e22a24cbc12ed63da1776#1c85e30828bc77f88e0e22a24cbc12ed63da1776"
+source = "git+https://github.com/getnodalia/foundation?rev=46d6d9970a609c064cb7f632477d4cf68c7e4eb0#46d6d9970a609c064cb7f632477d4cf68c7e4eb0"
 dependencies = [
  "krilla",
  "thiserror 2.0.21",
@@ -3788,7 +3788,7 @@ dependencies = [
 [[package]]
 name = "nodalia-print"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=06d57d8711cee716da79f4323fe6dcb58f53afc2#06d57d8711cee716da79f4323fe6dcb58f53afc2"
+source = "git+https://github.com/getnodalia/foundation?rev=91ab24c9fe626e44641f8ba42b2557728b114446#91ab24c9fe626e44641f8ba42b2557728b114446"
 dependencies = [
  "log",
  "miniz_oxide 0.9.1",
@@ -3906,7 +3906,7 @@ dependencies = [
 [[package]]
 name = "nodalia-video"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=1c85e30828bc77f88e0e22a24cbc12ed63da1776#1c85e30828bc77f88e0e22a24cbc12ed63da1776"
+source = "git+https://github.com/getnodalia/foundation?rev=46d6d9970a609c064cb7f632477d4cf68c7e4eb0#46d6d9970a609c064cb7f632477d4cf68c7e4eb0"
 dependencies = [
  "nodalia-media",
  "rayon",
