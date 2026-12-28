@@ -1,7 +1,8 @@
 //! Open Packaging Conventions: the zip container, part names, relationships and content types.
 
 use std::collections::HashMap;
-use std::io::{Cursor, Read, Write};
+
+use nodalia_zip::{Archive, Compression, Limits, Writer};
 
 use crate::PptxError;
 use crate::xml::{self, A, W};
@@ -48,59 +49,47 @@ impl Package {
     }
     /// [`Package::open`] with explicit limits: per part, kept in total, and inflated in total.
     fn open_within(bytes: &[u8], max_part: u64, max_total: u64, max_work: u64) -> Result<Self, PptxError> {
-        let mut zip = zip::ZipArchive::new(Cursor::new(bytes)).map_err(|e| PptxError::NotPptx(format!("{e}")))?;
-        if zip.len() > MAX_ENTRIES {
-            return Err(PptxError::NotPptx(format!("too many entries ({})", zip.len())));
+        let limits = Limits { max_entries: MAX_ENTRIES as u64, max_total_bytes: max_work };
+        let index = Archive::open(bytes, limits).map_err(|e| PptxError::NotPptx(e.to_string()))?;
+        if index.has_duplicate_names() {
+            return Err(PptxError::NotPptx("duplicate ZIP part names".into()));
         }
+        // Cloning borrows the same bytes and shares the immutable directory.
+        let mut reader = index.clone();
         let mut parts = HashMap::new();
-        let mut total: u64 = 0;
-        let mut work: u64 = 0;
-        for i in 0..zip.len() {
-            if work >= max_work {
-                log::warn!("pptx: decompression budget spent; skipping the remaining {} entries", zip.len() - i);
+        let mut room = max_total;
+        for entry in index.names() {
+            let work = reader.budget().remaining();
+            if work == 0 {
+                log::warn!("pptx: decompression budget spent");
                 break;
             }
-            let mut f = match zip.by_index(i) {
-                Ok(f) => f,
+            if entry.ends_with(['/', '\\']) {
+                continue;
+            }
+            let Some(size) = index.declared_size(&entry) else { continue };
+            if size > max_part {
+                log::warn!("pptx: skipping oversized part {entry} ({size} bytes)");
+                continue;
+            }
+            // Preserve the work limit on rejected parts, but skip expansion
+            // altogether when the declared size cannot fit the remaining space.
+            let cap = room.min(work);
+            let data = match reader.read(&entry, cap) {
+                Ok(Some(data)) => data,
+                Ok(None) => continue,
                 Err(e) => {
-                    log::warn!("pptx: skipping unreadable zip entry {i}: {e}");
+                    let cost = size.min(cap.saturating_add(1)).min(work);
+                    if reader.budget_mut().charge(cost).is_err() {
+                        break;
+                    }
+                    log::warn!("pptx: could not read {entry}: {e}");
                     continue;
                 }
             };
-            if f.is_dir() {
-                continue;
-            }
-            let name = match f.name() {
-                Ok(name) => name.trim_start_matches('/').to_owned(),
-                Err(e) => {
-                    log::warn!("pptx: skipping zip entry {i} with invalid name: {e}");
-                    continue;
-                }
-            };
-            let declared = f.size();
-            if declared > max_part {
-                log::warn!("pptx: skipping oversized part {name} ({declared} bytes)");
-                continue;
-            }
-            let mut data = Vec::with_capacity(declared.min(16 * 1024 * 1024) as usize);
-            let cap = max_part.min(max_total.saturating_sub(total)).min(max_work.saturating_sub(work));
-            let read = (&mut f).take(cap.saturating_add(1)).read_to_end(&mut data);
-            // Charge what was inflated whether or not the part is kept.
-            work = work.saturating_add(data.len() as u64);
-            match read {
-                Ok(_) if data.len() as u64 > cap => {
-                    log::warn!("pptx: part {name} exceeds size limits; skipped");
-                    continue;
-                }
-                Ok(_) => {}
-                Err(e) => {
-                    log::warn!("pptx: could not read {name}: {e}");
-                    continue;
-                }
-            }
-            total = total.saturating_add(data.len() as u64);
-            // A name kept with `\` would reach code that splits paths on `/`.
-            parts.insert(norm(&name), (name.replace('\\', "/"), data));
+            room -= data.len() as u64;
+            let name = entry.trim_start_matches('/').replace('\\', "/");
+            parts.insert(norm(&name), (name, data));
         }
         Ok(Package { parts, ct_cache: std::sync::OnceLock::new() })
     }
@@ -412,32 +401,26 @@ impl PackageOut {
             ct.empty("Override", A::new().a("PartName", p).a("ContentType", c));
         }
         ct.close("Types");
-        let mut zw = zip::ZipWriter::new(Cursor::new(Vec::new()));
-        let deflate = zip::write::SimpleFileOptions::default().compression_method(zip::CompressionMethod::Deflated);
-        let stored = zip::write::SimpleFileOptions::default().compression_method(zip::CompressionMethod::Stored);
-        let err = |e: &dyn std::fmt::Display| PptxError::Write(e.to_string());
-        zw.start_file("[Content_Types].xml", deflate).map_err(|e| err(&e))?;
-        zw.write_all(&ct.finish()).map_err(|e| err(&e))?;
-        let mut written = std::collections::HashSet::new();
-        for (name, data, compress) in &self.files {
-            // Zip entry names must be unique: a second part under a name already written is
-            // dropped rather than producing a package readers reject or resolve differently.
-            if !written.insert(norm(name)) {
-                log::warn!("pptx: part {name} written twice; keeping the first");
+        let mut writer = Writer::new();
+        let error = |e: nodalia_zip::Error| PptxError::Write(e.to_string());
+        writer.add("[Content_Types].xml", &ct.finish(), Compression::Deflated).map_err(error)?;
+        let mut written = std::collections::HashSet::from([norm("[Content_Types].xml")]);
+        for (name, data, compress) in self.files {
+            if !written.insert(norm(&name)) {
+                log::warn!("pptx: part {name} written twice, keeping the first");
                 continue;
             }
-            let large = data.len() as u64 >= u32::MAX as u64 / 2;
-            let opts = if *compress { deflate } else { stored }.large_file(large);
-            zw.start_file(name.as_str(), opts).map_err(|e| err(&e))?;
-            zw.write_all(data).map_err(|e| err(&e))?;
+            let mode = if compress { Compression::Deflated } else { Compression::Stored };
+            writer.add(&name, &data, mode).map_err(error)?;
         }
-        let cur = zw.finish().map_err(|e| err(&e))?;
-        Ok(cur.into_inner())
+        writer.finish().map_err(error)
     }
 }
 
 #[cfg(test)]
 mod tests {
+    use std::io::{Cursor, Read, Write};
+
     use super::*;
 
     #[test]
@@ -484,10 +467,41 @@ mod tests {
     }
 
     #[test]
+    fn native_output_opens_with_an_independent_reader() {
+        let xml = "<slide>Río · 3,14</slide>".repeat(3000).into_bytes();
+        let image: Vec<u8> = (0..=255).cycle().take(65537).collect();
+        let mut out = PackageOut::default();
+        out.xml_part("ppt/slides/slide1.xml", "application/xml", xml.clone());
+        out.binary("ppt/media/uno.bin", "application/octet-stream", image.clone());
+        let bytes = out.finish().unwrap();
+        assert!(crate::sniff(&bytes));
+        let mut external = zip::ZipArchive::new(Cursor::new(&bytes)).unwrap();
+        let mut decoded = Vec::new();
+        external.by_name("ppt/slides/slide1.xml").unwrap().read_to_end(&mut decoded).unwrap();
+        assert_eq!(decoded, xml);
+        decoded.clear();
+        external.by_name("ppt/media/uno.bin").unwrap().read_to_end(&mut decoded).unwrap();
+        assert_eq!(decoded, image);
+        let reopened = Package::open(&bytes).unwrap();
+        assert_eq!(reopened.get("PPT/MEDIA/UNO.BIN"), Some(image.as_slice()));
+    }
+
+    #[test]
+    fn bad_crc_spends_work_but_keeps_space_for_other_parts() {
+        let mut data = zip_of(&[("a", 16), ("b", 8)]);
+        let at = data.windows(4).position(|w| w == b"PK\x01\x02").unwrap();
+        data[at + 16] ^= 1;
+        let tight = Package::open_within(&data, 16, 16, 23).unwrap();
+        assert!(tight.get("a").is_none() && tight.get("b").is_none());
+        let enough = Package::open_within(&data, 16, 16, 24).unwrap();
+        assert!(enough.get("a").is_none());
+        assert_eq!(enough.get("b"), Some(&b"xxxxxxxx"[..]));
+    }
+
+    #[test]
     fn discarded_parts_count_against_the_inflate_budget() {
-        // Kept bytes cap at 100: b, c and d are inflated past what's left and discarded. That
-        // work is charged, so after d the budget (130) is spent and e is not read, although it
-        // would have fit.
+        // The reader reserves a charge of up to the remaining room plus one
+        // for each rejected part. It can skip expansion and keep the same cutoff.
         let z = zip_of(&[("a", 80), ("b", 80), ("c", 80), ("d", 80), ("e", 5)]);
         let p = Package::open_within(&z, 1000, 100, 130).unwrap();
         assert!(p.get("a").is_some());
