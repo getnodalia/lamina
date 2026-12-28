@@ -3700,7 +3700,7 @@ dependencies = [
 [[package]]
 name = "nodalia-lamina-format"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=3a4c1c8918584fd1b7537c4e853f7347c201a4f3#3a4c1c8918584fd1b7537c4e853f7347c201a4f3"
+source = "git+https://github.com/getnodalia/foundation?rev=e9fe153e2f0f0ced018270160a1726c20d98ab3f#e9fe153e2f0f0ced018270160a1726c20d98ab3f"
 dependencies = [
  "nodalia-zip",
  "serde",
