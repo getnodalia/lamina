@@ -73,8 +73,8 @@ nodalia-metafile = { git = "https://github.com/getnodalia/foundation", rev = "46
 # SVG pictures: the bounded parser and renderer (usvg and resvg at the one version the apps share),
 # spreadsheets and delimited text for charts that take their numbers from a sheet, and the system
 # print queue. They stay on one revision, which carries all four.
-nodalia-svg = { git = "https://github.com/getnodalia/foundation", rev = "c0f04dc3b4295e6c2d9ea2061f44229ff6cbaff6", features = ["tree-render"] }
-nodalia-xlsx = { git = "https://github.com/getnodalia/foundation", rev = "c0f04dc3b4295e6c2d9ea2061f44229ff6cbaff6" }
+nodalia-svg = { git = "https://github.com/getnodalia/foundation", rev = "335b91b9b4f85f763528b878ca91111f6780a5cf", features = ["tree-render"] }
+nodalia-xlsx = { git = "https://github.com/getnodalia/foundation", rev = "335b91b9b4f85f763528b878ca91111f6780a5cf" }
 nodalia-sheet = { git = "https://github.com/getnodalia/foundation", rev = "3cbe9b82e56bfdf2605c394d001b6ed7066cd088", version = "=1.0.0" }
 nodalia-csv = { git = "https://github.com/getnodalia/foundation", rev = "91ab24c9fe626e44641f8ba42b2557728b114446" }
 nodalia-print = { git = "https://github.com/getnodalia/foundation", rev = "91ab24c9fe626e44641f8ba42b2557728b114446" }
