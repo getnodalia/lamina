@@ -63,7 +63,7 @@ nodalia-base64 = { git = "https://github.com/getnodalia/foundation", rev = "7b47
 # nodalia-media, nodalia-audio and nodalia-video share types and stay on one rev.
 # The .lamina package layer (identity, manifest, member names, bounded reads); crates/format maps the presentation onto it.
 nodalia-lamina-format = { git = "https://github.com/getnodalia/foundation", rev = "049560c6017d516cd64ddd0c46d85a40f68067ef", version = "=0.1.0" }
-nodalia-rtf = { git = "https://github.com/getnodalia/foundation", rev = "1c85e30828bc77f88e0e22a24cbc12ed63da1776", version = "=0.1.0" }
+nodalia-rtf = { git = "https://github.com/getnodalia/foundation", rev = "8f3824bb2fc44b0ced4c5d120535a6b53f8f9b96", version = "=0.1.0" }
 nodalia-media = { git = "https://github.com/getnodalia/foundation", rev = "46d6d9970a609c064cb7f632477d4cf68c7e4eb0", version = "=0.1.0", default-features = false }
 nodalia-audio = { git = "https://github.com/getnodalia/foundation", rev = "46d6d9970a609c064cb7f632477d4cf68c7e4eb0", version = "=0.1.0", default-features = false, features = ["opus-decode"] }
 # H.264, HEVC, VP9 and AV1 decoders.
@@ -76,7 +76,7 @@ nodalia-metafile = { git = "https://github.com/getnodalia/foundation", rev = "46
 nodalia-svg = { git = "https://github.com/getnodalia/foundation", rev = "335b91b9b4f85f763528b878ca91111f6780a5cf", features = ["tree-render"] }
 nodalia-xlsx = { git = "https://github.com/getnodalia/foundation", rev = "335b91b9b4f85f763528b878ca91111f6780a5cf" }
 nodalia-sheet = { git = "https://github.com/getnodalia/foundation", rev = "3cbe9b82e56bfdf2605c394d001b6ed7066cd088", version = "=1.0.0" }
-nodalia-csv = { git = "https://github.com/getnodalia/foundation", rev = "91ab24c9fe626e44641f8ba42b2557728b114446" }
+nodalia-csv = { git = "https://github.com/getnodalia/foundation", rev = "507972630d95d6950f8a5736820b43a8f0805f70", version = "=1.0.0", default-features = false }
 nodalia-print = { git = "https://github.com/getnodalia/foundation", rev = "91ab24c9fe626e44641f8ba42b2557728b114446" }
 nodalia-pdf = { git = "https://github.com/getnodalia/foundation", rev = "46d6d9970a609c064cb7f632477d4cf68c7e4eb0", version = "=0.1.0", default-features = false, features = ["write", "write-simple-text"] }
 # In-app updates from this app's GitHub releases, with the update windows for egui.
@@ -88,7 +88,7 @@ nodalia-app-icon = { git = "https://github.com/getnodalia/nodalia-design", rev =
 nodalia-assistant = { git = "https://github.com/getnodalia/nodalia-design", rev = "763908e87f9f785b7ed23dad483d801605269328", features = ["egui"] }
 nodalia-theme = { git = "https://github.com/getnodalia/nodalia-design", rev = "763908e87f9f785b7ed23dad483d801605269328", features = ["egui", "creator"] }
 nodalia-typography = { git = "https://github.com/getnodalia/nodalia-design", rev = "b074532239ef2316d963b1cbf36b00eb3a7d4159" }
-nodalia-ui = { git = "https://github.com/getnodalia/foundation", rev = "1c85e30828bc77f88e0e22a24cbc12ed63da1776", version = "=0.1.0" }
+nodalia-ui = { git = "https://github.com/getnodalia/foundation", rev = "8f3824bb2fc44b0ced4c5d120535a6b53f8f9b96", version = "=0.1.0" }
 i_overlay = "9"
 quick-xml = "0.41"
 zip = { version = "9", default-features = false, features = ["deflate"] }
