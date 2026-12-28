@@ -1,6 +1,6 @@
 # File-format parity with PowerPoint
 
-> **Last reviewed:** 2026-11-02 · **Last updated:** 2026-11-07 · **Change:** trivial (a slide whose relationship is missing is reported in `lostSlides`; previous: minor (cell anchorCtr, vertOverflow/horzOverflow, compatLnSpc, normalizeH, thaiDist, table rtl, run altLang and reflection transforms round-trip; Reuse Slides brings referenced custom table styles; previous: minor (native chart payloads stored in bounded ZIP members; previous: major, community PR wave 2026-10-14: seven owned PPTX corpus files, embedded fonts, EMF/WMF clip regions, threaded comments (#70), chart trendlines and workbooks (#335), SmartArt written as a diagram, tags and custom XML kept, picture export DPI; duplicated rows and headers folded; previous: trivial, lines in scaled groups, #233))) · **Target:** Microsoft PowerPoint for Mac 16.113 (Microsoft 365)
+> **Last reviewed:** 2026-11-02 · **Last updated:** 2026-12-28 · **Change:** minor (Foundation CSV chart sources with UTF-16 and legacy encodings. Previous update: a slide whose relationship is missing is reported in `lostSlides`; previous: minor (cell anchorCtr, vertOverflow/horzOverflow, compatLnSpc, normalizeH, thaiDist, table rtl, run altLang and reflection transforms round-trip; Reuse Slides brings referenced custom table styles; previous: minor (native chart payloads stored in bounded ZIP members; previous: major, community PR wave 2026-10-14: seven owned PPTX corpus files, embedded fonts, EMF/WMF clip regions, threaded comments (#70), chart trendlines and workbooks (#335), SmartArt written as a diagram, tags and custom XML kept, picture export DPI; duplicated rows and headers folded; previous: trivial, lines in scaled groups, #233))) · **Target:** Microsoft PowerPoint for Mac 16.113 (Microsoft 365)
 
 Every format PowerPoint reads or writes, Lámina's support, fidelity and how it is tested.
 Gaps are itemized in [gaps.md](gaps.md#file-formats). Dimension score: **~58% ready**
@@ -31,6 +31,13 @@ PowerPoint opens and saves; Viewer = opens only).
 | Animated GIF of the deck | export | n/a | yes (`file.export` format `gif`, Export…, `lamina-cli`, MCP `export`) | One frame per slide from the slide renderer; size small/medium/large/extra large or 16–3840 px wide, 0.1–600 s per slide, loop forever or play once, slide range, hidden slides skipped; a 256-colour palette per frame (exact, or NeuQuant above 256 colours). Transitions and build animations are not animated | `crates/engine/src/gif_export.rs` tests (decoded frames, size, delay, loop, hidden slides, hostile params), MCP, CLI and export dialog tests |
 | MP4 / MOV video of the deck | export | n/a | no | Needs timeline render + H.264 encode | none |
 | Print | yes | n/a | yes (`file.print`, `file.printers`; Backstage ▸ Print) | Slides, handouts or notes pages to a chosen printer through the system queue (`lp` on Linux and macOS, XPS on Windows), with range, copies and two-sided; the PDF viewer is the fallback. No outline print, no OS print dialog | `crates/engine/tests/it/print.rs` (job building, ranges, copies, hostile params; the queue itself is not run in CI) |
+
+### Linked chart data
+
+CSV and TSV chart sources use `nodalia-csv` 1.0. Decode UTF-8, marked UTF-16 and likely
+Windows-1256 or Windows-1252 data. The scanner visits up to 4,000 rows and 1,024 fields
+per row. The visible table remains capped at 1,000 rows by 64 columns. A later label can
+move the left edge without losing empty cells. Spreadsheet file writing is unchanged.
 
 ## Pictures and media inside decks
 
@@ -119,6 +126,7 @@ the round trip even though Lámina doesn't model it.
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-28 | minor | Stream chart rows from delimited files through Foundation CSV 1.0. Keep UTF-16 and Windows labels. Scores unchanged. |
 | 2026-12-21 | minor | Media: Start Automatically, Play Across Slides and Rewind are read and written (0.18.1). Dimension score unchanged until files are opened in PowerPoint |
 | 2026-12-16 | minor | Equations (OMML) are read, drawn and written back, in shapes and table cells |
 | 2026-11-25 | minor | SVG pictures draw and insert; Print goes straight to the printer (0.4.0) |

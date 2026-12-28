@@ -112,14 +112,14 @@ fn read_workbook(bytes: &[u8], sheet: Option<&str>, range: Option<Range>) -> Res
 }
 
 fn read_delimited(bytes: &[u8], hint: &str, range: Option<Range>) -> Result<Table> {
-    let text = String::from_utf8_lossy(bytes);
-    let text = text.strip_prefix('\u{feff}').unwrap_or(&text);
-    let delim = if hint.to_ascii_lowercase().ends_with(".tsv") { b'\t' } else { nodalia_csv::sniff_delimiter(text, '"') };
-    let records = nodalia_csv::records(text, delim as char, '"', MAX_ROWS * 4, 1024);
+    let text = nodalia_csv::decode(bytes);
+    let delim = if hint.to_ascii_lowercase().ends_with(".tsv") { b'\t' } else { nodalia_csv::sniff_delimiter(&text, '"') };
+    let mut bounds = range;
     let mut cells = Vec::new();
-    for (r, rec) in records.iter().enumerate() {
-        for (c, field) in rec.iter().enumerate() {
-            let at = CellRef::new(r as u32, c as u32);
+    let mut row = 0;
+    nodalia_csv::visit_rows(&text, char::from(delim), '"', 1024, |fields| {
+        for (c, field) in fields.iter().enumerate() {
+            let at = CellRef::new(row, c as u32);
             if range.is_some_and(|rg| !rg.contains(at)) {
                 continue;
             }
@@ -127,10 +127,22 @@ fn read_delimited(bytes: &[u8], hint: &str, range: Option<Range>) -> Result<Tabl
             if t.is_empty() {
                 continue;
             }
-            cells.push((at, number(t).map_or_else(|| Cell::text(t), Cell::number)));
+            // A later row may shift the left edge towards A. Keep updating
+            // the full extent, but never allocate text for unreachable cells.
+            let span = bounds.get_or_insert(Range::new(at, at));
+            if range.is_none() {
+                span.first.col = span.first.col.min(at.col);
+                span.last.col = span.last.col.max(at.col);
+                span.last.row = row;
+            }
+            if row - span.first.row < MAX_ROWS as u32 && at.col - span.first.col < MAX_COLS as u32 {
+                cells.push((at, number(t).map_or_else(|| Cell::text(t), Cell::number)));
+            }
         }
-    }
-    Ok(grid(cells, range))
+        row += 1;
+        row < (MAX_ROWS * 4) as u32 && range.is_none_or(|r| row <= r.last.row)
+    });
+    Ok(grid(cells, bounds))
 }
 
 /// The cells as a rectangle (the range, or what the data spans), capped to what a chart reads.
@@ -363,6 +375,31 @@ mod tests {
         assert_eq!(series[0].name, "Sales");
         assert_eq!(series[0].values, [Some(10.0), Some(12.0), Some(9.0)]);
         assert_eq!(series[1].name, "Costs");
+    }
+
+    #[test]
+    fn chart_sources_decode_spreadsheet_exports_without_losing_labels() {
+        let data = "Ciudad\tVentas\r\nLeón\t12,5\r\nCádiz\t7,5\r\n";
+        let bytes: Vec<_> = "\u{feff}".encode_utf16().chain(data.encode_utf16()).flat_map(u16::to_le_bytes).collect();
+        let table = read_table(&bytes, "datos.TSV", &src()).expect("UTF-16 chart data");
+        let (labels, series) = shape(table, &src()).expect("chart");
+        assert_eq!(labels, ["León", "Cádiz"]);
+        assert_eq!(series[0].values, [Some(12.5), Some(7.5)]);
+        let table = read_table(b"Ciudad;Valor\nLe\xf3n;10\nC\xe1diz;20", "datos.csv", &src()).expect("Windows CSV");
+        let (labels, _) = shape(table, &src()).expect("labels");
+        assert_eq!(labels, ["León", "Cádiz"]);
+    }
+
+    #[test]
+    fn late_left_edge_and_a_distant_value_keep_the_original_chart_rectangle() {
+        let source = format!(",left,3,{}far\nfirst,second,4", ",".repeat(MAX_COLS));
+        let table = read_table(source.as_bytes(), "wide.csv", &src()).expect("table");
+        assert_eq!(table.len(), 2);
+        assert_eq!(table[0].len(), MAX_COLS);
+        assert_eq!(label(&table[0][0]), "");
+        assert_eq!(label(&table[0][1]), "left");
+        assert_eq!(label(&table[1][0]), "first");
+        assert_eq!(value(&table[1][2]), Some(4.0));
     }
 
     #[test]
