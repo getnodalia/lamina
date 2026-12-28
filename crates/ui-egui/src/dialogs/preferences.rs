@@ -195,6 +195,8 @@ fn general_pane(app: &mut SlideApp, ui: &mut egui::Ui, d: &mut Dialog, lang: cra
             ui.label(egui::RichText::new(crate::recent_thumbs::cache_size()).weak());
         });
     }
+    #[cfg(not(target_arch = "wasm32"))]
+    nodalia_cloud_ui::preferences(ui, "lamina", lang.code());
 }
 
 /// The unit the rulers and size fields show, snapping and guides, the grid, and the undo depth.
