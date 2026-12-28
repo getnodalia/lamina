@@ -9,7 +9,7 @@ description = "Lámina egui frontend (PowerPoint-style UI); swappable — nothin
 workspace = true
 
 [dependencies]
-nodalia-arco = { git = "https://github.com/getnodalia/nodalia-design", rev = "fc16246ffac003508b4afcb09c177f171c8f169b" }
+nodalia-arco = { git = "https://github.com/getnodalia/nodalia-design", rev = "48b31a2c56e357e1d02616ac48fe7f03220eba20", features = ["color-emoji"] }
 lamina-geom = { workspace = true }
 lamina-color = { workspace = true }
 lamina-model = { workspace = true }
