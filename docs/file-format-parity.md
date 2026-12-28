@@ -23,7 +23,7 @@ PowerPoint opens and saves; Viewer = opens only).
 | `.ppt` / `.pot` / `.pps` 97–2003 binary | Editor | no | no | Owner decision; import only would be enough | none |
 | `.odp` OpenDocument | Editor | no | no | | none |
 | `.thmx` Office theme | Viewer | theme only (Design › Browse for Themes…) | no | Browse for Themes takes a `.thmx`'s colours, fonts and effects; a `.pptx` or `.potx` brings its slide master and layouts as well, and slides move to the matching layouts (#807). A `.thmx`'s own master and layouts aren't read yet | `crates/pptx/src/lib.rs` (`import_theme_tests`), `crates/engine/src/cmd/design/browse_theme_tests.rs` |
-| `.lamina` native (zip + JSON) | n/a | yes (also `.slidecraft`) | yes | Foundation ZIP writes native archives. Native input still uses the external ZIP reader. Lossless for the Lámina model, forward compatible; optional table RTL direction survives two saves | `crates/format` tests |
+| `.lamina` native (zip + JSON) | n/a | yes (also `.slidecraft`) | yes | The native writer retains its 0.x ZIP pin to reproduce the original bytes. Native input still uses the external ZIP reader. Lossless for the Lámina model, forward compatible; optional table RTL direction survives two saves | `crates/format` tests |
 | PDF | export | no | yes | Slides, notes pages, handouts (1–9); real-text layer with embedded subsets, links, bookmarks. Slide artwork is a raster image at print resolution, not vector | `crates/pdf` tests |
 | Outline `.rtf` / `.txt` | export (RTF), import (outline) | `.txt` and `.rtf` outline; `.md` as Markdown (headings are slides, list items bullets) (open, drop, `slide.fromOutline`) | `.txt` and `.rtf` outline | — | format + engine tests |
 | PNG / JPEG slide images | export | n/a | yes (`file.export`, `lamina-cli render`) | Matches the editor's renderer. PNG `pHYs` and JPEG JFIF density are `scale` × 72 dpi (default scale 2 is 144 dpi), so Preview shows the slide's real size. PNG can leave the slide background out (`transparentBackground`, Export… “Transparent background”, `lamina-cli render --transparent`), so only the slide's content is opaque (#784) | render, engine, UI and CLI tests |
@@ -126,7 +126,7 @@ the round trip even though Lámina doesn't model it.
 
 | Date | Change | Summary |
 |---|---|---|
-| 2026-12-28 | minor | Use Foundation ZIP 1.0 for PPTX identification, input and output, native writes and workbook chart sources. Scores unchanged. |
+| 2026-12-28 | minor | Use Foundation ZIP 1.0 for PPTX identification, input, output and workbook chart sources. The native format retains its byte-for-byte contract. Scores unchanged. |
 | 2026-12-28 | minor | Stream chart rows from delimited files through Foundation CSV 1.0. Keep UTF-16 and Windows labels. Scores unchanged. |
 | 2026-12-21 | minor | Media: Start Automatically, Play Across Slides and Rewind are read and written (0.18.1). Dimension score unchanged until files are opened in PowerPoint |
 | 2026-12-16 | minor | Equations (OMML) are read, drawn and written back, in shapes and table cells |

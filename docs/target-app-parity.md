@@ -288,7 +288,7 @@ scored done (16 open issues).
 
 | Date | Change | Summary |
 |---|---|---|
-| 2026-12-28 | minor | Use Foundation ZIP 1.0 for PPTX identification, input and output, native writes and workbook chart sources. Scores unchanged. |
+| 2026-12-28 | minor | Use Foundation ZIP 1.0 for PPTX identification, input, output and workbook chart sources. The native format retains its byte-for-byte contract. Scores unchanged. |
 | 2026-12-28 | minor | Stream chart rows from delimited files through Foundation CSV 1.0. Keep UTF-16 and Windows labels. Scores unchanged. |
 | 2026-12-21 | trivial | Media: playback options no longer lost on a PPTX round trip (#74). Percentages unchanged |
 | 2026-11-02 | trivial | Reused slide content scales to the destination; picker thumbnails remain; parity estimates unchanged |

@@ -367,7 +367,7 @@ app's JSON control channel (`lamina --control PORT`).
 
 | Date | Change | Summary |
 |---|---|---|
-| 2026-12-28 | minor | Use Foundation ZIP 1.0 for PPTX identification, input and output, native writes and workbook chart sources. Scores unchanged. |
+| 2026-12-28 | minor | Use Foundation ZIP 1.0 for PPTX identification, input, output and workbook chart sources. The native format retains its byte-for-byte contract. Scores unchanged. |
 | 2026-12-28 | minor | Stream chart rows from delimited files through Foundation CSV 1.0. Keep UTF-16 and Windows labels. Scores unchanged. |
 | 2026-12-16 | minor | Progress log: equations drawn as mathematics and kept on save (0.9.0) |
 | 2026-11-25 | minor | Progress log and checklist: SVG pictures, charts from a spreadsheet, direct printing and six starter decks (0.4.0) |
