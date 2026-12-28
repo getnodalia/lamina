@@ -3746,22 +3746,22 @@ dependencies = [
 [[package]]
 name = "nodalia-opc"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=c0f04dc3b4295e6c2d9ea2061f44229ff6cbaff6#c0f04dc3b4295e6c2d9ea2061f44229ff6cbaff6"
+source = "git+https://github.com/getnodalia/foundation?rev=0fc9501bb5013ee464b1bf10b08f09457add55f5#0fc9501bb5013ee464b1bf10b08f09457add55f5"
 dependencies = [
  "log",
  "nodalia-xml",
- "nodalia-zip 0.1.0 (git+https://github.com/getnodalia/foundation?rev=c0f04dc3b4295e6c2d9ea2061f44229ff6cbaff6)",
+ "nodalia-zip 0.1.0 (git+https://github.com/getnodalia/foundation?rev=0fc9501bb5013ee464b1bf10b08f09457add55f5)",
  "thiserror 2.0.21",
 ]
 
 [[package]]
 name = "nodalia-opc"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=0fc9501bb5013ee464b1bf10b08f09457add55f5#0fc9501bb5013ee464b1bf10b08f09457add55f5"
+source = "git+https://github.com/getnodalia/foundation?rev=c0f04dc3b4295e6c2d9ea2061f44229ff6cbaff6#c0f04dc3b4295e6c2d9ea2061f44229ff6cbaff6"
 dependencies = [
  "log",
  "nodalia-xml",
- "nodalia-zip 0.1.0 (git+https://github.com/getnodalia/foundation?rev=0fc9501bb5013ee464b1bf10b08f09457add55f5)",
+ "nodalia-zip 0.1.0 (git+https://github.com/getnodalia/foundation?rev=c0f04dc3b4295e6c2d9ea2061f44229ff6cbaff6)",
  "thiserror 2.0.21",
 ]
 
@@ -3976,7 +3976,7 @@ dependencies = [
 [[package]]
 name = "nodalia-zip"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=c0f04dc3b4295e6c2d9ea2061f44229ff6cbaff6#c0f04dc3b4295e6c2d9ea2061f44229ff6cbaff6"
+source = "git+https://github.com/getnodalia/foundation?rev=0fc9501bb5013ee464b1bf10b08f09457add55f5#0fc9501bb5013ee464b1bf10b08f09457add55f5"
 dependencies = [
  "flate2",
  "thiserror 2.0.21",
@@ -3986,7 +3986,7 @@ dependencies = [
 [[package]]
 name = "nodalia-zip"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=0fc9501bb5013ee464b1bf10b08f09457add55f5#0fc9501bb5013ee464b1bf10b08f09457add55f5"
+source = "git+https://github.com/getnodalia/foundation?rev=c0f04dc3b4295e6c2d9ea2061f44229ff6cbaff6#c0f04dc3b4295e6c2d9ea2061f44229ff6cbaff6"
 dependencies = [
  "flate2",
  "thiserror 2.0.21",
