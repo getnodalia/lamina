@@ -254,6 +254,7 @@ pub fn font_definitions(extra: &[std::sync::Arc<lamina_fonts::FontFace>]) -> Fon
             *d = std::sync::Arc::new(data);
         }
     }
+    nodalia_arco::install!(egui, defs, UI);
     defs
 }
 
@@ -289,11 +290,13 @@ pub fn to_color32(c: lamina_color::Rgba) -> Color32 {
 mod tests {
 
     #[test]
-    fn the_interface_chains_lead_with_inter() {
+    fn arco_leads_the_interface_and_keeps_inter() {
         let defs = font_definitions(&[]);
         let first = |fam: FontFamily| defs.families.get(&fam).and_then(|c| c.first()).cloned();
-        assert_eq!(first(FontFamily::Proportional).as_deref(), Some("ndl-inter-400"));
-        assert_eq!(first(FontFamily::Name("bold".into())).as_deref(), Some("ndl-inter-600"));
+        assert_eq!(first(FontFamily::Proportional).as_deref(), Some("Nodalia-UI-Regular"));
+        assert_eq!(first(FontFamily::Name("bold".into())).as_deref(), Some("Nodalia-UI-Bold"));
+        assert_eq!(defs.families[&FontFamily::Proportional][1], "ndl-inter-400");
+        assert_eq!(defs.families[&FontFamily::Name("bold".into())][1], "ndl-inter-600");
         assert!(defs.font_data.contains_key("ndl-inter-400") && defs.font_data.contains_key("ndl-inter-600"));
     }
     use super::*;
