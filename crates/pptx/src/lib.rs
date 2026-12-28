@@ -51,7 +51,8 @@ pub fn sniff(bytes: &[u8]) -> bool {
     if !bytes.starts_with(b"PK") {
         return false;
     }
-    zip::ZipArchive::new(std::io::Cursor::new(bytes)).map(|z| z.index_for_name("[Content_Types].xml").is_some()).unwrap_or(false)
+    let limits = nodalia_zip::Limits { max_entries: opc::MAX_ENTRIES as u64, max_total_bytes: 0 };
+    nodalia_zip::Archive::open(bytes, limits).is_ok_and(|z| !z.has_duplicate_names() && z.declared_size("[Content_Types].xml").is_some())
 }
 
 /// Is this a password-protected presentation (an encrypted package inside a compound file)?

@@ -18,7 +18,7 @@ lamina-text = { workspace = true }
 lamina-geom = { workspace = true }
 lamina-color = { workspace = true }
 quick-xml = { workspace = true }
-zip = { workspace = true }
+nodalia-zip = { workspace = true }
 thiserror = { workspace = true }
 log = { workspace = true }
 
