@@ -3008,6 +3008,7 @@ dependencies = [
  "lamina-render",
  "lamina-text",
  "log",
+ "nodalia-atomic",
  "nodalia-base64",
  "nodalia-csv",
  "nodalia-print",
@@ -3180,6 +3181,7 @@ dependencies = [
  "log",
  "nodalia-app-icon",
  "nodalia-assistant",
+ "nodalia-atomic",
  "nodalia-caption",
  "nodalia-theme",
  "nodalia-typography",
@@ -3548,6 +3550,14 @@ dependencies = [
  "nodalia-theme",
  "serde_json",
  "ureq",
+]
+
+[[package]]
+name = "nodalia-atomic"
+version = "1.0.0"
+source = "git+https://github.com/getnodalia/foundation?rev=f4988fbaea19a2e9d1e0fe98a61f7aec0aa92b51#f4988fbaea19a2e9d1e0fe98a61f7aec0aa92b51"
+dependencies = [
+ "rustix 1.1.5",
 ]
 
 [[package]]

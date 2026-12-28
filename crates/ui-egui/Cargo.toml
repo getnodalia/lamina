@@ -9,6 +9,7 @@ description = "Lámina egui frontend (PowerPoint-style UI); swappable — nothin
 workspace = true
 
 [dependencies]
+nodalia-atomic.workspace = true
 lamina-geom = { workspace = true }
 lamina-color = { workspace = true }
 lamina-model = { workspace = true }
