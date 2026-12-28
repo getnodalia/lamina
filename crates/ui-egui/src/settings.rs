@@ -38,12 +38,13 @@ pub fn load(dir: &Path) -> (Option<UiState>, Option<Prefs>) {
     (read::<UiState>(&dir.join(UI_FILE)).map(UiState::sanitized), read::<Prefs>(&dir.join(PREFS_FILE)).map(Prefs::sanitized))
 }
 
-/// Write `bytes` to `path` through a temporary file beside it.
-fn write_atomic(path: &Path, bytes: &[u8]) -> std::io::Result<()> {
-    let tmp = path.with_extension("json.tmp");
-    std::fs::write(&tmp, bytes)?;
-    std::fs::rename(&tmp, path).inspect_err(|_| {
-        let _ = std::fs::remove_file(&tmp);
+/// Keep the current file until both serialization and the buffered flush succeed.
+fn write_settings(path: &Path, value: &impl serde::Serialize) -> std::io::Result<()> {
+    use std::io::{BufWriter, Write};
+    nodalia_atomic::WriteOptions::private().atomic_write_with(path, |stage| {
+        let mut output = BufWriter::new(stage);
+        serde_json::to_writer_pretty(&mut output, value).map_err(std::io::Error::other)?;
+        output.flush()
     })
 }
 
@@ -53,10 +54,9 @@ pub fn save(dir: &Path, ui: &UiState, prefs: &Prefs) {
         log::warn!("{}: {e}; settings not saved", dir.display());
         return;
     }
-    for (name, json) in [(UI_FILE, serde_json::to_vec_pretty(ui)), (PREFS_FILE, serde_json::to_vec_pretty(prefs))] {
-        let path = dir.join(name);
-        if let Err(e) = json.map_err(std::io::Error::other).and_then(|b| write_atomic(&path, &b)) {
-            log::warn!("{}: {e}", path.display());
+    for (name, result) in [(UI_FILE, write_settings(&dir.join(UI_FILE), ui)), (PREFS_FILE, write_settings(&dir.join(PREFS_FILE), prefs))] {
+        if let Err(e) = result {
+            log::warn!("{}: {e}", dir.join(name).display());
         }
     }
 }
@@ -121,6 +121,25 @@ mod tests {
         // A zero or negative zoom means "fit".
         std::fs::write(d.join(UI_FILE), r#"{"zoom": 0}"#).unwrap();
         assert_eq!(load(&d).0.unwrap().zoom, None);
+    }
+
+    #[test]
+    fn interrupted_settings_preserve_the_old_bytes_and_unrelated_files() {
+        let folder = dir("interrupted");
+        let path = folder.join(UI_FILE);
+        let previous_temp = folder.join("ui.json.tmp");
+        std::fs::write(&previous_temp, b"unrelated").unwrap();
+        let value = vec!["long".repeat(8192), "Unicode ★".to_string()];
+        write_settings(&path, &value).unwrap();
+        let expected = serde_json::to_vec_pretty(&value).unwrap();
+        assert_eq!(std::fs::read(&path).unwrap(), expected);
+        // JSON has no representation for a sequence as a map key.
+        let invalid = std::collections::BTreeMap::from([(vec![1, 2], true)]);
+        assert!(write_settings(&path, &invalid).is_err());
+        assert_eq!(std::fs::read(&path).unwrap(), expected);
+        assert_eq!(std::fs::read(previous_temp).unwrap(), b"unrelated");
+        assert_eq!(std::fs::read_dir(&folder).unwrap().count(), 2);
+        let _ = std::fs::remove_dir_all(folder);
     }
 
     #[test]

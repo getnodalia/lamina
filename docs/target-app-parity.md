@@ -1,6 +1,8 @@
 # Lámina vs Microsoft PowerPoint: parity assessment
 
-> **Last reviewed:** 2026-10-14 · **Last updated:** 2026-12-28 · **Change:** minor (stream the native manifest into Foundation ZIP. Previous update: Foundation ZIP for presentation packages. Previous update: Foundation CSV chart sources with UTF-16 and legacy encodings. Previous update: reused slide contents fit the destination size; thumbnails remain; parity estimates unchanged) · **Target:** Microsoft PowerPoint for Mac 16.113 (Microsoft 365)
+> **Last reviewed:** 2026-10-14 · **Last updated:** 2026-12-29 · **Change:** minor (file publication, scores unchanged).
+> Recovery copies, their descriptions and desktop settings use private Foundation writes. A leftover temporary file no longer shares a name with the next save.
+> Previous update (stream the native manifest into Foundation ZIP. Previous update: Foundation ZIP for presentation packages. Previous update: Foundation CSV chart sources with UTF-16 and legacy encodings. Previous update: reused slide contents fit the destination size; thumbnails remain; parity estimates unchanged) · **Target:** Microsoft PowerPoint for Mac 16.113 (Microsoft 365)
 
 The authoritative answer to "how close is Lámina to PowerPoint, and how much work is left?".
 [ROADMAP.md](../ROADMAP.md) summarizes it; [gaps.md](gaps.md) itemizes every shortfall;

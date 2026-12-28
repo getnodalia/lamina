@@ -84,22 +84,9 @@ fn owner_alive(dir: &Path, owner: u64) -> bool {
     matches!(f.try_lock(), Err(std::fs::TryLockError::WouldBlock))
 }
 
-/// Write `bytes` to `path` through a temporary file and a rename, so a crash never leaves it torn.
+/// Keep recovery data private, including when replacing an older copy.
 fn write_atomic(path: &Path, bytes: &[u8]) -> Result<()> {
-    use std::io::Write;
-    let tmp = path.with_extension(format!("{}.tmp", path.extension().and_then(|e| e.to_str()).unwrap_or("")));
-    let mut opts = std::fs::OpenOptions::new();
-    opts.write(true).create(true).truncate(true);
-    #[cfg(unix)]
-    {
-        use std::os::unix::fs::OpenOptionsExt;
-        opts.mode(0o600);
-    }
-    let mut file = opts.open(&tmp).map_err(|e| EngineError::Other(format!("{}: {e}", tmp.display())))?;
-    file.write_all(bytes).and_then(|()| file.sync_all()).and_then(|()| std::fs::rename(&tmp, path)).map_err(|e| {
-        let _ = std::fs::remove_file(&tmp);
-        EngineError::Other(format!("{}: {e}", path.display()))
-    })
+    nodalia_atomic::WriteOptions::private().atomic_write(path, bytes).map_err(|e| EngineError::Other(e.to_string()))
 }
 
 /// Presentations reopened per start; the rest stay on disk for the next one, so a folder
@@ -344,6 +331,26 @@ mod tests {
         let dir = std::env::temp_dir().join(format!("lamina-{name}-{}", std::process::id()));
         let _ = std::fs::remove_dir_all(&dir);
         dir
+    }
+
+    #[cfg(unix)]
+    #[test]
+    fn recovery_never_uses_an_existing_temporary_link() {
+        use std::os::unix::fs::{PermissionsExt, symlink};
+        let dir = temp("private-copy");
+        std::fs::create_dir_all(&dir).unwrap();
+        let (doc, meta) = files(&dir, 17);
+        let other = dir.join("other");
+        std::fs::write(&other, b"preserve").unwrap();
+        symlink(&other, dir.join("17.lamina.tmp")).unwrap();
+        write_atomic(&doc, b"recovered").unwrap();
+        assert_eq!(std::fs::read(&other).unwrap(), b"preserve");
+        assert_eq!(std::fs::read(&doc).unwrap(), b"recovered");
+        assert_eq!(std::fs::metadata(&doc).unwrap().permissions().mode() & 0o077, 0);
+        symlink(&other, &meta).unwrap();
+        assert!(write_atomic(&meta, b"metadata").is_err());
+        assert_eq!(std::fs::read(&other).unwrap(), b"preserve");
+        let _ = std::fs::remove_dir_all(dir);
     }
 
     #[test]

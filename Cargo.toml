@@ -11,6 +11,7 @@ rust-version = "1.95"
 repository = "https://github.com/getnodalia/lamina"
 
 [workspace.dependencies]
+nodalia-atomic = { git = "https://github.com/getnodalia/foundation", rev = "f4988fbaea19a2e9d1e0fe98a61f7aec0aa92b51", version = "=1.0.0" }
 nodalia-region = { git = "https://github.com/getnodalia/nodalia-design", rev = "52cb30424ba9668129deaf54a210c6ba4ea83802" }
 # OPC part-name primitives; relationship admission stays app-local.
 nodalia-zip = { git = "https://github.com/getnodalia/foundation", rev = "30da75716bad8c2dd1158f6d56dde28cb2c94724", version = "=1.0.0" }

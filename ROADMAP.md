@@ -154,6 +154,7 @@ app's JSON control channel (`lamina --control PORT`).
 
 | Date | What landed |
 |---|---|
+| 2026-12-29 | Recovery copies, their descriptions and desktop settings use private Foundation writes. A leftover temporary file no longer shares a name with the next save. |
 | 2026-12-28 | Unreleased: native decks use the same ZIP engine as PPTX. A separate exact-byte fixture covers adaptive compression. |
 | 2026-12-28 | Unreleased: PPTX uses the common ZIP index and writer. Oversized parts can be skipped before expansion while preserving the work limit. |
 | 2026-12-28 | Unreleased: spreadsheet charts read UTF-16 and legacy Windows CSV/TSV and retain only the visible grid. |
