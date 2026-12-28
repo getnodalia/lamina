@@ -1,8 +1,7 @@
-//! Byte-for-byte checks on the `.lamina` package. The files in `tests/golden` were written by
-//! the format code as it was before the package layer moved to `nodalia-lamina-format`
-//! (getnodalia/foundation (vendor/nodalia-libs)). A save of the same deck must give the same bytes, and a load must give
-//! the same presentation and the same damage report.
-//! `LAMINA_BLESS_GOLDEN=1` rewrites them. Only do that for a deliberate format change.
+//! Original packages stay readable, including their damage reports. The
+//! adaptive encoder has a separate exact-byte reference. Both encodings must
+//! have identical ordered parts and produce the same presentation.
+//! Use LAMINA_BLESS_GOLDEN=1 only for deliberate format changes.
 
 use std::path::PathBuf;
 use std::sync::Arc;
@@ -92,7 +91,26 @@ fn check(name: &str, actual: &[u8]) {
 #[test]
 fn a_save_writes_the_golden_package_bytes() {
     let bytes = save_as(&deck(), GENERATOR).unwrap_or_else(|e| panic!("save: {e}"));
-    check("deck.lamina", &bytes);
+    let old = std::fs::read(golden("deck.lamina")).unwrap_or_else(|e| panic!("{e}"));
+    assert!(bytes.len() < old.len());
+    assert_eq!(ordered_parts(&old), ordered_parts(&bytes));
+    check("deck.loaded.json", loaded_json(&bytes, true).as_bytes());
+    check("deck-adaptive.lamina", &bytes);
+}
+
+/// Independent reader, including CRC validation of every part.
+fn ordered_parts(bytes: &[u8]) -> Vec<(String, zip::CompressionMethod, Vec<u8>)> {
+    use std::io::{Cursor, Read};
+
+    let mut archive = zip::ZipArchive::new(Cursor::new(bytes)).unwrap_or_else(|e| panic!("{e}"));
+    let mut parts = Vec::new();
+    for index in 0..archive.len() {
+        let mut file = archive.by_index(index).unwrap_or_else(|e| panic!("{e}"));
+        let mut data = Vec::new();
+        file.read_to_end(&mut data).unwrap_or_else(|e| panic!("{e}"));
+        parts.push((file.name().expect("valid zip entry name").into_owned(), file.compression(), data));
+    }
+    parts
 }
 
 #[test]
