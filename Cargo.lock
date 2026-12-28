@@ -3751,22 +3751,22 @@ dependencies = [
 [[package]]
 name = "nodalia-opc"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=335b91b9b4f85f763528b878ca91111f6780a5cf#335b91b9b4f85f763528b878ca91111f6780a5cf"
+source = "git+https://github.com/getnodalia/foundation?rev=0fc9501bb5013ee464b1bf10b08f09457add55f5#0fc9501bb5013ee464b1bf10b08f09457add55f5"
 dependencies = [
  "log",
  "nodalia-xml",
- "nodalia-zip 0.1.0 (git+https://github.com/getnodalia/foundation?rev=335b91b9b4f85f763528b878ca91111f6780a5cf)",
+ "nodalia-zip 0.1.0 (git+https://github.com/getnodalia/foundation?rev=0fc9501bb5013ee464b1bf10b08f09457add55f5)",
  "thiserror 2.0.21",
 ]
 
 [[package]]
 name = "nodalia-opc"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=0fc9501bb5013ee464b1bf10b08f09457add55f5#0fc9501bb5013ee464b1bf10b08f09457add55f5"
+source = "git+https://github.com/getnodalia/foundation?rev=335b91b9b4f85f763528b878ca91111f6780a5cf#335b91b9b4f85f763528b878ca91111f6780a5cf"
 dependencies = [
  "log",
  "nodalia-xml",
- "nodalia-zip 0.1.0 (git+https://github.com/getnodalia/foundation?rev=0fc9501bb5013ee464b1bf10b08f09457add55f5)",
+ "nodalia-zip 0.1.0 (git+https://github.com/getnodalia/foundation?rev=335b91b9b4f85f763528b878ca91111f6780a5cf)",
  "thiserror 2.0.21",
 ]
 
@@ -3981,10 +3981,9 @@ dependencies = [
 [[package]]
 name = "nodalia-zip"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=335b91b9b4f85f763528b878ca91111f6780a5cf#335b91b9b4f85f763528b878ca91111f6780a5cf"
+source = "git+https://github.com/getnodalia/foundation?rev=0fc9501bb5013ee464b1bf10b08f09457add55f5#0fc9501bb5013ee464b1bf10b08f09457add55f5"
 dependencies = [
  "flate2",
- "nodalia-inflate",
  "thiserror 2.0.21",
  "zip",
 ]
@@ -3992,9 +3991,10 @@ dependencies = [
 [[package]]
 name = "nodalia-zip"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=0fc9501bb5013ee464b1bf10b08f09457add55f5#0fc9501bb5013ee464b1bf10b08f09457add55f5"
+source = "git+https://github.com/getnodalia/foundation?rev=335b91b9b4f85f763528b878ca91111f6780a5cf#335b91b9b4f85f763528b878ca91111f6780a5cf"
 dependencies = [
  "flate2",
+ "nodalia-inflate",
  "thiserror 2.0.21",
  "zip",
 ]
