@@ -2,7 +2,9 @@
 
 **Stage: alpha** · next: beta, ~20 points and ~120–210 h away
 
-> **Last reviewed:** 2026-11-04 · **Last updated:** 2026-12-28 · **Change:** minor (stream the native manifest into Foundation ZIP. Previous update: Foundation ZIP for presentation packages. Previous update: Foundation CSV chart sources with UTF-16 and legacy encodings. Previous update: a slide the show advances to again plays its animations again, #2090; slide-list entries with missing relationships are reported as lost slides and open as repaired copies; the Opus decoder and the Ogg, MP4 and Matroska demuxers come from nodalia-libs; parity scores unchanged) · **Target:** Microsoft PowerPoint for Mac 16.113 (Microsoft 365)
+> **Last reviewed:** 2026-11-04 · **Last updated:** 2026-12-29 · **Change:** minor (presentation XML reader, scores unchanged).
+> The Foundation reader accepts UTF-8 and UTF-16 parts and bounds XML depth, attributes, element count and source size.
+> Previous update (stream the native manifest into Foundation ZIP. Previous update: Foundation ZIP for presentation packages. Previous update: Foundation CSV chart sources with UTF-16 and legacy encodings. Previous update: a slide the show advances to again plays its animations again, #2090; slide-list entries with missing relationships are reported as lost slides and open as repaired copies; the Opus decoder and the Ogg, MP4 and Matroska demuxers come from nodalia-libs; parity scores unchanged) · **Target:** Microsoft PowerPoint for Mac 16.113 (Microsoft 365)
 > **Last reviewed:** 2026-11-02 · **Last updated:** 2026-11-03 · **Change:** trivial (progress log: web `?host=parent` bridge opens and saves through a same-origin framing page; scores unchanged) · **Target:** Microsoft PowerPoint for Mac 16.113 (Microsoft 365)
 
 > **Last reviewed:** 2026-11-02 · **Last updated:** 2026-11-03 · **Change:** trivial (community PR wave 10: PPTX and native saves keep table cell centred anchoring, text overflow, compatible line spacing, normalised character height, Thai distributed alignment, RTL table direction, alternate run language and reflection transforms; imported effects placed by parent time-node delays; Reuse Slides fits the destination size and brings custom table styles; deleted slides leave custom shows; merged shapes drop their animations; Compress Pictures measures grouped pictures at displayed size; parity scores unchanged) · **Target:** Microsoft PowerPoint for Mac 16.113 (Microsoft 365)
@@ -154,6 +156,7 @@ app's JSON control channel (`lamina --control PORT`).
 
 | Date | What landed |
 |---|---|
+| 2026-12-29 | M2 · PPTX parts build the slide XML tree directly from Foundation events. Truncated parts retain completed text, including CDATA. |
 | 2026-12-29 | Recovery copies, their descriptions and desktop settings use private Foundation writes. A leftover temporary file no longer shares a name with the next save. |
 | 2026-12-28 | Unreleased: native decks use the same ZIP engine as PPTX. A separate exact-byte fixture covers adaptive compression. |
 | 2026-12-28 | Unreleased: PPTX uses the common ZIP index and writer. Oversized parts can be skipped before expansion while preserving the work limit. |
