@@ -18,10 +18,8 @@ pub(super) fn open(app: &mut SlideApp, ui: &mut Ui) -> bool {
     let lang = app.ui.language.unwrap_or_else(crate::i18n::Language::system).code();
     nodalia_cloud_ui::copies::open_document(ui, "lamina", lang, "pptx", |name, data, remote| {
         read_copy(app, name, data)?;
-        if let Some(remote) = remote {
-            if let Some(doc) = app.session.active() {
-                app.cloud_saves.bind(doc.uid, remote);
-            }
+        if let (Some(remote), Some(doc)) = (remote, app.session.active()) {
+            app.cloud_saves.bind(doc.uid, remote);
         }
         Ok(())
     })
