@@ -37,6 +37,7 @@ nodalia-typography = { workspace = true }
 sys-locale = "0.3"
 nodalia-update = { workspace = true }
 # The AI assistant, shared by the office apps (not in the browser build: it needs a keychain and threads).
+nodalia-cloud-ui = { workspace = true }
 nodalia-assistant = { workspace = true }
 
 # Linux only, where winit reports no system theme: the desktop portal's light/dark answer (see
