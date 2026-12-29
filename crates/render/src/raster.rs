@@ -56,7 +56,7 @@ impl Image {
     /// [`dpi_for_scale`]`(scale)`. Without the chunk, Preview treats the pixels as 72 dpi and a
     /// Retina (2×) export opens at twice the slide's size.
     pub fn to_png_at(&self, dpi: f64) -> Vec<u8> {
-        images::stamp_png_dpi(&self.to_png(), dpi)
+        images::stamp_png_dpi(self.to_png(), dpi)
     }
 
     pub fn to_jpeg(&self, quality: u8) -> Vec<u8> {

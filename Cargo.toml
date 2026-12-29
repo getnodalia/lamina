@@ -13,11 +13,12 @@ repository = "https://github.com/getnodalia/lamina"
 [workspace.dependencies]
 nodalia-atomic = { git = "https://github.com/getnodalia/foundation", rev = "f4988fbaea19a2e9d1e0fe98a61f7aec0aa92b51", version = "=1.0.0" }
 nodalia-region = { git = "https://github.com/getnodalia/nodalia-design", rev = "52cb30424ba9668129deaf54a210c6ba4ea83802" }
+nodalia-raster = { git = "https://github.com/getnodalia/foundation", rev = "9f09da8ffa49fe9b8b11adc97184da47ce8a70ec", version = "=1.0.0" }
 # OPC part-name primitives; relationship admission stays app-local.
-nodalia-zip = { git = "https://github.com/getnodalia/foundation", rev = "71fe2d7daf538712e1c54a8497d052e7ec724158", version = "=1.0.0" }
-nodalia-opc = { git = "https://github.com/getnodalia/foundation", rev = "f1a6e14e8490d12a4a16a23c5ef51a24f7a95c00", version = "0.1.0" }
+nodalia-zip = { git = "https://github.com/getnodalia/foundation", rev = "9f09da8ffa49fe9b8b11adc97184da47ce8a70ec", version = "=1.0.0" }
+nodalia-opc = { git = "https://github.com/getnodalia/foundation", rev = "60be0b998cea0fb5a1d4d995ddc63d0c608dd8a9", version = "0.1.0" }
 # Compound File Binary directory reads (password-protected deck detection).
-nodalia-cfb = { git = "https://github.com/getnodalia/foundation", rev = "f1a6e14e8490d12a4a16a23c5ef51a24f7a95c00", version = "0.1.0" }
+nodalia-cfb = { git = "https://github.com/getnodalia/foundation", rev = "60be0b998cea0fb5a1d4d995ddc63d0c608dd8a9", version = "0.1.0" }
 # XML writer primitives; parser admission and OOXML policy stay app-local.
 nodalia-xml = { git = "https://github.com/getnodalia/foundation", rev = "98a42a44e8260daa522c950fb3f2a79a62761b12", version = "=1.0.0" }
 # DrawingML colours, themes and text (nodalia-libs#778, #792): the model Lámina reads and writes.
@@ -64,8 +65,8 @@ nodalia-math = { git = "https://github.com/getnodalia/foundation", rev = "7d9470
 nodalia-base64 = { git = "https://github.com/getnodalia/foundation", rev = "7b47de9b20ae5e3fbd68cf1120fbf906c6847a29", version = "=1.0.0" }
 # nodalia-media, nodalia-audio and nodalia-video share types and stay on one rev.
 # The .lamina package layer (identity, manifest, member names, bounded reads); crates/format maps the presentation onto it.
-nodalia-lamina-format = { git = "https://github.com/getnodalia/foundation", rev = "d13b177802d793ef2d927137548d14d076202e57", version = "=0.1.0" }
-nodalia-rtf = { git = "https://github.com/getnodalia/foundation", rev = "beeefdf926a26fe5d1ccae38694aea95e37f5733", version = "=0.1.0" }
+nodalia-lamina-format = { git = "https://github.com/getnodalia/foundation", rev = "bc7a9b5dafc2ae24c2348e9969164714599d7f78", version = "=0.1.0" }
+nodalia-rtf = { git = "https://github.com/getnodalia/foundation", rev = "368fa95dd82d436f036948ca298747a0ba0dac71", version = "=0.1.0" }
 nodalia-media = { git = "https://github.com/getnodalia/foundation", rev = "46d6d9970a609c064cb7f632477d4cf68c7e4eb0", version = "=0.1.0", default-features = false }
 nodalia-audio = { git = "https://github.com/getnodalia/foundation", rev = "46d6d9970a609c064cb7f632477d4cf68c7e4eb0", version = "=0.1.0", default-features = false, features = ["opus-decode"] }
 # H.264, HEVC, VP9 and AV1 decoders.
@@ -75,10 +76,10 @@ nodalia-metafile = { git = "https://github.com/getnodalia/foundation", rev = "46
 # SVG pictures: the bounded parser and renderer (usvg and resvg at the one version the apps share),
 # spreadsheets and delimited text for charts that take their numbers from a sheet, and the system
 # print queue. They stay on one revision, which carries all four.
-nodalia-svg = { git = "https://github.com/getnodalia/foundation", rev = "b44ecb8c681ba0db4167dbebd62e847c939e02fb", features = ["tree-render"] }
-nodalia-xlsx = { git = "https://github.com/getnodalia/foundation", rev = "b44ecb8c681ba0db4167dbebd62e847c939e02fb" }
+nodalia-svg = { git = "https://github.com/getnodalia/foundation", rev = "0a80a4511b75055f4b6cf7cd32d52ee40062b864", features = ["tree-render"] }
+nodalia-xlsx = { git = "https://github.com/getnodalia/foundation", rev = "0a80a4511b75055f4b6cf7cd32d52ee40062b864" }
 nodalia-sheet = { git = "https://github.com/getnodalia/foundation", rev = "3cbe9b82e56bfdf2605c394d001b6ed7066cd088", version = "=1.0.0" }
-nodalia-csv = { git = "https://github.com/getnodalia/foundation", rev = "71fe2d7daf538712e1c54a8497d052e7ec724158", version = "=1.0.0", default-features = false }
+nodalia-csv = { git = "https://github.com/getnodalia/foundation", rev = "9f09da8ffa49fe9b8b11adc97184da47ce8a70ec", version = "=1.0.0", default-features = false }
 nodalia-print = { git = "https://github.com/getnodalia/foundation", rev = "91ab24c9fe626e44641f8ba42b2557728b114446" }
 nodalia-pdf = { git = "https://github.com/getnodalia/foundation", rev = "46d6d9970a609c064cb7f632477d4cf68c7e4eb0", version = "=0.1.0", default-features = false, features = ["write", "write-simple-text"] }
 # In-app updates from this app's GitHub releases, with the update windows for egui.

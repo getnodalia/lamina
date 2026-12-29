@@ -2,7 +2,7 @@
 
 **Stage: alpha** · next: beta, ~20 points and ~120–210 h away
 
-> **Last reviewed:** 2026-11-04 · **Last updated:** 2026-12-29 · **Change:** minor (SVGZ pictures and package compression, scores unchanged).
+> **Last reviewed:** 2026-11-04 · **Last updated:** 2026-12-29 · **Change:** minor (PNG export and picture density, scores unchanged).
 > Foundation handles gzip members with one shared limit. Each picture lookup now reuses the decoded bytes.
 > Previous update (presentation XML reader).
 > The Foundation reader accepts UTF-8 and UTF-16 parts and bounds XML depth, attributes, element count and source size.
@@ -158,6 +158,7 @@ app's JSON control channel (`lamina --control PORT`).
 
 | Date | What landed |
 |---|---|
+| 2026-12-29 | M2 · Use the encoder buffer for PNG resolution. Read both JPEG axes even when a comment precedes JFIF. |
 | 2026-12-29 | M2 · Native decks, PPTX and workbook sources share Foundation's cross-block ZIP encoder. SVGZ picture lookup decodes once per size query or draw. |
 | 2026-12-29 | M2 · PPTX parts build the slide XML tree directly from Foundation events. Truncated parts retain completed text, including CDATA. |
 | 2026-12-29 | Recovery copies, their descriptions and desktop settings use private Foundation writes. A leftover temporary file no longer shares a name with the next save. |
@@ -375,6 +376,7 @@ app's JSON control channel (`lamina --control PORT`).
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-29 | minor | Read PNG and JFIF density with Foundation. Keep both axes and avoid duplicate PNG tags even after 80 text chunks. |
 | 2026-12-29 | minor | Keep both earlier deck fixtures. Compare seven ordered parts and the loaded presentation with the 5,563-byte reference. Test SVGZ padding, CRCs and the 1 MiB boundary. |
 | 2026-12-28 | minor | Read and write native packages with Foundation ZIP 1.0. Preserve original package inputs and compare all parts with an independent reader. Scores unchanged. |
 | 2026-12-28 | minor | Use Foundation ZIP 1.0 for PPTX identification, input, output and workbook chart sources. The native format retains its byte-for-byte contract. Scores unchanged. |

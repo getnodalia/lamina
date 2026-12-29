@@ -1,6 +1,6 @@
 # Where Lámina falls short of PowerPoint
 
-> **Last reviewed:** 2026-10-30 · **Last updated:** 2026-12-29 · **Change:** minor (SVGZ pictures and package compression, scores unchanged).
+> **Last reviewed:** 2026-10-30 · **Last updated:** 2026-12-29 · **Change:** minor (PNG export and picture density, scores unchanged).
 > Foundation handles gzip members with one shared limit. Each picture lookup now reuses the decoded bytes.
 > Previous update (presentation XML reader).
 > The Foundation reader accepts UTF-8 and UTF-16 parts and bounds XML depth, attributes, element count and source size.
@@ -66,6 +66,8 @@ revision history.
 ## File formats
 
 Detail in [file-format-parity.md](file-format-parity.md).
+
+The PNG and JPEG header tests use generated files. They do not compare placement against PowerPoint on external decks.
 
 ### PPTX corpus is only decks we author
 - **Evidence:** every PPTX test (`crates/pptx/tests`) uses decks built in this repo; the
@@ -372,6 +374,7 @@ Detail in [localization-parity.md](localization-parity.md).
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-29 | minor | Read PNG and JFIF density with Foundation. Keep both axes and avoid duplicate PNG tags even after 80 text chunks. |
 | 2026-12-29 | minor | Check multi-member SVGZ pictures, padding, CRC failures and the 1 MiB boundary. SVG picture score stays D. |
 | 2026-12-29 | minor | Check XML part limits, mixed text, namespaces and both UTF-16 byte orders with Foundation. No change in parity scores. |
 | 2026-12-22 | minor | Pens: pressure on macOS and Linux, every point of a stroke, the eraser end, the dot of a tap, pressure in the slide show's pen |
