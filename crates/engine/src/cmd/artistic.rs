@@ -5,8 +5,8 @@
 //! both are saved (`a14:imgLayer`). The effects approximate PowerPoint's look.
 
 use image::{GrayImage, Rgba, RgbaImage};
-use lamina_model::style::Artistic;
 use lamina_model::ShapeKind;
+use lamina_model::style::Artistic;
 use serde_json::{Value, json};
 
 use super::{CommandSpec, NO_ID_SPACE, bad, cmd, has_selection, str_param, targets};
