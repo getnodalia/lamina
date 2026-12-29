@@ -1,4 +1,4 @@
-//! A small, bounded XML DOM over quick-xml for reading parts, plus an escaping string builder for
+//! A small, bounded XML DOM over Foundation events for reading parts, plus an escaping string builder for
 //! writing them.
 //!
 //! Reading is lenient about namespaces: elements and attributes are matched by local name, which is
@@ -6,7 +6,7 @@
 
 use std::fmt::Write as _;
 
-use quick_xml::events::Event;
+use nodalia_xml::{Event, Limits, Options, to_utf8};
 
 use crate::PptxError;
 
@@ -213,144 +213,59 @@ impl Doc {
 
 /// Parse XML bytes into a DOM. Bounded depth and node count; entity references are resolved.
 pub fn parse(bytes: &[u8]) -> Result<Doc, PptxError> {
-    // Skip a UTF-8 BOM; UTF-16 parts (rare) are decoded first.
-    let owned;
-    let bytes = if bytes.starts_with(&[0xFF, 0xFE]) || bytes.starts_with(&[0xFE, 0xFF]) {
-        owned = decode_utf16(bytes);
-        owned.as_bytes()
-    } else {
-        bytes.strip_prefix(&[0xEF, 0xBB, 0xBF]).unwrap_or(bytes)
-    };
-    let mut reader = quick_xml::Reader::from_reader(bytes);
-    {
-        let c = reader.config_mut();
-        c.trim_text(false);
-        c.check_end_names = false;
-        c.allow_unmatched_ends = true;
-        c.expand_empty_elements = false;
+    parse_part(bytes, Limits { max_depth: MAX_DEPTH, max_elements: MAX_NODES, ..Limits::DEFAULT })
+}
+
+fn parse_part(bytes: &[u8], limits: Limits) -> Result<Doc, PptxError> {
+    // Events enforce depth and attribute limits. Check source size before conversion
+    // and count elements here so text fragments do not consume the element budget.
+    if bytes.len() > limits.max_input {
+        return Err(PptxError::Xml("document too large".into()));
     }
-    let mut stack: Vec<El> = vec![];
-    let mut root: Option<El> = None;
-    let mut nodes = 0usize;
-    let mut buf = Vec::new();
+    let utf8 = to_utf8(bytes);
+    let mut reader = Options::default().with_limits(limits).events(&utf8);
+    let mut stack: Vec<El> = Vec::new();
+    let mut remaining = limits.max_elements;
     loop {
-        let ev = reader.read_event_into(&mut buf).map_err(|e| PptxError::Xml(format!("{e}")))?;
-        match ev {
-            Event::Start(b) | Event::Empty(b) if root.is_some() => {
-                // Content after the root element: ignore.
-                let _ = b;
+        match reader.next().map_err(|e| PptxError::Xml(e.to_string()))? {
+            Some(Event::Start { name, attrs }) => {
+                remaining = remaining.checked_sub(1).ok_or_else(|| PptxError::Xml("document too large".into()))?;
+                stack.push(El { name, attrs, children: Vec::new() });
             }
-            Event::Start(b) => {
-                nodes += 1;
-                if nodes > MAX_NODES || stack.len() >= MAX_DEPTH {
-                    return Err(PptxError::Xml("document too large or too deeply nested".into()));
-                }
-                stack.push(start_el(&b, &reader));
-            }
-            Event::Empty(b) => {
-                nodes += 1;
-                if nodes > MAX_NODES {
-                    return Err(PptxError::Xml("document too large".into()));
-                }
-                let el = start_el(&b, &reader);
-                match stack.last_mut() {
-                    Some(p) => p.children.push(Node::El(el)),
-                    None => root = Some(el),
+            Some(Event::Text(text) | Event::CData(text)) => {
+                if let Some(parent) = stack.last_mut() {
+                    push_text(parent, text);
                 }
             }
-            Event::End(_) => {
+            Some(Event::End { .. }) => {
                 if let Some(el) = stack.pop() {
                     match stack.last_mut() {
-                        Some(p) => p.children.push(Node::El(el)),
-                        None => root = Some(el),
+                        Some(parent) => parent.children.push(Node::El(el)),
+                        None => return Ok(Doc { root: el }),
                     }
                 }
             }
-            Event::Text(t) => {
-                if let Some(p) = stack.last_mut() {
-                    let s = t.decode().map(|c| c.into_owned()).unwrap_or_default();
-                    push_text(p, &line_ends(s));
-                }
-            }
-            Event::CData(t) => {
-                if let Some(p) = stack.last_mut() {
-                    let s = String::from_utf8_lossy(&t).into_owned();
-                    push_text(p, &line_ends(s));
-                }
-            }
-            Event::GeneralRef(r) => {
-                if let Some(p) = stack.last_mut() {
-                    let s = if r.is_char_ref() {
-                        r.resolve_char_ref().ok().flatten().map(String::from).unwrap_or_default()
-                    } else {
-                        match r.decode().map(|c| c.into_owned()).unwrap_or_default().as_str() {
-                            "amp" => "&".into(),
-                            "lt" => "<".into(),
-                            "gt" => ">".into(),
-                            "quot" => "\"".into(),
-                            "apos" => "'".into(),
-                            _ => String::new(),
-                        }
-                    };
-                    push_text(p, &s);
-                }
-            }
-            Event::Eof => break,
-            _ => {}
-        }
-        buf.clear();
-    }
-    // Unclosed elements (truncated document): fold them up so partial content is still usable.
-    while let Some(el) = stack.pop() {
-        match stack.last_mut() {
-            Some(p) => p.children.push(Node::El(el)),
-            None => root = Some(el),
+            Some(Event::Comment(_) | Event::Pi { .. }) => {}
+            None => break,
         }
     }
-    let root = root.ok_or_else(|| PptxError::Xml("no root element".into()))?;
+    // Preserve partial slides when the part ends before all elements close.
+    let mut root = stack.pop().ok_or_else(|| PptxError::Xml("no root element".into()))?;
+    while let Some(mut parent) = stack.pop() {
+        parent.children.push(Node::El(root));
+        root = parent;
+    }
     Ok(Doc { root })
 }
 
-/// XML 1.0 §2.11: a literal CR LF or lone CR in the document reads as LF. A `&#13;` reference is
-/// not literal and reaches `push_text` through `GeneralRef`, so it stays a CR.
-fn line_ends(s: String) -> String {
-    if s.contains('\r') { s.replace("\r\n", "\n").replace('\r', "\n") } else { s }
-}
-
-fn push_text(p: &mut El, s: &str) {
-    if s.is_empty() {
+fn push_text(p: &mut El, text: String) {
+    if text.is_empty() {
         return;
     }
     if let Some(Node::Text(t)) = p.children.last_mut() {
-        t.push_str(s);
+        t.push_str(&text);
     } else {
-        p.children.push(Node::Text(s.to_string()));
-    }
-}
-
-fn start_el(b: &quick_xml::events::BytesStart, reader: &quick_xml::Reader<&[u8]>) -> El {
-    let name = String::from_utf8_lossy(b.name().as_ref()).into_owned();
-    let mut attrs = vec![];
-    for a in b.attributes().with_checks(false).flatten() {
-        let k = String::from_utf8_lossy(a.key.as_ref()).into_owned();
-        let v = a
-            .decoded_and_normalized_value(quick_xml::XmlVersion::Implicit1_0, reader.decoder())
-            .map(|c| c.into_owned())
-            .unwrap_or_else(|_| String::from_utf8_lossy(&a.value).into_owned());
-        attrs.push((k, v));
-    }
-    El { name, attrs, children: vec![] }
-}
-
-fn decode_utf16(bytes: &[u8]) -> String {
-    let le = bytes.starts_with(&[0xFF, 0xFE]);
-    let units: Vec<u16> =
-        bytes.get(2..).unwrap_or(&[]).as_chunks::<2>().0.iter().map(|c| if le { u16::from_le_bytes(*c) } else { u16::from_be_bytes(*c) }).collect();
-    let s = String::from_utf16_lossy(&units);
-    // Drop the encoding declaration so quick-xml reads it as UTF-8.
-    match s.strip_prefix("<?xml").and_then(|r| r.find("?>").map(|i| i + 7)) {
-        Some(end) => s.get(end..).unwrap_or("").to_string(),
-        None => s,
+        p.children.push(Node::Text(text));
     }
 }
 
@@ -497,6 +412,37 @@ mod tests {
         assert!(parse(b"").is_err());
         let deep = "<a>".repeat(MAX_DEPTH + 10);
         assert!(parse(deep.as_bytes()).is_err());
+    }
+
+    #[test]
+    fn utf16_parts_preserve_namespaces_whitespace_and_character_references() {
+        let xml = "<?xml version='1.0' encoding='UTF-16'?><p:s xmlns:p='urn:s'><a:t xml:space='preserve'>  ñ😀&#13;<![CDATA[&]]>\r\n</a:t></p:s>";
+        for little in [true, false] {
+            let bytes: Vec<_> = xml.encode_utf16().flat_map(|u| if little { u.to_le_bytes() } else { u.to_be_bytes() }).collect();
+            let bom = if little { [0xff, 0xfe] } else { [0xfe, 0xff] };
+            let marked = [bom.as_slice(), &bytes].concat();
+            for part in [&bytes, &marked] {
+                let d = parse(part).unwrap();
+                assert_eq!(d.ns_decls(), [("xmlns:p".into(), "urn:s".into())]);
+                let t = d.root.child("t").unwrap();
+                assert_eq!(t.attr("xml:space"), Some("preserve"));
+                assert_eq!(t.children, [Node::Text("  ñ😀\r&\n".into())]);
+            }
+        }
+    }
+
+    #[test]
+    fn part_limits_cover_empty_elements_and_truncated_content() {
+        let limits = Limits { max_input: 64, max_depth: 2, max_elements: 2, max_attrs: 1, ..Limits::DEFAULT };
+        let input = b"<s><t>before<![CDATA[+]]><!--skip--><?p i?>after";
+        let d = parse_part(input, limits).unwrap();
+        assert_eq!(d.root.child("t").unwrap().children, [Node::Text("before+after".into())]);
+        assert!(parse_part(b"<s><t/></s>", limits).is_ok());
+        assert!(parse_part(b"<s><t/><t/></s>", limits).is_err());
+        assert!(parse_part(b"<s><t><br/></t></s>", Limits { max_elements: 3, ..limits }).is_err());
+        assert!(parse_part(b"<s a='1' b='2'/>", limits).is_err());
+        assert!(parse_part(b"<s/>", Limits { max_input: 3, ..limits }).is_err());
+        assert_eq!(parse(b"<s/> <other/>").unwrap().root.name, "s");
     }
 
     #[test]

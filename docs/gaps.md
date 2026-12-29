@@ -1,6 +1,8 @@
 # Where Lámina falls short of PowerPoint
 
-> **Last reviewed:** 2026-10-30 · **Last updated:** 2026-11-04 · **Change:** trivial (workflow-breaking regression fixed: Ctrl+C/X/V use the system clipboard again; #1414 to re-test on Windows; previous: trivial, run alternate language and reflection transforms survive saves; reused slide contents scale to the destination, picker thumbnails remain a gap; previous: trivial (locked No Fill and no-outline click-through regression coverage added; No Fill hit-testing follows resolved fill instead of the presence of a style (#1621); scores unchanged)) · **Target:** Microsoft PowerPoint for Mac 16.113 (Microsoft 365)
+> **Last reviewed:** 2026-10-30 · **Last updated:** 2026-12-29 · **Change:** minor (presentation XML reader, scores unchanged).
+> The Foundation reader accepts UTF-8 and UTF-16 parts and bounds XML depth, attributes, element count and source size.
+> Previous update (workflow-breaking regression fixed: Ctrl+C/X/V use the system clipboard again; #1414 to re-test on Windows; previous: trivial, run alternate language and reflection transforms survive saves; reused slide contents scale to the destination, picker thumbnails remain a gap; previous: trivial (locked No Fill and no-outline click-through regression coverage added; No Fill hit-testing follows resolved fill instead of the presence of a style (#1621); scores unchanged)) · **Target:** Microsoft PowerPoint for Mac 16.113 (Microsoft 365)
 
 Every known shortfall, one entry each, ranked by how much it stops someone who presents with
 PowerPoint from switching. This is the work list: pick from the top. Numbers are summarized in
@@ -17,7 +19,7 @@ revision history.
 
 | # | Gap | Category | Beta | Hours | Doc |
 |---|---|---|:-:|---|---|
-| 1 | PPTX corpus is only decks we author (no PowerPoint reference renders) | File format | B | 20–35 | [file-format-parity.md](file-format-parity.md) |
+| 1 | PPTX corpus is only decks we author (UTF-16 and truncated XML parts tested, no PowerPoint reference renders) | File format | B | 20–35 | [file-format-parity.md](file-format-parity.md) |
 | 2 | Crashes on common paths (#40, #59) | Stability | B | 6–12 | this file |
 | 3 | No localization: English only | Localization | B (infra + 5 languages) | 55–90 | [localization-parity.md](localization-parity.md) |
 | 4 | Printing has no OS print dialog or preview; no outline print | Feature | | 3–5 | [file-format-parity.md](file-format-parity.md) |
@@ -366,6 +368,7 @@ Detail in [localization-parity.md](localization-parity.md).
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-29 | minor | Check XML part limits, mixed text, namespaces and both UTF-16 byte orders with Foundation. No change in parity scores. |
 | 2026-12-22 | minor | Pens: pressure on macOS and Linux, every point of a stroke, the eraser end, the dot of a tap, pressure in the slide show's pen |
 | 2026-12-21 | minor | Closed: media playback options lost on a PPTX save (#74). Start Automatically, Play Across Slides and Rewind now round-trip like the others (0.18.1) |
 | 2026-12-16 | minor | Equations: drawn as mathematics, kept on save, inserted from linear text; the entry now lists what is left (in-place editing, line breaks, web font) |

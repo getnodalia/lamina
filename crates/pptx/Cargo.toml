@@ -17,12 +17,13 @@ lamina-model = { workspace = true }
 lamina-text = { workspace = true }
 lamina-geom = { workspace = true }
 lamina-color = { workspace = true }
-quick-xml = { workspace = true }
 nodalia-zip = { workspace = true }
 thiserror = { workspace = true }
 log = { workspace = true }
 
 [dev-dependencies]
+# Independent parser for checking exported comment parts.
+quick-xml = { workspace = true }
 lamina-engine = { workspace = true }
 serde_json = { workspace = true }
 lamina-color = { workspace = true }
