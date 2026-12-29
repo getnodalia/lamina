@@ -1,6 +1,6 @@
 # File-format parity with PowerPoint
 
-> **Last reviewed:** 2026-11-02 · **Last updated:** 2026-12-29 · **Change:** minor (PNG export and picture density, scores unchanged).
+> **Last reviewed:** 2026-11-02 · **Last updated:** 2026-12-29 · **Change:** minor (streaming PNG export, scores unchanged).
 > Foundation handles gzip members with one shared limit. Each picture lookup now reuses the decoded bytes.
 > Previous update (presentation XML reader).
 > The Foundation reader accepts UTF-8 and UTF-16 parts and bounds XML depth, attributes, element count and source size.
@@ -30,7 +30,7 @@ PowerPoint opens and saves; Viewer = opens only).
 | `.lamina` native (zip + JSON) | n/a | yes (also `.slidecraft`) | yes | Foundation ZIP reads native decks and writes the manifest incrementally. The adaptive fixture is 5,730 bytes versus 6,338 with the previous encoder. Both decode to identical parts. Lossless for the Lámina model, forward compatible; optional table RTL direction survives two saves | `crates/format` tests |
 | PDF | export | no | yes | Slides, notes pages, handouts (1–9); real-text layer with embedded subsets, links, bookmarks. Slide artwork is a raster image at print resolution, not vector | `crates/pdf` tests |
 | Outline `.rtf` / `.txt` | export (RTF), import (outline) | `.txt` and `.rtf` outline; `.md` as Markdown (headings are slides, list items bullets) (open, drop, `slide.fromOutline`) | `.txt` and `.rtf` outline | — | format + engine tests |
-| PNG / JPEG slide images | export | n/a | yes (`file.export`, `lamina-cli render`) | Matches the editor's renderer. The encoder buffer receives at most one PNG density tag. PNG `pHYs` and JPEG JFIF density are `scale` × 72 dpi (default scale 2 is 144 dpi), so Preview shows the slide's real size. PNG can leave the slide background out (`transparentBackground`, Export… “Transparent background”, `lamina-cli render --transparent`), so only the slide's content is opaque (#784) | render, engine, UI and CLI tests |
+| PNG / JPEG slide images | export | n/a | yes (`file.export`, `lamina-cli render`) | Matches the editor's renderer. The encoder buffer receives at most one PNG density tag. PNG `pHYs` and JPEG JFIF density are `scale` × 72 dpi (default scale 2 is 144 dpi), so Preview shows the slide's real size. PNG can leave the slide background out (`transparentBackground`, Export… “Transparent background”, `lamina-cli render --transparent`), so only the slide's content is opaque (#784) | render, engine, UI and CLI tests Slide PNG export converts one row at a time with Foundation. Tests compare decoded alpha and colour at 144 dpi and reject incomplete surfaces. |
 | TIFF / BMP / GIF slide images | export | n/a | no | Easy (the `image` crate writes them) | none |
 | Animated GIF of the deck | export | n/a | yes (`file.export` format `gif`, Export…, `lamina-cli`, MCP `export`) | One frame per slide from the slide renderer; size small/medium/large/extra large or 16–3840 px wide, 0.1–600 s per slide, loop forever or play once, slide range, hidden slides skipped; a 256-colour palette per frame (exact, or NeuQuant above 256 colours). Transitions and build animations are not animated | `crates/engine/src/gif_export.rs` tests (decoded frames, size, delay, loop, hidden slides, hostile params), MCP, CLI and export dialog tests |
 | MP4 / MOV video of the deck | export | n/a | no | Needs timeline render + H.264 encode | none |
@@ -130,6 +130,7 @@ the round trip even though Lámina doesn't model it.
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-29 | minor | Slide PNG export converts one row at a time with Foundation. Tests compare decoded alpha and colour at 144 dpi and reject incomplete surfaces. |
 | 2026-12-29 | minor | Read PNG and JFIF density with Foundation. Keep both axes and avoid duplicate PNG tags even after 80 text chunks. |
 | 2026-12-29 | minor | Keep both earlier deck fixtures. Compare seven ordered parts and the loaded presentation with the 5,563-byte reference. Test SVGZ padding, CRCs and the 1 MiB boundary. |
 | 2026-12-29 | minor | Check XML part limits, mixed text, namespaces and both UTF-16 byte orders with Foundation. No change in parity scores. |
