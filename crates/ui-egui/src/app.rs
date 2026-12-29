@@ -51,6 +51,8 @@ impl SlideApp {
             last_outline: serde_json::json!("tx1"),
             table_pen: serde_json::json!({"width": 1.0}),
             session,
+            #[cfg(not(target_arch = "wasm32"))]
+            cloud_saves: Default::default(),
             services,
             ui: UiState::default(),
             textures: textures::Textures::default(),
@@ -332,6 +334,8 @@ impl SlideApp {
         #[cfg(not(target_arch = "wasm32"))]
         self.poll_assistant(&ctx);
         self.sync_backstage();
+        #[cfg(not(target_arch = "wasm32"))]
+        crate::backstage::cloud::tick(self, &ctx);
         self.keyboard(&ctx);
         self.sync_backstage();
         self.sync_decorations(&ctx);

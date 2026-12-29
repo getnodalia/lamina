@@ -219,6 +219,8 @@ struct InputTarget {
 }
 
 pub struct SlideApp {
+    #[cfg(not(target_arch = "wasm32"))]
+    pub(crate) cloud_saves: nodalia_cloud_ui::copies::Saves,
     /// Shape Fill's last colour (a command colour parameter): the button applies it again. Accent 1 until one is picked.
     pub last_fill: serde_json::Value,
     /// Shape Outline's last colour, likewise. Text 1 until one is picked.

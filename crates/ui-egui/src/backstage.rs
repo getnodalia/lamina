@@ -12,7 +12,7 @@
 //! reads like Celdas's and Letra's.
 
 #[cfg(not(target_arch = "wasm32"))]
-mod cloud;
+pub(crate) mod cloud;
 
 use egui::{Align2, Color32, CornerRadius, Key, Rect, RichText, Sense, Stroke, StrokeKind, Ui, pos2, vec2};
 use serde_json::{Value, json};
