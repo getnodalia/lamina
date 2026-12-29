@@ -132,8 +132,8 @@ fn decode_at(bytes: &[u8], side: u32) -> Option<image::RgbaImage> {
     if crate::metafile::is_metafile(bytes) {
         return crate::metafile::rasterize(bytes, side);
     }
-    if crate::svgpic::is_svg(bytes) {
-        return crate::svgpic::rasterize(bytes, side);
+    if let Some(svg) = crate::svgpic::svg_bytes(bytes) {
+        return crate::svgpic::rasterize(&svg, side);
     }
     decode_raster(bytes, MAX_RGBA)
 }
@@ -189,8 +189,8 @@ pub fn natural_size(bytes: &[u8]) -> Option<(f64, f64)> {
     if crate::metafile::is_metafile(bytes) {
         return None;
     }
-    if crate::svgpic::is_svg(bytes) {
-        return crate::svgpic::natural_size(bytes);
+    if let Some(svg) = crate::svgpic::svg_bytes(bytes) {
+        return crate::svgpic::natural_size(&svg);
     }
     let (w, h) = image::ImageReader::new(std::io::Cursor::new(bytes)).with_guessed_format().ok()?.into_dimensions().ok()?;
     if w == 0 || h == 0 {
