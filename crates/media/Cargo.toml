@@ -9,13 +9,16 @@ description = "Lámina media: probing, audio decoding (MP3, AAC/M4A, WAV, AIFF, 
 workspace = true
 
 [dependencies]
+nodalia-raster = { workspace = true }
 # Containers (MP4/MOV, Matroska/WebM, Ogg), the Opus decoder and the video decoders, shared with the other Craft apps.
 nodalia-media = { workspace = true, features = ["isobmff", "matroska", "ogg"] }
 nodalia-audio = { workspace = true }
 nodalia-video = { workspace = true }
 thiserror = { workspace = true }
 log = { workspace = true }
-image = { workspace = true }
 # Audio decoding for the formats we have no decoder of our own for (MPL-2.0, used unmodified,
 # as in FilmCraft).
 symphonia = { version = "0.5.5", default-features = false, features = ["aac", "adpcm", "alac", "flac", "mp1", "mp2", "mp3", "pcm", "vorbis", "wav", "aiff", "caf", "ogg", "mkv", "isomp4"] }
+
+[dev-dependencies]
+image = { workspace = true }

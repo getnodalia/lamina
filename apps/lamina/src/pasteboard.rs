@@ -24,10 +24,7 @@ pub fn image_png() -> Option<Vec<u8>> {
     let img = cb.get_image().ok()?;
     let width = u32::try_from(img.width).ok()?;
     let height = u32::try_from(img.height).ok()?;
-    let rgba = image::RgbaImage::from_raw(width, height, img.bytes.into_owned())?;
-    let mut out = Vec::new();
-    rgba.write_to(&mut std::io::Cursor::new(&mut out), image::ImageFormat::Png).ok()?;
-    Some(out)
+    nodalia_raster::encode::rgba8(width, height, img.bytes.as_ref(), nodalia_raster::encode::Color::Untagged).ok()
 }
 
 #[cfg(test)]

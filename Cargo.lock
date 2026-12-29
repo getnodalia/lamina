@@ -2955,6 +2955,7 @@ dependencies = [
  "nodalia-assistant",
  "nodalia-global-menu",
  "nodalia-open",
+ "nodalia-raster",
  "nodalia-region",
  "rfd",
  "serde_json",
@@ -3012,6 +3013,7 @@ dependencies = [
  "nodalia-base64",
  "nodalia-csv",
  "nodalia-print",
+ "nodalia-raster",
  "nodalia-sheet",
  "nodalia-xlsx",
  "serde",
@@ -3070,6 +3072,7 @@ dependencies = [
  "log",
  "nodalia-audio",
  "nodalia-media",
+ "nodalia-raster",
  "nodalia-video",
  "symphonia",
  "thiserror 2.0.21",
@@ -3832,7 +3835,7 @@ dependencies = [
 [[package]]
 name = "nodalia-raster"
 version = "1.0.0"
-source = "git+https://github.com/getnodalia/foundation?rev=83bee0628092e499c8a262cfd37320ba5d55ef10#83bee0628092e499c8a262cfd37320ba5d55ef10"
+source = "git+https://github.com/getnodalia/foundation?rev=e08dd86bfc9b3812287e600e4200386fbbf35790#e08dd86bfc9b3812287e600e4200386fbbf35790"
 dependencies = [
  "nodalia-inflate",
  "nodalia-zlib",
