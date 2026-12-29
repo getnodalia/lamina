@@ -14,6 +14,9 @@ use crate::PptxError;
 pub const MAX_DEPTH: usize = 256;
 /// Maximum number of elements in one part.
 pub const MAX_NODES: usize = 4_000_000;
+/// A compatibility branch can declare thousands of namespaces on a single element.
+/// Keep a per-tag bound in addition to Foundation's part-wide attribute limit.
+const MAX_PART_ATTRS_PER_TAG: usize = 4096;
 
 #[derive(Clone, Debug, Default, PartialEq)]
 pub struct El {
@@ -213,7 +216,7 @@ impl Doc {
 
 /// Parse XML bytes into a DOM. Bounded depth and node count; entity references are resolved.
 pub fn parse(bytes: &[u8]) -> Result<Doc, PptxError> {
-    parse_part(bytes, Limits { max_depth: MAX_DEPTH, max_elements: MAX_NODES, ..Limits::DEFAULT })
+    parse_part(bytes, Limits { max_depth: MAX_DEPTH, max_elements: MAX_NODES, max_attrs: MAX_PART_ATTRS_PER_TAG, ..Limits::DEFAULT })
 }
 
 fn parse_part(bytes: &[u8], limits: Limits) -> Result<Doc, PptxError> {
@@ -443,6 +446,14 @@ mod tests {
         assert!(parse_part(b"<s a='1' b='2'/>", limits).is_err());
         assert!(parse_part(b"<s/>", Limits { max_input: 3, ..limits }).is_err());
         assert_eq!(parse(b"<s/> <other/>").unwrap().root.name, "s");
+    }
+
+    #[test]
+    fn compatibility_branch_accepts_many_namespace_declarations_but_stays_bounded() {
+        let decls: String = (0..MAX_PART_ATTRS_PER_TAG).map(|i| format!(" xmlns:p{i}='urn:{i}'")).collect();
+        let d = parse(format!("<mc:Fallback{decls}/>").as_bytes()).unwrap();
+        assert_eq!(d.root.attrs.len(), MAX_PART_ATTRS_PER_TAG);
+        assert!(parse(format!("<mc:Fallback{decls} xmlns='urn:d'/>").as_bytes()).is_err());
     }
 
     #[test]
