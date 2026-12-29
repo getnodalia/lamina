@@ -9,6 +9,7 @@ description = "Lámina engine: sessions, undo history, selection, the command re
 workspace = true
 
 [dependencies]
+nodalia-raster = { workspace = true }
 nodalia-atomic.workspace = true
 nodalia-base64 = { workspace = true }
 lamina-geom = { workspace = true }

@@ -57,6 +57,31 @@ fn decode(data: &[u8], format: image::ImageFormat) -> Option<image::DynamicImage
     reader.decode().ok()
 }
 
+/// Preserve the source channel count and sample precision after resizing.
+/// Float images retain the existing conversion policy.
+fn picture_png(img: &image::DynamicImage) -> Option<Vec<u8>> {
+    use image::DynamicImage as I;
+    use nodalia_raster::encode::{Color, Layout, samples8, samples16};
+    let (w, h) = (img.width(), img.height());
+    let color = Color::Untagged;
+    match img {
+        I::ImageLuma8(p) => samples8(w, h, Layout::Gray, p.as_raw(), color),
+        I::ImageLumaA8(p) => samples8(w, h, Layout::GrayAlpha, p.as_raw(), color),
+        I::ImageRgb8(p) => samples8(w, h, Layout::Rgb, p.as_raw(), color),
+        I::ImageRgba8(p) => samples8(w, h, Layout::Rgba, p.as_raw(), color),
+        I::ImageLuma16(p) => samples16(w, h, Layout::Gray, p.as_raw(), color),
+        I::ImageLumaA16(p) => samples16(w, h, Layout::GrayAlpha, p.as_raw(), color),
+        I::ImageRgb16(p) => samples16(w, h, Layout::Rgb, p.as_raw(), color),
+        I::ImageRgba16(p) => samples16(w, h, Layout::Rgba, p.as_raw(), color),
+        _ => {
+            let mut out = std::io::Cursor::new(Vec::new());
+            img.write_to(&mut out, image::ImageFormat::Png).ok()?;
+            return Some(out.into_inner());
+        }
+    }
+    .ok()
+}
+
 /// Compress `data` for a picture shown `w_pt` × `h_pt` with `crop`, at `ppi`. `None` when the
 /// format isn't a raster we re-encode (SVG, EMF, GIF…) or nothing would get smaller.
 fn pack(data: &[u8], crop: [f64; 4], w_pt: f64, h_pt: f64, ppi: f64, delete_cropped: bool) -> Option<Packed> {
@@ -98,17 +123,15 @@ fn pack(data: &[u8], crop: [f64; 4], w_pt: f64, h_pt: f64, ppi: f64, delete_crop
     if !resized && !cut {
         return None;
     }
-    let alpha = img.color().has_alpha() && img.to_rgba8().pixels().any(|p| p.0[3] < 255);
-    let mut out = std::io::Cursor::new(Vec::new());
-    let content_type = if format == F::Jpeg && !alpha {
-        let rgb = img.to_rgb8();
+    // Only the JPEG path flattens to RGB. PNG needs no alpha scan or RGBA copy.
+    let (bytes, content_type) = if format == F::Jpeg && !img.color().has_alpha() {
+        let rgb = img.into_rgb8();
+        let mut out = Vec::new();
         image::codecs::jpeg::JpegEncoder::new_with_quality(&mut out, 85).encode_image(&rgb).ok()?;
-        "image/jpeg"
+        (out, "image/jpeg")
     } else {
-        img.write_to(&mut out, F::Png).ok()?;
-        "image/png"
+        (picture_png(&img)?, "image/png")
     };
-    let bytes = out.into_inner();
     // Never make a picture bigger just to resample it; deleting a crop is worth it regardless.
     if bytes.len() >= data.len() && !cut {
         return None;
@@ -235,6 +258,27 @@ mod tests {
         let mut out = std::io::Cursor::new(Vec::new());
         image::DynamicImage::ImageRgb8(img).write_to(&mut out, image::ImageFormat::Png).unwrap();
         out.into_inner()
+    }
+
+    #[test]
+    fn png_recompression_preserves_channels_depth_and_transparent_samples() {
+        use image::{DynamicImage as I, ImageBuffer, Luma, LumaA, Rgb, Rgba};
+        let samples = [
+            I::ImageLuma8(ImageBuffer::from_pixel(5, 3, Luma([137]))),
+            I::ImageLumaA8(ImageBuffer::from_pixel(5, 3, LumaA([44, 0]))),
+            I::ImageRgb8(ImageBuffer::from_pixel(5, 3, Rgb([33, 99, 199]))),
+            I::ImageRgba8(ImageBuffer::from_pixel(5, 3, Rgba([22, 111, 66, 0]))),
+            I::ImageLuma16(ImageBuffer::from_pixel(5, 3, Luma([4242]))),
+            I::ImageLumaA16(ImageBuffer::from_pixel(5, 3, LumaA([2033, 123]))),
+            I::ImageRgb16(ImageBuffer::from_pixel(5, 3, Rgb([1, 2000, 65534]))),
+            I::ImageRgba16(ImageBuffer::from_fn(5, 3, |x, y| Rgba([x as u16, y as u16, 0xabcd, (x * y * 6000) as u16]))),
+        ];
+        for img in samples {
+            let encoded = picture_png(&img).unwrap();
+            let decoded = image::load_from_memory(&encoded).unwrap();
+            assert_eq!(decoded.color(), img.color());
+            assert_eq!(decoded.as_bytes(), img.as_bytes());
+        }
     }
 
     #[test]

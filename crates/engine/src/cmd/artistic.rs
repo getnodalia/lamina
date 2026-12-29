@@ -6,7 +6,7 @@
 
 use image::{GrayImage, Rgba, RgbaImage};
 use lamina_model::style::Artistic;
-use lamina_model::{MediaId, ShapeId, ShapeKind};
+use lamina_model::ShapeKind;
 use serde_json::{Value, json};
 
 use super::{CommandSpec, NO_ID_SPACE, bad, cmd, has_selection, str_param, targets};
@@ -131,12 +131,9 @@ pub fn apply(effect: &str, img: &RgbaImage) -> Option<RgbaImage> {
 fn process(effect: &str, data: &[u8]) -> Result<Vec<u8>> {
     let img = image::load_from_memory(data).map_err(|_| bad("picture.artisticEffect", "this picture's format can't be processed"))?;
     let img = if img.width().max(img.height()) > MAX_SIDE { img.thumbnail(MAX_SIDE, MAX_SIDE) } else { img };
-    let out = apply(effect, &img.to_rgba8()).ok_or_else(|| bad("picture.artisticEffect", "unknown effect"))?;
-    let mut png = Vec::new();
-    image::DynamicImage::ImageRgba8(out)
-        .write_to(&mut std::io::Cursor::new(&mut png), image::ImageFormat::Png)
-        .map_err(|_| bad("picture.artisticEffect", "the processed picture couldn't be stored"))?;
-    Ok(png)
+    let out = apply(effect, &img.into_rgba8()).ok_or_else(|| bad("picture.artisticEffect", "unknown effect"))?;
+    nodalia_raster::encode::rgba8(out.width(), out.height(), out.as_raw(), nodalia_raster::encode::Color::Untagged)
+        .map_err(|_| bad("picture.artisticEffect", "the processed picture couldn't be stored"))
 }
 
 fn artistic_effect(s: &mut Session, p: &Value) -> Result<Value> {
@@ -147,37 +144,32 @@ fn artistic_effect(s: &mut Session, p: &Value) -> Result<Value> {
     };
     let ids = targets(s, p)?;
     let st = s.doc()?;
-    // (shape, original picture, its bytes and name)
-    let mut work: Vec<(ShapeId, MediaId, Option<(Vec<u8>, String)>)> = Vec::new();
+    // Borrow original media until the edit starts. Only the new PNGs need to be retained.
+    let mut results = Vec::new();
     for id in ids {
         let Some(ShapeKind::Picture { fill }) = st.shape(id).map(|sh| &sh.kind) else { continue };
         let original = fill.artistic.as_ref().map_or(fill.media, |a| a.original);
-        let item = st.doc.media(original).map(|m| (m.data.to_vec(), m.name.clone()));
-        work.push((id, original, item));
-    }
-    if work.is_empty() {
-        return Err(bad("picture.artisticEffect", "select a picture"));
-    }
-    let mut results: Vec<(ShapeId, MediaId, Option<(String, Vec<u8>)>)> = Vec::new();
-    for (id, original, item) in work {
-        let processed = match (&effect, item) {
-            (None, _) => None,
-            (Some(e), Some((data, name))) => {
-                Some((format!("{}-{}.png", name.rsplit_once('.').map_or(name.as_str(), |x| x.0), e), process(e, &data)?))
-            }
-            (Some(_), None) => return Err(bad("picture.artisticEffect", "the picture's data is missing")),
+        let processed = if let Some(e) = &effect {
+            let item = st.doc.media(original).ok_or_else(|| bad("picture.artisticEffect", "the picture's data is missing"))?;
+            let stem = item.name.rsplit_once('.').map_or(item.name.as_str(), |(name, _)| name);
+            Some((format!("{stem}-{e}.png"), process(e, &item.data)?))
+        } else {
+            None
         };
         results.push((id, original, processed));
     }
+    if results.is_empty() {
+        return Err(bad("picture.artisticEffect", "select a picture"));
+    }
     let effect2 = effect.clone();
     s.edit(move |doc, sel| {
-        let mut set: Vec<(ShapeId, MediaId, Option<MediaId>)> = Vec::new();
-        for (id, original, processed) in &results {
+        let mut set = Vec::with_capacity(results.len());
+        for (id, original, processed) in results {
             let m = match processed {
-                Some((name, png)) => Some(doc.add_media(name, "image/png", png.clone()).ok_or_else(|| bad("picture.artisticEffect", NO_ID_SPACE))?),
+                Some((name, png)) => Some(doc.add_media(&name, "image/png", png).ok_or_else(|| bad("picture.artisticEffect", NO_ID_SPACE))?),
                 None => None,
             };
-            set.push((*id, *original, m));
+            set.push((id, original, m));
         }
         let list = crate::shapes_mut(doc, sel).ok_or_else(|| bad("picture.artisticEffect", "no slide"))?;
         for (id, original, m) in set {
@@ -200,4 +192,21 @@ fn artistic_effect(s: &mut Session, p: &Value) -> Result<Value> {
         Ok(())
     })?;
     Ok(json!({"effect": effect}))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn processed_png_preserves_effect_pixels_and_alpha() {
+        let src = RgbaImage::from_fn(11, 3, |x, y| Rgba([(23 * x) as u8, 84, 150, (127 * y) as u8]));
+        let mut input = std::io::Cursor::new(Vec::new());
+        src.write_to(&mut input, image::ImageFormat::Png).unwrap();
+        for &(effect, _) in EFFECTS {
+            let png = process(effect, input.get_ref()).unwrap();
+            assert_eq!(image::load_from_memory(&png).unwrap().to_rgba8(), apply(effect, &src).unwrap(), "{effect}");
+        }
+        assert!(process("unknown", input.get_ref()).is_err());
+    }
 }
