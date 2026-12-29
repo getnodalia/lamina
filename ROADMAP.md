@@ -375,7 +375,7 @@ app's JSON control channel (`lamina --control PORT`).
 
 | Date | Change | Summary |
 |---|---|---|
-| 2026-12-29 | minor | Check multi-member SVGZ pictures, padding, CRC failures and the 1 MiB boundary. SVG picture score stays D. |
+| 2026-12-29 | minor | Keep both earlier deck fixtures. Compare seven ordered parts and the loaded presentation with the 5,563-byte reference. Test SVGZ padding, CRCs and the 1 MiB boundary. |
 | 2026-12-28 | minor | Read and write native packages with Foundation ZIP 1.0. Preserve original package inputs and compare all parts with an independent reader. Scores unchanged. |
 | 2026-12-28 | minor | Use Foundation ZIP 1.0 for PPTX identification, input, output and workbook chart sources. The native format retains its byte-for-byte contract. Scores unchanged. |
 | 2026-12-28 | minor | Stream chart rows from delimited files through Foundation CSV 1.0. Keep UTF-16 and Windows labels. Scores unchanged. |

@@ -1,5 +1,5 @@
 //! Original packages stay readable, including their damage reports. The
-//! adaptive encoder has a separate exact-byte reference. Both encodings must
+//! current encoder has a separate exact-byte reference. All three encodings must
 //! have identical ordered parts and produce the same presentation.
 //! Use LAMINA_BLESS_GOLDEN=1 only for deliberate format changes.
 
@@ -92,10 +92,15 @@ fn check(name: &str, actual: &[u8]) {
 fn a_save_writes_the_golden_package_bytes() {
     let bytes = save_as(&deck(), GENERATOR).unwrap_or_else(|e| panic!("save: {e}"));
     let old = std::fs::read(golden("deck.lamina")).unwrap_or_else(|e| panic!("{e}"));
-    assert!(bytes.len() < old.len());
-    assert_eq!(ordered_parts(&old), ordered_parts(&bytes));
-    check("deck.loaded.json", loaded_json(&bytes, true).as_bytes());
-    check("deck-adaptive.lamina", &bytes);
+    let adaptive = std::fs::read(golden("deck-adaptive.lamina")).unwrap_or_else(|e| panic!("{e}"));
+    assert!(bytes.len() < adaptive.len() && adaptive.len() < old.len());
+    let expected = ordered_parts(&old);
+    assert_eq!(expected, ordered_parts(&adaptive));
+    assert_eq!(expected, ordered_parts(&bytes));
+    let loaded = loaded_json(&bytes, true);
+    assert_eq!(loaded_json(&adaptive, true), loaded);
+    check("deck.loaded.json", loaded.as_bytes());
+    check("deck-window.lamina", &bytes);
 }
 
 /// Independent reader, including CRC validation of every part.
