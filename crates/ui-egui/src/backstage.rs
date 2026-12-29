@@ -11,6 +11,9 @@
 //! Drawn with the File view the Nodalia office apps share (`nodalia_theme::office`), so Lámina's
 //! reads like Celdas's and Letra's.
 
+#[cfg(not(target_arch = "wasm32"))]
+mod cloud;
+
 use egui::{Align2, Color32, CornerRadius, Key, Rect, RichText, Sense, Stroke, StrokeKind, Ui, pos2, vec2};
 use serde_json::{Value, json};
 
@@ -434,9 +437,20 @@ pub fn show(app: &mut SlideApp, ui: &mut Ui) {
             match bs.page {
                 Page::Home => home(app, ui, &mut bs, &mut out),
                 Page::New => new_page(app, ui, &mut bs),
-                Page::Open => open_page(app, ui, &mut bs),
+                Page::Open => {
+                    #[cfg(not(target_arch = "wasm32"))]
+                    if cloud::open(app, ui) {
+                        out.close = true;
+                        return;
+                    }
+                    open_page(app, ui, &mut bs);
+                }
                 Page::Info => info(app, ui, &mut bs),
-                Page::SaveAs => save_as(app, ui, &mut bs, &mut out),
+                Page::SaveAs => {
+                    #[cfg(not(target_arch = "wasm32"))]
+                    cloud::save(app, ui);
+                    save_as(app, ui, &mut bs, &mut out);
+                }
                 Page::Print => print(app, ui, &mut bs),
                 Page::Export => export(app, ui, &mut bs),
                 Page::About => about(app, ui),
@@ -465,7 +479,7 @@ pub fn show(app: &mut SlideApp, ui: &mut Ui) {
         bs.go(page);
     }
     // A command run from a page may have closed the view itself (a new presentation); keep that.
-    if out.close && has_doc {
+    if out.close && (has_doc || app.session.active().is_some()) {
         app.backstage = None;
     } else if app.backstage.is_none() {
         app.backstage = Some(bs);
