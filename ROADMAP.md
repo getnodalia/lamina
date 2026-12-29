@@ -2,7 +2,7 @@
 
 **Stage: alpha** · next: beta, ~20 points and ~120–210 h away
 
-> **Last reviewed:** 2026-11-04 · **Last updated:** 2026-12-29 · **Change:** minor (PNG export and picture density, scores unchanged).
+> **Last reviewed:** 2026-11-04 · **Last updated:** 2026-12-29 · **Change:** minor (streaming PNG export, scores unchanged).
 > Foundation handles gzip members with one shared limit. Each picture lookup now reuses the decoded bytes.
 > Previous update (presentation XML reader).
 > The Foundation reader accepts UTF-8 and UTF-16 parts and bounds XML depth, attributes, element count and source size.
@@ -158,6 +158,7 @@ app's JSON control channel (`lamina --control PORT`).
 
 | Date | What landed |
 |---|---|
+| 2026-12-29 | M2 · Slide PNG export converts one row at a time with Foundation. Tests compare decoded alpha and colour at 144 dpi and reject incomplete surfaces. |
 | 2026-12-29 | M2 · Use the encoder buffer for PNG resolution. Read both JPEG axes even when a comment precedes JFIF. |
 | 2026-12-29 | M2 · Native decks, PPTX and workbook sources share Foundation's cross-block ZIP encoder. SVGZ picture lookup decodes once per size query or draw. |
 | 2026-12-29 | M2 · PPTX parts build the slide XML tree directly from Foundation events. Truncated parts retain completed text, including CDATA. |

@@ -578,6 +578,22 @@ fn placeholder_prompts_only_in_edit_view() {
 }
 
 #[test]
+fn png_converts_premultiplied_rows_without_padding_incomplete_images() {
+    let mut img =
+        Image { width: 3, height: 2, pixels: vec![0, 0, 0, 0, 31, 32, 63, 64, 21, 34, 55, 255, 0, 1, 1, 1, 80, 18, 42, 128, 12, 13, 14, 15] };
+    let png = img.to_png_at(144.0);
+    assert_eq!(image_dpi(&png), Some((144.0, 144.0)));
+    let decoded = image::load_from_memory(&png).unwrap().to_rgba8();
+    assert_eq!(decoded.dimensions(), (3, 2));
+    assert_eq!(decoded.into_raw(), img.to_straight());
+    img.pixels.pop();
+    assert!(img.to_png().is_empty());
+    img.width = u32::MAX;
+    img.height = u32::MAX;
+    assert!(img.to_png().is_empty());
+}
+
+#[test]
 fn png_encodes() {
     let p = Presentation::default();
     let img = render_slide(&p, 0, &RenderOpts { scale: 0.1, ..Default::default() });
