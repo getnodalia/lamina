@@ -1,6 +1,6 @@
 # Lámina vs Microsoft PowerPoint: parity assessment
 
-> **Last reviewed:** 2026-10-14 · **Last updated:** 2026-12-29 · **Change:** minor (SVGZ pictures and package compression, scores unchanged).
+> **Last reviewed:** 2026-10-14 · **Last updated:** 2026-12-29 · **Change:** minor (PNG export and picture density, scores unchanged).
 > Foundation handles gzip members with one shared limit. Each picture lookup now reuses the decoded bytes.
 > Previous update (presentation XML reader).
 > The Foundation reader accepts UTF-8 and UTF-16 parts and bounds XML depth, attributes, element count and source size.
@@ -108,7 +108,7 @@ PowerPoint is taken out of the areas and charged once, as a discount.
 | Slides, layouts, sections, views | 10 | 82 | Checklist 90% breadth in both areas |
 | Masters, themes, backgrounds | 8 | 75 | Slide Master view, 8 themes; Notes/Handout masters rarely used |
 | Shapes, format, arrange | 14 | 75 | Presets, connectors, smart guides; Format Shape pane thinner |
-| Pictures: insert, crop, styles | 8 | 62 | Works from file; paste fails on Windows (#1414); crop partial |
+| Pictures: insert, crop, styles | 8 | 62 | Tests cover late PNG resolution, damaged metadata and JFIF after a comment. Works from file; paste fails on Windows (#1414); crop partial |
 | Tables | 5 | 78 | Styles, merge/split, grow-to-fit |
 | Charts: column, bar, line, pie with data | 6 | 58 | Chart Data dialog; elements partial |
 | Transitions and common animations | 8 | 76 | 48/48 transitions; effects cover ~85% of use; pane has no timeline |
@@ -294,6 +294,7 @@ scored done (16 open issues).
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-29 | minor | Read PNG and JFIF density with Foundation. Keep both axes and avoid duplicate PNG tags even after 80 text chunks. |
 | 2026-12-29 | minor | Check multi-member SVGZ pictures, padding, CRC failures and the 1 MiB boundary. SVG picture score stays D. |
 | 2026-12-29 | minor | Check XML part limits, mixed text, namespaces and both UTF-16 byte orders with Foundation. No change in parity scores. |
 | 2026-12-28 | minor | Read and write native packages with Foundation ZIP 1.0. Preserve original package inputs and compare all parts with an independent reader. Scores unchanged. |

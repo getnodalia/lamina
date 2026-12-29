@@ -162,12 +162,17 @@ impl Cache {
 
 /// Whether a `w` × `h` picture fits [`MAX_RGBA`] (`max`: the cap in bytes).
 fn fits(w: u32, h: u32, max: u64) -> bool {
-    w > 0 && h > 0 && (w as u64) * (h as u64) * 4 <= max
+    w > 0 && h > 0 && u64::from(w) * u64::from(h) <= max / 4
 }
 
 /// Decode a raster picture to RGBA, refusing (before decoding, by its header, and again before
 /// the RGBA conversion) any whose RGBA would exceed `max` bytes.
 fn decode_raster(bytes: &[u8], max: u64) -> Option<image::RgbaImage> {
+    // The pinned JPEG decoder requires the first progressive component
+    // to have the highest horizontal and vertical sampling factors.
+    if nodalia_raster::jpeg::progressive_finer_than_first(bytes) {
+        return None;
+    }
     let reader = image::ImageReader::new(std::io::Cursor::new(bytes)).with_guessed_format().ok()?;
     if let Ok((w, h)) = reader.into_dimensions()
         && !fits(w, h, max)
@@ -203,127 +208,17 @@ pub fn natural_size(bytes: &[u8]) -> Option<(f64, f64)> {
 /// The resolution (whole dots per inch across and down) a PNG or JPEG records, when it records
 /// one in a plausible range.
 pub fn dpi(bytes: &[u8]) -> Option<(f64, f64)> {
-    // Whole dots per inch: PNGs store dots per metre, so 96 dpi reads as 95.9866.
-    let ok = |d: f64| (d.is_finite() && (10.0..=10000.0).contains(&d)).then_some(d.round());
-    let be32 = |b: &[u8], i: usize| b.get(i..i + 4).map(|s| u32::from_be_bytes([s[0], s[1], s[2], s[3]]));
-    let be16 = |b: &[u8], i: usize| b.get(i..i + 2).map(|s| u16::from_be_bytes([s[0], s[1]]));
-    if bytes.starts_with(b"\x89PNG\r\n\x1a\n") {
-        let mut i = 8usize;
-        for _ in 0..64 {
-            let len = be32(bytes, i)? as usize;
-            let kind = bytes.get(i + 4..i + 8)?;
-            if kind == b"pHYs" {
-                let (x, y, unit) = (be32(bytes, i + 8)?, be32(bytes, i + 12)?, *bytes.get(i + 16)?);
-                return if unit == 1 { Some((ok(x as f64 * 0.0254)?, ok(y as f64 * 0.0254)?)) } else { None };
-            }
-            if kind == b"IDAT" || kind == b"IEND" {
-                return None;
-            }
-            i = i.checked_add(12)?.checked_add(len)?;
-        }
-        return None;
-    }
-    if bytes.starts_with(&[0xFF, 0xD8]) && bytes.get(6..11) == Some(b"JFIF\0".as_slice()) {
-        let unit = *bytes.get(13)?;
-        let (x, y) = (be16(bytes, 14)? as f64, be16(bytes, 16)? as f64);
-        return match unit {
-            1 => Some((ok(x)?, ok(y)?)),
-            2 => Some((ok(x * 2.54)?, ok(y * 2.54)?)),
-            _ => None,
-        };
-    }
-    None
+    let (x, y) = nodalia_raster::png::dpi(bytes).or_else(|| nodalia_raster::jpeg::dpi(bytes))?;
+    let whole = |value: f64| (10.0..=10_000.0).contains(&value).then(|| value.round());
+    Some((whole(x)?, whole(y)?))
 }
 
-/// A copy of a PNG with a `pHYs` chunk saying `dpi` dots per inch.
-///
-/// Anything that is not a PNG, or a resolution the reader would reject, is returned unchanged.
-/// A file that already has `pHYs` is left alone.
-pub(crate) fn stamp_png_dpi(png: &[u8], dpi: f64) -> Vec<u8> {
-    let Some(ppm) = pixels_per_metre(dpi) else { return png.to_vec() };
-    let Some(end) = ihdr_end(png) else { return png.to_vec() };
-    if has_phys(png) {
-        return png.to_vec();
+/// Keep the encoder's allocation and any density the image already carries.
+pub(crate) fn stamp_png_dpi(mut png: Vec<u8>, dpi: f64) -> Vec<u8> {
+    if (1.0..=10_000.0).contains(&dpi) {
+        nodalia_raster::png::insert_dpi(&mut png, dpi);
     }
-    let mut body = Vec::with_capacity(13);
-    body.extend_from_slice(b"pHYs");
-    body.extend_from_slice(&ppm.to_be_bytes());
-    body.extend_from_slice(&ppm.to_be_bytes());
-    body.push(1);
-    let crc = png_crc(&body);
-    let mut out = Vec::with_capacity(png.len() + 21);
-    out.extend_from_slice(png.get(..end).unwrap_or(png));
-    out.extend_from_slice(&9u32.to_be_bytes());
-    out.extend_from_slice(&body);
-    out.extend_from_slice(&crc.to_be_bytes());
-    if let Some(rest) = png.get(end..) {
-        out.extend_from_slice(rest);
-    }
-    out
-}
-
-/// Dots per inch as pixels per metre, the unit a PNG `pHYs` chunk stores.
-fn pixels_per_metre(dpi: f64) -> Option<u32> {
-    if !dpi.is_finite() || !(1.0..=10_000.0).contains(&dpi) {
-        return None;
-    }
-    let ppm = (dpi / 0.0254).round();
-    if !ppm.is_finite() || !(1.0..=u32::MAX as f64).contains(&ppm) {
-        return None;
-    }
-    Some(ppm as u32)
-}
-
-fn ihdr_end(png: &[u8]) -> Option<usize> {
-    if !png.starts_with(b"\x89PNG\r\n\x1a\n") {
-        return None;
-    }
-    let len = be_u32(png, 8)? as usize;
-    if png.get(12..16) != Some(b"IHDR".as_slice()) {
-        return None;
-    }
-    let end = 8usize.checked_add(12)?.checked_add(len)?;
-    (end <= png.len()).then_some(end)
-}
-
-fn has_phys(png: &[u8]) -> bool {
-    let mut i = 8usize;
-    for _ in 0..64 {
-        let len = match be_u32(png, i) {
-            Some(n) => n as usize,
-            None => return false,
-        };
-        let Some(kind) = png.get(i + 4..i + 8) else { return false };
-        if kind == b"pHYs" {
-            return true;
-        }
-        if kind == b"IDAT" || kind == b"IEND" {
-            return false;
-        }
-        i = match i.checked_add(12).and_then(|n| n.checked_add(len)) {
-            Some(n) if n <= png.len() => n,
-            _ => return false,
-        };
-    }
-    false
-}
-
-fn be_u32(bytes: &[u8], i: usize) -> Option<u32> {
-    let s = bytes.get(i..i + 4)?;
-    let s: [u8; 4] = s.try_into().ok()?;
-    Some(u32::from_be_bytes(s))
-}
-
-fn png_crc(data: &[u8]) -> u32 {
-    let mut c = 0xFFFF_FFFFu32;
-    for &b in data {
-        c ^= u32::from(b);
-        for _ in 0..8 {
-            let mask = 0u32.wrapping_sub(c & 1);
-            c = (c >> 1) ^ (0xEDB8_8320 & mask);
-        }
-    }
-    !c
+    png
 }
 
 /// Whether `bytes` decode at all, remembered like any other decode so a vector that can't be drawn
@@ -558,6 +453,13 @@ mod tests {
     #![allow(clippy::expect_used)]
 
     use super::*;
+
+    #[test]
+    fn raster_size_checks_do_not_wrap_at_extreme_dimensions() {
+        assert!(!fits(u32::MAX, u32::MAX, u64::MAX));
+        assert!(fits(2, 3, 24));
+        assert!(!fits(2, 3, 23));
+    }
 
     fn grey_png(w: u32, h: u32) -> Vec<u8> {
         let img = image::GrayImage::from_pixel(w, h, image::Luma([90]));
