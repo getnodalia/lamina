@@ -145,7 +145,7 @@ Ranked; detail and the full beta plan in [docs/roadmap.md](docs/roadmap.md).
    MicroType Express font subsets and SVG. 36–64 h.
 3. **Localization:** catalog, system language (#15), zh-Hans, es, fr, de, ja with IME. 27–46 h.
 4. **Output:** vector effects in PDF, printing. 8–13 h.
-5. **Depth that users hit:** font weights (#69), chart data and elements, Animation Pane timeline,
+5. **Depth that users hit:** chart data and elements, Animation Pane timeline,
    presenter view on the right display, native macOS menu bar, Format Shape pane. 33–56 h.
 
 ## Agents: CLI and MCP
@@ -158,6 +158,7 @@ app's JSON control channel (`lamina --control PORT`).
 
 | Date | What landed |
 |---|---|
+| 2026-12-30 | M2 · Font weights: the Font box lists Light, Semibold and other weights by their Windows names, and a deck that names a variable font's weight gets it (#69). |
 | 2026-12-30 | M2 · PDF export writes slide artwork as paths, gradients and pictures. Slides with blurred or masked effects stay pictures. |
 | 2026-12-30 | M2 · Macro-enabled presentations (.pptm, .potm, .ppsm) open and save. The VBA project and its signatures are kept and never run; other formats say the macros were left out. |
 | 2026-12-30 | M2 · Foundation decodes static PNG pictures for rendering, compression, background removal and artistic effects. Rendering writes directly into RGBA8 and editing retains the original sample depth. |

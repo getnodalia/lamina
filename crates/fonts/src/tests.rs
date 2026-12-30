@@ -433,3 +433,21 @@ fn disabling_system_fallback_gates_automatic_family_loads() {
     db.set_system_fallback(false);
     assert!(!db.system_fallback_enabled());
 }
+
+/// A variable font's weights are found by the Windows names documents use, before the file is
+/// loaded, and listed for the font menu once it is.
+#[cfg(not(target_arch = "wasm32"))]
+#[test]
+fn variable_weights_are_found_by_their_windows_names() {
+    let dir = std::env::temp_dir().join(format!("lamina-fontvar-{}", std::process::id()));
+    let _ = std::fs::remove_dir_all(&dir);
+    std::fs::create_dir_all(&dir).unwrap();
+    std::fs::write(dir.join("v.ttf"), include_bytes!("../tests/fixtures/legacy-variable.ttf")).unwrap();
+    let db = FontDb::with_font_dirs(vec![dir.clone()]);
+    db.load_system_fonts();
+    assert!(db.has_family("Lámina Variable Light"));
+    let face = db.face("Lámina Variable Light", "Regular");
+    assert_eq!((face.family.as_str(), face.style.as_str()), ("Lámina Variable", "Light"));
+    assert!(db.families().iter().any(|f| f == "Lámina Variable Light"), "{:?}", db.families());
+    let _ = std::fs::remove_dir_all(&dir);
+}

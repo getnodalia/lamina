@@ -551,29 +551,59 @@ fn file_face_names(path: &std::path::Path) -> Vec<(String, String)> {
             if !records.as_chunks::<16>().0.iter().any(|r| OUTLINE_TABLES.iter().any(|t| r.starts_with(*t))) {
                 return None;
             }
-            let rec = records.as_chunks::<16>().0.iter().find(|r| r.starts_with(b"name"))?;
-            let (offset, len) = (be32(rec, 8)?, be32(rec, 12)?);
-            if len > MAX_NAME_TABLE {
-                return None;
-            }
-            let table = read_at(offset.into(), len as usize)?;
-            // A one-table font holding just the `name` table, to read it as the font itself would.
-            let mut font = Vec::with_capacity(28 + table.len());
-            font.extend_from_slice(&0x0001_0000_u32.to_be_bytes());
-            font.extend_from_slice(&[0, 1, 0, 16, 0, 0, 0, 0]);
-            font.extend_from_slice(b"name");
-            for v in [0, 28, len] {
-                font.extend_from_slice(&u32::to_be_bytes(v));
-            }
-            font.extend_from_slice(&table);
+            let mut table = |tag: &[u8; 4]| {
+                let rec = records.as_chunks::<16>().0.iter().find(|r| r.starts_with(tag))?;
+                let (offset, len) = (be32(rec, 8)?, be32(rec, 12)?);
+                if len > MAX_NAME_TABLE {
+                    return None;
+                }
+                read_at(offset.into(), len as usize)
+            };
+            let names = table(b"name")?;
+            let font = match table(b"fvar") {
+                Some(fvar) => sfnt_of(&[(b"fvar", &fvar), (b"name", &names)]),
+                None => sfnt_of(&[(b"name", &names)]),
+            }?;
             let f = skrifa::FontRef::new(&font).ok()?;
             let (family, style) = face_names(&f)?;
-            // Cataloged under its Windows family too, so "Segoe UI Semibold" finds the file.
-            let legacy = legacy_names(&f, &family);
-            Some(std::iter::once((family, style)).chain(legacy))
+            // Cataloged under its Windows family too, so "Segoe UI Semibold" finds the file, and
+            // under those of a variable font's named instances ("Montserrat ExtraBold").
+            let instances = f.named_instances();
+            let mut found: Vec<(String, String)> = instances
+                .iter()
+                .take(capped_named_instance_count(instances.len()))
+                .filter_map(|ni| instance_legacy_names(&family, &name(&f, &[ni.subfamily_name_id()])?))
+                .collect();
+            found.extend(legacy_names(&f, &family));
+            found.insert(0, (family, style));
+            Some(found)
         })
         .flatten()
         .collect()
+}
+
+/// A font holding just `tables` (in tag order), to read them as the font itself would.
+#[cfg(not(target_arch = "wasm32"))]
+fn sfnt_of(tables: &[(&[u8; 4], &[u8])]) -> Option<Vec<u8>> {
+    let count = u16::try_from(tables.len()).ok()?;
+    let mut font = 0x0001_0000_u32.to_be_bytes().to_vec();
+    for v in [count, 0, 0, 0] {
+        font.extend_from_slice(&v.to_be_bytes());
+    }
+    let mut offset = 12 + tables.len() * 16;
+    let mut body = Vec::new();
+    for (tag, data) in tables {
+        font.extend_from_slice(*tag);
+        for v in [0, u32::try_from(offset).ok()?, u32::try_from(data.len()).ok()?] {
+            font.extend_from_slice(&v.to_be_bytes());
+        }
+        body.extend_from_slice(data);
+        let pad = data.len().next_multiple_of(4) - data.len();
+        body.extend(std::iter::repeat_n(0, pad));
+        offset += data.len() + pad;
+    }
+    font.extend(body);
+    Some(font)
 }
 
 /// Folder depth below a font folder that the system scan descends.
@@ -1009,7 +1039,10 @@ impl FontDb {
 
     /// Family names available (loaded plus cataloged system fonts), sorted and deduplicated.
     pub fn families(&self) -> Vec<String> {
-        let mut v: Vec<String> = self.read_faces().iter().map(|f| f.family.clone()).collect();
+        // With the Windows names of weights ("Segoe UI Light"), which is how a document asks for
+        // one: it only has a bold and an italic switch.
+        let mut v: Vec<String> =
+            self.read_faces().iter().flat_map(|f| std::iter::once(&f.family).chain(f.legacy.as_ref().map(|l| &l.0))).cloned().collect();
         #[cfg(not(target_arch = "wasm32"))]
         v.extend(self.read_catalog().iter().map(|c| c.family.clone()));
         v.sort_by_key(|a| a.to_lowercase());
