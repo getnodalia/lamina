@@ -78,7 +78,7 @@ fn decode_with_limit(data: &[u8], format: image::ImageFormat, max_pixels: u64) -
 
 // ImageBuffer takes ownership of the final samples. A 16-bit image
 // never needs a second image-sized allocation for endian conversion.
-fn static_png(reader: &nodalia_raster::png::decode::Decoder<'_>) -> Result<image::DynamicImage, nodalia_raster::png::decode::Error> {
+fn static_png(reader: &nodalia_raster::png::decode::Decoder<'_>) -> std::result::Result<image::DynamicImage, nodalia_raster::png::decode::Error> {
     use image::{DynamicImage as D, ImageBuffer};
     use nodalia_raster::{encode::Layout, png::decode::Error};
     let (w, h) = reader.dimensions();
