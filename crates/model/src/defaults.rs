@@ -519,6 +519,7 @@ pub fn blank_presentation(size: Size, theme: Theme, title_slide: bool) -> Presen
         table_styles: vec![],
         tags: vec![],
         kept_parts: vec![],
+        vba: vec![],
         guides: vec![],
         raw_ext: None,
     };

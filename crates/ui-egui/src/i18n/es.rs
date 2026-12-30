@@ -1181,6 +1181,8 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("Keep mouse cursor visible", "Mantener visible el cursor del ratón"),
     ("Keep source formatting", "Mantener el formato de origen"),
     ("Keeps the layout, fonts and pictures", "Conserva el diseño, las fuentes y las imágenes"),
+    ("Keeps the macros. Lámina never runs them", "Conserva las macros. Lámina nunca las ejecuta"),
+    ("Kept in .pptm; never run", "Se conservan en .pptm; nunca se ejecutan"),
     ("Key", "Llave"),
     ("Keyboard Shortcuts", "Métodos abreviados de teclado"),
     ("Keyboard shortcuts", "Métodos abreviados de teclado"),
@@ -1665,6 +1667,8 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("Post", "Publicar"),
     ("Poster Frame", "Fotograma de póster"),
     ("Powder", "Polvo"),
+    ("PowerPoint Macro-Enabled Presentation (*.pptm)", "Presentación de PowerPoint habilitada para macros (*.pptm)"),
+    ("PowerPoint Macro-Enabled Presentation (.pptm)", "Presentación de PowerPoint habilitada para macros (.pptm)"),
     ("PowerPoint Presentation (*.pptx)", "Presentación de PowerPoint (*.pptx)"),
     ("PowerPoint Presentation (.pptx)", "Presentación de PowerPoint (.pptx)"),
     ("Preferences", "Preferencias"),
@@ -1889,6 +1893,10 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("Save to Data", "Guardar en datos"),
     ("Save to the page", "Guardar en la página"),
     ("Saved", "Guardado"),
+    (
+        "Saved without macros: that format can't hold them. Save as .pptm to keep them.",
+        "Se guardó sin las macros: ese formato no las admite. Guarda como .pptm para conservarlas.",
+    ),
     ("Saved {name}", "Se guardó {name}"),
     ("Saved {path}", "Se guardó {path}"),
     (

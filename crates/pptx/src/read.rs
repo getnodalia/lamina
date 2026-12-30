@@ -389,6 +389,47 @@ pub fn tags(imp: &mut Imp, part: &Part, holder: &El) -> Vec<(String, String)> {
     out
 }
 
+const MAX_VBA_BYTES: usize = 64 * 1024 * 1024;
+
+/// The VBA project related from the presentation, then the signatures related from it.
+fn vba_parts(pkg: &Package, pres_path: &str) -> Vec<lamina_model::VbaPart> {
+    let mut out: Vec<lamina_model::VbaPart> = Vec::new();
+    let mut total = 0usize;
+    let mut owners = vec![pres_path.to_string()];
+    while let Some(owner) = owners.pop() {
+        let Some(doc) = pkg.xml(&opc::rels_path(&owner)) else { continue };
+        let base = opc::dir_of(&owner);
+        for r in doc.root.children_named("Relationship") {
+            let (Some(ty), Some(target)) = (r.attr("Type"), r.attr("Target")) else { continue };
+            let wanted = if owner == pres_path { ty == crate::write::RT_VBA } else { ty.starts_with(crate::write::RT_VBA_SIGNATURE) };
+            if !wanted || r.attr("TargetMode").is_some_and(|m| m.eq_ignore_ascii_case("external")) {
+                continue;
+            }
+            let name = opc::resolve(&base, target);
+            if !crate::write::vba_name(&name) || out.len() >= lamina_model::MAX_VBA_PARTS || out.iter().any(|p| p.name.eq_ignore_ascii_case(&name)) {
+                continue;
+            }
+            let Some(data) = pkg.get(&name) else { continue };
+            total = total.saturating_add(data.len());
+            if total > MAX_VBA_BYTES {
+                log::warn!("pptx: macro project over {MAX_VBA_BYTES} bytes; dropped");
+                return Vec::new();
+            }
+            if owner == pres_path {
+                owners.push(name.clone());
+            }
+            out.push(lamina_model::VbaPart {
+                content_type: pkg.content_type(&name).unwrap_or_default(),
+                rel_type: ty.to_string(),
+                owner: if owner == pres_path { "ppt/presentation.xml".into() } else { owner.clone() },
+                data: Arc::new(data.to_vec()),
+                name,
+            });
+        }
+    }
+    out
+}
+
 /// Relationship types whose parts are kept verbatim, and whether they hang off the package root.
 const KEPT_RELS: [(&str, bool); 3] = [
     ("http://schemas.openxmlformats.org/officeDocument/2006/relationships/customXml", false),
@@ -714,6 +755,7 @@ fn import_report_with_chart_points(bytes: &[u8], chart_points_cap: usize) -> Res
     read_document_properties(&mut p, &pkg, &root_rels);
 
     p.kept_parts = kept_parts(&pkg, &pres_path);
+    p.vba = vba_parts(&pkg, &pres_path);
 
     inherit_placeholder_geometry(&mut p);
     default_text_anchor(&mut p);

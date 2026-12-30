@@ -23,6 +23,10 @@ pub const EXTENSION: &str = "lamina";
 pub use nodalia_lamina_format::{Budget, FormatError, LEGACY_MIMETYPE, MIMETYPE, Result, VERSION, sniff};
 use nodalia_lamina_format::{Member, Package, media_entry};
 
+fn vba_entry(index: usize) -> String {
+    format!("vba/{index}")
+}
+
 /// Serialize a presentation.
 pub fn save(p: &Presentation) -> Result<Vec<u8>> {
     save_as(p, &format!("Lámina {}", env!("CARGO_PKG_VERSION")))
@@ -35,10 +39,12 @@ fn save_as(p: &Presentation, generator: &str) -> Result<Vec<u8>> {
     // Linked media saved without its bytes has no member.
     let media: Vec<(String, &lamina_model::MediaItem)> =
         p.media.iter().filter(|item| !(item.link.is_some() && item.data.is_empty())).map(|item| (media_entry(item.id.0), item)).collect();
+    let vba: Vec<(String, &lamina_model::VbaPart)> = p.vba.iter().enumerate().map(|(i, v)| (vba_entry(i), v)).collect();
     let members: Vec<Member<'_>> = media
         .iter()
         .map(|(name, item)| Member { name, content_type: &item.content_type, bytes: &item.data })
         .chain(parts.iter().map(|(name, content_type, bytes)| Member { name, content_type, bytes }))
+        .chain(vba.iter().map(|(name, v)| Member { name, content_type: &v.content_type, bytes: &v.data }))
         .collect();
     nodalia_lamina_format::write(&presentation, generator, &members)
 }
@@ -104,6 +110,14 @@ fn load_within(bytes: &[u8], budget: Budget) -> Result<(Presentation, Vec<String
         }
     }
     chart_parts::restore(&mut p, &mut z, &mut left, items, budget.items, &mut damaged)?;
+    p.vba.truncate(lamina_model::MAX_VBA_PARTS);
+    for (i, part) in p.vba.iter_mut().enumerate() {
+        match z.read_charged(&vba_entry(i), &mut left) {
+            Ok(data) => part.data = Arc::new(data),
+            Err(e) => damaged.push(e.to_string()),
+        }
+    }
+    p.vba.retain(|v| !v.data.is_empty());
     repair(&mut p);
     Ok((p, damaged))
 }
