@@ -10,5 +10,5 @@ Terminal=false
 StartupNotify=true
 StartupWMClass=dev.danielmiguelt.Lamina
 Categories=Office;Presentation;
-MimeType=application/x-lamina;application/vnd.openxmlformats-officedocument.presentationml.presentation;application/vnd.openxmlformats-officedocument.presentationml.template;application/vnd.openxmlformats-officedocument.presentationml.slideshow;
+MimeType=application/x-lamina;application/vnd.openxmlformats-officedocument.presentationml.presentation;application/vnd.openxmlformats-officedocument.presentationml.template;application/vnd.openxmlformats-officedocument.presentationml.slideshow;application/vnd.ms-powerpoint.presentation.macroEnabled.12;application/vnd.ms-powerpoint.template.macroEnabled.12;application/vnd.ms-powerpoint.slideshow.macroEnabled.12;
 Keywords=presentation;slides;slide show;deck;pptx;keynote;powerpoint;

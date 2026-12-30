@@ -158,6 +158,7 @@ app's JSON control channel (`lamina --control PORT`).
 
 | Date | What landed |
 |---|---|
+| 2026-12-30 | M2 · Macro-enabled presentations (.pptm, .potm, .ppsm) open and save. The VBA project and its signatures are kept and never run; other formats say the macros were left out. |
 | 2026-12-30 | M2 · Foundation decodes static PNG pictures for rendering, compression, background removal and artistic effects. Rendering writes directly into RGBA8 and editing retains the original sample depth. |
 | 2026-12-29 | M2 · Picture compression keeps all eight integer PNG layouts. Artistic effects, background removal, SVG previews, pasted images and video posters use Foundation raster. |
 | 2026-12-29 | M2 · Slide PNG export converts one row at a time with Foundation. Tests compare decoded alpha and colour at 144 dpi and reject incomplete surfaces. |

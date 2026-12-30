@@ -71,9 +71,15 @@
         <RegistryValue Root="HKMU" Key="Software\Classes\Applications\lamina.exe\SupportedTypes" Name=".pptx" Value="" Type="string" />
         <RegistryValue Root="HKMU" Key="Software\Classes\Applications\lamina.exe\SupportedTypes" Name=".potx" Value="" Type="string" />
         <RegistryValue Root="HKMU" Key="Software\Classes\Applications\lamina.exe\SupportedTypes" Name=".ppsx" Value="" Type="string" />
+        <RegistryValue Root="HKMU" Key="Software\Classes\Applications\lamina.exe\SupportedTypes" Name=".pptm" Value="" Type="string" />
+        <RegistryValue Root="HKMU" Key="Software\Classes\Applications\lamina.exe\SupportedTypes" Name=".potm" Value="" Type="string" />
+        <RegistryValue Root="HKMU" Key="Software\Classes\Applications\lamina.exe\SupportedTypes" Name=".ppsm" Value="" Type="string" />
         <RegistryValue Root="HKMU" Key="Software\Classes\.pptx\OpenWithProgids" Name="Lamina.Presentation" Value="" Type="string" />
         <RegistryValue Root="HKMU" Key="Software\Classes\.potx\OpenWithProgids" Name="Lamina.Presentation" Value="" Type="string" />
         <RegistryValue Root="HKMU" Key="Software\Classes\.ppsx\OpenWithProgids" Name="Lamina.Presentation" Value="" Type="string" />
+        <RegistryValue Root="HKMU" Key="Software\Classes\.pptm\OpenWithProgids" Name="Lamina.Presentation" Value="" Type="string" />
+        <RegistryValue Root="HKMU" Key="Software\Classes\.potm\OpenWithProgids" Name="Lamina.Presentation" Value="" Type="string" />
+        <RegistryValue Root="HKMU" Key="Software\Classes\.ppsm\OpenWithProgids" Name="Lamina.Presentation" Value="" Type="string" />
 
         <RegistryValue Root="HKMU" Key="Software\Microsoft\Windows\CurrentVersion\App Paths\lamina.exe" Value="[#LaminaExe]" Type="string" />
       <RegistryValue Root="HKMU" Key="Software\Lamina" Name="InstallDir" Value="[INSTALLFOLDER]" Type="string" />

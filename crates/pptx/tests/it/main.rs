@@ -13,6 +13,7 @@ mod export_scale;
 mod fills;
 mod kept_parts;
 mod locks;
+mod macros;
 mod malformed;
 mod master_text_styles;
 mod math_ns;
