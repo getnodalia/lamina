@@ -2633,3 +2633,13 @@ updates are handled by the browser: reload the page	更新はブラウザーが�
 ■ Stop	■ 停止
 ▶ Play All	▶ すべて再生
 ▶ Play From	▶ 開始から再生
+Add Chart\nElement	グラフ要素を\n追加
+Chart Title	グラフ タイトル
+Axis Titles	軸ラベル
+Axis Title	軸ラベル
+Primary Horizontal	第 1 横軸
+Primary Vertical	第 1 縦軸
+Data Labels	データ ラベル
+Major	主
+Minor	補助
+Legend	凡例

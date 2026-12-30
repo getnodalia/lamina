@@ -327,7 +327,7 @@ pub(super) mod updates_ui;
 #[cfg(test)]
 mod chart_data_tests;
 #[cfg(test)]
-mod size_position_tests;
+pub(crate) mod size_position_tests;
 
 #[cfg(test)]
 mod columns_dialog_tests;

@@ -2633,3 +2633,13 @@ updates are handled by the browser: reload the page	更新由浏览器处理：�
 ■ Stop	■ 停止
 ▶ Play All	▶ 全部播放
 ▶ Play From	▶ 从此处播放
+Add Chart\nElement	添加图表\n元素
+Chart Title	图表标题
+Axis Titles	坐标轴标题
+Axis Title	坐标轴标题
+Primary Horizontal	主要横坐标轴
+Primary Vertical	主要纵坐标轴
+Data Labels	数据标签
+Major	主要
+Minor	次要
+Legend	图例

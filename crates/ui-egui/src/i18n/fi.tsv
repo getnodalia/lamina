@@ -2633,3 +2633,13 @@ updates are handled by the browser: reload the page	päivitykset hoitaa selain: 
 ■ Stop	■ Pysäytä
 ▶ Play All	▶ Toista kaikki
 ▶ Play From	▶ Toista alkaen
+Add Chart\nElement	Lisää kaavion\nosa
+Chart Title	Kaavion otsikko
+Axis Titles	Akselien otsikot
+Axis Title	Akselin otsikko
+Primary Horizontal	Ensisijainen vaaka
+Primary Vertical	Ensisijainen pysty
+Data Labels	Arvopisteiden otsikot
+Major	Pääruudukko
+Minor	Apuruudukko
+Legend	Selite

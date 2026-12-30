@@ -165,8 +165,9 @@ The PNG and JPEG header tests use generated files. They do not compare placement
   also survive `.lamina` save/reopen (`crates/engine/tests/it/chart_native.rs`), with binary
   payloads in bounded ZIP entries sharing the media load budget (`crates/format` tests).
 - **Impact:** most business decks have charts; editing their data is routine.
+- **Add Chart Element:** Chart Design switches the title, data labels, axis titles, major and minor gridlines and the legend. Still missing: error bars, data table, up/down bars and trendlines from the menu, per-element positions, and editing a title's text on the slide.
 - **Edit Data:** the grid reads numbers in the interface language, takes a tab-separated block pasted from a spreadsheet and removes rows and series. It still has no cell navigation with the arrow keys, no column insert in the middle and no embedded-workbook editing.
-- **Estimate:** 11–19 h. Data and elements are **beta blockers** (5–9 h).
+- **Estimate:** 9–16 h. Data and elements are **beta blockers** (3–6 h).
 
 ### SmartArt editing is shallow
 - **Evidence:** a SmartArt graphic keeps its outline (`Shape.diagram`) and has a Text Pane, Add
@@ -364,6 +365,7 @@ Detail in [localization-parity.md](localization-parity.md).
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-30 | minor | Chart Design gets Add Chart Element (title, labels, axis titles, gridlines, legend). |
 | 2026-12-30 | minor | Edit Data takes comma decimals and pasted spreadsheet ranges, and removes rows and series. |
 | 2026-12-30 | minor | Font weights: the menu lists them by their Windows names, and variable fonts' weights are found by those names. |
 | 2026-12-30 | minor | PDF export writes slide artwork as vectors; only slides with effects are still pictures. |

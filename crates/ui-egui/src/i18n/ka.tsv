@@ -2633,3 +2633,13 @@ updates are handled by the browser: reload the page	განახლებე�
 ■ Stop	■ გაჩერება
 ▶ Play All	▶ ყველას დაკვრა
 ▶ Play From	▶ დაკვრა დაწყებიდან
+Add Chart\nElement	დიაგრამის ელემენტის\nდამატება
+Chart Title	დიაგრამის სათაური
+Axis Titles	ღერძების სათაურები
+Axis Title	ღერძის სათაური
+Primary Horizontal	ძირითადი ჰორიზონტალური
+Primary Vertical	ძირითადი ვერტიკალური
+Data Labels	მონაცემთა წარწერები
+Major	ძირითადი
+Minor	დამხმარე
+Legend	ლეგენდა

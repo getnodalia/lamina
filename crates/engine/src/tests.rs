@@ -6990,6 +6990,33 @@ fn chart_of(s: &Session, id: u64) -> lamina_model::Chart {
     }
 }
 
+/// Chart Design › Add Chart Element: axis titles and minor gridlines, refused on charts without axes.
+#[test]
+fn chart_options_sets_axis_titles_and_minor_gridlines() {
+    let mut s = Session::new();
+    s.execute("file.new", &json!({})).unwrap();
+    let id = s.execute("insert.chart", &json!({})).unwrap()["id"].clone();
+    let chart = |s: &Session| {
+        let st = s.active().unwrap();
+        st.selected_shapes()
+            .into_iter()
+            .find_map(|x| if let lamina_model::ShapeKind::Chart(c) = &x.kind { Some((**c).clone()) } else { None })
+            .unwrap()
+    };
+    s.execute("chart.options", &json!({"id": id, "axisTitles": {"category": "Quarter", "value": "EUR"}, "minorGridlines": true})).unwrap();
+    let c = chart(&s);
+    assert_eq!(c.axis_titles, (Some("Quarter".into()), Some("EUR".into())));
+    assert!(c.minor_gridlines);
+    s.execute("chart.options", &json!({"id": id, "axisTitles": {"value": null}})).unwrap();
+    assert_eq!(chart(&s).axis_titles, (Some("Quarter".into()), None));
+    assert!(s.execute("chart.options", &json!({"id": id, "axisTitles": "x"})).is_err());
+    assert!(s.execute("chart.options", &json!({"id": id, "axisTitles": {"value": 3}})).is_err());
+
+    s.execute("chart.type", &json!({"id": id, "type": "pie"})).unwrap();
+    assert!(s.execute("chart.options", &json!({"id": id, "minorGridlines": true})).is_err());
+    assert!(s.execute("chart.options", &json!({"id": id, "axisTitles": {"value": "EUR"}})).is_err());
+}
+
 /// A chart's text (title, axes, legend, labels) can be coloured: `chart.options {textColor}` sets
 /// it, `null` goes back to the default, and a colour that isn't one is refused.
 #[test]
