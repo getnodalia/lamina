@@ -569,7 +569,7 @@ fn slides_share_one_backdrop_raster_and_keep_their_pixels() {
     /// The image XObjects the export stores, one entry per distinct object: the pages that draw
     /// it, its filters, color channel, alpha channel (the SMask) and pixel size.
     fn images(p: &Presentation) -> Vec<(Vec<usize>, Vec<hayro_syntax::Filter>, Vec<u8>, Option<Vec<u8>>, (u32, u32))> {
-        let bytes = export(p, &opts(PageLayout::Slides)).expect("export");
+        let bytes = export(p, &PdfOptions { raster: true, ..opts(PageLayout::Slides) }).expect("export");
         let pdf = hayro_syntax::Pdf::new(bytes).expect("pdf");
         let mut out: Vec<(String, Vec<usize>, Vec<hayro_syntax::Filter>, Vec<u8>, Option<Vec<u8>>, (u32, u32))> = Vec::new();
         for (n, page) in pdf.pages().iter().enumerate() {
@@ -747,4 +747,62 @@ fn huge_paper_and_long_notes_export_in_bounded_work() {
     Arc::make_mut(&mut p.slides[0]).notes = TextBody::from_text(&"ab ".repeat(20_000));
     let bytes = export(&p, &opts(PageLayout::Notes)).expect("export");
     assert!(bytes.starts_with(b"%PDF-"));
+}
+
+/// The page's content operators, and how many image XObjects the file draws.
+fn content(p: &Presentation, o: &PdfOptions) -> (String, usize) {
+    let pdf = hayro_syntax::Pdf::new(export(p, o).expect("export")).expect("pdf");
+    let page = pdf.pages().first().expect("page");
+    let ops = String::from_utf8_lossy(page.page_stream().expect("content")).into_owned();
+    let images = page
+        .raw()
+        .get::<hayro_syntax::object::Dict>(b"Resources")
+        .and_then(|r| r.get::<hayro_syntax::object::Dict>(b"XObject"))
+        .map(|x| {
+            x.keys()
+                .filter(|k| {
+                    x.get::<hayro_syntax::object::Stream>(k.clone())
+                        .is_some_and(|s| s.dict().get::<hayro_syntax::object::Name>(b"Subtype").is_some_and(|n| n.as_str() == "Image"))
+                })
+                .count()
+        })
+        .unwrap_or(0);
+    (ops, images)
+}
+
+fn one_shape(fill: lamina_model::Fill, effects: lamina_model::style::Effects) -> Presentation {
+    let mut p = deck(1);
+    let slide = Arc::make_mut(&mut p.slides[0]);
+    slide.shapes.clear();
+    slide.shapes.push(lamina_model::Shape {
+        id: lamina_model::ShapeId(9001),
+        xfrm: Some(lamina_model::Xfrm::new(100.0, 100.0, 400.0, 200.0)),
+        fill: Some(fill),
+        effects: Some(effects),
+        ..Default::default()
+    });
+    p
+}
+
+#[cfg_attr(target_arch = "wasm32", wasm_bindgen_test::wasm_bindgen_test)]
+#[cfg_attr(not(target_arch = "wasm32"), test)]
+fn shapes_are_written_as_paths_not_pictures() {
+    let red = lamina_model::Fill::solid(lamina_model::ColorRef::rgb(lamina_model::Rgba::rgb(200, 30, 30)));
+    let p = one_shape(red, Default::default());
+    let (ops, images) = content(&p, &opts(PageLayout::Slides));
+    assert_eq!(images, 0, "{ops}");
+    assert!(ops.contains(" rg") || ops.contains(" scn"), "sets a fill colour: {ops}");
+    assert!(ops.lines().any(|l| l == "f" || l == "f*"), "fills a path: {ops}");
+    // Asked for pictures, the same slide is rasterised.
+    let (_, images) = content(&p, &PdfOptions { raster: true, ..opts(PageLayout::Slides) });
+    assert!(images > 0);
+}
+
+#[cfg_attr(target_arch = "wasm32", wasm_bindgen_test::wasm_bindgen_test)]
+#[cfg_attr(not(target_arch = "wasm32"), test)]
+fn soft_edges_are_exported_as_a_picture() {
+    let effects = lamina_model::style::Effects { soft_edge: Some(12.0), ..Default::default() };
+    let red = lamina_model::Fill::solid(lamina_model::ColorRef::rgb(lamina_model::Rgba::rgb(200, 30, 30)));
+    let (_, images) = content(&one_shape(red, effects), &opts(PageLayout::Slides));
+    assert!(images > 0);
 }

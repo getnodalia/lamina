@@ -9,6 +9,7 @@
 
 mod bevel;
 mod camera;
+mod canvas;
 mod chart;
 mod chartex;
 mod colr;
@@ -35,6 +36,7 @@ mod warp;
 use std::collections::HashMap;
 use std::sync::Arc;
 
+use crate::canvas::Canvas as RenderContext;
 use kurbo::{Affine, BezPath, PathEl, Point, Rect, Shape as _, Vec2};
 use lamina_color::Rgba;
 use lamina_fonts::FontDb;
@@ -46,8 +48,9 @@ use lamina_model::{Geom, PhType, Presentation, Shape, ShapeId, ShapeKind, Slide}
 use lamina_text::datetime::{self, DateTime};
 use lamina_text::{Fields, Opts};
 use vello_common::filter_effects::{EdgeMode, Filter, FilterPrimitive};
-use vello_cpu::{RenderContext, Resources, peniko};
+use vello_cpu::Resources;
 
+pub use canvas::{VectorOp, VectorPaint};
 pub use extent::{Region, TILE, layout_extent, pasteboard_region, slide_extent};
 pub use images::{decode as decode_image, gif_frame, natural_size as picture_natural_size};
 pub use lamina_anim::{transition_frame, transition_layers, uses_slide_parts};
@@ -59,6 +62,7 @@ pub use table::cell_body as table_cell_body;
 pub use table::cell_rects as table_cell_rects;
 pub use table::row_heights as table_row_heights;
 pub use transition::{SlideParts, composite_transition, render_transition};
+pub use vello_cpu::peniko;
 
 mod geometry;
 mod opts;
@@ -79,15 +83,16 @@ pub use raster::{Image, MAX_SIDE, dpi_for_scale, image_dpi};
 use renderer::RENDERER;
 pub use renderer::Renderer;
 pub use slide::{
-    SlidePart, needs_filters, panics_caught, render_blend, render_layout, render_shape, render_shapes, render_slide, render_slide_drawn,
-    render_slide_part,
+    SlidePart, needs_filters, output_size, panics_caught, record_slide_part, render_blend, render_layout, render_shape, render_shapes, render_slide,
+    render_slide_drawn, render_slide_part,
 };
 pub(crate) use stroke::stroke;
 #[cfg(test)]
 use stroke::{MAX_DASHES, dash_with_caps, head_size, limit_dash_count, trim_ends};
 use text_draw::preview_empty_bullets;
 pub(crate) use text_draw::{draw_glyph, fill_deco, glyph, glyph_place};
-pub use text_draw::{draw_layout, draw_layout_with, draw_text, text_transform, text_warp};
+pub(crate) use text_draw::{draw_layout, draw_text};
+pub use text_draw::{text_transform, text_warp};
 
 #[cfg(test)]
 mod tests;

@@ -116,7 +116,7 @@ PowerPoint is taken out of the areas and charged once, as a discount.
 | Audio and video on slides | 3 | 62 | Plays; slow video in the show on Linux (#91) |
 | Comments | 3 | 60 | Threads, resolve |
 | Undo and clipboard | 4 | 75 | Unlimited undo; Paste Special partial |
-| Open, save, PDF export | 3 | 65 | No print; raster PDF artwork |
+| Open, save, PDF export | 3 | 65 | No print; PDF slides with effects are pictures |
 | **Weighted depth** | 100 | **71.3** | |
 
 | Discount | Factor | Evidence |

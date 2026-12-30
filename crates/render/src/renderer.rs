@@ -182,26 +182,55 @@ impl Renderer {
     }
 
     pub(crate) fn slide_part(&mut self, pres: &Presentation, slide: &Slide, index: usize, part: SlidePart, opts: &RenderOpts) -> Image {
+        let (mut ctx, w, h, view) = Self::canvas(pres, opts, needs_filters(pres, slide));
+        self.draw_part(&mut ctx, pres, slide, index, part, opts, view);
+        self.finish(ctx, w, h)
+    }
+
+    pub(crate) fn record_part(
+        &mut self,
+        pres: &Presentation,
+        slide: &Slide,
+        index: usize,
+        part: SlidePart,
+        opts: &RenderOpts,
+    ) -> Option<Vec<VectorOp>> {
+        let (w, h) = output_size(pres, opts);
+        let mut ctx = RenderContext::recording(w, h);
+        let view = Affine::translate((opts.offset.0, opts.offset.1)) * Affine::scale(opts.scale);
+        self.draw_part(&mut ctx, pres, slide, index, part, opts, view);
+        ctx.into_ops()
+    }
+
+    #[allow(clippy::too_many_arguments)]
+    fn draw_part(
+        &mut self,
+        ctx: &mut RenderContext,
+        pres: &Presentation,
+        slide: &Slide,
+        index: usize,
+        part: SlidePart,
+        opts: &RenderOpts,
+        view: Affine,
+    ) {
         self.render_work = 0;
         self.shadow_work = 0;
         self.skip = None;
         self.in_shadow_pass = false;
-        let (mut ctx, w, h, view) = Self::canvas(pres, opts, needs_filters(pres, slide));
         let f = Frame { pres, opts, fields: Self::fields(pres, index, opts) };
         if let Some(rctx) = Ctx::for_slide(pres, slide) {
             match part {
-                SlidePart::Backdrop => self.backdrop(&mut ctx, &f, &rctx, slide, view),
+                SlidePart::Backdrop => self.backdrop(ctx, &f, &rctx, slide, view),
                 SlidePart::Content => {
                     // Shapes filled with the background (`useBgFill`) still show it.
                     let (fill, ph) = resolve::background(&rctx, Some(slide));
                     self.bg = Some((fill, ph, view));
                     for s in &slide.shapes {
-                        self.shape(&mut ctx, &f, &rctx, s, view, 0);
+                        self.shape(ctx, &f, &rctx, s, view, 0);
                     }
                 }
             }
         }
-        self.finish(ctx, w, h)
     }
 
     #[allow(clippy::too_many_arguments)]

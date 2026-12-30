@@ -6,11 +6,11 @@
 //! rig and material, and the sides are drawn farthest first. Without a turned camera an extrusion
 //! points at the viewer and nothing of it shows.
 
+use crate::canvas::Canvas as RenderContext;
 use kurbo::{Affine, BezPath, Vec2};
 use lamina_color::{Rgba, SchemeSlot};
 use lamina_model::ColorRef;
 use lamina_model::resolve::Ctx;
-use vello_cpu::RenderContext;
 
 use crate::camera::{self, Camera};
 use crate::light::Lighting;

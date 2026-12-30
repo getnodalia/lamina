@@ -1,6 +1,6 @@
 # Where Lámina falls short of PowerPoint
 
-> **Last reviewed:** 2026-10-30 · **Last updated:** 2026-12-29 · **Change:** minor (picture and poster encoding, scores unchanged).
+> **Last reviewed:** 2026-10-30 · **Last updated:** 2026-12-30 · **Change:** minor (vector PDF export; previous: picture and poster encoding, scores unchanged).
 > Foundation handles gzip members with one shared limit. Each picture lookup now reuses the decoded bytes.
 > Previous update (presentation XML reader).
 > The Foundation reader accepts UTF-8 and UTF-16 parts and bounds XML depth, attributes, element count and source size.
@@ -32,7 +32,7 @@ revision history.
 | 9 | Charts: data grid editing, elements, `chartex` types | Feature | B (data, elements) | 12–20 | [parity-checklist.md](parity-checklist.md) |
 | 10 | Format Shape pane thinner than PowerPoint's | UI/UX | B | 6–10 | [ui-parity.md](ui-parity.md) |
 | 11 | No native macOS menu bar | UI/UX | B | 3–5 | [ui-parity.md](ui-parity.md) |
-| 12 | PDF export rasterizes slide artwork | File format | B | 5–8 | [file-format-parity.md](file-format-parity.md) |
+| 12 | PDF export turns slides with effects into pictures | File format | | 3–5 | [file-format-parity.md](file-format-parity.md) |
 | 13 | Slides rasterize on the CPU; no performance baseline | Performance / hardware | | 15–30 | [hardware-parity.md](hardware-parity.md) |
 
 ## Stability
@@ -108,11 +108,12 @@ The PNG and JPEG header tests use generated files. They do not compare placement
 - **Impact:** LibreOffice users and public-sector exchange.
 - **Estimate:** 12–20 h (read and write the common subset).
 
-### PDF export rasterizes slide artwork
-- **Evidence:** `crates/pdf` places each slide as an image under a selectable text layer, links and
-  bookmarks.
-- **Impact:** large PDFs; blurry when zoomed or printed.
-- **Estimate:** 5–8 h (vector paths, fills and text through the PDF writer). **Beta blocker.**
+### PDF export turns slides with effects into pictures
+- **Evidence:** `crates/pdf` writes slide artwork as paths, gradients and pictures. A slide with
+  blurred or masked effects (shadows, glow, soft edges, reflections, inner shadows, text shadows,
+  Porter-Duff colour glyphs) is placed as one picture at print resolution under its text layer.
+- **Impact:** those slides make larger PDFs that blur when zoomed.
+- **Estimate:** 3–5 h (keep the vector artwork and rasterize only the effect).
 
 ### Printing has no OS print dialog or preview
 - **Evidence:** `file.print` (Backstage ▸ Print) sends slides, handouts or notes pages straight to
@@ -368,6 +369,7 @@ Detail in [localization-parity.md](localization-parity.md).
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-30 | minor | PDF export writes slide artwork as vectors; only slides with effects are still pictures. |
 | 2026-12-30 | minor | Macro-enabled presentations open and save with their VBA project; macros are never run. |
 | 2026-12-29 | minor | Picture compression keeps all eight integer PNG layouts. Artistic effects, background removal, SVG previews, pasted images and video posters use Foundation raster. |
 | 2026-12-29 | minor | Slide PNG export converts one row at a time with Foundation. Tests compare decoded alpha and colour at 144 dpi and reject incomplete surfaces. |

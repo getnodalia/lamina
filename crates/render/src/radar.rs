@@ -1,12 +1,12 @@
 //! Radar charts: one spoke per category, the value axis running up the first spoke, a polygon
 //! of gridlines per major unit and each series a closed polygon (filled for a filled radar).
 
+use crate::canvas::Canvas as RenderContext;
 use kurbo::{Affine, BezPath, Point, Rect, Shape as _};
 use lamina_color::Rgba;
 use lamina_model::chart::{Chart, ChartType};
 use lamina_model::resolve::Ctx;
 use lamina_model::text::{Align, Anchor};
-use vello_cpu::RenderContext;
 
 use crate::chart::{label, series_fill, series_line};
 use crate::color;

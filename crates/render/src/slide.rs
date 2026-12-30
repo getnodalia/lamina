@@ -1,7 +1,7 @@
 use super::opts::{RenderOpts, SlideFields};
 use super::raster::{Image, MAX_SIDE};
 use super::renderer::{Frame, RENDERER, Renderer};
-use super::{Affine, Ctx, PathMorph, Presentation, Rect, RenderContext, Shape, ShapeId, Slide, TextMorph, resolve};
+use super::{Affine, Ctx, PathMorph, Presentation, Rect, RenderContext, Shape, ShapeId, Slide, TextMorph, VectorOp, resolve};
 
 static PANICS: std::sync::atomic::AtomicU64 = std::sync::atomic::AtomicU64::new(0);
 
@@ -118,6 +118,21 @@ pub fn render_slide_part(pres: &Presentation, index: usize, part: SlidePart, opt
     }
 }
 
+/// [`render_slide_part`] as vector operations in output pixels. `None` when the part draws
+/// something only pixels can show (blurred effects, masks), so it has to be rendered instead.
+pub fn record_slide_part(pres: &Presentation, index: usize, part: SlidePart, opts: &RenderOpts) -> Option<Vec<VectorOp>> {
+    let slide = pres.slides.get(index)?;
+    match std::panic::catch_unwind(std::panic::AssertUnwindSafe(|| RENDERER.with(|r| r.borrow_mut().record_part(pres, slide, index, part, opts)))) {
+        Ok(ops) => ops,
+        Err(_) => {
+            log::error!("recording slide {index} panicked; rendering it instead");
+            note_panic();
+            RENDERER.with(|r| *r.borrow_mut() = Renderer::default());
+            None
+        }
+    }
+}
+
 /// Render a frame between slides `old` and `new` (indices into `pres.slides`), e.g. of Morph: the
 /// backdrop (background, master and layout graphics) of `old` cross-fading into that of `new` by
 /// `mix` (0..1), then `shapes` in order, each resolved against the slide it comes from (`true`:
@@ -161,7 +176,8 @@ pub fn render_layout(pres: &Presentation, master: usize, layout: Option<usize>, 
     }
 }
 
-pub(crate) fn output_size(pres: &Presentation, opts: &RenderOpts) -> (u16, u16) {
+/// The pixel size a slide renders at.
+pub fn output_size(pres: &Presentation, opts: &RenderOpts) -> (u16, u16) {
     let (w, h) = opts
         .size
         .unwrap_or(((pres.slide_size.width * opts.scale).round().max(1.0) as u32, (pres.slide_size.height * opts.scale).round().max(1.0) as u32));
