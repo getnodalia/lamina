@@ -271,19 +271,11 @@ pub fn decode_for(bytes: &Arc<Vec<u8>>, want: f64, adj: &PictureAdjust) -> Optio
         return Some(pm);
     }
     let target = 1u32 << bucket;
-    let Some(mut img) = decode_at(bytes, target) else {
+    let Some(pm) = placed_pixmap(bytes, target, adj) else {
         with(|c| c.mark_bad(addr, bytes));
         return None;
     };
-    let (w, h) = img.dimensions();
-    if w.max(h) > target.max(16) && w.max(h) > 4096.min(target * 2) {
-        let k = target as f64 / w.max(h) as f64;
-        let (nw, nh) = (((w as f64 * k).round() as u32).max(1), ((h as f64 * k).round() as u32).max(1));
-        img = image::imageops::resize(&img, nw, nh, image::imageops::FilterType::Triangle);
-    }
-    apply_adjust(&mut img, adj);
-    let (w, h) = img.dimensions();
-    let pm = pixmap(&img)?;
+    let (w, h) = (pm.width(), pm.height());
     with(|c| {
         c.clock += 1;
         let n = w as usize * h as usize * 4;
@@ -299,20 +291,72 @@ pub fn decode_for(bytes: &Arc<Vec<u8>>, want: f64, adj: &PictureAdjust) -> Optio
     Some(pm)
 }
 
+fn needs_resize(w: u32, h: u32, target: u32) -> bool {
+    w.max(h) > target.max(16) && w.max(h) > 4096.min(target * 2)
+}
+
+/// The cached surface can be the only full-size pixel allocation for static
+/// PNGs. Resizing still needs straight channels for the triangle filter.
+fn placed_pixmap(bytes: &[u8], target: u32, adj: &PictureAdjust) -> Option<Arc<Pixmap>> {
+    use nodalia_raster::png::decode::{Decoder, Error};
+    if bytes.len() > 512 << 20 {
+        return None;
+    }
+    let mut img = if bytes.starts_with(b"\x89PNG\r\n\x1a\n") {
+        match Decoder::new(bytes, MAX_RGBA / 4, MAX_RGBA) {
+            Ok(reader) => {
+                let (w, h) = reader.dimensions();
+                if !needs_resize(w, h, target) {
+                    return png_surface(&reader, adj);
+                }
+                image::RgbaImage::from_raw(w, h, reader.rgba8(MAX_RGBA).ok()?)?
+            }
+            Err(Error::Unsupported) => decode_at(bytes, target)?,
+            Err(_) => return None,
+        }
+    } else {
+        decode_at(bytes, target)?
+    };
+    let (w, h) = img.dimensions();
+    if needs_resize(w, h, target) {
+        let k = target as f64 / w.max(h) as f64;
+        let (nw, nh) = (((w as f64 * k).round() as u32).max(1), ((h as f64 * k).round() as u32).max(1));
+        img = image::imageops::resize(&img, nw, nh, image::imageops::FilterType::Triangle);
+    }
+    apply_adjust(&mut img, adj);
+    pixmap(&img)
+}
+
+fn png_surface(reader: &nodalia_raster::png::decode::Decoder<'_>, adj: &PictureAdjust) -> Option<Arc<Pixmap>> {
+    let (w, h) = reader.dimensions();
+    let mut pm = Pixmap::new(w.try_into().ok()?, h.try_into().ok()?);
+    if unadjusted(adj) {
+        reader.read_premultiplied_rgba8_into(pm.data_as_u8_slice_mut()).ok()?;
+    } else {
+        // Keep hidden colour until alpha inversion and colour-keying are complete.
+        let data = pm.data_as_u8_slice_mut();
+        reader.read_rgba8_into(data).ok()?;
+        apply_adjust(data, adj);
+        for p in pm.data_mut() {
+            *p = premultiply([p.r, p.g, p.b, p.a]);
+        }
+    }
+    pm.recompute_may_have_transparency();
+    Some(Arc::new(pm))
+}
+
+fn premultiply([r, g, b, a]: [u8; 4]) -> vello_cpu::color::PremulRgba8 {
+    let m = |c: u8| ((u16::from(c) * u16::from(a) + 127) / 255) as u8;
+    vello_cpu::color::PremulRgba8 { r: m(r), g: m(g), b: m(b), a }
+}
+
 /// Straight RGBA to a premultiplied pixmap.
 fn pixmap(img: &image::RgbaImage) -> Option<Arc<Pixmap>> {
     let (w, h) = img.dimensions();
     if w > u16::MAX as u32 || h > u16::MAX as u32 {
         return None;
     }
-    let data: Vec<vello_cpu::color::PremulRgba8> = img
-        .pixels()
-        .map(|p| {
-            let a = p[3] as u16;
-            let m = |c: u8| ((c as u16 * a + 127) / 255) as u8;
-            vello_cpu::color::PremulRgba8 { r: m(p[0]), g: m(p[1]), b: m(p[2]), a: p[3] }
-        })
-        .collect();
+    let data = img.pixels().map(|p| premultiply(p.0)).collect();
     Some(Arc::new(Pixmap::from_parts(data, w as u16, h as u16)))
 }
 
@@ -408,24 +452,27 @@ pub(crate) fn gif_pixmap(bytes: &Arc<Vec<u8>>, adj: &PictureAdjust, t: f64) -> O
     a.frames.get(a.at(t).0).cloned()
 }
 
-fn apply_adjust(img: &mut image::RgbaImage, a: &PictureAdjust) {
-    let sat = a.saturation.unwrap_or(1.0);
-    if a.brightness == 0.0
+fn unadjusted(a: &PictureAdjust) -> bool {
+    a.brightness == 0.0
         && a.contrast == 0.0
-        && sat == 1.0
+        && a.saturation.unwrap_or(1.0) == 1.0
         && !a.grayscale
         && a.clear_color.is_none()
         && a.duotone.is_none()
         && a.bilevel.is_none()
         && !a.alpha_inv
-    {
+}
+
+fn apply_adjust(img: &mut [u8], a: &PictureAdjust) {
+    if unadjusted(a) {
         return;
     }
+    let sat = a.saturation.unwrap_or(1.0);
     let duo = duotone_rgb(a);
     let b = a.brightness.clamp(-1.0, 1.0) * 255.0;
     let c = a.contrast.clamp(-1.0, 1.0);
     let cf = if c >= 0.0 { 1.0 / (1.0 - c * 0.99) } else { 1.0 + c };
-    for p in img.pixels_mut() {
+    for p in img.as_chunks_mut::<4>().0 {
         if let Some(cc) = a.clear_color
             && (p[0] as i32 - cc.r as i32).abs() < 8
             && (p[1] as i32 - cc.g as i32).abs() < 8
@@ -456,7 +503,7 @@ fn apply_adjust(img: &mut image::RgbaImage, a: &PictureAdjust) {
             rgb = [v; 3];
         }
         for (i, v) in rgb.iter().enumerate() {
-            if let Some(ch) = p.0.get_mut(i) {
+            if let Some(ch) = p.get_mut(i) {
                 *ch = v.round().clamp(0.0, 255.0) as u8;
             }
         }
@@ -492,6 +539,38 @@ mod tests {
         assert_eq!(decode_raster(&png, 8).expect("fits").as_raw(), &[0, 0, 0, 0, 1, 1, 1, 255]);
         assert!(decode_raster(&png, 7).is_none());
         assert!(decode_raster(&png[..png.len() - 12], 8).is_none());
+    }
+
+    #[test]
+    fn png_surface_applies_adjustments_before_premultiplying() {
+        use nodalia_raster::encode::{Color, rgba8};
+        let pixels = [255, 50, 12, 0, 0, 48, 255, 128, 200, 100, 10, 255];
+        let png = rgba8(3, 1, &pixels, Color::Untagged).expect("fixture");
+        let plain = placed_pixmap(&png, 16, &PictureAdjust::default()).expect("surface");
+        assert_eq!(plain.data_as_u8_slice(), &[0, 0, 0, 0, 0, 24, 128, 128, 200, 100, 10, 255]);
+        let adj = PictureAdjust { alpha_inv: true, ..Default::default() };
+        let pm = placed_pixmap(&png, 16, &adj).expect("inverted");
+        assert_eq!(pm.data_as_u8_slice(), &[255, 50, 12, 255, 0, 24, 127, 127, 0, 0, 0, 0]);
+        assert!(pm.may_have_transparency());
+        assert!(placed_pixmap(&png[..png.len() - 12], 16, &adj).is_none());
+        let mut damaged = png;
+        let payload = damaged.windows(4).position(|w| w == b"IDAT").expect("data chunk") + 4;
+        damaged[payload] ^= 1;
+        assert!(placed_pixmap(&damaged, 16, &adj).is_none());
+    }
+
+    #[test]
+    fn png_surface_obeys_the_existing_resize_threshold() {
+        let adj = PictureAdjust::default();
+        for (width, expected) in [(32, 32), (33, 16)] {
+            let png = grey_png(width, 4);
+            let pm = placed_pixmap(&png, 16, &adj).expect("picture");
+            assert_eq!(pm.width(), expected);
+            if width == 32 {
+                assert!(!pm.may_have_transparency());
+            }
+            assert!(pm.data_as_u8_slice().as_chunks::<4>().0.iter().all(|p| *p == [90, 90, 90, 255]));
+        }
     }
 
     #[test]
