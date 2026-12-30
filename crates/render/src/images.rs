@@ -197,6 +197,19 @@ fn decode_raster(bytes: &[u8], max: u64) -> Option<image::RgbaImage> {
     Some(img.into_rgba8())
 }
 
+// Placement only needs the header. Decode and validate the pixels separately in decode_raster.
+fn raster_dimensions(bytes: &[u8]) -> Option<(u32, u32)> {
+    if bytes.starts_with(b"\x89PNG\r\n\x1a\n") {
+        use nodalia_raster::png::decode::{Error, header};
+        match header(bytes) {
+            Ok(info) => return Some((info.width, info.height)),
+            Err(Error::Unsupported) => {} // Animated PNG or an extension that needs the compatibility reader.
+            Err(_) => return None,
+        }
+    }
+    image::ImageReader::new(std::io::Cursor::new(bytes)).with_guessed_format().ok()?.into_dimensions().ok()
+}
+
 /// A raster picture's own size in 96-dpi pixels (so 0.75 pt each), read from its header: its
 /// pixel size, scaled by the resolution it records (PNG `pHYs`, JPEG JFIF density) when that
 /// isn't 96 dpi, as PowerPoint sizes pictures; an SVG's own width and height. `None` for metafiles
@@ -208,7 +221,7 @@ pub fn natural_size(bytes: &[u8]) -> Option<(f64, f64)> {
     if let Some(svg) = crate::svgpic::svg_bytes(bytes) {
         return crate::svgpic::natural_size(&svg);
     }
-    let (w, h) = image::ImageReader::new(std::io::Cursor::new(bytes)).with_guessed_format().ok()?.into_dimensions().ok()?;
+    let (w, h) = raster_dimensions(bytes)?;
     if w == 0 || h == 0 {
         return None;
     }
@@ -479,6 +492,17 @@ mod tests {
         assert_eq!(decode_raster(&png, 8).expect("fits").as_raw(), &[0, 0, 0, 0, 1, 1, 1, 255]);
         assert!(decode_raster(&png, 7).is_none());
         assert!(decode_raster(&png[..png.len() - 12], 8).is_none());
+    }
+
+    #[test]
+    fn png_placement_reads_the_header_and_preserves_physical_size() {
+        let mut png = stamp_png_dpi(grey_png(80, 40), 192.0);
+        let start = png.windows(4).position(|w| w == b"IDAT").expect("image data") + 4;
+        let size = natural_size(&png[..start]).expect("dimensions before pixels");
+        assert!((size.0 - 40.0).abs() < 0.01 && (size.1 - 20.0).abs() < 0.01);
+        assert!(decode_raster(&png[..start], MAX_RGBA).is_none());
+        png[29] ^= 1; // IHDR checksum
+        assert!(natural_size(&png).is_none());
     }
 
     fn grey_png(w: u32, h: u32) -> Vec<u8> {
