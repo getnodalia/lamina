@@ -31,7 +31,7 @@ web-time = { workspace = true }
 nodalia-caption = { workspace = true }
 nodalia-app-icon = { workspace = true }
 nodalia-theme = { workspace = true }
-nodalia-typography = { workspace = true }
+nodalia-arco = { workspace = true }
 
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
 sys-locale = "0.3"

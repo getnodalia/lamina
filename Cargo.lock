@@ -3184,11 +3184,11 @@ dependencies = [
  "lamina-text",
  "log",
  "nodalia-app-icon",
+ "nodalia-arco",
  "nodalia-assistant",
  "nodalia-atomic",
  "nodalia-caption",
  "nodalia-theme",
- "nodalia-typography",
  "nodalia-ui",
  "nodalia-update",
  "serde",
@@ -3541,6 +3541,11 @@ dependencies = [
  "png",
  "windows-sys 0.59.0",
 ]
+
+[[package]]
+name = "nodalia-arco"
+version = "1.301.0"
+source = "git+https://github.com/getnodalia/nodalia-design?rev=3d989dea7be34935298499a29b784ec4d9ae8a40#3d989dea7be34935298499a29b784ec4d9ae8a40"
 
 [[package]]
 name = "nodalia-assistant"
@@ -3909,11 +3914,6 @@ dependencies = [
  "serde",
  "thiserror 2.0.21",
 ]
-
-[[package]]
-name = "nodalia-typography"
-version = "0.1.0-alpha.1"
-source = "git+https://github.com/getnodalia/nodalia-design?rev=b074532239ef2316d963b1cbf36b00eb3a7d4159#b074532239ef2316d963b1cbf36b00eb3a7d4159"
 
 [[package]]
 name = "nodalia-ui"
