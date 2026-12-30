@@ -104,7 +104,7 @@ PowerPoint is taken out of the areas and charged once, as a discount.
 
 | Area (weekly use) | Weight | Depth | Evidence |
 |---|---:|---:|---|
-| Text: typing, fonts, paragraphs, bullets | 18 | 70 | Every Home-tab control; font weights (#69), Tab in text boxes (#78) |
+| Text: typing, fonts, paragraphs, bullets | 18 | 70 | Every Home-tab control; Tab in text boxes (#78) |
 | Slides, layouts, sections, views | 10 | 82 | Checklist 90% breadth in both areas |
 | Masters, themes, backgrounds | 8 | 75 | Slide Master view, 8 themes; Notes/Handout masters rarely used |
 | Shapes, format, arrange | 14 | 75 | Presets, connectors, smart guides; Format Shape pane thinner |
@@ -121,7 +121,7 @@ PowerPoint is taken out of the areas and charged once, as a discount.
 
 | Discount | Factor | Evidence |
 |---|---:|---|
-| Interaction fidelity | ×0.92 | No native macOS menu bar, thinner Format Shape pane, Tab ends text entry (#78), font faces (#69), window chrome (#71) |
+| Interaction fidelity | ×0.92 | No native macOS menu bar, thinner Format Shape pane, Tab ends text entry (#78), window chrome (#71) |
 | Stability on real machines | ×0.92 | Startup crashes on some Windows GPUs (#40, #59); video stalls in the editor on Ubuntu (#91); arrows reported dead in the show on Linux Mint (#17) |
 | File exchange with PowerPoint users | ×0.88 | Harsher than Pluma's ×0.92 because swapping `.pptx` is daily work for this user: never tested on real decks, EMF pictures blank, icons from PowerPoint don't come through (#56), comment threads lost on save (#70) |
 
@@ -139,7 +139,7 @@ mainstream number leaves out.
 | Core feature | Weight | Depth | Evidence |
 |---|---:|---:|---|
 | Start a deck from a theme (start screen) | 8 | 70 | Works; layout problems on the start screen (#17, #76) |
-| Type titles and bullets, basic formatting | 20 | 78 | Works; #69, #78 |
+| Type titles and bullets, basic formatting | 20 | 78 | Works; #78 |
 | New slide, layout, reorder, duplicate | 12 | 88 | Works |
 | Insert a picture | 10 | 65 | From file yes; paste fails on Windows (#1414) |
 | Basic shapes and text boxes | 8 | 85 | Works |
@@ -167,7 +167,7 @@ mainstream number leaves out.
   #77). **Praise threads or "switched from PowerPoint" reports: 0**
   so far; the only comment threads are "same here" confirmations (#17, #33).
 - **Open issues (27):** 13 on the core path (#91 video playback, #60 Close, #59 and #40 startup
-  crashes, #53 image paste, #78 Tab in text, #69 font faces, #70/#74/#77 `.pptx` round trip, #56
+  crashes, #53 image paste, #78 Tab in text, #70/#74/#77 `.pptx` round trip, #56
   icons from PowerPoint, #17 show navigation and file menu, #76 start screen), 14 polish or niche
   (#81 and #64 browser exports, #79 palette, #72 browser comment timestamps, #73 icon consistency,
   #71 and #26 window chrome, #41 system theme, #32 text transparency, #18 desktop shortcut, #15 and
@@ -192,7 +192,7 @@ Features row of the dimension table keeps ~62% until the next full re-measure). 
 | Shapes | 7 | 91% | ~75% | 8–14 | Edit points depth, WordArt depth (the Transform gallery and warp adjust handles are in) | [ui-parity.md](ui-parity.md) |
 | Format (fill, line, effects) | 6 | 83% | ~65% | 8–14 | Format Shape pane depth, bevel and 3-D, picture/texture fill options | [ui-parity.md](ui-parity.md) |
 | Arrange | 3 | 100% | ~90% | 1–2 | More Rotation Options | [ui-parity.md](ui-parity.md) |
-| Text | 15 | 83% | ~62% | 18–30 | Font weights beyond Regular/Bold/Italic (#69), true vertical CJK, dictionaries, AutoFormat as you type, thesaurus depth, equations (PR #55 open) | [localization-parity.md](localization-parity.md) |
+| Text | 15 | 83% | ~62% | 18–30 | True vertical CJK, dictionaries, AutoFormat as you type, thesaurus depth, equations (PR #55 open) | [localization-parity.md](localization-parity.md) |
 | Tables | 5 | 97% | ~75% | 3–6 | Draw table depth, borders and cell effects depth | [parity-checklist.md](parity-checklist.md) |
 | Charts | 7 | 65% | ~45% | 12–20 | Data grid editing, CSV/TSV chart sources with UTF-16 and Windows text, chart elements, the `chartex` types (waterfall, funnel, treemap, sunburst, histogram, box) | [parity-checklist.md](parity-checklist.md) |
 | SmartArt | 4 | 50% | ~35% | 8–14 | PowerPoint diagrams editable (read their data model), the data model on save, more layouts | [parity-checklist.md](parity-checklist.md) |
