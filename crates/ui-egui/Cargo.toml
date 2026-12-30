@@ -42,7 +42,7 @@ nodalia-assistant = { workspace = true }
 # Linux only, where winit reports no system theme: the desktop portal's light/dark answer (see
 # `desktop_theme.rs`). Pinned to the version egui's accessibility bus already builds.
 [target.'cfg(target_os = "linux")'.dependencies]
-zbus = "=5.19.0"
+zbus = "=5.19.2"
 
 [dev-dependencies]
 skrifa = { workspace = true }
