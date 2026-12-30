@@ -192,6 +192,7 @@ pub fn install_fonts_with(ctx: &egui::Context, extra: &[std::sync::Arc<lamina_fo
 
 const ARCO_REGULAR: &str = "ndl-arco-400";
 const ARCO_SEMIBOLD: &str = "ndl-arco-600";
+const ARCO_MONO: &str = "ndl-arco-mono";
 
 /// The interface font definitions; see [`install_fonts_with`].
 pub fn font_definitions(extra: &[std::sync::Arc<lamina_fonts::FontFace>]) -> FontDefinitions {
@@ -233,6 +234,9 @@ pub fn font_definitions(extra: &[std::sync::Arc<lamina_fonts::FontFace>]) -> Fon
     let mut bold: Vec<String> = vec![ARCO_SEMIBOLD.to_string()];
     bold.extend(defs.families.get(&FontFamily::Proportional).cloned().unwrap_or_default());
     defs.families.insert(FontFamily::Name("bold".into()), bold);
+    // Fixed-width interface text leads with Arco Mono.
+    defs.font_data.insert(ARCO_MONO.to_string(), std::sync::Arc::new(FontData::from_static(nodalia_arco::MONO)));
+    defs.families.entry(FontFamily::Monospace).or_default().insert(0, ARCO_MONO.to_string());
     // Korean, Arabic and Armenian in Arco's own drawing, right behind it.
     nodalia_arco::scripts!(egui, defs);
     // Hack is already bundled for Monospace and covers the interface's arrows and triangles.
