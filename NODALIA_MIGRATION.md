@@ -6,6 +6,8 @@ pull request that adds this file.
 
 ## Current state
 
+2026-12-30 · `nodalia-raster` · Foundation reduces slide pictures and animated GIF frames with one intermediate float row. The filter keeps straight samples until slide adjustments finish. Tests compare uneven reductions and alpha inversion with the reference filter.
+
 Pure-Rust presentation app (egui), MIT OR Apache-2.0. Cargo git dependencies come from
 getnodalia/foundation and nodalia-design. The gate, FreeBSD, Nix, packaging lint, AGENTS.md and
 git-sources checks call getnodalia/foundation's reusable workflows pinned by commit. Releases run

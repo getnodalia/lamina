@@ -321,10 +321,21 @@ fn placed_pixmap(bytes: &[u8], target: u32, adj: &PictureAdjust) -> Option<Arc<P
     if needs_resize(w, h, target) {
         let k = target as f64 / w.max(h) as f64;
         let (nw, nh) = (((w as f64 * k).round() as u32).max(1), ((h as f64 * k).round() as u32).max(1));
-        img = image::imageops::resize(&img, nw, nh, image::imageops::FilterType::Triangle);
+        img = reduced(&img, nw, nh)?;
     }
     apply_adjust(&mut img, adj);
     pixmap(&img)
+}
+
+// Keep straight channels until after the slide's colour and alpha adjustments.
+// GIF frames and still pictures share the same single-row intermediate.
+fn reduced(src: &image::RgbaImage, w: u32, h: u32) -> Option<image::RgbaImage> {
+    if src.width().max(src.height()) > 1 << 22 {
+        // Beyond the range of the scanline filter's pixel centres.
+        return Some(image::imageops::resize(src, w, h, image::imageops::FilterType::Triangle));
+    }
+    let bytes = nodalia_raster::reduce::triangle_rgba8(src, src.dimensions(), (w, h)).ok()?;
+    image::RgbaImage::from_raw(w, h, bytes)
 }
 
 fn png_surface(reader: &nodalia_raster::png::decode::Decoder<'_>, adj: &PictureAdjust) -> Option<Arc<Pixmap>> {
@@ -394,7 +405,7 @@ fn decode_anim(bytes: &[u8], adj: &PictureAdjust) -> Option<Anim> {
         t += if ms <= 10.0 { 0.1 } else { ms / 1000.0 };
         let mut img = f.into_buffer();
         if img.dimensions() != (nw, nh) {
-            img = image::imageops::resize(&img, nw, nh, image::imageops::FilterType::Triangle);
+            img = reduced(&img, nw, nh)?;
         }
         apply_adjust(&mut img, adj);
         frames.push(pixmap(&img)?);
@@ -557,6 +568,18 @@ mod tests {
         let payload = damaged.windows(4).position(|w| w == b"IDAT").expect("data chunk") + 4;
         damaged[payload] ^= 1;
         assert!(placed_pixmap(&damaged, 16, &adj).is_none());
+    }
+
+    #[test]
+    fn slide_reduction_matches_triangle_before_alpha_inversion() {
+        let src = image::RgbaImage::from_fn(53, 17, |x, y| image::Rgba([(x * 5) as u8, (y * 9) as u8, 201, (x * y) as u8]));
+        let adj = PictureAdjust { alpha_inv: true, ..Default::default() };
+        let png = nodalia_raster::encode::rgba8(53, 17, &src, nodalia_raster::encode::Color::Untagged).expect("picture");
+        let mut reference = image::imageops::resize(&src, 16, 5, image::imageops::FilterType::Triangle);
+        assert_eq!(reduced(&src, 16, 5).as_ref(), Some(&reference));
+        apply_adjust(&mut reference, &adj);
+        let actual = placed_pixmap(&png, 16, &adj).expect("reduced");
+        assert_eq!(actual.data_as_u8_slice(), pixmap(&reference).expect("reference").data_as_u8_slice());
     }
 
     #[test]
