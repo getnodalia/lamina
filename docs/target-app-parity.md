@@ -1,6 +1,6 @@
 # Lámina vs Microsoft PowerPoint: parity assessment
 
-> **Last reviewed:** 2026-10-14 · **Last updated:** 2026-12-29 · **Change:** minor (picture and poster encoding, scores unchanged).
+> **Last reviewed:** 2026-10-14 · **Last updated:** 2026-12-30 · **Change:** minor (static PNG decoding, scores unchanged).
 > Foundation handles gzip members with one shared limit. Each picture lookup now reuses the decoded bytes.
 > Previous update (presentation XML reader).
 > The Foundation reader accepts UTF-8 and UTF-16 parts and bounds XML depth, attributes, element count and source size.
@@ -108,7 +108,7 @@ PowerPoint is taken out of the areas and charged once, as a discount.
 | Slides, layouts, sections, views | 10 | 82 | Checklist 90% breadth in both areas |
 | Masters, themes, backgrounds | 8 | 75 | Slide Master view, 8 themes; Notes/Handout masters rarely used |
 | Shapes, format, arrange | 14 | 75 | Presets, connectors, smart guides; Format Shape pane thinner |
-| Pictures: insert, crop, styles | 8 | 62 | Tests decode every artistic effect and all eight integer PNG layouts. Tests cover late PNG resolution, damaged metadata and JFIF after a comment. Works from file; paste fails on Windows (#1414); crop partial Slide PNG export converts one row at a time with Foundation. Tests compare decoded alpha and colour at 144 dpi and reject incomplete surfaces. |
+| Pictures: insert, crop, styles | 8 | 62 | Tests check 16-bit grayscale rendering at the exact RGBA byte budget. Tests decode every artistic effect and all eight integer PNG layouts. Tests cover late PNG resolution, damaged metadata and JFIF after a comment. Works from file; paste fails on Windows (#1414); crop partial Slide PNG export converts one row at a time with Foundation. Tests compare decoded alpha and colour at 144 dpi and reject incomplete surfaces. |
 | Tables | 5 | 78 | Styles, merge/split, grow-to-fit |
 | Charts: column, bar, line, pie with data | 6 | 58 | Chart Data dialog; elements partial |
 | Transitions and common animations | 8 | 76 | 48/48 transitions; effects cover ~85% of use; pane has no timeline |
@@ -294,6 +294,7 @@ scored done (16 open issues).
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-30 | minor | Foundation decodes static PNG pictures for rendering, compression, background removal and artistic effects. Rendering writes directly into RGBA8 and editing retains the original sample depth. |
 | 2026-12-29 | minor | Picture compression keeps all eight integer PNG layouts. Artistic effects, background removal, SVG previews, pasted images and video posters use Foundation raster. |
 | 2026-12-29 | minor | Slide PNG export converts one row at a time with Foundation. Tests compare decoded alpha and colour at 144 dpi and reject incomplete surfaces. |
 | 2026-12-29 | minor | Read PNG and JFIF density with Foundation. Keep both axes and avoid duplicate PNG tags even after 80 text chunks. |

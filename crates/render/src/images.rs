@@ -168,6 +168,17 @@ fn fits(w: u32, h: u32, max: u64) -> bool {
 /// Decode a raster picture to RGBA, refusing (before decoding, by its header, and again before
 /// the RGBA conversion) any whose RGBA would exceed `max` bytes.
 fn decode_raster(bytes: &[u8], max: u64) -> Option<image::RgbaImage> {
+    if bytes.starts_with(b"\x89PNG\r\n\x1a\n") {
+        use nodalia_raster::png::decode::{Decoder, Error};
+        match Decoder::new(bytes, max / 4, MAX_RGBA) {
+            Ok(reader) => {
+                let (w, h) = reader.dimensions();
+                return image::RgbaImage::from_raw(w, h, reader.rgba8(max).ok()?);
+            }
+            Err(Error::Unsupported) => {}
+            Err(_) => return None,
+        }
+    }
     // The pinned JPEG decoder requires the first progressive component
     // to have the highest horizontal and vertical sampling factors.
     if nodalia_raster::jpeg::progressive_finer_than_first(bytes) {
@@ -183,7 +194,7 @@ fn decode_raster(bytes: &[u8], max: u64) -> Option<image::RgbaImage> {
     if !fits(img.width(), img.height(), max) {
         return None;
     }
-    Some(img.to_rgba8())
+    Some(img.into_rgba8())
 }
 
 /// A raster picture's own size in 96-dpi pixels (so 0.75 pt each), read from its header: its
@@ -459,6 +470,15 @@ mod tests {
         assert!(!fits(u32::MAX, u32::MAX, u64::MAX));
         assert!(fits(2, 3, 24));
         assert!(!fits(2, 3, 23));
+    }
+
+    #[test]
+    fn png_render_converts_sixteen_bit_gray_alpha_at_the_output_budget() {
+        use nodalia_raster::encode::{Color, Layout, samples16};
+        let png = samples16(2, 1, Layout::GrayAlpha, &[128, 0, 129, 65535], Color::Untagged).expect("fixture");
+        assert_eq!(decode_raster(&png, 8).expect("fits").as_raw(), &[0, 0, 0, 0, 1, 1, 1, 255]);
+        assert!(decode_raster(&png, 7).is_none());
+        assert!(decode_raster(&png[..png.len() - 12], 8).is_none());
     }
 
     fn grey_png(w: u32, h: u32) -> Vec<u8> {

@@ -1,6 +1,6 @@
 # File-format parity with PowerPoint
 
-> **Last reviewed:** 2026-11-02 · **Last updated:** 2026-12-29 · **Change:** minor (picture and poster encoding, scores unchanged).
+> **Last reviewed:** 2026-11-02 · **Last updated:** 2026-12-30 · **Change:** minor (static PNG decoding, scores unchanged).
 > Foundation handles gzip members with one shared limit. Each picture lookup now reuses the decoded bytes.
 > Previous update (presentation XML reader).
 > The Foundation reader accepts UTF-8 and UTF-16 parts and bounds XML depth, attributes, element count and source size.
@@ -63,7 +63,7 @@ intermediate build that required inline `bytes` cannot read the new referenced r
 
 | Kind | PowerPoint | Lámina | Notes |
 |---|---|---|---|
-| PNG, JPEG, GIF (animated), BMP, TIFF, WebP | yes | yes | Foundation checks PNG density checksums and reads both JFIF axes after other JPEG headers. Resized PNGs retain 8- or 16-bit samples, grayscale or RGB and optional alpha. Pixel decoding uses `image` 0.25; animated GIFs play since #39 |
+| PNG, JPEG, GIF (animated), BMP, TIFF, WebP | yes | yes | Foundation reads static PNG samples in the editor and renderer. It checks PNG density checksums and reads both JFIF axes after other JPEG headers. Resized PNGs retain 8- or 16-bit samples, grayscale or RGB and optional alpha. Pixel decoding uses `image` 0.25; animated GIFs play since #39 |
 | SVG, SVGZ | yes (SVG with PNG fallback) | yes | SVGZ detection accepts consecutive gzip members up to 1 MiB total, checks each trailer and reuses the decoded bytes. Drawn as vectors through `nodalia-svg` (bounded size, nesting, entities and embedded images) at the size the slide needs; SVG files insert as pictures, PowerPoint's icons draw from the SVG and keep the PNG fallback (`asvg:svgBlip`). Text is drawn only when the file turns it into paths. `crates/engine/tests/it/svg_picture.rs`, `crates/render/src/svgpic.rs` tests |
 | EMF / WMF | yes | partial | Drawn as vectors (paths, pens, pattern and hatch brushes, bitmaps, text in the document's fonts with the file's character advances). Rectangle clip regions (`INTERSECTCLIPRECT`, `EXCLUDECLIPRECT`, `EXTSELECTCLIPRGN`) limit later drawing. EMF+ only pictures play every EMF+ drawing record (brushes incl. gradients and textures, pens, paths, curves, images, strings, transforms, clipping; see `crates/metafile/src/emfplus.rs` for the few exceptions). Legacy OLE objects (VML preview) and ActiveX controls show their pictures |
 | HEIC | yes (macOS) | no | |
@@ -130,6 +130,7 @@ the round trip even though Lámina doesn't model it.
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-30 | minor | Foundation decodes static PNG pictures for rendering, compression, background removal and artistic effects. Rendering writes directly into RGBA8 and editing retains the original sample depth. |
 | 2026-12-29 | minor | Picture compression keeps all eight integer PNG layouts. Artistic effects, background removal, SVG previews, pasted images and video posters use Foundation raster. |
 | 2026-12-29 | minor | Slide PNG export converts one row at a time with Foundation. Tests compare decoded alpha and colour at 144 dpi and reject incomplete surfaces. |
 | 2026-12-29 | minor | Read PNG and JFIF density with Foundation. Keep both axes and avoid duplicate PNG tags even after 80 text chunks. |
