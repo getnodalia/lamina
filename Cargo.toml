@@ -15,7 +15,7 @@ nodalia-atomic = { git = "https://github.com/getnodalia/foundation", rev = "f498
 nodalia-region = { git = "https://github.com/getnodalia/nodalia-design", rev = "52cb30424ba9668129deaf54a210c6ba4ea83802" }
 nodalia-raster = { git = "https://github.com/getnodalia/foundation", rev = "881be8fb90d30f13c67ff5964799579d5218f477", version = "=1.0.0" }
 # OPC part-name primitives; relationship admission stays app-local.
-nodalia-zip = { git = "https://github.com/getnodalia/foundation", rev = "881be8fb90d30f13c67ff5964799579d5218f477", version = "=1.0.0" }
+nodalia-zip = { git = "https://github.com/getnodalia/foundation", rev = "cdc69e5ca25e15434edce6df93be0ef1694d9137", version = "=1.0.0" }
 nodalia-opc = { git = "https://github.com/getnodalia/foundation", rev = "a48270fed4db9b617ecf5caca22a16030821976a", version = "0.1.0" }
 # Compound File Binary directory reads (password-protected deck detection).
 nodalia-cfb = { git = "https://github.com/getnodalia/foundation", rev = "a48270fed4db9b617ecf5caca22a16030821976a", version = "0.1.0" }
