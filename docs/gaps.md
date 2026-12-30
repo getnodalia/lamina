@@ -28,7 +28,7 @@ revision history.
 | 5 | Image paste fails on Windows (#1414); Linux not re-checked | Feature | B | 2–4 | [ui-parity.md](ui-parity.md) |
 | 6 | Presenter view isn't placed on the second display | Hardware | B | 3–5 | [slideshow-parity.md](slideshow-parity.md) |
 | 7 | Animation Pane: 64 of ~190 effects, effect options (timeline and Play From done) | Feature | B (pane) | 7–13 | [animation-parity.md](animation-parity.md) |
-| 8 | Charts: data grid editing, elements, `chartex` types | Feature | B (data, elements) | 12–20 | [parity-checklist.md](parity-checklist.md) |
+| 8 | Charts: data grid editing, elements, `chartex` types | Feature | B (data, elements) | 11–19 | [parity-checklist.md](parity-checklist.md) |
 | 9 | Format Shape pane thinner than PowerPoint's | UI/UX | B | 6–10 | [ui-parity.md](ui-parity.md) |
 | 10 | No native macOS menu bar | UI/UX | B | 3–5 | [ui-parity.md](ui-parity.md) |
 | 11 | PDF export turns slides with effects into pictures | File format | | 3–5 | [file-format-parity.md](file-format-parity.md) |
@@ -165,7 +165,8 @@ The PNG and JPEG header tests use generated files. They do not compare placement
   also survive `.lamina` save/reopen (`crates/engine/tests/it/chart_native.rs`), with binary
   payloads in bounded ZIP entries sharing the media load budget (`crates/format` tests).
 - **Impact:** most business decks have charts; editing their data is routine.
-- **Estimate:** 12–20 h. Data and elements are **beta blockers** (6–10 h).
+- **Edit Data:** the grid reads numbers in the interface language, takes a tab-separated block pasted from a spreadsheet and removes rows and series. It still has no cell navigation with the arrow keys, no column insert in the middle and no embedded-workbook editing.
+- **Estimate:** 11–19 h. Data and elements are **beta blockers** (5–9 h).
 
 ### SmartArt editing is shallow
 - **Evidence:** a SmartArt graphic keeps its outline (`Shape.diagram`) and has a Text Pane, Add
@@ -363,6 +364,7 @@ Detail in [localization-parity.md](localization-parity.md).
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-30 | minor | Edit Data takes comma decimals and pasted spreadsheet ranges, and removes rows and series. |
 | 2026-12-30 | minor | Font weights: the menu lists them by their Windows names, and variable fonts' weights are found by those names. |
 | 2026-12-30 | minor | PDF export writes slide artwork as vectors; only slides with effects are still pictures. |
 | 2026-12-30 | minor | Macro-enabled presentations open and save with their VBA project; macros are never run. |
