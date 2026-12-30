@@ -3779,7 +3779,7 @@ dependencies = [
 [[package]]
 name = "nodalia-opc"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=b4afd00d31473699370d2b67da4385eea93ecf00#b4afd00d31473699370d2b67da4385eea93ecf00"
+source = "git+https://github.com/getnodalia/foundation?rev=9d9e55e97eab80c89e500e6da2291e3952387c51#9d9e55e97eab80c89e500e6da2291e3952387c51"
 dependencies = [
  "log",
  "nodalia-xml",
@@ -3790,7 +3790,7 @@ dependencies = [
 [[package]]
 name = "nodalia-opc"
 version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=9d9e55e97eab80c89e500e6da2291e3952387c51#9d9e55e97eab80c89e500e6da2291e3952387c51"
+source = "git+https://github.com/getnodalia/foundation?rev=b4afd00d31473699370d2b67da4385eea93ecf00#b4afd00d31473699370d2b67da4385eea93ecf00"
 dependencies = [
  "log",
  "nodalia-xml",
