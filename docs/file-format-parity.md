@@ -28,7 +28,7 @@ PowerPoint opens and saves; Viewer = opens only).
 | `.odp` OpenDocument | Editor | no | no | | none |
 | `.thmx` Office theme | Viewer | theme only (Design › Browse for Themes…) | no | Browse for Themes takes a `.thmx`'s colours, fonts and effects; a `.pptx` or `.potx` brings its slide master and layouts as well, and slides move to the matching layouts (#807). A `.thmx`'s own master and layouts aren't read yet | `crates/pptx/src/lib.rs` (`import_theme_tests`), `crates/engine/src/cmd/design/browse_theme_tests.rs` |
 | `.lamina` native (zip + JSON) | n/a | yes (also `.slidecraft`) | yes | Foundation ZIP reads native decks and writes the manifest incrementally. The adaptive fixture is 5,730 bytes versus 6,338 with the previous encoder. Both decode to identical parts. Lossless for the Lámina model, forward compatible; optional table RTL direction survives two saves | `crates/format` tests |
-| PDF | export | no | yes | Slides, notes pages, handouts (1–9); real-text layer with embedded subsets, links, bookmarks. Slide artwork is a raster image at print resolution, not vector | `crates/pdf` tests |
+| PDF | export | no | yes | Slides, notes pages, handouts (1–9); real-text layer with embedded subsets, links, bookmarks. Slide artwork is vector; a slide with blurred or masked effects is one picture at print resolution | `crates/pdf` tests |
 | Outline `.rtf` / `.txt` | export (RTF), import (outline) | `.txt` and `.rtf` outline; `.md` as Markdown (headings are slides, list items bullets) (open, drop, `slide.fromOutline`) | `.txt` and `.rtf` outline | — | format + engine tests |
 | PNG / JPEG slide images | export | n/a | yes (`file.export`, `lamina-cli render`) | Matches the editor's renderer. The encoder buffer receives at most one PNG density tag. PNG `pHYs` and JPEG JFIF density are `scale` × 72 dpi (default scale 2 is 144 dpi), so Preview shows the slide's real size. PNG can leave the slide background out (`transparentBackground`, Export… “Transparent background”, `lamina-cli render --transparent`), so only the slide's content is opaque (#784) | render, engine, UI and CLI tests Slide PNG export converts one row at a time with Foundation. Tests compare decoded alpha and colour at 144 dpi and reject incomplete surfaces. |
 | TIFF / BMP / GIF slide images | export | n/a | no | Easy (the `image` crate writes them) | none |
@@ -130,6 +130,7 @@ the round trip even though Lámina doesn't model it.
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-30 | minor | PDF export writes slide artwork as vectors; slides with effects stay pictures. |
 | 2026-12-30 | minor | Macro-enabled presentations open and save with their VBA project; macros are never run. |
 | 2026-12-30 | minor | Foundation decodes static PNG pictures for rendering, compression, background removal and artistic effects. Rendering writes directly into RGBA8 and editing retains the original sample depth. |
 | 2026-12-29 | minor | Picture compression keeps all eight integer PNG layouts. Artistic effects, background removal, SVG previews, pasted images and video posters use Foundation raster. |

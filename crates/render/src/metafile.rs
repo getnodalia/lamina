@@ -10,11 +10,12 @@
 use std::collections::HashMap;
 use std::sync::Arc;
 
+use crate::canvas::Canvas as RenderContext;
 use kurbo::{Affine, BezPath, Rect, Shape as _};
 use lamina_fonts::{FontDb, FontFace};
 use nodalia_metafile::{Cap, HAlign, Item, Join, LineStyle, PlacedClip, PlacedItem, Text, Tile, VAlign};
 use skrifa::MetadataProvider as _;
-use vello_cpu::{Pixmap, RenderContext, Resources, peniko};
+use vello_cpu::{Pixmap, Resources, peniko};
 
 /// Longest side of a metafile drawn without a target size (export, thumbnails of the picture).
 pub const DEFAULT_SIDE: u32 = 1024;
