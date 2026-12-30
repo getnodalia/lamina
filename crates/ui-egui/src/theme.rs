@@ -259,6 +259,7 @@ pub fn font_definitions(extra: &[std::sync::Arc<lamina_fonts::FontFace>]) -> Fon
             *d = std::sync::Arc::new(data);
         }
     }
+    nodalia_arco::install_emoji(&mut defs);
     defs
 }
 
