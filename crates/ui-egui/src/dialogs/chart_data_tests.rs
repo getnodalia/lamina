@@ -1,12 +1,12 @@
 //! Edit Data: locale numbers, pasting from a spreadsheet and removing rows and series.
 
-use egui_kittest::Harness;
 use egui_kittest::kittest::Queryable;
 use serde_json::json;
 
 use super::chart_data::parse_number;
+use super::size_position_tests::harness;
+use crate::SlideApp;
 use crate::i18n::Language;
-use crate::{Services, SlideApp};
 
 #[test]
 fn numbers_follow_the_interface_language() {
@@ -25,18 +25,6 @@ fn numbers_follow_the_interface_language() {
     for text in ["", "abc", "inf", "NaN"] {
         assert_eq!(parse_number(text, Language::En), None, "{text}");
     }
-}
-
-fn harness() -> Harness<'static, SlideApp> {
-    let mut h = Harness::builder().with_size(egui::vec2(1600.0, 900.0)).build_ui_state(
-        |ui, app: &mut SlideApp| {
-            app.logic(ui.ctx());
-            app.ui(ui);
-        },
-        SlideApp::new(lamina_engine::Session::with_new(), Services::default()),
-    );
-    h.run_steps(2);
-    h
 }
 
 fn chart(app: &SlideApp) -> lamina_model::Chart {
