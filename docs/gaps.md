@@ -96,12 +96,6 @@ The PNG and JPEG header tests use generated files. They do not compare placement
 - **Estimate:** 20–35 h: grow the owned corpus in `getnodalia/nodalia-corpus`, add render checks, have the owner open outputs in PowerPoint, fix
   what breaks. **Beta blocker.**
 
-### Macro-enabled variants aren't recognized
-- **Evidence:** `.pptx`, `.potx` and `.ppsx` open and save with their own main content types
-  (`crates/pptx/src/lib.rs` `export_as`); `.pptm`/`.potm`/`.ppsm` aren't recognized.
-- **Impact:** macro decks can't be opened even to view.
-- **Estimate:** 2–4 h (content types; keep `vbaProject.bin` untouched without running it).
-
 ### No legacy `.ppt`/`.pot`/`.pps` import
 - **Evidence:** PowerPoint for Mac still opens and saves the 97–2003 binary formats
   (`CFBundleDocumentTypes`); Lámina doesn't read them.
@@ -374,6 +368,7 @@ Detail in [localization-parity.md](localization-parity.md).
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-30 | minor | Macro-enabled presentations open and save with their VBA project; macros are never run. |
 | 2026-12-29 | minor | Picture compression keeps all eight integer PNG layouts. Artistic effects, background removal, SVG previews, pasted images and video posters use Foundation raster. |
 | 2026-12-29 | minor | Slide PNG export converts one row at a time with Foundation. Tests compare decoded alpha and colour at 144 dpi and reject incomplete surfaces. |
 | 2026-12-29 | minor | Read PNG and JFIF density with Foundation. Keep both axes and avoid duplicate PNG tags even after 80 text chunks. |

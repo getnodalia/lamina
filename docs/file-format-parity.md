@@ -23,7 +23,7 @@ PowerPoint opens and saves; Viewer = opens only).
 | `.pptx` presentation | Editor | yes | yes | The Foundation event reader builds one tree per XML part and retains qualified names and whitespace. Foundation ZIP checks the directory count before indexing. An independent decoder checks compressed XML and stored media. Broad (see below); an owned corpus of decks we author round-trips tables, charts, animations, media, sections, masters and layouts, comments, links and actions, custom shows, rotated groups, inherited placeholders, text effects and body layout, theme effects, fills, bevels, connectors, 3-D models and animation bounce end. Not measured against PowerPoint renders or decks from outside this repo | `crates/pptx/tests/it/corpus.rs`, `corpus_kinds.rs`, `corpus_elements.rs`, `corpus_style.rs`, `corpus_themes.rs`, `corpus_charts.rs`, `corpus_media.rs`, `roundtrip.rs`, `sample.rs`, `malformed.rs`, `sniff.rs`; opened in PowerPoint by hand 2026-10-06 |
 | `.potx` template | Editor | yes (as a presentation) | yes, with the template content type | `file.saveTemplate` is Save As under another name | `crates/pptx/tests/it/roundtrip.rs` |
 | `.ppsx` slide show | Editor | yes (as a presentation) | yes, with the slide-show content type | Handed over by the system (command line, file association) it starts the slide show, as in PowerPoint; File › Open opens it for editing. The macOS Finder event arrives with #432 | `crates/ui-egui/src/opening.rs` tests |
-| `.pptm` / `.potm` / `.ppsm` macro-enabled | Editor | no | no | Should open and keep `vbaProject.bin` without running it | none |
+| `.pptm` / `.potm` / `.ppsm` macro-enabled | Editor | yes | yes | `vbaProject.bin` and its signatures are kept byte for byte; macros are never run. Saving as a format without macros says so. Not yet opened in PowerPoint | `crates/pptx/tests/it/macros.rs` |
 | `.ppt` / `.pot` / `.pps` 97–2003 binary | Editor | no | no | Owner decision; import only would be enough | none |
 | `.odp` OpenDocument | Editor | no | no | | none |
 | `.thmx` Office theme | Viewer | theme only (Design › Browse for Themes…) | no | Browse for Themes takes a `.thmx`'s colours, fonts and effects; a `.pptx` or `.potx` brings its slide master and layouts as well, and slides move to the matching layouts (#807). A `.thmx`'s own master and layouts aren't read yet | `crates/pptx/src/lib.rs` (`import_theme_tests`), `crates/engine/src/cmd/design/browse_theme_tests.rs` |
@@ -130,6 +130,7 @@ the round trip even though Lámina doesn't model it.
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-30 | minor | Macro-enabled presentations open and save with their VBA project; macros are never run. |
 | 2026-12-30 | minor | Foundation decodes static PNG pictures for rendering, compression, background removal and artistic effects. Rendering writes directly into RGBA8 and editing retains the original sample depth. |
 | 2026-12-29 | minor | Picture compression keeps all eight integer PNG layouts. Artistic effects, background removal, SVG previews, pasted images and video posters use Foundation raster. |
 | 2026-12-29 | minor | Slide PNG export converts one row at a time with Foundation. Tests compare decoded alpha and colour at 144 dpi and reject incomplete surfaces. |

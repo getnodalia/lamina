@@ -362,10 +362,14 @@ fn report_damage(s: &mut Session, damaged: &Damage) -> Result<()> {
     Ok(())
 }
 
-/// Encode the presentation in `format` (`lamina`, `pptx`, `potx`, `ppsx`, `outline`, `pdf`, `gif`).
+/// Shown after saving a presentation that has macros in a format that can't hold them.
+pub const MACROS_DROPPED: &str = "Saved without macros: that format can't hold them. Save as .pptm to keep them.";
+
+/// Encode the presentation in `format` (`lamina`, `pptx`, `potx`, `ppsx` and their macro-enabled
+/// `pptm`, `potm`, `ppsm`, `outline`, `pdf`, `gif`).
 pub fn save_bytes(doc: &Presentation, format: &str) -> Result<Vec<u8>> {
     match format {
-        f @ ("pptx" | "potx" | "ppsx") => lamina_pptx::export_as(doc, f).map_err(|e| EngineError::Other(e.to_string())),
+        f @ ("pptx" | "potx" | "ppsx" | "pptm" | "potm" | "ppsm") => lamina_pptx::export_as(doc, f).map_err(|e| EngineError::Other(e.to_string())),
         "outline" | "txt" => Ok(lamina_format::slides_to_outline(doc).into_bytes()),
         "rtf" => Ok(lamina_format::rtf::slides_to_rtf(doc).into_bytes()),
         "pdf" => lamina_pdf::export(doc, &Default::default()).map_err(|e| EngineError::Other(e.to_string())),
@@ -455,7 +459,8 @@ pub fn pdf_bytes(doc: &Presentation, p: &Value) -> Result<Vec<u8>> {
 }
 
 /// The output extensions [`format_for_path`] maps to a writer of that format.
-pub const WRITABLE_EXTENSIONS: &[&str] = &["lamina", "pptx", "potx", "ppsx", "pdf", "png", "jpg", "jpeg", "gif", "txt", "md", "rtf"];
+pub const WRITABLE_EXTENSIONS: &[&str] =
+    &["lamina", "pptx", "potx", "ppsx", "pptm", "potm", "ppsm", "pdf", "png", "jpg", "jpeg", "gif", "txt", "md", "rtf"];
 
 /// The format a file named `path` is written in, or `None` when its extension names no format
 /// Lámina writes (`.odp`, `.svg`, no extension …): [`format_for_path`] would save
@@ -478,6 +483,12 @@ pub fn format_for_path(path: &str) -> &'static str {
         "potx"
     } else if l.ends_with(".ppsx") {
         "ppsx"
+    } else if l.ends_with(".pptm") {
+        "pptm"
+    } else if l.ends_with(".potm") {
+        "potm"
+    } else if l.ends_with(".ppsm") {
+        "ppsm"
     } else if l.ends_with(".png") {
         "png"
     } else if l.ends_with(".jpg") || l.ends_with(".jpeg") {
@@ -527,6 +538,9 @@ fn save(s: &mut Session, p: &Value) -> Result<Value> {
     let bytes = save_bytes(&s.doc()?.doc, format)?;
     write_file(&path, &bytes)?;
     mark_saved(s, Some(path.clone()))?;
+    if matches!(format, "pptx" | "potx" | "ppsx") && !s.doc()?.doc.vba.is_empty() {
+        s.ui_requests.push(crate::UiRequest::Message { text: MACROS_DROPPED.into() });
+    }
     Ok(json!({"path": path, "bytes": bytes.len()}))
 }
 
@@ -680,7 +694,7 @@ pub fn export_presentation(doc: &Presentation, current: usize, p: &Value) -> Res
                 "secondsPerSlide": f64::from(out.delay_cs) / 100.0,
             }))
         }
-        "pptx" | "potx" | "ppsx" | "lamina" | "outline" | "txt" | "rtf" => {
+        "pptx" | "potx" | "ppsx" | "pptm" | "potm" | "ppsm" | "lamina" | "outline" | "txt" | "rtf" => {
             let bytes = save_bytes(doc, &format)?;
             write_file(&path, &bytes)?;
             Ok(json!({"path": path, "bytes": bytes.len()}))
@@ -705,6 +719,7 @@ fn info(s: &mut Session, _p: &Value) -> Result<Value> {
         "slides": doc.slides.len(),
         "hiddenSlides": doc.slides.iter().filter(|sl| sl.hidden).count(),
         "sections": doc.sections.len(),
+        "macros": !doc.vba.is_empty(),
         "bytes": bytes,
         "properties": serde_json::to_value(&doc.props).unwrap_or_default(),
     }))

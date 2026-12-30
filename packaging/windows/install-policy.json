@@ -54,6 +54,24 @@
     ],
     [
       "-1",
+      "Software\\Classes\\Applications\\lamina.exe\\SupportedTypes",
+      ".pptm",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\lamina.exe\\SupportedTypes",
+      ".potm",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\lamina.exe\\SupportedTypes",
+      ".ppsm",
+      ""
+    ],
+    [
+      "-1",
       "Software\\Classes\\.pptx\\OpenWithProgids",
       "Lamina.Presentation",
       ""
@@ -67,6 +85,24 @@
     [
       "-1",
       "Software\\Classes\\.ppsx\\OpenWithProgids",
+      "Lamina.Presentation",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.pptm\\OpenWithProgids",
+      "Lamina.Presentation",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.potm\\OpenWithProgids",
+      "Lamina.Presentation",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.ppsm\\OpenWithProgids",
       "Lamina.Presentation",
       ""
     ],

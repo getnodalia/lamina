@@ -60,7 +60,7 @@ pub fn is_encrypted(bytes: &[u8]) -> bool {
     cfb::is_encrypted(bytes)
 }
 
-/// Read a `.pptx` / `.potx` / `.ppsx` package.
+/// Read a `.pptx` / `.potx` / `.ppsx` package, or a macro-enabled one (`.pptm` / `.potm` / `.ppsm`).
 pub fn import(bytes: &[u8]) -> Result<Presentation, PptxError> {
     read::import(bytes)
 }
@@ -96,11 +96,14 @@ pub fn export(p: &Presentation) -> Result<Vec<u8>, PptxError> {
 }
 
 /// Write a package for `ext`: `potx` (template) and `ppsx` (slide show) differ from `pptx` only in
-/// the main part's content type.
+/// the main part's content type. `pptm`, `potm` and `ppsm` also carry the VBA project.
 pub fn export_as(p: &Presentation, ext: &str) -> Result<Vec<u8>, PptxError> {
     let ct = match ext {
         "potx" => write::CT_TEMPLATE,
         "ppsx" => write::CT_SHOW,
+        "pptm" => write::CT_PRES_MACRO,
+        "potm" => write::CT_TEMPLATE_MACRO,
+        "ppsm" => write::CT_SHOW_MACRO,
         _ => write::CT_PRES,
     };
     write::export(p, ct)

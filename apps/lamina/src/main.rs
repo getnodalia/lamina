@@ -144,11 +144,13 @@ fn services(native_wayland: bool) -> Services {
                 ),
                 "sheet" => d.add_filter("Spreadsheets", &["xlsx", "xlsm", "xlsb", "csv", "tsv", "txt"]),
                 "video" => d.add_filter("Video", &["mp4", "m4v", "mov", "webm", "mkv", "wmv"]),
-                "theme" => d.add_filter("Themes and presentations", &["thmx", "pptx", "potx", "ppsx"]).add_filter("Office Theme", &["thmx"]),
+                "theme" => d
+                    .add_filter("Themes and presentations", &["thmx", "pptx", "potx", "ppsx", "pptm", "potm", "ppsm"])
+                    .add_filter("Office Theme", &["thmx"]),
                 _ => d
-                    .add_filter("Presentations", &["pptx", "potx", "ppsx", "lamina", "deckcraft"])
+                    .add_filter("Presentations", &["pptx", "potx", "ppsx", "pptm", "potm", "ppsm", "lamina", "deckcraft"])
                     .add_filter("Lámina", &["lamina", "deckcraft"])
-                    .add_filter("PowerPoint", &["pptx", "potx", "ppsx"])
+                    .add_filter("PowerPoint", &["pptx", "potx", "ppsx", "pptm", "potm", "ppsm"])
                     .add_filter("Outline", &["txt", "md"]),
             };
             d.pick_file().map(|p| p.to_string_lossy().to_string())
@@ -523,6 +525,9 @@ mod tests {
             "application/vnd.openxmlformats-officedocument.presentationml.presentation" => Some("pptx"),
             "application/vnd.openxmlformats-officedocument.presentationml.template" => Some("potx"),
             "application/vnd.openxmlformats-officedocument.presentationml.slideshow" => Some("ppsx"),
+            "application/vnd.ms-powerpoint.presentation.macroEnabled.12" => Some("pptm"),
+            "application/vnd.ms-powerpoint.template.macroEnabled.12" => Some("potm"),
+            "application/vnd.ms-powerpoint.slideshow.macroEnabled.12" => Some("ppsm"),
             _ => None,
         };
         let mut linux: Vec<String> = desktop

@@ -80,6 +80,9 @@ fn is_presentation_name(lower: &str) -> bool {
         || lower.ends_with(".pptx")
         || lower.ends_with(".potx")
         || lower.ends_with(".ppsx")
+        || lower.ends_with(".pptm")
+        || lower.ends_with(".potm")
+        || lower.ends_with(".ppsm")
 }
 
 /// File → Open keeps the requested operation: a presentation opens, an outline becomes slides.
@@ -195,6 +198,7 @@ impl SlideApp {
             "pngAll" => ("png", "png", true),
             "jpeg" | "jpg" => ("jpg", "jpeg", false),
             "pptx" => ("pptx", "pptx", false),
+            "pptm" => ("pptm", "pptm", false),
             "outline" | "txt" => ("txt", "outline", false),
             "rtf" => ("rtf", "rtf", false),
             "lamina" => ("lamina", "lamina", false),
@@ -326,7 +330,10 @@ impl SlideApp {
                 Err(e) => failed.push((p.clone(), e)),
             }
         }
-        if last.is_some_and(|p| p.to_ascii_lowercase().ends_with(".ppsx")) {
+        if last.is_some_and(|p| {
+            let p = p.to_ascii_lowercase();
+            p.ends_with(".ppsx") || p.ends_with(".ppsm")
+        }) {
             self.start_show(self.show_start_index(), false);
         }
         failed
@@ -448,9 +455,19 @@ impl SlideApp {
         }
     }
 
+    /// The PowerPoint format a save offers: macro-enabled when the presentation has macros, so
+    /// saving under a new name doesn't lose them unasked.
+    pub(super) fn powerpoint_format(&self) -> &'static str {
+        if self.session.active().is_some_and(|d| !d.doc.vba.is_empty()) { "pptm" } else { "pptx" }
+    }
+
     pub fn save_as_dialog(&mut self, format: &str) {
         let name = self.session.active().map(|d| d.title()).unwrap_or_else(|| "Presentation".into());
-        let ext = if format == "pptx" { "pptx" } else { "lamina" };
+        let ext = match format {
+            "pptx" => "pptx",
+            "pptm" => "pptm",
+            _ => "lamina",
+        };
         let suggested = format!("{name}.{ext}");
         if let Some(pick) = self.services.pick_save.as_mut() {
             if let Some(path) = pick(&suggested) {
@@ -502,7 +519,7 @@ impl SlideApp {
         } else {
             // A new presentation is saved as PowerPoint, the standard format; Lámina's own
             // format stays one choice away in Save As.
-            self.save_as_dialog("pptx");
+            self.save_as_dialog(self.powerpoint_format());
         }
     }
 
@@ -519,16 +536,22 @@ impl SlideApp {
         let own = d.path.as_deref().and_then(|p| std::path::Path::new(p).file_name()).map(|n| n.to_string_lossy().to_string());
         let (name, save_as) = match (ext, own) {
             (None, Some(own)) => (own, false),
-            (ext, _) => (format!("{}.{}", d.title(), ext.unwrap_or("pptx")), true),
+            (ext, _) => (format!("{}.{}", d.title(), ext.unwrap_or(if d.doc.vba.is_empty() { "pptx" } else { "pptm" })), true),
         };
-        let saved = save_bytes(&d.doc, format_for_path(&name)).map_err(|e| e.to_string()).and_then(|bytes| {
+        let format = format_for_path(&name);
+        let drops_macros = matches!(format, "pptx" | "potx" | "ppsx") && !d.doc.vba.is_empty();
+        let saved = save_bytes(&d.doc, format).map_err(|e| e.to_string()).and_then(|bytes| {
             let host = self.services.host_save.as_mut().ok_or("no page to save to")?;
             host(&name, &bytes, save_as).map_err(|e| crate::i18n::tf("Couldn't save {name}: {e}", &[("name", &name), ("e", &e)]))?;
             mark_saved(&mut self.session, Some(name.clone())).map_err(|e| e.to_string())
         });
         match saved {
             Ok(()) => {
-                self.set_status(crate::i18n::tf("Saved {name}", &[("name", &name)]));
+                if drops_macros {
+                    self.set_status(lamina_engine::cmd::file::MACROS_DROPPED);
+                } else {
+                    self.set_status(crate::i18n::tf("Saved {name}", &[("name", &name)]));
+                }
                 Ok(name)
             }
             Err(e) => {
@@ -599,7 +622,7 @@ impl SlideApp {
                 UiRequest::Message { text } => self.set_status(text),
                 UiRequest::PickFile { purpose } => {
                     if purpose == "saveAs" {
-                        self.save_as_dialog("pptx");
+                        self.save_as_dialog(self.powerpoint_format());
                     }
                 }
                 UiRequest::Media { action, shape, ms } => {
