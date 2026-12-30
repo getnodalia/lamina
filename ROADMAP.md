@@ -2,7 +2,7 @@
 
 **Stage: alpha** · next: beta, ~20 points and ~120–210 h away
 
-> **Last reviewed:** 2026-11-04 · **Last updated:** 2026-12-29 · **Change:** minor (picture and poster encoding, scores unchanged).
+> **Last reviewed:** 2026-11-04 · **Last updated:** 2026-12-30 · **Change:** minor (static PNG decoding, scores unchanged).
 > Foundation handles gzip members with one shared limit. Each picture lookup now reuses the decoded bytes.
 > Previous update (presentation XML reader).
 > The Foundation reader accepts UTF-8 and UTF-16 parts and bounds XML depth, attributes, element count and source size.
@@ -158,6 +158,7 @@ app's JSON control channel (`lamina --control PORT`).
 
 | Date | What landed |
 |---|---|
+| 2026-12-30 | M2 · Foundation decodes static PNG pictures for rendering, compression, background removal and artistic effects. Rendering writes directly into RGBA8 and editing retains the original sample depth. |
 | 2026-12-29 | M2 · Picture compression keeps all eight integer PNG layouts. Artistic effects, background removal, SVG previews, pasted images and video posters use Foundation raster. |
 | 2026-12-29 | M2 · Slide PNG export converts one row at a time with Foundation. Tests compare decoded alpha and colour at 144 dpi and reject incomplete surfaces. |
 | 2026-12-29 | M2 · Use the encoder buffer for PNG resolution. Read both JPEG axes even when a comment precedes JFIF. |
@@ -378,6 +379,7 @@ app's JSON control channel (`lamina --control PORT`).
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-30 | minor | Foundation decodes static PNG pictures for rendering, compression, background removal and artistic effects. Rendering writes directly into RGBA8 and editing retains the original sample depth. |
 | 2026-12-29 | minor | Read PNG and JFIF density with Foundation. Keep both axes and avoid duplicate PNG tags even after 80 text chunks. |
 | 2026-12-29 | minor | Keep both earlier deck fixtures. Compare seven ordered parts and the loaded presentation with the 5,563-byte reference. Test SVGZ padding, CRCs and the 1 MiB boundary. |
 | 2026-12-28 | minor | Read and write native packages with Foundation ZIP 1.0. Preserve original package inputs and compare all parts with an independent reader. Scores unchanged. |

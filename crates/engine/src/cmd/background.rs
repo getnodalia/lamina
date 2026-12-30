@@ -147,8 +147,8 @@ fn remove_background(s: &mut Session, p: &Value) -> Result<Value> {
             if u64::from(iw) * u64::from(ih) > MAX_PIXELS {
                 return Err(bad("picture.removeBackground", format!("{iw}×{ih} pixels is too large; compress the picture first")));
             }
-            let Ok(dynimg) = image::load_from_memory(&item.data) else { continue };
-            let mut img = dynimg.into_rgba8();
+            let Some(decoded) = super::compress::editing_image(&item.data, MAX_PIXELS) else { continue };
+            let mut img = decoded.into_rgba8();
             if matte(&mut img, tolerance) == 0 {
                 continue;
             }

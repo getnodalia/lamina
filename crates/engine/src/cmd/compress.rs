@@ -44,8 +44,27 @@ const MAX_DECODE_BYTES: u64 = 512 << 20;
 /// Decode `data` within [`MAX_PIXELS`] and [`MAX_DECODE_BYTES`]: the size is read from the header
 /// first, so a picture claiming to be huge is never decoded.
 fn decode(data: &[u8], format: image::ImageFormat) -> Option<image::DynamicImage> {
+    decode_with_limit(data, format, MAX_PIXELS)
+}
+
+/// Keep each editing operation's pixel policy. The decoded byte ceiling
+/// applies even to an artistic effect that scales the picture down later.
+pub(super) fn editing_image(data: &[u8], max_pixels: u64) -> Option<image::DynamicImage> {
+    let format = image::guess_format(data).ok()?;
+    if format == image::ImageFormat::Png { decode_with_limit(data, format, max_pixels) } else { image::load_from_memory(data).ok() }
+}
+
+fn decode_with_limit(data: &[u8], format: image::ImageFormat, max_pixels: u64) -> Option<image::DynamicImage> {
+    if format == image::ImageFormat::Png {
+        use nodalia_raster::png::decode::{Decoder, Error};
+        match Decoder::new(data, max_pixels, MAX_DECODE_BYTES) {
+            Ok(reader) => return static_png(&reader).ok(),
+            Err(Error::Unsupported) => {}
+            Err(_) => return None,
+        }
+    }
     let (w, h) = image::ImageReader::with_format(std::io::Cursor::new(data), format).into_dimensions().ok()?;
-    if w == 0 || h == 0 || u64::from(w) * u64::from(h) > MAX_PIXELS {
+    if w == 0 || h == 0 || u64::from(w) * u64::from(h) > max_pixels {
         return None;
     }
     let mut reader = image::ImageReader::with_format(std::io::Cursor::new(data), format);
@@ -55,6 +74,29 @@ fn decode(data: &[u8], format: image::ImageFormat) -> Option<image::DynamicImage
     limits.max_alloc = Some(MAX_DECODE_BYTES);
     reader.limits(limits);
     reader.decode().ok()
+}
+
+// ImageBuffer takes ownership of the final samples. A 16-bit image
+// never needs a second image-sized allocation for endian conversion.
+fn static_png(reader: &nodalia_raster::png::decode::Decoder<'_>) -> std::result::Result<image::DynamicImage, nodalia_raster::png::decode::Error> {
+    use image::{DynamicImage as D, ImageBuffer};
+    use nodalia_raster::{encode::Layout, png::decode::Error};
+    let (w, h) = reader.dimensions();
+    macro_rules! wrap {
+        ($image:ident,$read:ident) => {
+            ImageBuffer::from_raw(w, h, reader.$read()?).map(D::$image).ok_or(Error::Invalid)
+        };
+    }
+    match (reader.is_16_bit(), reader.layout()) {
+        (false, Layout::Gray) => wrap!(ImageLuma8, samples8),
+        (false, Layout::GrayAlpha) => wrap!(ImageLumaA8, samples8),
+        (false, Layout::Rgb) => wrap!(ImageRgb8, samples8),
+        (false, Layout::Rgba) => wrap!(ImageRgba8, samples8),
+        (true, Layout::Gray) => wrap!(ImageLuma16, samples16),
+        (true, Layout::GrayAlpha) => wrap!(ImageLumaA16, samples16),
+        (true, Layout::Rgb) => wrap!(ImageRgb16, samples16),
+        (true, Layout::Rgba) => wrap!(ImageRgba16, samples16),
+    }
 }
 
 /// Preserve the source channel count and sample precision after resizing.
@@ -275,6 +317,9 @@ mod tests {
         ];
         for img in samples {
             let encoded = picture_png(&img).unwrap();
+            let native = decode(&encoded, image::ImageFormat::Png).unwrap();
+            assert_eq!(native.color(), img.color());
+            assert_eq!(native.as_bytes(), img.as_bytes());
             let decoded = image::load_from_memory(&encoded).unwrap();
             assert_eq!(decoded.color(), img.color());
             assert_eq!(decoded.as_bytes(), img.as_bytes());
