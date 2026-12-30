@@ -56,3 +56,12 @@ fn sniff_rejects_non_packages() {
     let plain_zip = out.finish().expect("finish").into_inner();
     assert!(!lamina_pptx::sniff(&plain_zip));
 }
+
+/// Real decks downloaded from the web can carry a stray byte after the archive.
+#[test]
+fn a_stray_byte_after_the_archive_does_not_stop_a_deck_opening() {
+    let mut bytes = sample_pptx();
+    bytes.push(b'\n');
+    assert!(lamina_pptx::sniff(&bytes));
+    assert!(!lamina_pptx::import(&bytes).expect("import").slides.is_empty());
+}
