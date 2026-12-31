@@ -90,17 +90,18 @@ impl Page {
         }
     }
 
-    fn icon(self) -> Icon {
+    /// The page's suite icon, the same one in Letra and Celdas.
+    fn icon(self) -> &'static str {
         match self {
-            Page::Home => Icon::Home,
-            Page::New => Icon::NewFile,
-            Page::Open => Icon::OpenFolder,
-            Page::Info => Icon::Info,
-            Page::SaveAs => Icon::SaveAs,
-            Page::Print => Icon::Print,
-            Page::Export => Icon::Export,
-            Page::About => Icon::Help,
-            Page::Options => Icon::Settings,
+            Page::Home => "home",
+            Page::New => "new",
+            Page::Open => "open",
+            Page::Info => "info",
+            Page::SaveAs => "save-as",
+            Page::Print => "print",
+            Page::Export => "export",
+            Page::About => "help",
+            Page::Options => "settings",
         }
     }
 
@@ -128,12 +129,12 @@ impl Nav {
             Nav::Options => "Preferences",
         }
     }
-    fn icon(self) -> Icon {
+    fn icon(self) -> &'static str {
         match self {
             Nav::Page(p) => p.icon(),
-            Nav::Save => Icon::Save,
-            Nav::Close => Icon::File,
-            Nav::Options => Icon::Settings,
+            Nav::Save => "save",
+            Nav::Close => "close-file",
+            Nav::Options => "settings",
         }
     }
 }
@@ -386,7 +387,7 @@ fn office_entries(list: &[Nav], language: crate::i18n::Language) -> Vec<nodalia_
         if k == 3 {
             out.push(nodalia_theme::office::Entry::Separator);
         }
-        out.push(nodalia_theme::office::Entry::item(nav.id(), language.tr(nav.label()), nav.icon().ndl_name()));
+        out.push(nodalia_theme::office::Entry::item(nav.id(), language.tr(nav.label()), nav.icon()));
     }
     out
 }
@@ -412,7 +413,7 @@ pub fn show(app: &mut SlideApp, ui: &mut Ui) {
     let nav = nodalia_theme::office::Nav {
         back: if has_doc { language.tr("Back") } else { "" },
         top: office_entries(&top, language),
-        bottom: bottom.iter().map(|n| nodalia_theme::office::Entry::item(n.id(), language.tr(n.label()), n.icon().ndl_name())).collect(),
+        bottom: bottom.iter().map(|n| nodalia_theme::office::Entry::item(n.id(), language.tr(n.label()), n.icon())).collect(),
         selected: Some(bs.page.id()),
     };
     let picked = nodalia_theme::office::file_view(ui, &look, &nav, |ui| {
