@@ -65,7 +65,7 @@ nodalia-math = { git = "https://github.com/getnodalia/foundation", rev = "7d9470
 nodalia-base64 = { git = "https://github.com/getnodalia/foundation", rev = "7b47de9b20ae5e3fbd68cf1120fbf906c6847a29", version = "=1.0.0" }
 # nodalia-media, nodalia-audio and nodalia-video share types and stay on one rev.
 # The .lamina package layer (identity, manifest, member names, bounded reads); crates/format maps the presentation onto it.
-nodalia-lamina-format = { git = "https://github.com/getnodalia/foundation", rev = "f1a1f7643910325ff31d42b41dd6e8312e8613bf", version = "=0.1.0" }
+nodalia-lamina-format = { git = "https://github.com/getnodalia/foundation", rev = "7297f09994a1a01e6c9f5de84b864732f52a527a", version = "=1.0.0" }
 nodalia-rtf = { git = "https://github.com/getnodalia/foundation", rev = "100c13dd50c8d6414906ed6eaff8d14c4d5a4252", version = "=0.1.0" }
 nodalia-media = { git = "https://github.com/getnodalia/foundation", rev = "46d6d9970a609c064cb7f632477d4cf68c7e4eb0", version = "=0.1.0", default-features = false }
 nodalia-audio = { git = "https://github.com/getnodalia/foundation", rev = "46d6d9970a609c064cb7f632477d4cf68c7e4eb0", version = "=0.1.0", default-features = false, features = ["opus-decode"] }

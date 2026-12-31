@@ -1,6 +1,6 @@
 # File-format parity with PowerPoint
 
-> **Last reviewed:** 2026-11-02 · **Last updated:** 2026-12-31 · **Change:** minor (streamed PNG reduction and BMP editing, scores unchanged).
+> **Last reviewed:** 2026-11-02 · **Last updated:** 2026-12-31 · **Change:** minor (Foundation native presentation containers, scores unchanged).
 > Foundation handles gzip members with one shared limit. Each picture lookup now reuses the decoded bytes.
 > Previous update (presentation XML reader).
 > The Foundation reader accepts UTF-8 and UTF-16 parts and bounds XML depth, attributes, element count and source size.
@@ -27,7 +27,7 @@ PowerPoint opens and saves; Viewer = opens only).
 | `.ppt` / `.pot` / `.pps` 97–2003 binary | Editor | no | no | Owner decision; import only would be enough | none |
 | `.odp` OpenDocument | Editor | no | no | | none |
 | `.thmx` Office theme | Viewer | theme only (Design › Browse for Themes…) | no | Browse for Themes takes a `.thmx`'s colours, fonts and effects; a `.pptx` or `.potx` brings its slide master and layouts as well, and slides move to the matching layouts (#807). A `.thmx`'s own master and layouts aren't read yet | `crates/pptx/src/lib.rs` (`import_theme_tests`), `crates/engine/src/cmd/design/browse_theme_tests.rs` |
-| `.lamina` native (zip + JSON) | n/a | yes (also `.slidecraft`) | yes | Foundation ZIP reads native decks and writes the manifest incrementally. The adaptive fixture is 5,730 bytes versus 6,338 with the previous encoder. Both decode to identical parts. Lossless for the Lámina model, forward compatible; optional table RTL direction survives two saves | `crates/format` tests |
+| `.lamina` native (zip + JSON) | n/a | yes (also `.slidecraft`) | yes | Foundation reads the three ZIP generations (6,338, 5,730 and 5,563 bytes) and streams the JSON manifest on save. `editing_a_native_deck_preserves_media_and_chart_parts` checks binary payloads after an edit. Lossless for the Lámina model, forward compatible; optional table RTL direction survives two saves | `crates/format` tests |
 | PDF | export | no | yes | Slides, notes pages, handouts (1–9); real-text layer with embedded subsets, links, bookmarks. Slide artwork is vector; a slide with blurred or masked effects is one picture at print resolution | `crates/pdf` tests |
 | Outline `.rtf` / `.txt` | export (RTF), import (outline) | `.txt` and `.rtf` outline; `.md` as Markdown (headings are slides, list items bullets) (open, drop, `slide.fromOutline`) | `.txt` and `.rtf` outline | — | format + engine tests |
 | PNG / JPEG slide images | export | n/a | yes (`file.export`, `lamina-cli render`) | Matches the editor's renderer. The encoder buffer receives at most one PNG density tag. PNG `pHYs` and JPEG JFIF density are `scale` × 72 dpi (default scale 2 is 144 dpi), so Preview shows the slide's real size. PNG can leave the slide background out (`transparentBackground`, Export… “Transparent background”, `lamina-cli render --transparent`), so only the slide's content is opaque (#784) | render, engine, UI and CLI tests Slide PNG export converts one row at a time with Foundation. Tests compare decoded alpha and colour at 144 dpi and reject incomplete surfaces. |
@@ -130,6 +130,7 @@ the round trip even though Lámina doesn't model it.
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-31 | minor | The native presentation reader and writer use Foundation's `nodalia-lamina-format` 1.0. The edit and reopen test checks all three historical packages, including the five media and chart entries in each. |
 | 2026-12-31 | minor | Lámina reduces large non-interlaced PNG pictures as Foundation reads their rows. Compression, artistic effects and background removal now use the native BMP reader where supported. Tests cover a damaged PNG trailer, colour under transparent pixels and the editing pixel budget. |
 | 2026-12-31 | minor | Foundation reads RLE4, RLE8, RGB555 and RGB565 directly into slide surfaces at native size. Unadjusted opaque pictures skip premultiplication. Tests cover alpha inversion and invalid runs. |
 | 2026-12-30 | minor | PDF export writes slide artwork as vectors; slides with effects stay pictures. |
