@@ -941,7 +941,7 @@ fn home_continues_the_last_presentation_or_opens_a_copy() {
         assert_eq!(page(&h), Some(Page::Home));
         h.get_by_label("Remove from Recent").click();
         h.run_steps(2);
-        assert_eq!(h.state().ui.recent, [path.clone()], "only the other file has a row to remove");
+        assert_eq!(h.state().ui.recent, std::slice::from_ref(&path), "only the other file has a row to remove");
         h.get_by_role_and_label(Role::Button, button).click();
         h.run_steps(2);
         for _ in 0..300 {
