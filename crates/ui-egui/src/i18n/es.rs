@@ -1354,8 +1354,6 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("More Columns…", "Más columnas…"),
     ("More Contrast", "Más contraste"),
     ("More Picture Styles", "Más estilos de imagen"),
-    ("More presentations", "Más presentaciones"),
-    ("More themes and templates", "Más temas y plantillas"),
     ("Morning", "Mañana"),
     ("Morph", "Transformación"),
     ("Mosaic", "Mosaico"),

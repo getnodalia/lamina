@@ -90,17 +90,18 @@ impl Page {
         }
     }
 
-    fn icon(self) -> Icon {
+    /// The page's suite icon, the same one in Letra and Celdas.
+    fn icon(self) -> &'static str {
         match self {
-            Page::Home => Icon::Home,
-            Page::New => Icon::NewFile,
-            Page::Open => Icon::OpenFolder,
-            Page::Info => Icon::Info,
-            Page::SaveAs => Icon::SaveAs,
-            Page::Print => Icon::Print,
-            Page::Export => Icon::Export,
-            Page::About => Icon::Help,
-            Page::Options => Icon::Settings,
+            Page::Home => "home",
+            Page::New => "new",
+            Page::Open => "open",
+            Page::Info => "info",
+            Page::SaveAs => "save-as",
+            Page::Print => "print",
+            Page::Export => "export",
+            Page::About => "help",
+            Page::Options => "settings",
         }
     }
 
@@ -128,12 +129,12 @@ impl Nav {
             Nav::Options => "Preferences",
         }
     }
-    fn icon(self) -> Icon {
+    fn icon(self) -> &'static str {
         match self {
             Nav::Page(p) => p.icon(),
-            Nav::Save => Icon::Save,
-            Nav::Close => Icon::File,
-            Nav::Options => Icon::Settings,
+            Nav::Save => "save",
+            Nav::Close => "close-file",
+            Nav::Options => "settings",
         }
     }
 }
@@ -201,8 +202,10 @@ pub struct Backstage {
     pub docs: (usize, Option<u64>),
     /// Keyboard focus in the side menu (an index into [`entries`], top then bottom).
     pub focus: Option<usize>,
-    /// Search text on Home, New and Open.
+    /// Search text on New and Open.
     pub query: String,
+    /// Home: the filter, the search and what is known of the recent files.
+    home: nodalia_theme::office_home::State,
     /// Keeps in-progress preference controls across frames.
     preferences: crate::dialogs::Dialog,
     /// Info: property drafts while a field is being edited.
@@ -244,6 +247,7 @@ impl Backstage {
             docs,
             focus: None,
             query: String::new(),
+            home: Default::default(),
             preferences: crate::dialogs::Dialog::new("preferences"),
             props: vec![String::new(); PROPERTIES.len()],
             print_scope: PrintScope::All,
@@ -383,7 +387,7 @@ fn office_entries(list: &[Nav], language: crate::i18n::Language) -> Vec<nodalia_
         if k == 3 {
             out.push(nodalia_theme::office::Entry::Separator);
         }
-        out.push(nodalia_theme::office::Entry::item(nav.id(), language.tr(nav.label()), nav.icon().ndl_name()));
+        out.push(nodalia_theme::office::Entry::item(nav.id(), language.tr(nav.label()), nav.icon()));
     }
     out
 }
@@ -409,7 +413,7 @@ pub fn show(app: &mut SlideApp, ui: &mut Ui) {
     let nav = nodalia_theme::office::Nav {
         back: if has_doc { language.tr("Back") } else { "" },
         top: office_entries(&top, language),
-        bottom: bottom.iter().map(|n| nodalia_theme::office::Entry::item(n.id(), language.tr(n.label()), n.icon().ndl_name())).collect(),
+        bottom: bottom.iter().map(|n| nodalia_theme::office::Entry::item(n.id(), language.tr(n.label()), n.icon())).collect(),
         selected: Some(bs.page.id()),
     };
     let picked = nodalia_theme::office::file_view(ui, &look, &nav, |ui| {
@@ -422,6 +426,11 @@ pub fn show(app: &mut SlideApp, ui: &mut Ui) {
         w.inactive.bg_stroke = Stroke::NONE;
         w.hovered.bg_stroke = Stroke::NONE;
         w.active.bg_stroke = Stroke::NONE;
+        // Home opens with the last presentation instead of a title, and uses the whole island.
+        if bs.page == Page::Home {
+            home(app, ui, &mut bs, &mut out);
+            return;
+        }
         nodalia_theme::office::page(ui, &look, language.tr(bs.page.label()), |ui| {
             // Errors raised on a backstage page (a missing recent file, a failed open) would
             // otherwise vanish: the status bar only draws once the backstage is closed (#172).
@@ -432,7 +441,7 @@ pub fn show(app: &mut SlideApp, ui: &mut Ui) {
                 ui.ctx().request_repaint_after(std::time::Duration::from_millis(500));
             }
             match bs.page {
-                Page::Home => home(app, ui, &mut bs, &mut out),
+                Page::Home => {}
                 Page::New => new_page(app, ui, &mut bs),
                 Page::Open => open_page(app, ui, &mut bs),
                 Page::Info => info(app, ui, &mut bs),
@@ -514,15 +523,6 @@ fn dim(ui: &mut Ui, text: &str) {
     let text = crate::i18n::t(text);
     let t = Tokens::get(ui.ctx());
     ui.label(RichText::new(text).font(theme::font(12.5)).color(t.text_dim));
-}
-
-/// A link with an arrow (More themes →): true when clicked.
-fn arrow_link(ui: &mut Ui, text: &str) -> bool {
-    let text = crate::i18n::t(text);
-    let t = Tokens::get(ui.ctx());
-    ui.add(egui::Label::new(RichText::new(format!("{text}  →")).font(theme::font(12.5)).color(t.accent)).sense(Sense::click()))
-        .on_hover_cursor(egui::CursorIcon::PointingHand)
-        .clicked()
 }
 
 /// A search box; true when its text changed.
