@@ -767,6 +767,48 @@ pub(crate) fn selected_cells_text(st: &DocState) -> Option<String> {
     Some(rows.collect::<Vec<_>>().join("\n"))
 }
 
+/// The selected range of cells as a table shape of its own, for Copy and Cut.
+pub(crate) fn selected_cells_block(st: &DocState) -> Option<lamina_model::Shape> {
+    let id = st.selection.cells.filter(|c| st.selection.shapes == [c.0])?.0;
+    let shape = st.shape(id)?;
+    let ShapeKind::Table(t) = &shape.kind else { return None };
+    let (from, to) = selected_range(st.selection.cells, id, t)?;
+    let block = t.block(from, to);
+    let x = shape.xfrm.unwrap_or_default();
+    let xfrm = lamina_geom::Xfrm::new(x.x, x.y, block.width(), block.height());
+    Some(lamina_model::Shape { id, name: shape.name.clone(), xfrm: Some(xfrm), kind: ShapeKind::Table(block), ..Default::default() })
+}
+
+/// Paste copied cells where a table has the caret or a cell range: from that cell on, growing the
+/// table to fit. `None` when the selection isn't in a table (or one cell was copied while
+/// editing text, which pastes as text).
+pub(crate) fn paste_cells(s: &mut Session, block: &Table) -> Result<Option<Value>> {
+    let st = s.doc()?;
+    let one = block.rows.len() == 1 && block.cols.len() == 1;
+    let caret = st.selection.text.as_ref().filter(|t| !t.notes).and_then(|t| Some((t.shape, t.cell?)));
+    let range = st.selection.cells.filter(|c| st.selection.shapes == [c.0] && st.selection.text.is_none());
+    let (id, at) = match (caret, range) {
+        (Some(c), _) if !one => c,
+        (None, Some((id, ..))) => {
+            let Some(ShapeKind::Table(t)) = st.shape(id).map(|sh| &sh.kind) else { return Ok(None) };
+            let Some((from, _)) = selected_range(st.selection.cells, id, t) else { return Ok(None) };
+            (id, from)
+        }
+        _ => return Ok(None),
+    };
+    let end = (at.0 + block.rows.len().saturating_sub(1), at.1 + block.cols.len().saturating_sub(1));
+    let block = block.clone();
+    with_table(s, &json!({"id": id}), "edit.paste", move |t| {
+        if t.paste_block(&block, at.0, at.1) { Ok(()) } else { Err(bad("edit.paste", "the cells don't fit in a table")) }
+    })?;
+    s.select(|_, sel| {
+        sel.shapes = vec![id];
+        sel.text = None;
+        sel.cells = Some((id, at, end));
+    })?;
+    Ok(Some(json!({"id": id.0})))
+}
+
 /// Delete with a cell range selected: the text in those cells goes and the cells stay, each
 /// keeping its first paragraph's formatting.
 pub(crate) fn clear_selected_cells(s: &mut Session) -> Result<Value> {

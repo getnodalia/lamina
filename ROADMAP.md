@@ -163,6 +163,7 @@ app's JSON control channel (`lamina --control PORT`).
 | 2026-12-31 | M2 · Lámina reduces large non-interlaced PNG pictures as Foundation reads their rows. Compression, artistic effects and background removal now use the native BMP reader where supported. Tests cover a damaged PNG trailer, colour under transparent pixels and the editing pixel budget. |
 | 2026-12-30 | M2 · Edit Data takes comma decimals (3,5 was dropped) and pasted spreadsheet ranges, and removes rows and series. |
 | 2026-12-30 | M2 · Chart Design › Add Chart Element: title, data labels, axis titles, major and minor gridlines, legend. |
+| 2026-12-31 | M2 · Copied table cells paste as cells: from the selected cell on, or as a new table. |
 | 2026-12-30 | M2 · Font weights: the Font box lists Light, Semibold and other weights by their Windows names, and a deck that names a variable font's weight gets it (#69). |
 | 2026-12-30 | M2 · PDF export writes slide artwork as paths, gradients and pictures. Slides with blurred or masked effects stay pictures. |
 | 2026-12-30 | M2 · Macro-enabled presentations (.pptm, .potm, .ppsm) open and save. The VBA project and its signatures are kept and never run; other formats say the macros were left out. |

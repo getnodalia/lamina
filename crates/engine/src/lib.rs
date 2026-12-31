@@ -480,6 +480,9 @@ pub struct Clipboard {
     /// regular shapes; a paste in Slide Master view takes these, which stay placeholders.
     pub placeholders: Vec<Shape>,
     pub slides: Vec<Slide>,
+    /// A copied range of table cells, as a table of just those cells. `text` holds the same as
+    /// tab-separated text, for pasting into text.
+    pub cells: Option<Box<Shape>>,
     /// Media the copied shapes/slides reference.
     pub media: Vec<lamina_model::MediaItem>,
     pub text: Option<lamina_model::TextBody>,
