@@ -956,9 +956,19 @@ fn missing_recent_is_marked_and_its_error_shows() {
     let missing = "/lamina-tests/172/missing.lamina";
     harness.state_mut().ui.recent = vec![missing.to_string()];
     harness.run_steps(2);
+    // Whether the file is there is looked up in the background; once it is known to be gone, it is
+    // a row of the list instead of the large document at the top.
+    let row = |h: &egui_kittest::Harness<'static, SlideApp>| h.query_by_role_and_label(egui::accesskit::Role::Button, "missing.lamina").is_some();
+    for _ in 0..500 {
+        if row(&harness) {
+            break;
+        }
+        std::thread::sleep(std::time::Duration::from_millis(10));
+        harness.run_steps(1);
+    }
     // The row is labelled with the file's name. Clicking it raises the open error, and the
     // drawn message is a second node that mentions the name (the OS text after it varies).
-    harness.get_by_label("missing.lamina").click();
+    harness.get_by_role_and_label(egui::accesskit::Role::Button, "missing.lamina").click();
     harness.run_steps(2);
     // The file is read in the background (#350): wait for that read to finish.
     for _ in 0..500 {
@@ -986,6 +996,14 @@ fn recent_entry_can_be_removed() {
     );
     harness.state_mut().ui.recent = vec!["/lamina-tests/172/a.lamina".into(), "/lamina-tests/172/b.lamina".into()];
     harness.run_steps(2);
+    // Both are rows once the background lookup has said that neither file is there.
+    for _ in 0..500 {
+        if harness.query_all_by_label("Remove from Recent").count() == 2 {
+            break;
+        }
+        std::thread::sleep(std::time::Duration::from_millis(10));
+        harness.run_steps(1);
+    }
     let removes = harness.get_all_by_label("Remove from Recent").collect::<Vec<_>>();
     assert_eq!(removes.len(), 2);
     // The remove button must sit inside the visible part of the row even when the page's
