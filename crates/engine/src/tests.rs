@@ -7017,6 +7017,59 @@ fn chart_options_sets_axis_titles_and_minor_gridlines() {
     assert!(s.execute("chart.options", &json!({"id": id, "axisTitles": {"value": "EUR"}})).is_err());
 }
 
+/// Copied cells paste as cells: from the selected cell on (growing the table), or as a new table.
+#[test]
+fn copied_table_cells_paste_as_cells() {
+    let mut s = Session::new();
+    s.execute("file.new", &json!({})).unwrap();
+    let id = s.execute("insert.table", &json!({"rows": 2, "cols": 2, "data": [["a", "b"], ["c", "d"]]})).unwrap()["id"].clone();
+    let tables = |s: &Session| -> Vec<Vec<Vec<String>>> {
+        let st = s.active().unwrap();
+        st.shapes()
+            .iter()
+            .filter_map(|x| match &x.kind {
+                lamina_model::ShapeKind::Table(t) => Some(t.rows.iter().map(|r| r.cells.iter().map(|c| c.text.text()).collect()).collect()),
+                _ => None,
+            })
+            .collect()
+    };
+    s.execute("table.selectCells", &json!({"id": id, "from": [0, 0], "to": [0, 1]})).unwrap();
+    s.execute("edit.copy", &json!({})).unwrap();
+
+    // Past the last row and column: the table grows.
+    s.execute("table.selectCells", &json!({"id": id, "from": [1, 1]})).unwrap();
+    s.execute("edit.paste", &json!({})).unwrap();
+    assert_eq!(tables(&s), [vec![vec!["a", "b", ""], vec!["c", "a", "b"]]]);
+    s.execute("edit.undo", &json!({})).unwrap();
+    assert_eq!(tables(&s), [vec![vec!["a", "b"], vec!["c", "d"]]]);
+
+    // Nothing selected: a new table, not a text box.
+    s.execute("edit.deselect", &json!({})).unwrap();
+    s.execute("edit.paste", &json!({"text": "a\tb"})).unwrap();
+    assert_eq!(tables(&s)[1], [vec!["a", "b"]]);
+}
+
+/// A merged cell and a fill travel with the block, and merges under it come apart.
+#[test]
+fn a_pasted_block_keeps_merges_and_fills() {
+    use lamina_model::table::Table;
+    let mut from = Table::new(2, 3, 300.0, 20.0);
+    assert!(from.merge(0, 0, 0, 1));
+    from.cell_mut(1, 2).unwrap().text = lamina_model::TextBody::from_text("z");
+    let block = from.block((0, 0), (1, 2));
+    let mut to = Table::new(3, 3, 300.0, 20.0);
+    assert!(to.merge(1, 0, 2, 0));
+    assert!(to.paste_block(&block, 1, 1));
+    assert_eq!((to.rows.len(), to.cols.len()), (3, 4));
+    assert_eq!(to.cell(1, 1).unwrap().grid_span, 2);
+    assert!(to.cell(1, 2).unwrap().h_merge);
+    assert_eq!(to.cell(2, 3).unwrap().text.text(), "z");
+    // The merge beside the block is untouched; a block cut through a merge comes apart.
+    assert_eq!(to.cell(1, 0).unwrap().row_span, 2);
+    assert_eq!(from.block((0, 1), (1, 2)).cell(0, 0).map(|c| (c.grid_span, c.h_merge)), Some((1, false)));
+    assert!(!to.paste_block(&block, usize::MAX, 0), "past the cell limit");
+}
+
 /// A chart's text (title, axes, legend, labels) can be coloured: `chart.options {textColor}` sets
 /// it, `null` goes back to the default, and a colour that isn't one is refused.
 #[test]

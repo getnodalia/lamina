@@ -332,6 +332,71 @@ impl Table {
         }
         true
     }
+    /// The cells of rows `r0..=r1` and columns `c0..=c1` as a table of their own, with their
+    /// sizes and the table's style. A merge reaching outside the block comes apart.
+    pub fn block(&self, (r0, c0): (usize, usize), (r1, c1): (usize, usize)) -> Table {
+        let height = r1.saturating_sub(r0).saturating_add(1);
+        let width = c1.saturating_sub(c0).saturating_add(1);
+        let mut out = Table {
+            cols: self.cols.iter().skip(c0).take(width).copied().collect(),
+            rows: self
+                .rows
+                .iter()
+                .skip(r0)
+                .take(height)
+                .map(|row| Row { height: row.height, cells: row.cells.iter().skip(c0).take(width).cloned().collect() })
+                .collect(),
+            style: self.style.clone(),
+            first_row: self.first_row && r0 == 0,
+            first_col: self.first_col && c0 == 0,
+            last_row: self.last_row && r1.saturating_add(1) >= self.rows.len(),
+            last_col: self.last_col && c1.saturating_add(1) >= self.cols.len(),
+            band_row: self.band_row,
+            band_col: self.band_col,
+            rtl: self.rtl,
+            background: self.background.clone(),
+        };
+        let inside: Vec<Merge> = self
+            .merges()
+            .into_iter()
+            .filter(|m| m.r >= r0 && m.c >= c0 && m.r.saturating_add(m.rs - 1) <= r1 && m.c.saturating_add(m.gs - 1) <= c1)
+            .map(|m| Merge { r: m.r - r0, c: m.c - c0, ..m })
+            .collect();
+        out.set_merges(inside);
+        out
+    }
+    /// Put the cells of `block` over this table from (`r`, `c`), adding rows and columns as
+    /// needed. Merges already under the block come apart; the block's own are kept. Returns
+    /// false, leaving the table as it was, when it would pass [`MAX_CELLS`].
+    pub fn paste_block(&mut self, block: &Table, r: usize, c: usize) -> bool {
+        let rows = r.saturating_add(block.rows.len());
+        let cols = c.saturating_add(block.cols.len());
+        if rows.max(self.rows.len()).saturating_mul(cols.max(self.cols.len())) > MAX_CELLS {
+            return false;
+        }
+        while self.cols.len() < cols {
+            if !self.insert_col(self.cols.len()) {
+                return false;
+            }
+        }
+        while self.rows.len() < rows {
+            if !self.insert_row(self.rows.len()) {
+                return false;
+            }
+        }
+        let under = |m: &Merge| m.r < rows && m.r.saturating_add(m.rs) > r && m.c < cols && m.c.saturating_add(m.gs) > c;
+        let mut merges: Vec<Merge> = self.merges().into_iter().filter(|m| !under(m)).collect();
+        merges.extend(block.merges().into_iter().map(|m| Merge { r: m.r + r, c: m.c + c, ..m }));
+        for (dr, row) in block.rows.iter().enumerate() {
+            for (dc, cell) in row.cells.iter().enumerate() {
+                if let Some(to) = self.cell_mut(r + dr, c + dc) {
+                    to.clone_from(cell);
+                }
+            }
+        }
+        self.set_merges(merges);
+        true
+    }
     /// Whether the grid is as [`Table::normalize`] leaves it: within [`MAX_CELLS`], every row
     /// exactly `cols.len()` cells wide.
     pub fn is_normalized(&self) -> bool {

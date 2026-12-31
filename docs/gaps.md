@@ -253,10 +253,10 @@ and starts at that effect. The pane has an advanced timeline with draggable bars
 
 ### Copying text and cell ranges
 - **Evidence:** a copied text range carries no media, so a picture bullet in it is lost when
-  pasted into another deck; the writer saves a bullet whose picture is missing as `•`. A copied
-  range of table cells is tab-separated text, not a table, so pasting it makes text rather than
-  cells.
-- **Estimate:** 2–4 h.
+  pasted into another deck; the writer saves a bullet whose picture is missing as `•`. Cells
+  copied within Lámina paste as cells (into a table, or as a new one); tab-separated text copied in
+  another program still pastes as text, not as a table.
+- **Estimate:** 1–3 h.
 
 ### Equations
 - **State (2026-12-16):** OMML equations are laid out as mathematics (fractions, radicals, scripts,
@@ -365,6 +365,7 @@ Detail in [localization-parity.md](localization-parity.md).
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-31 | minor | Copied table cells paste as cells. |
 | 2026-12-30 | minor | Chart Design gets Add Chart Element (title, labels, axis titles, gridlines, legend). |
 | 2026-12-30 | minor | Edit Data takes comma decimals and pasted spreadsheet ranges, and removes rows and series. |
 | 2026-12-30 | minor | Font weights: the menu lists them by their Windows names, and variable fonts' weights are found by those names. |
