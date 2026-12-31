@@ -13,9 +13,9 @@ repository = "https://github.com/getnodalia/lamina"
 [workspace.dependencies]
 nodalia-atomic = { git = "https://github.com/getnodalia/foundation", rev = "f4988fbaea19a2e9d1e0fe98a61f7aec0aa92b51", version = "=1.0.0" }
 nodalia-region = { git = "https://github.com/getnodalia/nodalia-design", rev = "52cb30424ba9668129deaf54a210c6ba4ea83802" }
-nodalia-raster = { git = "https://github.com/getnodalia/foundation", rev = "881be8fb90d30f13c67ff5964799579d5218f477", version = "=1.0.0" }
+nodalia-raster = { git = "https://github.com/getnodalia/foundation", rev = "c10ee7f9010757081aaefb54bf0044a7e6f339ab", version = "=1.0.0" }
 # OPC part-name primitives; relationship admission stays app-local.
-nodalia-zip = { git = "https://github.com/getnodalia/foundation", rev = "cdc69e5ca25e15434edce6df93be0ef1694d9137", version = "=1.0.0" }
+nodalia-zip = { git = "https://github.com/getnodalia/foundation", rev = "c10ee7f9010757081aaefb54bf0044a7e6f339ab", version = "=1.0.0" }
 nodalia-opc = { git = "https://github.com/getnodalia/foundation", rev = "a48270fed4db9b617ecf5caca22a16030821976a", version = "0.1.0" }
 # Compound File Binary directory reads (password-protected deck detection).
 nodalia-cfb = { git = "https://github.com/getnodalia/foundation", rev = "a48270fed4db9b617ecf5caca22a16030821976a", version = "0.1.0" }
@@ -79,7 +79,7 @@ nodalia-metafile = { git = "https://github.com/getnodalia/foundation", rev = "46
 nodalia-svg = { git = "https://github.com/getnodalia/foundation", rev = "70ab46cf54e79af1124ba248e9a1e87365bb46aa", features = ["tree-render"] }
 nodalia-xlsx = { git = "https://github.com/getnodalia/foundation", rev = "70ab46cf54e79af1124ba248e9a1e87365bb46aa" }
 nodalia-sheet = { git = "https://github.com/getnodalia/foundation", rev = "3cbe9b82e56bfdf2605c394d001b6ed7066cd088", version = "=1.0.0" }
-nodalia-csv = { git = "https://github.com/getnodalia/foundation", rev = "881be8fb90d30f13c67ff5964799579d5218f477", version = "=1.0.0", default-features = false }
+nodalia-csv = { git = "https://github.com/getnodalia/foundation", rev = "c10ee7f9010757081aaefb54bf0044a7e6f339ab", version = "=1.0.0", default-features = false }
 nodalia-print = { git = "https://github.com/getnodalia/foundation", rev = "91ab24c9fe626e44641f8ba42b2557728b114446" }
 nodalia-pdf = { git = "https://github.com/getnodalia/foundation", rev = "46d6d9970a609c064cb7f632477d4cf68c7e4eb0", version = "=0.1.0", default-features = false, features = ["write", "write-simple-text"] }
 # In-app updates from this app's GitHub releases, with the update windows for egui.

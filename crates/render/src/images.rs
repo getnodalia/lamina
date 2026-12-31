@@ -315,7 +315,7 @@ fn needs_resize(w: u32, h: u32, target: u32) -> bool {
 }
 
 /// The cached surface can be the only full-size pixel allocation for static
-/// PNGs and uncompressed BMPs. Resizing still needs straight channels for the triangle filter.
+/// PNGs and supported Windows BMPs. Resizing still needs straight channels for the triangle filter.
 fn placed_pixmap(bytes: &[u8], target: u32, adj: &PictureAdjust) -> Option<Arc<Pixmap>> {
     use nodalia_raster::png::decode::{Decoder, Error};
     if bytes.len() > 512 << 20 {
@@ -333,7 +333,11 @@ fn placed_pixmap(bytes: &[u8], target: u32, adj: &PictureAdjust) -> Option<Arc<P
             reader.check_payload().ok()?;
             let mut pm = Pixmap::new(w.try_into().ok()?, h.try_into().ok()?);
             reader.read_rgba8_into(pm.data_as_u8_slice_mut()).ok()?;
-            finish_straight(&mut pm, adj);
+            // RGB sources are already opaque. Colour keys and inverted alpha
+            // still need the straight samples before premultiplication.
+            if reader.layout() != nodalia_raster::encode::Layout::Rgb || !unadjusted(adj) {
+                finish_straight(&mut pm, adj);
+            }
             pm.recompute_may_have_transparency();
             return Some(Arc::new(pm));
         }
@@ -581,6 +585,21 @@ mod tests {
         assert!(!fits(u32::MAX, u32::MAX, u64::MAX));
         assert!(fits(2, 3, 24));
         assert!(!fits(2, 3, 23));
+    }
+
+    #[test]
+    fn rle_bitmap_surface_keeps_skipped_pixels_opaque_until_adjusted() {
+        let mut bmp = nodalia_raster::bmp::indexed(3, 1, &[1, 1, 0], &[[7, 9, 10], [2, 4, 6]]).expect("fixture");
+        bmp[30] = 1;
+        bmp[62..].copy_from_slice(&[2, 1, 0, 1]);
+        assert_eq!(raster_dimensions(&bmp[..62]), Some((3, 1)));
+        assert!(decode_raster(&bmp, 11).is_none());
+        let pm = placed_pixmap(&bmp, 16, &PictureAdjust::default()).expect("RLE8 surface");
+        assert_eq!(pm.data_as_u8_slice(), &[2, 4, 6, 255, 2, 4, 6, 255, 0, 0, 0, 255]);
+        let inv = PictureAdjust { alpha_inv: true, ..Default::default() };
+        assert_eq!(placed_pixmap(&bmp, 16, &inv).expect("inverted").data_as_u8_slice(), &[0; 12]);
+        bmp[62] = 4;
+        assert!(placed_pixmap(&bmp, 16, &inv).is_none());
     }
 
     #[test]

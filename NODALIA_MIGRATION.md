@@ -6,6 +6,8 @@ pull request that adds this file.
 
 ## Current state
 
+2026-12-31 · `nodalia-raster` · Foundation reads RLE4, RLE8, RGB555 and RGB565 directly into slide surfaces at native size. Unadjusted opaque pictures skip premultiplication. Tests cover alpha inversion and invalid runs.
+
 2026-12-30 · `nodalia-raster` · Uncompressed Windows BMPs can fill a slide surface directly. Tests cover bounded decoding, missing data and alpha inversion before premultiplication.
 
 2026-12-30 · `nodalia-raster` · Foundation reduces slide pictures and animated GIF frames with one intermediate float row. The filter keeps straight samples until slide adjustments finish. Tests compare uneven reductions and alpha inversion with the reference filter.
