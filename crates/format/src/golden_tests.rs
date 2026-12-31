@@ -118,6 +118,28 @@ fn ordered_parts(bytes: &[u8]) -> Vec<(String, zip::CompressionMethod, Vec<u8>)>
     parts
 }
 
+/// Load each historic package, edit the model, then reopen with its original binary payloads.
+#[test]
+fn editing_a_native_deck_preserves_media_and_chart_parts() {
+    let label = "Gráfico ñ · :null, “enero”.png";
+    for file in ["deck.lamina", "deck-adaptive.lamina", "deck-window.lamina"] {
+        let original = std::fs::read(golden(file)).expect("golden package");
+        let (mut doc, damage) = load_checked(&original).expect("load historical deck");
+        assert!(damage.is_empty(), "{file}: {damage:?}");
+        doc.media.first_mut().expect("embedded PNG").name = label.into();
+
+        let edited = save_as(&doc, GENERATOR).expect("save edited deck");
+        let (again, damage) = load_checked(&edited).expect("reopen edited deck");
+        assert!(damage.is_empty(), "{file}: {damage:?}");
+        assert_eq!(again.media.first().expect("renamed PNG").name, label);
+        // The first two entries are the signature and the edited JSON manifest.
+        let before = ordered_parts(&original);
+        let after = ordered_parts(&edited);
+        assert_eq!(before.len(), 7);
+        assert_eq!(before[2..], after[2..], "{file}");
+    }
+}
+
 #[test]
 fn a_load_of_the_golden_package_gives_the_golden_presentation() {
     let bytes = std::fs::read(golden("deck.lamina")).unwrap_or_else(|e| panic!("{e}"));

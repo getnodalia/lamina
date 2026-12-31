@@ -3735,13 +3735,12 @@ dependencies = [
 
 [[package]]
 name = "nodalia-lamina-format"
-version = "0.1.0"
-source = "git+https://github.com/getnodalia/foundation?rev=f1a1f7643910325ff31d42b41dd6e8312e8613bf#f1a1f7643910325ff31d42b41dd6e8312e8613bf"
+version = "1.0.0"
+source = "git+https://github.com/getnodalia/foundation?rev=7297f09994a1a01e6c9f5de84b864732f52a527a#7297f09994a1a01e6c9f5de84b864732f52a527a"
 dependencies = [
  "nodalia-zip",
  "serde",
  "serde_json",
- "thiserror 2.0.21",
 ]
 
 [[package]]
