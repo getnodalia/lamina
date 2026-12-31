@@ -187,7 +187,7 @@ fn help_lists_every_subcommand_with_a_run_example() {
         for sub in SUBCOMMANDS {
             assert!(out.contains(&format!("\n  {sub} ")), "{flag} lacks {sub}: {out}");
         }
-        assert!(out.contains("lamina-cli run --cmd 'slide.new={\"title\":\"Q3 results\"}' --save q3.lamina"), "{out}");
+        assert!(out.contains("lamina-cli run --cmd 'slide.new={\"title\":\"Q3 results\"}' --save q3.lam"), "{out}");
     }
 }
 

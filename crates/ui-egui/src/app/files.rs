@@ -74,7 +74,8 @@ fn purpose_of(purpose: &str) -> FilePurpose {
 
 fn is_presentation_name(lower: &str) -> bool {
     // `.deckcraft`: the native format's earlier name; those files open as they are ().
-    lower.ends_with(".lamina")
+    lower.ends_with(".lam")
+        || lower.ends_with(".lamina")
         || lower.ends_with(".deckcraft")
         || lower.ends_with(".slidecraft")
         || lower.ends_with(".pptx")
@@ -201,7 +202,7 @@ impl SlideApp {
             "pptm" => ("pptm", "pptm", false),
             "outline" | "txt" => ("txt", "outline", false),
             "rtf" => ("rtf", "rtf", false),
-            "lamina" => ("lamina", "lamina", false),
+            "lamina" => ("lam", "lamina", false),
             "gif" => ("gif", "gif", false),
             other => {
                 self.set_status(crate::i18n::tf("Lámina can't export “{format}”", &[("format", &other)]));
@@ -466,7 +467,7 @@ impl SlideApp {
         let ext = match format {
             "pptx" => "pptx",
             "pptm" => "pptm",
-            _ => "lamina",
+            _ => "lam",
         };
         let suggested = format!("{name}.{ext}");
         if let Some(pick) = self.services.pick_save.as_mut() {

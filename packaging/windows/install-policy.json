@@ -31,6 +31,12 @@
     [
       "-1",
       "Software\\Classes\\Applications\\lamina.exe\\SupportedTypes",
+      ".lam",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\lamina.exe\\SupportedTypes",
       ".lamina",
       ""
     ],

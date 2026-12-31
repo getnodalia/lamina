@@ -73,7 +73,7 @@ fn host_saves_go_back_to_the_opened_file() {
     assert!(!app.session.active().unwrap().is_dirty());
     edit(&mut app);
     app.save();
-    let names = [("Lecture 3.pptx", false), ("Lecture 3.lamina", true), ("Lecture 3.lamina", false)];
+    let names = [("Lecture 3.pptx", false), ("Lecture 3.lam", true), ("Lecture 3.lam", false)];
     assert_eq!(calls(&got), names.map(|(n, s)| (n.to_string(), s)));
     // The first save is a .pptx that reopens with the edit in it.
     let first = got.borrow()[0].2.clone();

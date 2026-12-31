@@ -19,7 +19,7 @@ use lamina_model::{LayoutType, Presentation, ShapeKind, defaults};
 
 // The package itself (identity, manifest, member names, bounded reads) is shared.
 /// Lámina's own file extension. The shared format crate names the original one.
-pub const EXTENSION: &str = "lamina";
+pub const EXTENSION: &str = "lam";
 pub use nodalia_lamina_format::{Budget, FormatError, LEGACY_MIMETYPE, MIMETYPE, Result, VERSION, sniff};
 use nodalia_lamina_format::{Member, Package, media_entry};
 

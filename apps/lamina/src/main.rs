@@ -148,8 +148,8 @@ fn services(native_wayland: bool) -> Services {
                     .add_filter("Themes and presentations", &["thmx", "pptx", "potx", "ppsx", "pptm", "potm", "ppsm"])
                     .add_filter("Office Theme", &["thmx"]),
                 _ => d
-                    .add_filter("Presentations", &["pptx", "potx", "ppsx", "pptm", "potm", "ppsm", "lamina", "deckcraft"])
-                    .add_filter("Lámina", &["lamina", "deckcraft"])
+                    .add_filter("Presentations", &["pptx", "potx", "ppsx", "pptm", "potm", "ppsm", "lam", "lamina", "deckcraft"])
+                    .add_filter("Lámina", &["lam", "lamina", "deckcraft"])
                     .add_filter("PowerPoint", &["pptx", "potx", "ppsx", "pptm", "potm", "ppsm"])
                     .add_filter("Outline", &["txt", "md"]),
             };
@@ -504,10 +504,10 @@ mod tests {
 
         let mut mac = plist_strings(plist, "CFBundleTypeExtensions");
         // The native type is declared by its UTI; its extension is in the exported type.
-        mac.extend(plist_strings(plist, "public.filename-extension").into_iter().filter(|e| e == "lamina"));
+        mac.extend(plist_strings(plist, "public.filename-extension").into_iter().filter(|e| e == "lam" || e == "lamina"));
         mac.sort();
         mac.dedup();
-        assert!(mac.iter().any(|e| e == "pptx") && mac.iter().any(|e| e == "lamina"), "Info.plist.in: {mac:?}");
+        assert!(mac.iter().any(|e| e == "pptx") && mac.iter().any(|e| e == "lam"), "Info.plist.in: {mac:?}");
         // Every document type names a content type too, so "Change All" in Finder's Get Info works.
         let names = plist.matches("<key>CFBundleTypeName</key>").count();
         let content_types = plist.matches("<key>LSItemContentTypes</key>").count();
@@ -521,7 +521,7 @@ mod tests {
         win.sort();
 
         let mime_ext = |m: &str| match m {
-            "application/x-lamina" => Some("lamina"),
+            "application/x-lamina" => Some("lam"),
             "application/vnd.openxmlformats-officedocument.presentationml.presentation" => Some("pptx"),
             "application/vnd.openxmlformats-officedocument.presentationml.template" => Some("potx"),
             "application/vnd.openxmlformats-officedocument.presentationml.slideshow" => Some("ppsx"),
@@ -538,6 +538,10 @@ mod tests {
             .filter(|m| !m.is_empty())
             .map(|m| mime_ext(m).unwrap_or(m).to_string()) // an unknown MIME type shows up in the diff
             .collect();
+        // One MIME type covers the native extension and the older one.
+        if linux.iter().any(|e| e == "lam") {
+            linux.push("lamina".to_string());
+        }
         linux.sort();
 
         assert_eq!(mac, win, "macOS and Windows offer different file types");

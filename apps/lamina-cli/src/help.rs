@@ -10,12 +10,12 @@ pub const SUBCOMMANDS: &[Subcommand] = &[
         name: "info",
         usage: "info FILE",
         summary: "print a presentation's slides, layouts and theme as JSON",
-        details: "Prints FILE (.lamina or .pptx) as JSON: its slides (index, id, title, layout, how many shapes,
+        details: "Prints FILE (.lam or .pptx) as JSON: its slides (index, id, title, layout, how many shapes,
 notes, transition), its layouts, theme fonts, sections and slide size.
 
 The shapes of one slide, with their ids, boxes and text, come from the slide.inspect command:
 
-  lamina-cli run --in deck.lamina --print --cmd 'slide.inspect={\"index\":0}'",
+  lamina-cli run --in deck.lam --print --cmd 'slide.inspect={\"index\":0}'",
     },
     Subcommand {
         name: "render",
@@ -30,7 +30,7 @@ slide. Prints each image's path and size.
   --edit           draw what the editor shows: placeholder prompts and their dashed outlines
   --transparent    leave the slide background out, so only what is on the slide is drawn
 
-  lamina-cli render deck.lamina --slide 2 slide-3.png",
+  lamina-cli render deck.lam --slide 2 slide-3.png",
     },
     Subcommand {
         name: "render-transition",
@@ -44,24 +44,24 @@ OUT-t0.250.png and so on. Prints each image's path, size, transition and time.
   --t T,T...   the times to draw, comma-separated
   --width PX   the image width in pixels, twice the slide width in points by default
 
-  lamina-cli render-transition deck.lamina --slide 1 --t 0.25,0.5,0.75 fade.png",
+  lamina-cli render-transition deck.lam --slide 1 --t 0.25,0.5,0.75 fade.png",
     },
     Subcommand {
         name: "convert",
         usage: "convert IN OUT",
         summary: "save a presentation in the format OUT's extension names",
-        details: "Opens IN (.lamina or .pptx) and writes it to OUT, in the format OUT's extension names:
-.lamina, .pptx, .pdf, .txt or .md for the outline, .png or .jpg for the first slide, .gif for an
+        details: "Opens IN (.lam or .pptx) and writes it to OUT, in the format OUT's extension names:
+.lam, .pptx, .pdf, .txt or .md for the outline, .png or .jpg for the first slide, .gif for an
 animated GIF with one frame per slide. Other extensions are refused. Prints OUT.
 
-  lamina-cli convert deck.lamina deck.pptx",
+  lamina-cli convert deck.lam deck.pptx",
     },
     Subcommand {
         name: "run",
         usage: "run [--in FILE | --sample] [--cmd COMMAND[=PARAMS] | --cmd-file FILE]... [--save OUT] [--export OUT [--export-params JSON]] [--print]",
         summary: "run commands on a presentation, then save or export it",
         details: "Runs commands, in order, on one presentation: FILE with --in, the sample presentation with --sample,
-else a new one with an empty title slide. Then --save writes the presentation: .lamina keeps
+else a new one with an empty title slide. Then --save writes the presentation: .lam keeps
 everything; .pptx, .pdf and .md (the outline) are written as convert writes them. --export writes the
 current slide as .png or .jpg, or the presentation as .pdf, .pptx or an animated .gif (one frame per
 slide). --export-params passes file.export options as one JSON object, such as
@@ -78,13 +78,13 @@ line endings and an optional UTF-8 BOM at the start of the file are accepted.
 Repeat --cmd-file or mix it with --cmd: commands execute in the order those options appear.
 File errors name the path; line-reading, JSON and command errors also name the line number.
 
-  lamina-cli run --cmd-file commands.txt --cmd slide.next --save result.lamina
+  lamina-cli run --cmd-file commands.txt --cmd slide.next --save result.lam
 
   lamina-cli run \\
     --cmd 'slide.new={\"layout\":\"titleOnly\",\"title\":\"Q3 results\"}' \\
     --cmd 'shape.insert={\"preset\":\"roundRect\",\"rect\":[80,160,320,120],\"text\":\"Revenue\"}' \\
     --cmd 'format.size={\"size\":28}' \\
-    --save q3.lamina
+    --save q3.lam
 
 `lamina-cli commands` lists the command ids; `lamina-cli describe COMMAND` explains one and its
 parameters.
@@ -152,7 +152,7 @@ server, so they conflict with --connect (a running app is not confined by them).
         usage: "bench (FILE | --sample) [--runs N] [--json]",
         summary: "time opening, drawing, saving and exporting a presentation",
         details: "Times how long FILE, or the sample presentation with --sample, takes to open, to draw each slide, to
-save as .lamina and .pptx, to reopen as .pptx and to export as .pdf, and the peak memory. Prints the
+save as .lam and .pptx, to reopen as .pptx and to export as .pdf, and the peak memory. Prints the
 median and slowest of N runs (5 by default, 1 to 1000) as a table, or as JSON with --json.
 
   lamina-cli bench deck.pptx --runs 10",
@@ -180,13 +180,13 @@ pub fn overview() -> String {
     let list: Vec<String> =
         SUBCOMMANDS.iter().map(|s| format!("  {:<width$}  {}", s.usage.split(' ').next().unwrap_or_default(), s.summary)).collect();
     format!(
-        "lamina-cli works on Lámina presentations (.lamina, .pptx) without a window.
+        "lamina-cli works on Lámina presentations (.lam, .pptx) without a window.
 
 {}
 
 A presentation is edited by running commands on it:
 
-  lamina-cli run --cmd 'slide.new={{\"title\":\"Q3 results\"}}' --save q3.lamina
+  lamina-cli run --cmd 'slide.new={{\"title\":\"Q3 results\"}}' --save q3.lam
 
 `lamina-cli help SUBCOMMAND`, or `lamina-cli SUBCOMMAND --help`, explains one subcommand;
 `lamina-cli help run` explains how to write a command.
