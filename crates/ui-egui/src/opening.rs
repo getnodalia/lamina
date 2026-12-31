@@ -9,6 +9,8 @@ use std::sync::mpsc::{Receiver, TryRecvError};
 /// A presentation being read on a background thread.
 pub struct Opening {
     pub path: String,
+    /// Its contents go into a new presentation with no file, instead of opening the file itself.
+    copy: bool,
     pub started_ms: f64,
     /// Monotonic identity of this attempt. Cancelling and reopening the same path must not match
     /// a click queued for the previous progress window's Cancel button.
@@ -26,7 +28,7 @@ impl Opening {
     #[cfg(test)]
     pub(crate) fn for_test(path: &str) -> Self {
         let (_tx, rx) = std::sync::mpsc::channel();
-        Opening { path: path.to_string(), started_ms: 0.0, generation: 0, rx }
+        Opening { path: path.to_string(), copy: false, started_ms: 0.0, generation: 0, rx }
     }
 }
 
@@ -34,6 +36,15 @@ impl SlideApp {
     /// Open `path` without blocking the UI: the file is read on a thread and the progress window
     /// shows until it arrives. Without threads (the web build) it opens at once.
     pub fn open_path_in_background(&mut self, path: &str) {
+        self.open_in_background(path, false);
+    }
+
+    /// Open the contents of `path` as a new presentation that isn't saved yet; the file stays as it is.
+    pub fn open_copy_in_background(&mut self, path: &str) {
+        self.open_in_background(path, true);
+    }
+
+    fn open_in_background(&mut self, path: &str, copy: bool) {
         if let Some(o) = &self.opening {
             let name = o.name();
             self.set_status(crate::i18n::tf("Still opening {name}", &[("name", &name)]));
@@ -41,9 +52,7 @@ impl SlideApp {
         }
         #[cfg(target_arch = "wasm32")]
         {
-            if let Err(e) = self.open_path(path) {
-                self.notify(e);
-            }
+            self.open_at_once(path, copy);
         }
         #[cfg(not(target_arch = "wasm32"))]
         {
@@ -56,14 +65,19 @@ impl SlideApp {
             match spawned {
                 Ok(_) => {
                     self.opening_generation = self.opening_generation.wrapping_add(1).max(1);
-                    self.opening = Some(Opening { path: path.to_string(), started_ms: crate::now_ms(), generation: self.opening_generation, rx });
+                    self.opening =
+                        Some(Opening { path: path.to_string(), copy, started_ms: crate::now_ms(), generation: self.opening_generation, rx });
                 }
-                Err(_) => {
-                    if let Err(e) = self.open_path(path) {
-                        self.notify(e);
-                    }
-                }
+                Err(_) => self.open_at_once(path, copy),
             }
+        }
+    }
+
+    fn open_at_once(&mut self, path: &str, copy: bool) {
+        if let Err(e) = self.session.execute("file.open", &serde_json::json!({"path": path, "copy": copy})) {
+            self.notify(e.to_string());
+        } else {
+            self.note_recent(path);
         }
     }
 
@@ -87,7 +101,7 @@ impl SlideApp {
             Ok(f) => {
                 // Into the session through the command path, like file.open: journaled and guarded.
                 let token = self.session.stage_loaded(f);
-                match self.session.execute("file.adopt", &serde_json::json!({"path": o.path, "token": token})) {
+                match self.session.execute("file.adopt", &serde_json::json!({"path": o.path, "token": token, "copy": o.copy})) {
                     Ok(_) => self.note_recent(&o.path),
                     Err(e) => self.notify(e.to_string()),
                 }
@@ -168,6 +182,17 @@ mod tests {
     }
 
     #[test]
+    fn a_copy_is_a_new_presentation_and_leaves_the_file_alone() {
+        let path = saved_deck("copy", 3);
+        let mut app = SlideApp::new(Session::new(), crate::Services::default());
+        app.open_copy_in_background(&path);
+        wait(&mut app);
+        let copy = app.session.active().unwrap();
+        assert_eq!((copy.doc.slides.len(), copy.path.as_deref(), copy.title().as_str()), (3, None, "Presentation1"));
+        std::fs::remove_file(&path).ok();
+    }
+
+    #[test]
     fn cancel_drops_the_result() {
         let path = saved_deck("cancel", 2);
         let mut app = SlideApp::new(Session::with_new(), crate::Services::default());
@@ -199,7 +224,7 @@ mod tests {
         let mut app = SlideApp::new(Session::with_new(), crate::Services::default());
         // A read that never answers: the window stays until Cancel.
         let (_tx, rx) = std::sync::mpsc::channel();
-        app.opening = Some(Opening { path: "/decks/Big deck.pptx".into(), started_ms: crate::now_ms(), generation: 1, rx });
+        app.opening = Some(Opening { path: "/decks/Big deck.pptx".into(), copy: false, started_ms: crate::now_ms(), generation: 1, rx });
         let mut harness = egui_kittest::Harness::builder().with_size(egui::vec2(1000.0, 700.0)).build_ui_state(
             |ui, app: &mut SlideApp| {
                 app.logic(ui.ctx());

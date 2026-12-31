@@ -11,24 +11,31 @@ use nodalia_theme::thumbs::{self, Thumbnail, Thumbs};
 const MAX_BYTES: u64 = 64 * 1024 * 1024;
 
 thread_local! {
-    static STORE: RefCell<Thumbs> = RefCell::new(Thumbs::new("lamina", std::sync::Arc::new(|path| render(path.to_str()?))));
+    static STORE: RefCell<Thumbs> = RefCell::new(Thumbs::new("lamina", std::sync::Arc::new(|path| render(path.to_str()?, thumbs::SIZE, 2.0))));
+    static LARGE: RefCell<Thumbs> = RefCell::new(Thumbs::large("lamina", std::sync::Arc::new(|path| render(path.to_str()?, thumbs::LARGE, 1.0))));
 }
 
 /// Turn thumbnails on or off (Preferences). Off, the pictures in memory go, so this is asked once
 /// for the whole list, never for one of its files.
 pub(crate) fn set_enabled(on: bool) {
-    STORE.with(|store| {
-        let mut store = store.borrow_mut();
-        if store.enabled() != on {
-            store.set_enabled(on);
-        }
-    });
+    for store in [&STORE, &LARGE] {
+        store.with_borrow_mut(|store| {
+            if store.enabled() != on {
+                store.set_enabled(on);
+            }
+        });
+    }
 }
 
 /// The thumbnail of `path` (its texture and size) once it is drawn; the first call starts it.
 /// `None` while it is drawing, when the file has none or is gone, and with thumbnails off.
 pub(crate) fn get(ctx: &egui::Context, path: &str) -> Option<(egui::TextureId, egui::Vec2)> {
     STORE.with(|store| store.borrow_mut().get(ctx, path))
+}
+
+/// The same slide, large and sharp: the last presentation on File › Home.
+pub(crate) fn large(ctx: &egui::Context, path: &str) -> Option<(egui::TextureId, egui::Vec2)> {
+    LARGE.with_borrow_mut(|store| store.get(ctx, path))
 }
 
 /// How many pictures the list holds.
@@ -39,17 +46,21 @@ pub(crate) fn textures() -> usize {
 
 /// Empty the disk cache (Preferences › General › Clear thumbnail cache).
 pub(crate) fn clear() {
-    STORE.with(|store| store.borrow_mut().clear());
+    for store in [&STORE, &LARGE] {
+        store.with_borrow_mut(Thumbs::clear);
+    }
 }
 
 /// The size of the disk cache, as text ("1.2 MB").
 pub(crate) fn cache_size() -> String {
-    thumbs::size_text(STORE.with(|store| store.borrow().cache_bytes()))
+    let bytes = [&STORE, &LARGE].map(|store| store.with_borrow(Thumbs::cache_bytes));
+    thumbs::size_text(bytes.iter().fold(0, |sum, n| sum.saturating_add(*n)))
 }
 
-/// Read a presentation and draw its first slide.
+/// Read a presentation and draw its first slide, `side` pixels on its longer side, from a slide
+/// drawn `over` times that size and averaged down: small text turns into even grey lines.
 #[cfg(not(target_arch = "wasm32"))]
-fn render(path: &str) -> Option<Thumbnail> {
+fn render(path: &str, side: u32, over: f64) -> Option<Thumbnail> {
     if std::fs::metadata(path).ok()?.len() > MAX_BYTES {
         return None;
     }
@@ -58,15 +69,14 @@ fn render(path: &str) -> Option<Thumbnail> {
     if doc.slides.is_empty() || !longer.is_finite() || longer <= 0.0 {
         return None;
     }
-    // Twice the size, then averaged down: small text turns into even grey lines.
-    let opts = lamina_render::RenderOpts { scale: f64::from(thumbs::SIZE) * 2.0 / longer, threads: 0, ..Default::default() };
+    let opts = lamina_render::RenderOpts { scale: f64::from(side) * over / longer, threads: 0, ..Default::default() };
     let image = lamina_render::render_slide(&doc, 0, &opts);
-    Thumbnail::fit(image.width, image.height, &image.pixels)
+    Thumbnail::fit_to(side, image.width, image.height, &image.pixels)
 }
 
 /// The browser has no files to read here.
 #[cfg(target_arch = "wasm32")]
-fn render(_path: &str) -> Option<Thumbnail> {
+fn render(_path: &str, _side: u32, _over: f64) -> Option<Thumbnail> {
     None
 }
 
@@ -81,17 +91,19 @@ mod tests {
         std::fs::create_dir_all(&dir).unwrap();
         let junk = dir.join("junk.pptx");
         std::fs::write(&junk, b"not a presentation").unwrap();
-        assert!(render(junk.to_str().unwrap()).is_none());
-        assert!(render(dir.join("missing.pptx").to_str().unwrap()).is_none());
+        assert!(render(junk.to_str().unwrap(), thumbs::SIZE, 2.0).is_none());
+        assert!(render(dir.join("missing.pptx").to_str().unwrap(), thumbs::SIZE, 2.0).is_none());
 
         let deck = dir.join("deck.pptx");
         let mut session = lamina_engine::Session::with_new();
         lamina_engine::sample::open_sample(&mut session).unwrap();
         session.execute("file.saveAs", &serde_json::json!({ "path": deck })).unwrap();
-        let thumb = render(deck.to_str().unwrap()).expect("a thumbnail");
+        let thumb = render(deck.to_str().unwrap(), thumbs::SIZE, 2.0).expect("a thumbnail");
         assert!(thumb.width <= thumbs::SIZE && thumb.height <= thumbs::SIZE);
         assert!(thumb.width > thumb.height, "a wide slide: {}x{}", thumb.width, thumb.height);
         assert!(thumb.rgba.chunks(4).any(|p| p != &thumb.rgba[..4]), "more than one flat colour");
+        let large = render(deck.to_str().unwrap(), thumbs::LARGE, 1.0).expect("a large picture");
+        assert_eq!(large.width, thumbs::LARGE);
         let _ = std::fs::remove_dir_all(&dir);
     }
 }
