@@ -90,7 +90,7 @@ nodalia-update = { git = "https://github.com/getnodalia/nodalia-design", rev = "
 nodalia-app-icon = { git = "https://github.com/getnodalia/nodalia-design", rev = "39bd314b7a2cb09b6634251e7f200e9ddbad7ec3", features = ["egui"] }
 nodalia-assistant = { git = "https://github.com/getnodalia/nodalia-design", rev = "763908e87f9f785b7ed23dad483d801605269328", features = ["egui"] }
 nodalia-theme = { git = "https://github.com/getnodalia/nodalia-design", rev = "763908e87f9f785b7ed23dad483d801605269328", features = ["egui", "creator"] }
-nodalia-arco = { git = "https://github.com/getnodalia/nodalia-design", rev = "e115cb22e4e54606663efa1d3e023f11930dbf6b", features = ["color-emoji"] }
+nodalia-arco = { git = "https://github.com/getnodalia/nodalia-design", rev = "9b0cbafc101ee15a931d1e24282c58ba44459e0b", features = ["color-emoji"] }
 nodalia-ui = { git = "https://github.com/getnodalia/foundation", rev = "6114a9d1a383cb25f0a1b6d52d39a882b39ef615", version = "=0.1.0" }
 i_overlay = "9"
 quick-xml = "0.41"

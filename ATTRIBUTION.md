@@ -18,7 +18,7 @@ artwork. The ribbon and menu icons stay original drawings.
 | `packaging/macos/dmg/background.tiff` | @danielmigueltejedor | Rendered from `packaging/macos/dmg/background.svg` by `packaging/macos/dmg/generate.py` | MIT OR Apache-2.0 (`LICENSE-MIT`, `LICENSE-APACHE`) | 1x + 2x HiDPI TIFF for the macOS DMG window; includes LittleCMS's built-in sRGB profile ("No copyright, use freely") |
 | `assets/app-icon/lamina.icns`, `assets/app-icon/lamina.ico` | Lámina contributors | App icon: Cicero: the face in flat shapes; a bar chart in the coloured half. Drawn in code by Nodalia | MIT OR Apache-2.0 (`assets/app-icon/LICENSE.txt`) |
 | `assets/app-icon/hicolor/scalable/apps/dev.danielmiguelt.Lamina.svg` | Lámina contributors | App icon: Cicero: the face in flat shapes; a bar chart in the coloured half. Drawn in code by Nodalia | MIT OR Apache-2.0 (`assets/app-icon/LICENSE.txt`) |
-| `nodalia_arco::UI`, `nodalia_arco::MONO` and the `SCRIPTS*` faces (dependency font input) | Nodalia contributors | [nodalia-design `packages/typography/arco`](https://github.com/getnodalia/nodalia-design/tree/e115cb22e4e54606663efa1d3e023f11930dbf6b/packages/typography/arco), from [foundation `nodalia/fonts`](https://github.com/getnodalia/foundation/tree/nodalia/fonts) | SIL OFL-1.1 | Nodalia Arco, the interface typeface, first in the proportional (regular) and bold (semibold) chains. Dependency asset, no font file copied into this repository. |
+| `nodalia_arco::UI`, `nodalia_arco::MONO` and the `SCRIPTS*` faces (dependency font input) | Nodalia contributors | [nodalia-design `packages/typography/arco`](https://github.com/getnodalia/nodalia-design/tree/9b0cbafc101ee15a931d1e24282c58ba44459e0b/packages/typography/arco), from [foundation `nodalia/fonts`](https://github.com/getnodalia/foundation/tree/nodalia/fonts) | SIL OFL-1.1 | Nodalia Arco, the interface typeface, first in the proportional (regular) and bold (semibold) chains. Dependency asset, no font file copied into this repository. |
 | `docs/images/sample-deck.png` | @danielmigueltejedor | Contact sheet of the built-in sample deck rendered by `lamina-cli` (Inter font, OFL-1.1); shows the three NASA photographs listed above (public domain) | MIT OR Apache-2.0; photographs public domain | README sample deck image |
 | `assets/sample/aurora-atlantic.jpg` | NASA (astronaut photograph from the International Space Station) | [An aurora blankets the Earth beneath a celestial night sky…](https://commons.wikimedia.org/wiki/File:An_aurora_blankets_the_Earth_beneath_a_celestial_night_sky_as_the_International_Space_Station_orbited_261_miles_above_the_Atlantic_Ocean_off_the_coast_of_North_America.jpg), Wikimedia Commons; cropped to 16:9 and resized to 1600x900 | Public domain (US Government work) | Title and closing slide backgrounds of the built-in sample deck |
 | `assets/sample/aurora-space.jpg` | NASA (astronaut photograph from the International Space Station) | [Aurora Seen From Space by NASA](https://commons.wikimedia.org/wiki/File:Aurora_Seen_From_Space_by_NASA.jpg), Wikimedia Commons; cropped to 16:9 and resized to 1600x900 | Public domain (US Government work) | Section slide background of the sample deck |
@@ -109,7 +109,7 @@ remain in nodalia-fonts.
 |---|---|---|---|---|
 | STIX Two Math Regular 2.13 b171 | The STIX Fonts Project Authors | https://github.com/stipub/stixfonts/tree/744a22a4dd626cd14d75728aef34fc8ad7c85db0/fonts/static_otf | OFL-1.1, unmodified upstream font | Equations (glyphs, script sizes, stretched delimiters and radicals); font SHA256 `3a5f3f26f40d5698b3c62dd085d48d6663696a3f80825aab8b553d5097518e8c`, OFL SHA256 `0c8825913b60d858aacdb33c4ca6660a7d64b0d6464702efbb19313f5765861a` |
 
-## Nodalia Arco 1.250, Arco Mono 1.310
+## Nodalia Arco 1.250, Arco Mono 1.320
 
 Interface typefaces by The Nodalia Project Authors. [Foundation](https://github.com/getnodalia/foundation/tree/0c41421d1a217f16a18f9a32880b49d112cf9420/fonts) supplies the static UI and monospace fonts under SIL OFL 1.1. Include the following licence with redistributed application assets.
 
@@ -209,7 +209,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 ## Nodalia Emoji 1.0
 
-Nodalia Emoji 1.0 by The Nodalia Project Authors uses the same SIL OFL 1.1 licence as Arco. The [Nodalia Design adapter](https://github.com/getnodalia/nodalia-design/tree/e115cb22e4e54606663efa1d3e023f11930dbf6b/packages/gtk/crate/fonts/nodalia-emoji) bundles the Foundation colour font. Keep the OFL and Unicode data notices with the distributed fonts.
+Nodalia Emoji 1.0 by The Nodalia Project Authors uses the same SIL OFL 1.1 licence as Arco. The [Nodalia Design adapter](https://github.com/getnodalia/nodalia-design/tree/9b0cbafc101ee15a931d1e24282c58ba44459e0b/packages/gtk/crate/fonts/nodalia-emoji) bundles the Foundation colour font. Keep the OFL and Unicode data notices with the distributed fonts.
 
 UNICODE LICENSE V3
 
