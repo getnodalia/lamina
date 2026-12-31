@@ -2633,3 +2633,13 @@ updates are handled by the browser: reload the page	تتولى المتصفح ا
 ■ Stop	■ إيقاف
 ▶ Play All	▶ تشغيل الكل
 ▶ Play From	▶ تشغيل من
+Add Chart\nElement	إضافة عنصر\nمخطط
+Chart Title	عنوان المخطط
+Axis Titles	عناوين المحاور
+Axis Title	عنوان المحور
+Primary Horizontal	الأفقي الأساسي
+Primary Vertical	العمودي الأساسي
+Data Labels	تسميات البيانات
+Major	رئيسية
+Minor	ثانوية
+Legend	وسيلة الإيضاح

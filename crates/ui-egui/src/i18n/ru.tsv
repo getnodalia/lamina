@@ -2633,3 +2633,13 @@ updates are handled by the browser: reload the page	обновления вып�
 ■ Stop	■ Стоп
 ▶ Play All	▶ Воспроизвести все
 ▶ Play From	▶ Воспроизвести с
+Add Chart\nElement	Добавить элемент\nдиаграммы
+Chart Title	Название диаграммы
+Axis Titles	Названия осей
+Axis Title	Название оси
+Primary Horizontal	Основная горизонтальная
+Primary Vertical	Основная вертикальная
+Data Labels	Подписи данных
+Major	Основные
+Minor	Вспомогательные
+Legend	Легенда

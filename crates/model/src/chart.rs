@@ -57,6 +57,12 @@ impl ChartType {
         Self::OFFICE_2016.contains(&self) || self == ChartType::RegionMap
     }
 
+    /// Whether the chart has a category and a value axis that can carry titles and gridlines.
+    /// The `chartEx` types are left out: Lámina does not save those settings for them.
+    pub fn has_axes(self) -> bool {
+        !self.is_chartex() && !matches!(self, ChartType::Pie | ChartType::Doughnut | ChartType::Radar | ChartType::FilledRadar)
+    }
+
     pub const MAIN: [ChartType; 12] = [
         ChartType::Column,
         ChartType::Bar,
