@@ -1,6 +1,6 @@
 use super::{
-    Align2, Backstage, CONTENT_W, Color32, CornerRadius, Icon, Outcome, Page, Rect, RichText, Sense, SlideApp, Stroke, StrokeKind, Tokens, Ui, Value,
-    dim, heading, icons, json, pos2, search, theme, vec2,
+    Align2, Backstage, CONTENT_W, Color32, CornerRadius, Icon, Outcome, Page, Rect, Sense, SlideApp, Stroke, StrokeKind, Tokens, Ui, Value, dim,
+    heading, icons, json, pos2, search, theme, vec2,
 };
 
 /// A new-presentation tile: a theme preview drawn in code (or a blank slide) over its name.
