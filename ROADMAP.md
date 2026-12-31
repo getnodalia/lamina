@@ -2,7 +2,7 @@
 
 **Stage: alpha** · next: beta, ~20 points and ~120–210 h away
 
-> **Last reviewed:** 2026-11-04 · **Last updated:** 2026-12-30 · **Change:** minor (BMP placement, scores unchanged).
+> **Last reviewed:** 2026-11-04 · **Last updated:** 2026-12-31 · **Change:** minor (borrowed clipboard and screenshot pixels, scores unchanged).
 > Foundation handles gzip members with one shared limit. Each picture lookup now reuses the decoded bytes.
 > Previous update (presentation XML reader).
 > The Foundation reader accepts UTF-8 and UTF-16 parts and bounds XML depth, attributes, element count and source size.
@@ -158,6 +158,7 @@ app's JSON control channel (`lamina --control PORT`).
 
 | Date | What landed |
 |---|---|
+| 2026-12-31 | M2 · Lámina passes clipboard and screenshot pixels directly from NodUI to Foundation Raster. Both paths avoid one full RGBA copy and check the pixel count before encoding. The 16 MP paste limit and screenshot reservations are unchanged. |
 | 2026-12-31 | M2 · Lámina reduces large non-interlaced PNG pictures as Foundation reads their rows. Compression, artistic effects and background removal now use the native BMP reader where supported. Tests cover a damaged PNG trailer, colour under transparent pixels and the editing pixel budget. |
 | 2026-12-30 | M2 · Edit Data takes comma decimals (3,5 was dropped) and pasted spreadsheet ranges, and removes rows and series. |
 | 2026-12-30 | M2 · Chart Design › Add Chart Element: title, data labels, axis titles, major and minor gridlines, legend. |
@@ -385,6 +386,7 @@ app's JSON control channel (`lamina --control PORT`).
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-31 | minor | The clipboard and control channel share the renderer's borrowed PNG encoder. Tests cover partial alpha and malformed pixel counts. |
 | 2026-12-30 | minor | Uncompressed Windows BMPs can fill a slide surface directly. Tests cover bounded decoding, missing data and alpha inversion before premultiplication. |
 | 2026-12-30 | minor | Foundation reduces slide pictures and animated GIF frames with one intermediate float row. The filter keeps straight samples until slide adjustments finish. Tests compare uneven reductions and alpha inversion with the reference filter. |
 | 2026-12-30 | minor | Foundation decodes static PNG pictures for rendering, compression, background removal and artistic effects. Rendering writes directly into RGBA8 and editing retains the original sample depth. |

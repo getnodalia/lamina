@@ -225,8 +225,8 @@ fn distinct_tokens_keep_distinct_paths_even_when_completed_out_of_order() {
     assert_eq!(cap.reserved_bytes(), 0);
 }
 
-/// The reservation counts the callback image, the RGBA copy, the encoder's straight-alpha
-/// copy, the PNG bound (raw + row filters) and (only for an inline reply) its base64 text.
+/// The reservation counts the callback image, two image-sized workspace allowances,
+/// the PNG bound (raw + row filters) and (only for an inline reply) its base64 text.
 #[test]
 fn memory_plan_counts_image_rgba_png_and_inline_base64() {
     let path = MemoryPlan::for_image(2, 2, false).expect("path plan");

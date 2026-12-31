@@ -418,9 +418,8 @@ pub fn tool_kind(name: &str, preset: Option<&str>) -> Option<lamina_engine::Tool
 pub fn save_screenshot(app: &mut SlideApp, image: &egui::ColorImage, path: Option<&str>) -> Value {
     let [w, h] = image.size;
     let inline = path.is_none();
-    // The request was reserved from the same geometry; re-check the exact image before making
-    // the RGBA/PNG/base64 copies so a mismatched or oversized completion cannot allocate past
-    // the capture budget. A path reply deliberately never builds the base64 text.
+    // Re-check the actual image against its reservation before encoding the borrowed pixels.
+    // A path reply deliberately never builds the base64 text.
     let Some(plan) = MemoryPlan::for_image(w, h, inline) else {
         return json!({"ok": false, "error": "the screenshot has no usable image size"});
     };
@@ -436,9 +435,7 @@ pub fn save_screenshot(app: &mut SlideApp, image: &egui::ColorImage, path: Optio
     let Some((width, height)) = u32::try_from(w).ok().zip(u32::try_from(h).ok()) else {
         return json!({"ok": false, "error": "the screenshot has no usable image size"});
     };
-    let rgba: Vec<u8> = image.pixels.iter().flat_map(|c| c.to_array()).collect();
-    let img = lamina_render::Image { width, height, pixels: rgba };
-    let png = img.to_png();
+    let png = lamina_render::Image::encode_premultiplied_png(width, height, image.as_raw());
     if png.is_empty() {
         return json!({"ok": false, "error": "the screenshot could not be encoded"});
     }
@@ -476,13 +473,21 @@ mod tests {
             *sink.lock().unwrap() = bytes.to_vec();
             Ok(())
         }));
-        let image = egui::ColorImage::filled([2, 2], egui::Color32::from_rgb(1, 2, 3));
+        let mut image = egui::ColorImage::filled([2, 2], egui::Color32::from_rgba_premultiplied(7, 19, 31, 64));
+        image.size = [3, 2];
+        assert_eq!(save_screenshot(&mut app, &image, Some("/tmp/shot.png"))["ok"], false);
+        assert!(written.lock().unwrap().is_empty());
+        image.size = [2, 2];
 
         let path_reply = save_screenshot(&mut app, &image, Some("/tmp/shot.png"));
         assert_eq!(path_reply["ok"], true, "{path_reply}");
         assert!(path_reply["result"].get("png").is_none(), "a path reply never builds base64");
         let png = written.lock().unwrap().clone();
         assert_eq!(png.get(..8), Some(&b"\x89PNG\r\n\x1a\n"[..]), "the writer gets a PNG");
+
+        let pixels = image.pixels.iter().flat_map(|c| c.to_array()).collect();
+        let owned = lamina_render::Image { width: 2, height: 2, pixels };
+        assert_eq!(png, owned.to_png());
 
         let inline = save_screenshot(&mut app, &image, None);
         assert_eq!(inline["ok"], true, "{inline}");
