@@ -158,6 +158,7 @@ app's JSON control channel (`lamina --control PORT`).
 
 | Date | What landed |
 |---|---|
+| 2026-12-31 | M2 · Lámina reduces large non-interlaced PNG pictures as Foundation reads their rows. Compression, artistic effects and background removal now use the native BMP reader where supported. Tests cover a damaged PNG trailer, colour under transparent pixels and the editing pixel budget. |
 | 2026-12-30 | M2 · Edit Data takes comma decimals (3,5 was dropped) and pasted spreadsheet ranges, and removes rows and series. |
 | 2026-12-30 | M2 · Font weights: the Font box lists Light, Semibold and other weights by their Windows names, and a deck that names a variable font's weight gets it (#69). |
 | 2026-12-30 | M2 · PDF export writes slide artwork as paths, gradients and pictures. Slides with blurred or masked effects stay pictures. |

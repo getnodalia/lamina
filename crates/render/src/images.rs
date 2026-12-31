@@ -314,6 +314,27 @@ fn needs_resize(w: u32, h: u32, target: u32) -> bool {
     w.max(h) > target.max(16) && w.max(h) > 4096.min(target * 2)
 }
 
+fn fit_long_side(w: u32, h: u32, target: u32) -> (u32, u32) {
+    let k = target as f64 / w.max(h) as f64;
+    (((w as f64 * k).round() as u32).max(1), ((h as f64 * k).round() as u32).max(1))
+}
+
+// For non-interlaced slides, reduce the picture as it is inflated. A short
+// strip costs less as resident pixels than as several floating point rows.
+// Keep the full decoder for Adam7, extensions and very wide coordinates.
+fn slide_png(bytes: &[u8], target: u32) -> Result<Option<image::RgbaImage>, nodalia_raster::png::decode::Error> {
+    use nodalia_raster::png::decode::{Error, Rows, header};
+    let info = header(bytes)?;
+    let (w, h) = (info.width, info.height);
+    if info.interlaced || h < 16 || w.max(h) > 1 << 22 || !needs_resize(w, h, target) {
+        return Ok(None);
+    }
+    let rows = Rows::progressive(bytes, MAX_RGBA / 4, MAX_RGBA)?;
+    let (nw, nh) = fit_long_side(w, h, target);
+    let data = nodalia_raster::reduce::triangle_png_rgba8(rows, (nw, nh))?;
+    image::RgbaImage::from_raw(nw, nh, data).map(Some).ok_or(Error::Invalid)
+}
+
 /// The cached surface can be the only full-size pixel allocation for static
 /// PNGs and supported Windows BMPs. Resizing still needs straight channels for the triangle filter.
 fn placed_pixmap(bytes: &[u8], target: u32, adj: &PictureAdjust) -> Option<Arc<Pixmap>> {
@@ -343,6 +364,14 @@ fn placed_pixmap(bytes: &[u8], target: u32, adj: &PictureAdjust) -> Option<Arc<P
         }
     }
     let mut img = if bytes.starts_with(b"\x89PNG\r\n\x1a\n") {
+        match slide_png(bytes, target) {
+            Ok(Some(mut img)) => {
+                apply_adjust(&mut img, adj);
+                return pixmap(&img);
+            }
+            Ok(None) | Err(Error::Unsupported) => {}
+            Err(_) => return None,
+        }
         match Decoder::new(bytes, MAX_RGBA / 4, MAX_RGBA) {
             Ok(reader) => {
                 let (w, h) = reader.dimensions();
@@ -359,8 +388,7 @@ fn placed_pixmap(bytes: &[u8], target: u32, adj: &PictureAdjust) -> Option<Arc<P
     };
     let (w, h) = img.dimensions();
     if needs_resize(w, h, target) {
-        let k = target as f64 / w.max(h) as f64;
-        let (nw, nh) = (((w as f64 * k).round() as u32).max(1), ((h as f64 * k).round() as u32).max(1));
+        let (nw, nh) = fit_long_side(w, h, target);
         img = reduced(&img, nw, nh)?;
     }
     apply_adjust(&mut img, adj);
@@ -655,6 +683,21 @@ mod tests {
         apply_adjust(&mut reference, &adj);
         let actual = placed_pixmap(&png, 16, &adj).expect("reduced");
         assert_eq!(actual.data_as_u8_slice(), pixmap(&reference).expect("reference").data_as_u8_slice());
+    }
+
+    #[test]
+    fn slide_png_streams_reductions_and_rejects_damaged_tails() {
+        use nodalia_raster::encode::{Color, Layout, samples16};
+        let words = (0..65 * 43 * 2).map(|i| (i * 1093) as u16).collect::<Vec<_>>();
+        let mut png = samples16(65, 43, Layout::GrayAlpha, &words, Color::Untagged).expect("picture");
+        let original = decode_raster(&png, MAX_RGBA).expect("resident");
+        let expected = reduced(&original, 16, 11).expect("triangle");
+        assert_eq!(slide_png(&png, 16).expect("stream"), Some(expected));
+        assert!(slide_png(&png, 64).expect("full size").is_none());
+        let tail = png.len() - 13;
+        png[tail] ^= 1;
+        assert!(slide_png(&png, 16).is_err());
+        assert!(placed_pixmap(&png, 16, &PictureAdjust::default()).is_none());
     }
 
     #[test]
