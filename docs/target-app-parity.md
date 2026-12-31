@@ -1,6 +1,6 @@
 # Lámina vs Microsoft PowerPoint: parity assessment
 
-> **Last reviewed:** 2026-10-14 · **Last updated:** 2026-12-31 · **Change:** minor (streamed PNG reduction and BMP editing, scores unchanged).
+> **Last reviewed:** 2026-10-14 · **Last updated:** 2026-12-31 · **Change:** minor (borrowed clipboard and screenshot pixels, scores unchanged).
 > Foundation handles gzip members with one shared limit. Each picture lookup now reuses the decoded bytes.
 > Previous update (presentation XML reader).
 > The Foundation reader accepts UTF-8 and UTF-16 parts and bounds XML depth, attributes, element count and source size.
@@ -81,7 +81,7 @@ The weights are what those users actually depend on, written down so the total c
 | Ecosystem (templates, add-ins) | 3% | ~25% | 10–20 | [gaps.md](gaps.md) | 8 original themes and 6 original starter decks; PowerPoint's large template gallery remains; no add-ins or VBA (out of scope by policy) |
 | AI features | 2% | ~10% | 20–40 (owner decision on models) | [gaps.md](gaps.md) | No Designer, Copilot, Speaker Coach, live subtitles or Translate (all Microsoft cloud services). Agents drive every command over MCP instead |
 | **Total** | 100% | **~55%** (Σ weight × ready = 55.3) | **~365–650** | | |
-| Automation (✱, not weighted) | | ahead | 0 | [mcp.md](mcp.md), [control-protocol.md](control-protocol.md) | Every command is scriptable from the CLI, a JSON control channel and MCP, headless or against the running app; PowerPoint for Mac has AppleScript and VBA only |
+| Automation (✱, not weighted) | | ahead | 0 | `screenshot_reply_is_path_only_or_explicitly_inline` checks identical PNGs and rejects a mismatched buffer before writing. [mcp.md](mcp.md), [control-protocol.md](control-protocol.md) | Every command is scriptable from the CLI, a JSON control channel and MCP, headless or against the running app; PowerPoint for Mac has AppleScript and VBA only |
 
 About 60% of the hours parallelize across crates (formats, render, text, UI, media, localization
 catalogs). Needs a human: native-speaker review of every translation, the owner's decision on AI
@@ -108,7 +108,7 @@ PowerPoint is taken out of the areas and charged once, as a discount.
 | Slides, layouts, sections, views | 10 | 82 | Checklist 90% breadth in both areas |
 | Masters, themes, backgrounds | 8 | 75 | Slide Master view, 8 themes; Notes/Handout masters rarely used |
 | Shapes, format, arrange | 14 | 75 | Presets, connectors, smart guides; Format Shape pane thinner |
-| Pictures: insert, crop, styles | 8 | 62 | `slide_png_streams_reductions_and_rejects_damaged_tails` and `bmp_edits_preserve_native_channels_and_enforce_pixel_limits` cover large PNG placement and BMP editing. `bitmap_surface_applies_adjustments_before_premultiplying` covers BMP placement. `rle_bitmap_surface_keeps_skipped_pixels_opaque_until_adjusted` checks sparse surfaces and alpha inversion. `slide_reduction_matches_triangle_before_alpha_inversion` checks straight-channel filtering against the reference. `png_surface` tests check premultiplication after alpha inversion and the resize threshold. Placement tests check physical size from the PNG header and reject an invalid checksum. Tests check 16-bit grayscale rendering at the exact RGBA byte budget. Tests decode every artistic effect and all eight integer PNG layouts. Tests cover late PNG resolution, damaged metadata and JFIF after a comment. Works from file; paste fails on Windows (#1414); crop partial Slide PNG export converts one row at a time with Foundation. Tests compare decoded alpha and colour at 144 dpi and reject incomplete surfaces. |
+| Pictures: insert, crop, styles | 8 | 62 | `paste_png_matches_owned_premultiplied_pixels` compares the borrowed PNG to the previous input layout. `paste_png_rejects_invalid_geometry_and_pixel_counts` checks malformed pastes. `slide_png_streams_reductions_and_rejects_damaged_tails` and `bmp_edits_preserve_native_channels_and_enforce_pixel_limits` cover large PNG placement and BMP editing. `bitmap_surface_applies_adjustments_before_premultiplying` covers BMP placement. `rle_bitmap_surface_keeps_skipped_pixels_opaque_until_adjusted` checks sparse surfaces and alpha inversion. `slide_reduction_matches_triangle_before_alpha_inversion` checks straight-channel filtering against the reference. `png_surface` tests check premultiplication after alpha inversion and the resize threshold. Placement tests check physical size from the PNG header and reject an invalid checksum. Tests check 16-bit grayscale rendering at the exact RGBA byte budget. Tests decode every artistic effect and all eight integer PNG layouts. Tests cover late PNG resolution, damaged metadata and JFIF after a comment. Works from file; paste fails on Windows (#1414); crop partial Slide PNG export converts one row at a time with Foundation. Tests compare decoded alpha and colour at 144 dpi and reject incomplete surfaces. |
 | Tables | 5 | 78 | Styles, merge/split, grow-to-fit |
 | Charts: column, bar, line, pie with data | 6 | 58 | Chart Data dialog; elements partial |
 | Transitions and common animations | 8 | 76 | 48/48 transitions; effects cover ~85% of use; pane has no timeline |
@@ -294,6 +294,7 @@ scored done (16 open issues).
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-31 | minor | Lámina passes clipboard and screenshot pixels directly from NodUI to Foundation Raster. Both paths avoid one full RGBA copy and check the pixel count before encoding. The 16 MP paste limit and screenshot reservations are unchanged. |
 | 2026-12-31 | minor | Lámina reduces large non-interlaced PNG pictures as Foundation reads their rows. Compression, artistic effects and background removal now use the native BMP reader where supported. Tests cover a damaged PNG trailer, colour under transparent pixels and the editing pixel budget. |
 | 2026-12-31 | minor | Foundation reads RLE4, RLE8, RGB555 and RGB565 directly into slide surfaces at native size. Unadjusted opaque pictures skip premultiplication. Tests cover alpha inversion and invalid runs. |
 | 2026-12-30 | minor | Uncompressed Windows BMPs can fill a slide surface directly. Tests cover bounded decoding, missing data and alpha inversion before premultiplication. |
