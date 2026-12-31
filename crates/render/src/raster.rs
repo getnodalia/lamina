@@ -39,8 +39,14 @@ impl Image {
         Some([unpremultiply(r), unpremultiply(g), unpremultiply(b), a])
     }
     pub fn to_png(&self) -> Vec<u8> {
+        Self::encode_premultiplied_png(self.width, self.height, &self.pixels)
+    }
+
+    /// Encode tightly packed, premultiplied RGBA8 without taking ownership of the pixels.
+    /// Like `to_png`, return an empty buffer on encoding failure.
+    pub fn encode_premultiplied_png(width: u32, height: u32, pixels: &[u8]) -> Vec<u8> {
         use nodalia_raster::encode::{Color, premultiplied_rgba8};
-        premultiplied_rgba8(self.width, self.height, &self.pixels, Color::Untagged).unwrap_or_else(|e| {
+        premultiplied_rgba8(width, height, pixels, Color::Untagged).unwrap_or_else(|e| {
             log::error!("PNG encode: {e:?}");
             Vec::new()
         })

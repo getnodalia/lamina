@@ -6,6 +6,8 @@ pull request that adds this file.
 
 ## Current state
 
+2026-12-31 · `nodalia-raster` · Lámina passes clipboard and screenshot pixels directly from NodUI to Foundation Raster. Both paths avoid one full RGBA copy and check the pixel count before encoding. The 16 MP paste limit and screenshot reservations are unchanged. NodUI exposes the packed premultiplied RGBA bytes through `ColorImage::as_raw`. The renderer passes them to the same untagged PNG encoder as owned images.
+
 2026-12-31 · Foundation `97dd9b9d` · PPTX, OPC, RTF, SVG, XLSX and native documents now share the raster engine revision for document compression and text decoding. The lockfile drops the extra ZIP, codepage, deflate and inflate entries. The adapter sources are unchanged. Run `python3 scripts/provenance.py consumers --fail-on-split` in Foundation with this Cargo.lock to check for duplicate revisions.
 
 2026-12-31 · `nodalia-raster` · Lámina reduces large non-interlaced PNG pictures as Foundation reads their rows. Compression, artistic effects and background removal now use the native BMP reader where supported. Tests cover a damaged PNG trailer, colour under transparent pixels and the editing pixel budget. Adam7 files keep the full decoder. The low-height and extreme-width paths retain the previous filter.

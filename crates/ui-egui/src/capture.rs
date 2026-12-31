@@ -8,8 +8,8 @@
 //! Rules enforced here:
 //! - at most [`MAX_REQUESTS`] admitted requests;
 //! - at most [`MAX_IMAGE_BYTES`] for one `ColorImage` and [`MAX_TOTAL_BYTES`] for the peak
-//!   memory of all in-flight/completed-but-undrained captures, including the RGBA copy, the
-//!   renderer's straight-alpha copy, the PNG and (for an inline reply) its base64 text;
+//!   memory of all in-flight/completed-but-undrained captures, including encoder workspace,
+//!   the PNG and (for an inline reply) its base64 text;
 //! - a request is issued only after the UI has settled for [`SETTLE`] and two real UI passes;
 //! - the geometry (logical size, DPI/zoom, viewport and epoch) is recorded in a real UI pass,
 //!   never from stale `run_logic` input;
@@ -38,11 +38,11 @@ use crate::control::ControlResponse;
 
 /// Admitted screenshot requests at once.
 pub const MAX_REQUESTS: usize = 4;
-/// Bytes for one `ColorImage` (`width * height * 4`). Encoding copies are bounded by the
+/// Bytes for one `ColorImage` (`width * height * 4`). Encoder workspace is covered by the
 /// aggregate budget below.
 pub const MAX_IMAGE_BYTES: usize = 128 << 20;
 /// Peak bytes reserved for all in-flight and completed-but-undrained captures, including the
-/// image, its RGBA/encoder copies, the PNG and an inline base64 reply.
+/// image, encoder workspace, the PNG and an inline base64 reply.
 pub const MAX_TOTAL_BYTES: usize = 256 << 20;
 /// The window must have been visible and unchanged for this long before capture.
 pub const SETTLE: Duration = Duration::from_millis(120);
@@ -58,19 +58,18 @@ fn budget_total(reserved: usize, replacing: usize, bytes: usize) -> Option<usize
     (total <= MAX_TOTAL_BYTES).then_some(total)
 }
 
-/// Every allocation a screenshot can hold at its peak.
+/// Conservative peak reservation for one screenshot.
 ///
-/// `save_screenshot` makes one RGBA copy from the `ColorImage`, `Image::to_png` clones that copy
-/// again while straightening alpha, and the PNG encoder writes its own buffer. An inline reply
-/// (`path` absent) additionally base64-encodes the PNG. Reserving the sum, not just the raw
-/// pixels, keeps the 256 MiB aggregate honest during encoding.
+/// `save_screenshot` borrows the callback pixels. Keep the two image-sized allowances for
+/// filtering and compression so the 256 MiB admission policy stays unchanged. An inline
+/// reply (`path` absent) also reserves space for the base64 text.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub struct MemoryPlan {
     /// The callback's `ColorImage` (`width * height * 4`).
     pub color_image: usize,
-    /// The RGBA `Vec<u8>` handed to `lamina_render::Image`.
+    /// Image-sized allowance for preparing PNG scanlines.
     pub rgba: usize,
-    /// `Image::to_png`'s straight-alpha copy.
+    /// Image-sized allowance for compression.
     pub encoder_copy: usize,
     /// Conservative PNG output bound (raw bytes plus deflate/header slack).
     pub png: usize,
@@ -92,9 +91,8 @@ impl MemoryPlan {
         }
         let rgba = color_image;
         let encoder_copy = color_image;
-        // The image crate's PNG encoder cannot expand past the raw scanlines, one filter byte
-        // per row, zlib block headers and chunk framing. 1% plus that row overhead and 1 KiB is
-        // comfortably above the worst case, including a one-pixel-wide very tall image.
+        // Reserve raw scanlines, one filter byte per row and slack for compression and framing.
+        // The writer also checks the actual PNG size against this reservation.
         let png = color_image.checked_add(height)?.checked_add(color_image / 100)?.checked_add(1024)?;
         let mut peak = color_image.checked_mul(3)?.checked_add(png)?;
         let inline = if inline_response {
@@ -150,7 +148,7 @@ impl Geometry {
 
 /// Bounds a callback image must satisfy before it is stored. `max_image_bytes` is the
 /// `ColorImage` share of the request's reservation for the geometry its screenshot was issued
-/// against; the aggregate reservation also covers the copies and encoding in [`MemoryPlan`].
+/// against; the aggregate reservation also covers the encoding workspace in [`MemoryPlan`].
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub struct CaptureBounds {
     pub max_image_bytes: usize,

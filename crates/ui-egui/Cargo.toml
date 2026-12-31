@@ -19,7 +19,7 @@ lamina-render = { workspace = true }
 lamina-anim = { workspace = true }
 lamina-engine = { workspace = true }
 lamina-media = { workspace = true }
-egui = { workspace = true, features = ["default_fonts", "monochrome_emoji_fonts"] }
+egui = { workspace = true, features = ["bytemuck", "default_fonts", "monochrome_emoji_fonts"] }
 egui_extras = { workspace = true }
 nodalia-ui = { workspace = true }
 serde = { workspace = true }
