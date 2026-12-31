@@ -955,6 +955,25 @@ fn lenient_size<'de, D: serde::Deserializer<'de>>(d: D) -> std::result::Result<S
     Ok(Size::new(side("width"), side("height")))
 }
 
+/// Most macro parts kept from one file: the project and its signatures.
+pub const MAX_VBA_PARTS: usize = 8;
+
+/// A part of a macro-enabled file's VBA project, kept byte for byte. Lámina never runs macros.
+#[derive(Clone, Debug, Default, PartialEq, Serialize, Deserialize)]
+#[serde(default, rename_all = "camelCase")]
+pub struct VbaPart {
+    /// Part name from the package root (`ppt/vbaProject.bin`).
+    pub name: String,
+    pub content_type: String,
+    /// Full relationship type linking it from [`Self::owner`].
+    pub rel_type: String,
+    /// The part that relates to it: the presentation, or the project for its signatures.
+    pub owner: String,
+    /// Bytes; kept out of the JSON manifest and stored as a separate file in native files.
+    #[serde(skip)]
+    pub data: Arc<Vec<u8>>,
+}
+
 /// An XML package part Lámina doesn't model, kept as written.
 #[derive(Clone, Debug, Default, PartialEq, Serialize, Deserialize)]
 #[serde(default, rename_all = "camelCase")]
@@ -1007,6 +1026,9 @@ pub struct Presentation {
     /// sensitivity label and custom document properties.
     #[serde(skip_serializing_if = "Vec::is_empty")]
     pub kept_parts: Vec<KeptPart>,
+    /// The VBA project of a macro-enabled file (`.pptm`, `.potm`, `.ppsm`).
+    #[serde(skip_serializing_if = "Vec::is_empty")]
+    pub vba: Vec<VbaPart>,
     /// Drawing guides (View › Guides), shared by every slide (`p:guideLst` in viewProps).
     #[serde(skip_serializing_if = "Vec::is_empty")]
     pub guides: Vec<DrawGuide>,

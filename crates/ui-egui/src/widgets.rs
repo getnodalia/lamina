@@ -310,8 +310,8 @@ pub fn icon_toggle(ui: &mut Ui, icon: Icon, tip: &str, enabled: bool, on: bool) 
     resp.on_hover_text(tip)
 }
 
-/// An [`icon_toggle`] drawn as the plain one-ink glyph: the title bar's Quick Access Toolbar and
-/// Comments button, which read as one monochrome row.
+/// An [`icon_toggle`] drawn with Nodalia's system icon and its accent node: the title bar's Quick
+/// Access Toolbar and Comments button. A disabled one stays in one faint ink.
 pub fn plain_icon_toggle(ui: &mut Ui, icon: Icon, tip: &str, enabled: bool, on: bool) -> Response {
     let tip = crate::i18n::t(tip);
     let t = Tokens::get(ui.ctx());
@@ -321,7 +321,8 @@ pub fn plain_icon_toggle(ui: &mut Ui, icon: Icon, tip: &str, enabled: bool, on: 
         painter.rect_filled(rect, CornerRadius::same(4), c);
     }
     let ink = if enabled { t.text } else { t.text_faint };
-    icons::paint_plain(&painter, rect.shrink(3.0), icon, ink);
+    let accent = if enabled { t.accent } else { ink };
+    icons::paint_system(&painter, rect.shrink(3.0), icon, ink, accent);
     resp.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, enabled, tip));
     resp.on_hover_text(tip)
 }

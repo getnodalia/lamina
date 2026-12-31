@@ -16,10 +16,16 @@ const BUDGET: u64 = 256 << 20;
 #[cfg(not(target_arch = "wasm32"))]
 const STACK: usize = 32 << 20;
 
-/// Is `bytes` an SVG or an SVGZ (gzip-compressed SVG)?
-pub fn is_svg(bytes: &[u8]) -> bool {
-    nodalia_svg::sniff::is_svg(bytes)
-        || nodalia_svg::sniff::is_svgz(bytes) && nodalia_svg::svgz::inflate(bytes, 1 << 20).is_ok_and(|b| nodalia_svg::sniff::is_svg(&b))
+/// Recognise a picture once and pass the same plain bytes to the bounded parser.
+/// Only the compressed path allocates. Keep the 1 MiB SVGZ detection limit.
+pub fn svg_bytes(bytes: &[u8]) -> Option<std::borrow::Cow<'_, [u8]>> {
+    use nodalia_svg::sniff::{is_svg, is_svgz};
+    if is_svgz(bytes) {
+        let plain = nodalia_svg::svgz::inflate(bytes, 1 << 20).ok()?;
+        is_svg(&plain).then_some(plain)
+    } else {
+        is_svg(bytes).then_some(std::borrow::Cow::Borrowed(bytes))
+    }
 }
 
 /// Limits sized for the stack this build parses on.
@@ -94,6 +100,35 @@ mod tests {
     use super::*;
 
     const RED_SQUARE: &str = r##"<svg xmlns="http://www.w3.org/2000/svg" width="40" height="20" viewBox="0 0 40 20"><rect x="0" y="0" width="20" height="20" fill="#ff0000"/></svg>"##;
+
+    fn is_svg(bytes: &[u8]) -> bool {
+        svg_bytes(bytes).is_some()
+    }
+
+    #[test]
+    fn padded_svgz_members_share_one_budget_and_draw_as_plain_svg() {
+        use nodalia_svg::svgz::compress;
+        let plain = RED_SQUARE.as_bytes();
+        assert!(matches!(svg_bytes(plain), Some(std::borrow::Cow::Borrowed(_))));
+        let mut data = compress(&plain[..32]);
+        data.extend(compress(&plain[32..]));
+        let crc = data.len() - 8;
+        data.extend_from_slice(&[0; 20]);
+        assert_eq!(svg_bytes(&data).as_deref(), Some(plain));
+        assert_eq!(crate::picture_natural_size(&data), Some((40.0, 20.0)));
+        let pixels = crate::decode_image(&data).expect("compressed picture");
+        assert_eq!(pixels, crate::decode_image(plain).expect("plain picture"));
+        data[crc] ^= 1;
+        assert!(svg_bytes(&data).is_none());
+        assert!(crate::picture_natural_size(&data).is_none());
+
+        let mut exact = compress(plain);
+        exact.extend(compress(&vec![b' '; (1 << 20) - plain.len()]));
+        assert!(is_svg(&exact));
+        exact.extend(compress(b" "));
+        assert!(!is_svg(&exact));
+        assert!(!is_svg(&compress(&exact)));
+    }
 
     #[test]
     fn an_svg_is_recognised_and_other_bytes_are_not() {

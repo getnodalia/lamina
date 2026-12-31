@@ -1,12 +1,13 @@
 //! Fills: solid, gradient, picture and pattern paints.
 
+use crate::canvas::Canvas as RenderContext;
 use kurbo::{Affine, BezPath, Point, Rect, Shape as _};
 use lamina_color::Rgba;
 use lamina_geom::preset::FillMode;
 use lamina_model::resolve::Ctx;
 use lamina_model::style::{ColorRef, Fill, GradientShape, PictureFill, PictureMode};
 use lamina_model::{PhType, Presentation};
-use vello_cpu::{RenderContext, peniko};
+use vello_cpu::peniko;
 
 use crate::{color, images, shade};
 

@@ -2,9 +2,10 @@ use super::files::task;
 use super::{Backstage, Icon, Outcome, Page, RichText, Sense, SlideApp, Tokens, Ui, Value, dim, heading, json, theme, vec2};
 
 /// Save As and Change File Type: (id for [`SlideApp::export_as`], label, detail).
-pub const SAVE_TYPES: [(&str, &str, &str); 7] = [
+pub const SAVE_TYPES: [(&str, &str, &str); 8] = [
     ("pptx", "PowerPoint Presentation (*.pptx)", "Opens in PowerPoint and other presentation apps"),
-    ("lamina", "Lámina Presentation (*.lamina)", "Lámina's own format: everything is kept"),
+    ("pptm", "PowerPoint Macro-Enabled Presentation (*.pptm)", "Keeps the macros. Lámina never runs them"),
+    ("lamina", "Lámina Presentation (*.lam)", "Lámina's own format: everything is kept"),
     ("pdf", "PDF (*.pdf)", "A fixed copy that keeps its layout on any device"),
     ("outline", "Outline (*.txt)", "The slide titles and bullet text as plain text"),
     ("rtf", "Outline/RTF (*.rtf)", "The slide titles and bullet text for word processors"),
@@ -80,6 +81,9 @@ pub(super) fn info(app: &mut SlideApp, ui: &mut Ui, bs: &mut Backstage) {
                 }
                 row(ui, "Slides", v.get("slides").and_then(Value::as_u64).unwrap_or(0).to_string());
                 row(ui, "Hidden slides", v.get("hiddenSlides").and_then(Value::as_u64).unwrap_or(0).to_string());
+                if v.get("macros").and_then(Value::as_bool).unwrap_or(false) {
+                    row(ui, "Macros", crate::i18n::t("Kept in .pptm; never run").to_string());
+                }
                 for (i, (key, label, hint)) in PROPERTIES.iter().enumerate() {
                     let saved = props.get(*key).and_then(Value::as_str).unwrap_or("").to_string();
                     let Some(draft) = bs.props.get_mut(i) else { continue };
@@ -133,7 +137,7 @@ pub fn format_bytes(b: u64) -> String {
 }
 
 /// Save As: the file type, then the system Save dialog (desktop) or a download (web). A
-/// presentation saved as .pptx or .lamina takes the new file; the other types are copies.
+/// presentation saved as .pptx or .lam takes the new file; the other types are copies.
 pub(super) fn save_as(app: &mut SlideApp, ui: &mut Ui, bs: &mut Backstage, out: &mut Outcome) {
     super::summary(app, ui);
     let current = SAVE_TYPES.iter().find(|s| s.0 == bs.file_type).map_or(SAVE_TYPES[0].1, |s| s.1);
@@ -165,7 +169,7 @@ pub(super) fn save_as(app: &mut SlideApp, ui: &mut Ui, bs: &mut Backstage, out: 
             .clicked()
         {
             let fmt = bs.file_type;
-            let done = if matches!(fmt, "pptx" | "lamina") {
+            let done = if matches!(fmt, "pptx" | "pptm" | "lamina") {
                 // A save bumps the revision, also one under the same name that leaves the path
                 // and the dirty flag as they were; a cancelled dialog or a failed save doesn't.
                 let snapshot = |app: &SlideApp| app.session.active().map(|d| (d.path.clone(), d.is_dirty(), d.revision));

@@ -1,6 +1,12 @@
 # Lámina vs Microsoft PowerPoint: parity assessment
 
-> **Last reviewed:** 2026-10-14 · **Last updated:** 2026-11-02 · **Change:** trivial (reused slide contents fit the destination size; thumbnails remain; parity estimates unchanged) · **Target:** Microsoft PowerPoint for Mac 16.113 (Microsoft 365)
+> **Last reviewed:** 2026-10-14 · **Last updated:** 2026-12-31 · **Change:** minor (streamed PNG reduction and BMP editing, scores unchanged).
+> Foundation handles gzip members with one shared limit. Each picture lookup now reuses the decoded bytes.
+> Previous update (presentation XML reader).
+> The Foundation reader accepts UTF-8 and UTF-16 parts and bounds XML depth, attributes, element count and source size.
+> Previous update (file publication, scores unchanged).
+> Recovery copies, their descriptions and desktop settings use private Foundation writes. A leftover temporary file no longer shares a name with the next save.
+> Previous update (stream the native manifest into Foundation ZIP. Previous update: Foundation ZIP for presentation packages. Previous update: Foundation CSV chart sources with UTF-16 and legacy encodings. Previous update: reused slide contents fit the destination size; thumbnails remain; parity estimates unchanged) · **Target:** Microsoft PowerPoint for Mac 16.113 (Microsoft 365)
 
 The authoritative answer to "how close is Lámina to PowerPoint, and how much work is left?".
 [ROADMAP.md](../ROADMAP.md) summarizes it; [gaps.md](gaps.md) itemizes every shortfall;
@@ -65,7 +71,7 @@ The weights are what those users actually depend on, written down so the total c
 | Dimension | Weight | Ready | Hours to full | Doc | Evidence |
 |---|---:|---:|---|---|---|
 | Features (breadth × depth) | 30% | ~62% | 140–240 | [parity-checklist.md](parity-checklist.md), [animation-parity.md](animation-parity.md), [slideshow-parity.md](slideshow-parity.md) | Breadth 84% measured. Depth lags: partial rows remain, and users found depth bugs in rows scored done within two days (#53, #60, #69, #70, #74, #77, #78) |
-| File formats | 20% | ~58% | 60–110 | [file-format-parity.md](file-format-parity.md) | PPTX reads and writes every main part and keeps unknown objects; files open in PowerPoint without repair. But it has never met a corpus of real decks, EMF/WMF/SVG pictures don't decode, comments and media settings are lost on round trip, and there is no `.ppt`, `.pptm`, `.odp`, video or GIF export |
+| File formats | 20% | ~58% | 60–110 | [file-format-parity.md](file-format-parity.md) | Foundation reads presentation XML, including UTF-16 parts without a byte order mark. Foundation ZIP now handles native reads, incremental manifest writes and PPTX import and export with separate work and retained-byte limits. PPTX reads and writes every main part and keeps unknown objects; files open in PowerPoint without repair. SVGZ pictures use Foundation gzip with a 1 MiB limit. SVG text still requires paths. External decks remain untested, comments and media settings are lost on round trip, and there is no `.ppt`, `.pptm`, `.odp`, video or GIF export |
 | UI/UX fidelity | 15% | ~60% | 30–50 | [ui-parity.md](ui-parity.md) | All 10 ribbon tabs and the contextual tabs exist; Format Shape pane, Animation Pane, dialogs and menus are thinner than PowerPoint's; no native macOS menu bar; user reports #17, #71, #73, #76 |
 | Stability | 10% | ~60% | 10–20 | [gaps.md](gaps.md) | Never-crash rules, a panic guard round every command, PPTX fuzz/malformed tests. But startup crashes on some Windows GPUs (#40, #59) |
 | Performance | 5% | ~55% | 10–20 | [hardware-parity.md](hardware-parity.md) | Unmeasured against PowerPoint. Slides rasterize on the CPU (`vello_cpu`); Morph aligns outlines once per transition (#67) |
@@ -98,11 +104,11 @@ PowerPoint is taken out of the areas and charged once, as a discount.
 
 | Area (weekly use) | Weight | Depth | Evidence |
 |---|---:|---:|---|
-| Text: typing, fonts, paragraphs, bullets | 18 | 70 | Every Home-tab control; font weights (#69), Tab in text boxes (#78) |
+| Text: typing, fonts, paragraphs, bullets | 18 | 70 | Every Home-tab control; Tab in text boxes (#78) |
 | Slides, layouts, sections, views | 10 | 82 | Checklist 90% breadth in both areas |
 | Masters, themes, backgrounds | 8 | 75 | Slide Master view, 8 themes; Notes/Handout masters rarely used |
 | Shapes, format, arrange | 14 | 75 | Presets, connectors, smart guides; Format Shape pane thinner |
-| Pictures: insert, crop, styles | 8 | 62 | Works from file; paste fails on Windows (#1414); crop partial |
+| Pictures: insert, crop, styles | 8 | 62 | `slide_png_streams_reductions_and_rejects_damaged_tails` and `bmp_edits_preserve_native_channels_and_enforce_pixel_limits` cover large PNG placement and BMP editing. `bitmap_surface_applies_adjustments_before_premultiplying` covers BMP placement. `rle_bitmap_surface_keeps_skipped_pixels_opaque_until_adjusted` checks sparse surfaces and alpha inversion. `slide_reduction_matches_triangle_before_alpha_inversion` checks straight-channel filtering against the reference. `png_surface` tests check premultiplication after alpha inversion and the resize threshold. Placement tests check physical size from the PNG header and reject an invalid checksum. Tests check 16-bit grayscale rendering at the exact RGBA byte budget. Tests decode every artistic effect and all eight integer PNG layouts. Tests cover late PNG resolution, damaged metadata and JFIF after a comment. Works from file; paste fails on Windows (#1414); crop partial Slide PNG export converts one row at a time with Foundation. Tests compare decoded alpha and colour at 144 dpi and reject incomplete surfaces. |
 | Tables | 5 | 78 | Styles, merge/split, grow-to-fit |
 | Charts: column, bar, line, pie with data | 6 | 58 | Chart Data dialog; elements partial |
 | Transitions and common animations | 8 | 76 | 48/48 transitions; effects cover ~85% of use; pane has no timeline |
@@ -110,12 +116,12 @@ PowerPoint is taken out of the areas and charged once, as a discount.
 | Audio and video on slides | 3 | 62 | Plays; slow video in the show on Linux (#91) |
 | Comments | 3 | 60 | Threads, resolve |
 | Undo and clipboard | 4 | 75 | Unlimited undo; Paste Special partial |
-| Open, save, PDF export | 3 | 65 | No print; raster PDF artwork |
+| Open, save, PDF export | 3 | 65 | No print; PDF slides with effects are pictures |
 | **Weighted depth** | 100 | **71.3** | |
 
 | Discount | Factor | Evidence |
 |---|---:|---|
-| Interaction fidelity | ×0.92 | No native macOS menu bar, thinner Format Shape pane, Tab ends text entry (#78), font faces (#69), window chrome (#71) |
+| Interaction fidelity | ×0.92 | No native macOS menu bar, thinner Format Shape pane, Tab ends text entry (#78), window chrome (#71) |
 | Stability on real machines | ×0.92 | Startup crashes on some Windows GPUs (#40, #59); video stalls in the editor on Ubuntu (#91); arrows reported dead in the show on Linux Mint (#17) |
 | File exchange with PowerPoint users | ×0.88 | Harsher than Pluma's ×0.92 because swapping `.pptx` is daily work for this user: never tested on real decks, EMF pictures blank, icons from PowerPoint don't come through (#56), comment threads lost on save (#70) |
 
@@ -133,7 +139,7 @@ mainstream number leaves out.
 | Core feature | Weight | Depth | Evidence |
 |---|---:|---:|---|
 | Start a deck from a theme (start screen) | 8 | 70 | Works; layout problems on the start screen (#17, #76) |
-| Type titles and bullets, basic formatting | 20 | 78 | Works; #69, #78 |
+| Type titles and bullets, basic formatting | 20 | 78 | Works; #78 |
 | New slide, layout, reorder, duplicate | 12 | 88 | Works |
 | Insert a picture | 10 | 65 | From file yes; paste fails on Windows (#1414) |
 | Basic shapes and text boxes | 8 | 85 | Works |
@@ -161,7 +167,7 @@ mainstream number leaves out.
   #77). **Praise threads or "switched from PowerPoint" reports: 0**
   so far; the only comment threads are "same here" confirmations (#17, #33).
 - **Open issues (27):** 13 on the core path (#91 video playback, #60 Close, #59 and #40 startup
-  crashes, #53 image paste, #78 Tab in text, #69 font faces, #70/#74/#77 `.pptx` round trip, #56
+  crashes, #53 image paste, #78 Tab in text, #70/#74/#77 `.pptx` round trip, #56
   icons from PowerPoint, #17 show navigation and file menu, #76 start screen), 14 polish or niche
   (#81 and #64 browser exports, #79 palette, #72 browser comment timestamps, #73 icon consistency,
   #71 and #26 window chrome, #41 system theme, #32 text transparency, #18 desktop shortcut, #15 and
@@ -186,9 +192,9 @@ Features row of the dimension table keeps ~62% until the next full re-measure). 
 | Shapes | 7 | 91% | ~75% | 8–14 | Edit points depth, WordArt depth (the Transform gallery and warp adjust handles are in) | [ui-parity.md](ui-parity.md) |
 | Format (fill, line, effects) | 6 | 83% | ~65% | 8–14 | Format Shape pane depth, bevel and 3-D, picture/texture fill options | [ui-parity.md](ui-parity.md) |
 | Arrange | 3 | 100% | ~90% | 1–2 | More Rotation Options | [ui-parity.md](ui-parity.md) |
-| Text | 15 | 83% | ~62% | 18–30 | Font weights beyond Regular/Bold/Italic (#69), true vertical CJK, dictionaries, AutoFormat as you type, thesaurus depth, equations (PR #55 open) | [localization-parity.md](localization-parity.md) |
+| Text | 15 | 83% | ~62% | 18–30 | True vertical CJK, dictionaries, AutoFormat as you type, thesaurus depth, equations (PR #55 open) | [localization-parity.md](localization-parity.md) |
 | Tables | 5 | 97% | ~75% | 3–6 | Draw table depth, borders and cell effects depth | [parity-checklist.md](parity-checklist.md) |
-| Charts | 7 | 65% | ~45% | 12–20 | Data grid editing, chart elements, the `chartex` types (waterfall, funnel, treemap, sunburst, histogram, box) | [parity-checklist.md](parity-checklist.md) |
+| Charts | 7 | 65% | ~45% | 12–20 | Data grid editing, CSV/TSV chart sources with UTF-16 and Windows text, chart elements, the `chartex` types (waterfall, funnel, treemap, sunburst, histogram, box) | [parity-checklist.md](parity-checklist.md) |
 | SmartArt | 4 | 50% | ~35% | 8–14 | PowerPoint diagrams editable (read their data model), the data model on save, more layouts | [parity-checklist.md](parity-checklist.md) |
 | Pictures | 7 | 60% | ~45% | 12–20 | SVG, EMF+ records, clipboard paste on Windows (#1414), remove background, artistic-effect and correction depth | [file-format-parity.md](file-format-parity.md) |
 | Media | 4 | 67% | ~60% | 8–14 | WMA/WMV decode, record audio/screen, 3-D models and stock content | [file-format-parity.md](file-format-parity.md) |
@@ -288,6 +294,21 @@ scored done (16 open issues).
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-31 | minor | Lámina reduces large non-interlaced PNG pictures as Foundation reads their rows. Compression, artistic effects and background removal now use the native BMP reader where supported. Tests cover a damaged PNG trailer, colour under transparent pixels and the editing pixel budget. |
+| 2026-12-31 | minor | Foundation reads RLE4, RLE8, RGB555 and RGB565 directly into slide surfaces at native size. Unadjusted opaque pictures skip premultiplication. Tests cover alpha inversion and invalid runs. |
+| 2026-12-30 | minor | Uncompressed Windows BMPs can fill a slide surface directly. Tests cover bounded decoding, missing data and alpha inversion before premultiplication. |
+| 2026-12-30 | minor | Foundation reduces slide pictures and animated GIF frames with one intermediate float row. The filter keeps straight samples until slide adjustments finish. Tests compare uneven reductions and alpha inversion with the reference filter. |
+| 2026-12-30 | minor | Static PNGs at native size decode directly into the cached surface. Slide adjustments run before premultiplication. Tests cover hidden colour, alpha inversion, opacity, damaged image data and the resize threshold. |
+| 2026-12-30 | minor | Foundation reads static PNG dimensions for slide placement before the first pixel. A 192 dpi fixture verifies the 96 dpi layout size and a corrupt IHDR fails. |
+| 2026-12-30 | minor | Foundation decodes static PNG pictures for rendering, compression, background removal and artistic effects. Rendering writes directly into RGBA8 and editing retains the original sample depth. |
+| 2026-12-29 | minor | Picture compression keeps all eight integer PNG layouts. Artistic effects, background removal, SVG previews, pasted images and video posters use Foundation raster. |
+| 2026-12-29 | minor | Slide PNG export converts one row at a time with Foundation. Tests compare decoded alpha and colour at 144 dpi and reject incomplete surfaces. |
+| 2026-12-29 | minor | Read PNG and JFIF density with Foundation. Keep both axes and avoid duplicate PNG tags even after 80 text chunks. |
+| 2026-12-29 | minor | Check multi-member SVGZ pictures, padding, CRC failures and the 1 MiB boundary. SVG picture score stays D. |
+| 2026-12-29 | minor | Check XML part limits, mixed text, namespaces and both UTF-16 byte orders with Foundation. No change in parity scores. |
+| 2026-12-28 | minor | Read and write native packages with Foundation ZIP 1.0. Preserve original package inputs and compare all parts with an independent reader. Scores unchanged. |
+| 2026-12-28 | minor | Use Foundation ZIP 1.0 for PPTX identification, input, output and workbook chart sources. The native format retains its byte-for-byte contract. Scores unchanged. |
+| 2026-12-28 | minor | Stream chart rows from delimited files through Foundation CSV 1.0. Keep UTF-16 and Windows labels. Scores unchanged. |
 | 2026-12-21 | trivial | Media: playback options no longer lost on a PPTX round trip (#74). Percentages unchanged |
 | 2026-11-02 | trivial | Reused slide content scales to the destination; picker thumbnails remain; parity estimates unchanged |
 | 2026-10-22 | trivial | Animations shortfall: preview from the selected effect (Play From) is in. Percentages unchanged |

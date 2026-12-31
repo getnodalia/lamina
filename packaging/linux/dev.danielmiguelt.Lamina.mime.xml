@@ -3,6 +3,8 @@
   <mime-type type="application/x-lamina">
     <comment>Lámina presentation</comment>
     <sub-class-of type="application/zip"/>
+    <glob pattern="*.lam"/>
+    <!-- Presentations saved with the earlier extension: the same format. -->
     <glob pattern="*.lamina"/>
     <icon name="dev.danielmiguelt.Lamina"/>
   </mime-type>

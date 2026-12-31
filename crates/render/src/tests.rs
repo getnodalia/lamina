@@ -578,6 +578,22 @@ fn placeholder_prompts_only_in_edit_view() {
 }
 
 #[test]
+fn png_converts_premultiplied_rows_without_padding_incomplete_images() {
+    let mut img =
+        Image { width: 3, height: 2, pixels: vec![0, 0, 0, 0, 31, 32, 63, 64, 21, 34, 55, 255, 0, 1, 1, 1, 80, 18, 42, 128, 12, 13, 14, 15] };
+    let png = img.to_png_at(144.0);
+    assert_eq!(image_dpi(&png), Some((144.0, 144.0)));
+    let decoded = image::load_from_memory(&png).unwrap().to_rgba8();
+    assert_eq!(decoded.dimensions(), (3, 2));
+    assert_eq!(decoded.into_raw(), img.to_straight());
+    img.pixels.pop();
+    assert!(img.to_png().is_empty());
+    img.width = u32::MAX;
+    img.height = u32::MAX;
+    assert!(img.to_png().is_empty());
+}
+
+#[test]
 fn png_encodes() {
     let p = Presentation::default();
     let img = render_slide(&p, 0, &RenderOpts { scale: 0.1, ..Default::default() });
@@ -597,12 +613,34 @@ fn a_retina_export_records_144_dpi_and_still_decodes() {
     assert_eq!(image_dpi(&png), Some((144.0, 144.0)));
     let decoded = image::load_from_memory(&png).unwrap();
     assert_eq!((decoded.width(), decoded.height()), (4, 2));
-    let again = images::stamp_png_dpi(&png, 72.0);
+    let again = images::stamp_png_dpi(png.clone(), 72.0);
     assert_eq!(again.len(), png.len(), "a second pHYs chunk is not written");
     assert_eq!(image_dpi(&again), Some((144.0, 144.0)));
     let jpeg = img.to_jpeg_at(90, Some(144.0));
     assert_eq!(image_dpi(&jpeg), Some((144.0, 144.0)));
     assert_eq!(image_dpi(&img.to_jpeg(90)), None);
+}
+
+#[test]
+fn late_png_density_is_found_and_stamped_only_once() {
+    let img = Image { width: 4, height: 2, pixels: [31, 34, 123, 255].repeat(8) };
+    let mut file = img.to_png_at(144.0);
+    // Insert 80 small ancillary text chunks before pHYs. The CRC was
+    // calculated independently with Python zlib for tEXt and A\0B.
+    let text = [0, 0, 0, 3, 116, 69, 88, 116, 65, 0, 66, 223, 106, 196, 19];
+    file.splice(33..33, text.repeat(80));
+    assert_eq!(image_dpi(&file), Some((144.0, 144.0)));
+    assert_eq!(images::stamp_png_dpi(file.clone(), 72.0), file);
+    let decoded = image::load_from_memory(&file).expect("tagged PNG");
+    assert_eq!(decoded.to_rgba8().as_raw(), &img.pixels);
+    file[33 + 80 * text.len() + 17] ^= 1;
+    assert_eq!(image_dpi(&file), None);
+}
+
+#[test]
+fn jpeg_density_after_a_comment_keeps_both_axes() {
+    let jpeg = b"\xff\xd8\xff\xfe\x00\x05abc\xff\xe0\x00\x10JFIF\0\x01\x01\x02\x00\x64\x00\x32\x00\x00\xff\xd9";
+    assert_eq!(image_dpi(jpeg), Some((254.0, 127.0)));
 }
 
 #[test]
@@ -3058,7 +3096,7 @@ fn charts_in_degenerate_frames_draw_without_panicking() {
         ChartType::Sunburst,
         ChartType::Combo,
     ];
-    let mut ctx = vello_cpu::RenderContext::new(64, 64);
+    let mut ctx = crate::canvas::Canvas::new(64, 64);
     for k in kinds {
         for (w, h) in [(0.0, 403.0), (403.0, 0.0), (0.0, 0.0), (2.0, 400.0), (400.0, 2.0), (12.0, 12.0)] {
             for legend in [None, Some("b"), Some("t"), Some("r"), Some("l"), Some("tr")] {

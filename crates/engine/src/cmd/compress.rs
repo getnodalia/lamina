@@ -44,8 +44,55 @@ const MAX_DECODE_BYTES: u64 = 512 << 20;
 /// Decode `data` within [`MAX_PIXELS`] and [`MAX_DECODE_BYTES`]: the size is read from the header
 /// first, so a picture claiming to be huge is never decoded.
 fn decode(data: &[u8], format: image::ImageFormat) -> Option<image::DynamicImage> {
+    decode_with_limit(data, format, MAX_PIXELS)
+}
+
+/// Keep each editing operation's pixel policy. The decoded byte ceiling
+/// applies even to an artistic effect that scales the picture down later.
+pub(super) fn editing_image(data: &[u8], max_pixels: u64) -> Option<image::DynamicImage> {
+    let format = image::guess_format(data).ok()?;
+    if matches!(format, image::ImageFormat::Png | image::ImageFormat::Bmp) {
+        decode_with_limit(data, format, max_pixels)
+    } else {
+        image::load_from_memory(data).ok()
+    }
+}
+
+fn decode_with_limit(data: &[u8], format: image::ImageFormat, max_pixels: u64) -> Option<image::DynamicImage> {
+    if format == image::ImageFormat::Bmp {
+        use nodalia_raster::{
+            decode::{Decoder, Error},
+            encode::Layout,
+        };
+        match Decoder::bmp(data) {
+            Ok(reader) => {
+                let (w, h) = reader.dimensions();
+                if u64::from(w) * u64::from(h) > max_pixels {
+                    return None;
+                }
+                // Adopt the decoded samples directly. Do not lose colour under transparent
+                // pixels, or allocate an alpha plane for an opaque image.
+                let pixels = reader.samples8(MAX_DECODE_BYTES).ok()?;
+                return match reader.layout() {
+                    Layout::Rgb => image::RgbImage::from_raw(w, h, pixels).map(image::DynamicImage::ImageRgb8),
+                    Layout::Rgba => image::RgbaImage::from_raw(w, h, pixels).map(image::DynamicImage::ImageRgba8),
+                    _ => None,
+                };
+            }
+            Err(Error::Unsupported) => {}
+            Err(_) => return None,
+        }
+    }
+    if format == image::ImageFormat::Png {
+        use nodalia_raster::png::decode::{Decoder, Error};
+        match Decoder::new(data, max_pixels, MAX_DECODE_BYTES) {
+            Ok(reader) => return static_png(&reader).ok(),
+            Err(Error::Unsupported) => {}
+            Err(_) => return None,
+        }
+    }
     let (w, h) = image::ImageReader::with_format(std::io::Cursor::new(data), format).into_dimensions().ok()?;
-    if w == 0 || h == 0 || u64::from(w) * u64::from(h) > MAX_PIXELS {
+    if w == 0 || h == 0 || u64::from(w) * u64::from(h) > max_pixels {
         return None;
     }
     let mut reader = image::ImageReader::with_format(std::io::Cursor::new(data), format);
@@ -55,6 +102,54 @@ fn decode(data: &[u8], format: image::ImageFormat) -> Option<image::DynamicImage
     limits.max_alloc = Some(MAX_DECODE_BYTES);
     reader.limits(limits);
     reader.decode().ok()
+}
+
+// ImageBuffer takes ownership of the final samples. A 16-bit image
+// never needs a second image-sized allocation for endian conversion.
+fn static_png(reader: &nodalia_raster::png::decode::Decoder<'_>) -> std::result::Result<image::DynamicImage, nodalia_raster::png::decode::Error> {
+    use image::{DynamicImage as D, ImageBuffer};
+    use nodalia_raster::{encode::Layout, png::decode::Error};
+    let (w, h) = reader.dimensions();
+    macro_rules! wrap {
+        ($image:ident,$read:ident) => {
+            ImageBuffer::from_raw(w, h, reader.$read()?).map(D::$image).ok_or(Error::Invalid)
+        };
+    }
+    match (reader.is_16_bit(), reader.layout()) {
+        (false, Layout::Gray) => wrap!(ImageLuma8, samples8),
+        (false, Layout::GrayAlpha) => wrap!(ImageLumaA8, samples8),
+        (false, Layout::Rgb) => wrap!(ImageRgb8, samples8),
+        (false, Layout::Rgba) => wrap!(ImageRgba8, samples8),
+        (true, Layout::Gray) => wrap!(ImageLuma16, samples16),
+        (true, Layout::GrayAlpha) => wrap!(ImageLumaA16, samples16),
+        (true, Layout::Rgb) => wrap!(ImageRgb16, samples16),
+        (true, Layout::Rgba) => wrap!(ImageRgba16, samples16),
+    }
+}
+
+/// Preserve the source channel count and sample precision after resizing.
+/// Float images retain the existing conversion policy.
+fn picture_png(img: &image::DynamicImage) -> Option<Vec<u8>> {
+    use image::DynamicImage as I;
+    use nodalia_raster::encode::{Color, Layout, samples8, samples16};
+    let (w, h) = (img.width(), img.height());
+    let color = Color::Untagged;
+    match img {
+        I::ImageLuma8(p) => samples8(w, h, Layout::Gray, p.as_raw(), color),
+        I::ImageLumaA8(p) => samples8(w, h, Layout::GrayAlpha, p.as_raw(), color),
+        I::ImageRgb8(p) => samples8(w, h, Layout::Rgb, p.as_raw(), color),
+        I::ImageRgba8(p) => samples8(w, h, Layout::Rgba, p.as_raw(), color),
+        I::ImageLuma16(p) => samples16(w, h, Layout::Gray, p.as_raw(), color),
+        I::ImageLumaA16(p) => samples16(w, h, Layout::GrayAlpha, p.as_raw(), color),
+        I::ImageRgb16(p) => samples16(w, h, Layout::Rgb, p.as_raw(), color),
+        I::ImageRgba16(p) => samples16(w, h, Layout::Rgba, p.as_raw(), color),
+        _ => {
+            let mut out = std::io::Cursor::new(Vec::new());
+            img.write_to(&mut out, image::ImageFormat::Png).ok()?;
+            return Some(out.into_inner());
+        }
+    }
+    .ok()
 }
 
 /// Compress `data` for a picture shown `w_pt` × `h_pt` with `crop`, at `ppi`. `None` when the
@@ -98,17 +193,15 @@ fn pack(data: &[u8], crop: [f64; 4], w_pt: f64, h_pt: f64, ppi: f64, delete_crop
     if !resized && !cut {
         return None;
     }
-    let alpha = img.color().has_alpha() && img.to_rgba8().pixels().any(|p| p.0[3] < 255);
-    let mut out = std::io::Cursor::new(Vec::new());
-    let content_type = if format == F::Jpeg && !alpha {
-        let rgb = img.to_rgb8();
+    // Only the JPEG path flattens to RGB. PNG needs no alpha scan or RGBA copy.
+    let (bytes, content_type) = if format == F::Jpeg && !img.color().has_alpha() {
+        let rgb = img.into_rgb8();
+        let mut out = Vec::new();
         image::codecs::jpeg::JpegEncoder::new_with_quality(&mut out, 85).encode_image(&rgb).ok()?;
-        "image/jpeg"
+        (out, "image/jpeg")
     } else {
-        img.write_to(&mut out, F::Png).ok()?;
-        "image/png"
+        (picture_png(&img)?, "image/png")
     };
-    let bytes = out.into_inner();
     // Never make a picture bigger just to resample it; deleting a crop is worth it regardless.
     if bytes.len() >= data.len() && !cut {
         return None;
@@ -230,11 +323,52 @@ fn compress(s: &mut Session, p: &Value) -> Result<Value> {
 mod tests {
     use super::*;
 
+    #[test]
+    fn bmp_edits_preserve_native_channels_and_enforce_pixel_limits() {
+        use nodalia_raster::{bmp, encode::Layout};
+        let mut b = bmp::indexed(3, 1, &[1, 0, 1], &[[10, 20, 30], [40, 50, 60]]).expect("fixture");
+        b[28] = 4;
+        b[30] = 2;
+        b[62..].copy_from_slice(&[3, 0x10, 0, 1]);
+        let img = editing_image(&b, 3).expect("native indexed BMP");
+        assert_eq!(img.as_bytes(), &[40, 50, 60, 10, 20, 30, 40, 50, 60]);
+        assert!(editing_image(&b, 2).is_none());
+        assert!(editing_image(&b[..b.len() - 1], 3).is_none());
+        let pixels = [13, 5, 177, 0, 211, 1, 60, 127];
+        let rgba = bmp::samples8(2, 1, Layout::Rgba, &pixels).expect("masked BMP");
+        assert_eq!(decode(&rgba, image::ImageFormat::Bmp).expect("RGBA").as_bytes(), pixels);
+        assert!(editing_image(&rgba, 1).is_none());
+    }
+
     fn png(w: u32, h: u32) -> Vec<u8> {
         let img = image::RgbImage::from_fn(w, h, |x, y| image::Rgb([(x * 7 % 256) as u8, (y * 5 % 256) as u8, ((x ^ y) % 256) as u8]));
         let mut out = std::io::Cursor::new(Vec::new());
         image::DynamicImage::ImageRgb8(img).write_to(&mut out, image::ImageFormat::Png).unwrap();
         out.into_inner()
+    }
+
+    #[test]
+    fn png_recompression_preserves_channels_depth_and_transparent_samples() {
+        use image::{DynamicImage as I, ImageBuffer, Luma, LumaA, Rgb, Rgba};
+        let samples = [
+            I::ImageLuma8(ImageBuffer::from_pixel(5, 3, Luma([137]))),
+            I::ImageLumaA8(ImageBuffer::from_pixel(5, 3, LumaA([44, 0]))),
+            I::ImageRgb8(ImageBuffer::from_pixel(5, 3, Rgb([33, 99, 199]))),
+            I::ImageRgba8(ImageBuffer::from_pixel(5, 3, Rgba([22, 111, 66, 0]))),
+            I::ImageLuma16(ImageBuffer::from_pixel(5, 3, Luma([4242]))),
+            I::ImageLumaA16(ImageBuffer::from_pixel(5, 3, LumaA([2033, 123]))),
+            I::ImageRgb16(ImageBuffer::from_pixel(5, 3, Rgb([1, 2000, 65534]))),
+            I::ImageRgba16(ImageBuffer::from_fn(5, 3, |x, y| Rgba([x as u16, y as u16, 0xabcd, (x * y * 6000) as u16]))),
+        ];
+        for img in samples {
+            let encoded = picture_png(&img).unwrap();
+            let native = decode(&encoded, image::ImageFormat::Png).unwrap();
+            assert_eq!(native.color(), img.color());
+            assert_eq!(native.as_bytes(), img.as_bytes());
+            let decoded = image::load_from_memory(&encoded).unwrap();
+            assert_eq!(decoded.color(), img.color());
+            assert_eq!(decoded.as_bytes(), img.as_bytes());
+        }
     }
 
     #[test]

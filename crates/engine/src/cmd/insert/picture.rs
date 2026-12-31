@@ -104,8 +104,7 @@ pub(crate) fn add_picture_media(
         return doc.add_media(name, ct, bytes).map(|m| (m, None));
     }
     let raster = lamina_render::decode_image(&bytes)?;
-    let mut png = Vec::new();
-    raster.write_to(&mut std::io::Cursor::new(&mut png), image::ImageFormat::Png).ok()?;
+    let png = nodalia_raster::encode::rgba8(raster.width(), raster.height(), raster.as_raw(), nodalia_raster::encode::Color::Untagged).ok()?;
     let stem = name.rsplit_once('.').map_or(name, |(s, _)| s);
     let fallback = doc.add_media(&format!("{stem}.png"), "image/png", png)?;
     let vector = doc.add_media(name, ct, bytes)?;

@@ -2,7 +2,11 @@
 
 **Stage: alpha** · next: beta, ~20 points and ~120–210 h away
 
-> **Last reviewed:** 2026-11-04 · **Last updated:** 2026-11-14 · **Change:** trivial (a slide the show advances to again plays its animations again, #2090; slide-list entries with missing relationships are reported as lost slides and open as repaired copies; the Opus decoder and the Ogg, MP4 and Matroska demuxers come from nodalia-libs; parity scores unchanged) · **Target:** Microsoft PowerPoint for Mac 16.113 (Microsoft 365)
+> **Last reviewed:** 2026-11-04 · **Last updated:** 2026-12-30 · **Change:** minor (BMP placement, scores unchanged).
+> Foundation handles gzip members with one shared limit. Each picture lookup now reuses the decoded bytes.
+> Previous update (presentation XML reader).
+> The Foundation reader accepts UTF-8 and UTF-16 parts and bounds XML depth, attributes, element count and source size.
+> Previous update (stream the native manifest into Foundation ZIP. Previous update: Foundation ZIP for presentation packages. Previous update: Foundation CSV chart sources with UTF-16 and legacy encodings. Previous update: a slide the show advances to again plays its animations again, #2090; slide-list entries with missing relationships are reported as lost slides and open as repaired copies; the Opus decoder and the Ogg, MP4 and Matroska demuxers come from nodalia-libs; parity scores unchanged) · **Target:** Microsoft PowerPoint for Mac 16.113 (Microsoft 365)
 > **Last reviewed:** 2026-11-02 · **Last updated:** 2026-11-03 · **Change:** trivial (progress log: web `?host=parent` bridge opens and saves through a same-origin framing page; scores unchanged) · **Target:** Microsoft PowerPoint for Mac 16.113 (Microsoft 365)
 
 > **Last reviewed:** 2026-11-02 · **Last updated:** 2026-11-03 · **Change:** trivial (community PR wave 10: PPTX and native saves keep table cell centred anchoring, text overflow, compatible line spacing, normalised character height, Thai distributed alignment, RTL table direction, alternate run language and reflection transforms; imported effects placed by parent time-node delays; Reuse Slides fits the destination size and brings custom table styles; deleted slides leave custom shows; merged shapes drop their animations; Compress Pictures measures grouped pictures at displayed size; parity scores unchanged) · **Target:** Microsoft PowerPoint for Mac 16.113 (Microsoft 365)
@@ -140,8 +144,8 @@ Ranked; detail and the full beta plan in [docs/roadmap.md](docs/roadmap.md).
    and animation bounce end. Still open: a corpus of real decks, #70, EMF+ records,
    MicroType Express font subsets and SVG. 36–64 h.
 3. **Localization:** catalog, system language (#15), zh-Hans, es, fr, de, ja with IME. 27–46 h.
-4. **Output:** vector PDF, printing. 10–16 h.
-5. **Depth that users hit:** font weights (#69), chart data and elements, Animation Pane timeline,
+4. **Output:** vector effects in PDF, printing. 8–13 h.
+5. **Depth that users hit:** chart data and elements, Animation Pane timeline,
    presenter view on the right display, native macOS menu bar, Format Shape pane. 33–56 h.
 
 ## Agents: CLI and MCP
@@ -154,6 +158,22 @@ app's JSON control channel (`lamina --control PORT`).
 
 | Date | What landed |
 |---|---|
+| 2026-12-31 | M2 · Lámina reduces large non-interlaced PNG pictures as Foundation reads their rows. Compression, artistic effects and background removal now use the native BMP reader where supported. Tests cover a damaged PNG trailer, colour under transparent pixels and the editing pixel budget. |
+| 2026-12-30 | M2 · Edit Data takes comma decimals (3,5 was dropped) and pasted spreadsheet ranges, and removes rows and series. |
+| 2026-12-30 | M2 · Chart Design › Add Chart Element: title, data labels, axis titles, major and minor gridlines, legend. |
+| 2026-12-30 | M2 · Font weights: the Font box lists Light, Semibold and other weights by their Windows names, and a deck that names a variable font's weight gets it (#69). |
+| 2026-12-30 | M2 · PDF export writes slide artwork as paths, gradients and pictures. Slides with blurred or masked effects stay pictures. |
+| 2026-12-30 | M2 · Macro-enabled presentations (.pptm, .potm, .ppsm) open and save. The VBA project and its signatures are kept and never run; other formats say the macros were left out. |
+| 2026-12-30 | M2 · Foundation decodes static PNG pictures for rendering, compression, background removal and artistic effects. Rendering writes directly into RGBA8 and editing retains the original sample depth. |
+| 2026-12-29 | M2 · Picture compression keeps all eight integer PNG layouts. Artistic effects, background removal, SVG previews, pasted images and video posters use Foundation raster. |
+| 2026-12-29 | M2 · Slide PNG export converts one row at a time with Foundation. Tests compare decoded alpha and colour at 144 dpi and reject incomplete surfaces. |
+| 2026-12-29 | M2 · Use the encoder buffer for PNG resolution. Read both JPEG axes even when a comment precedes JFIF. |
+| 2026-12-29 | M2 · Native decks, PPTX and workbook sources share Foundation's cross-block ZIP encoder. SVGZ picture lookup decodes once per size query or draw. |
+| 2026-12-29 | M2 · PPTX parts build the slide XML tree directly from Foundation events. Truncated parts retain completed text, including CDATA. |
+| 2026-12-29 | Recovery copies, their descriptions and desktop settings use private Foundation writes. A leftover temporary file no longer shares a name with the next save. |
+| 2026-12-28 | Unreleased: native decks use the same ZIP engine as PPTX. A separate exact-byte fixture covers adaptive compression. |
+| 2026-12-28 | Unreleased: PPTX uses the common ZIP index and writer. Oversized parts can be skipped before expansion while preserving the work limit. |
+| 2026-12-28 | Unreleased: spreadsheet charts read UTF-16 and legacy Windows CSV/TSV and retain only the visible grid. |
 | 2026-12-22 | Unreleased: Preferences gain View and Slide Show panes, the shape of new slides and the length of the recent list. Scores unchanged |
 | 2026-12-22 | Unreleased: every pane's sliders are Nodalia's borderless capsule slider; scroll bars have no outline. Scores unchanged. Checked with light and dark snapshots on Linux only |
 | 2026-12-22 | 0.19.1: the right-click menus, the gallery names and the error messages follow the interface language (Spanish); tests open the menus and check every gallery name |
@@ -365,6 +385,14 @@ app's JSON control channel (`lamina --control PORT`).
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-30 | minor | Uncompressed Windows BMPs can fill a slide surface directly. Tests cover bounded decoding, missing data and alpha inversion before premultiplication. |
+| 2026-12-30 | minor | Foundation reduces slide pictures and animated GIF frames with one intermediate float row. The filter keeps straight samples until slide adjustments finish. Tests compare uneven reductions and alpha inversion with the reference filter. |
+| 2026-12-30 | minor | Foundation decodes static PNG pictures for rendering, compression, background removal and artistic effects. Rendering writes directly into RGBA8 and editing retains the original sample depth. |
+| 2026-12-29 | minor | Read PNG and JFIF density with Foundation. Keep both axes and avoid duplicate PNG tags even after 80 text chunks. |
+| 2026-12-29 | minor | Keep both earlier deck fixtures. Compare seven ordered parts and the loaded presentation with the 5,563-byte reference. Test SVGZ padding, CRCs and the 1 MiB boundary. |
+| 2026-12-28 | minor | Read and write native packages with Foundation ZIP 1.0. Preserve original package inputs and compare all parts with an independent reader. Scores unchanged. |
+| 2026-12-28 | minor | Use Foundation ZIP 1.0 for PPTX identification, input, output and workbook chart sources. The native format retains its byte-for-byte contract. Scores unchanged. |
+| 2026-12-28 | minor | Stream chart rows from delimited files through Foundation CSV 1.0. Keep UTF-16 and Windows labels. Scores unchanged. |
 | 2026-12-16 | minor | Progress log: equations drawn as mathematics and kept on save (0.9.0) |
 | 2026-11-25 | minor | Progress log and checklist: SVG pictures, charts from a spreadsheet, direct printing and six starter decks (0.4.0) |
 | 2026-11-19 | trivial | Progress log: Spanish interface audit and fixes; parity scores unchanged |

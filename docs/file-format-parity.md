@@ -1,6 +1,10 @@
 # File-format parity with PowerPoint
 
-> **Last reviewed:** 2026-11-02 · **Last updated:** 2026-11-07 · **Change:** trivial (a slide whose relationship is missing is reported in `lostSlides`; previous: minor (cell anchorCtr, vertOverflow/horzOverflow, compatLnSpc, normalizeH, thaiDist, table rtl, run altLang and reflection transforms round-trip; Reuse Slides brings referenced custom table styles; previous: minor (native chart payloads stored in bounded ZIP members; previous: major, community PR wave 2026-10-14: seven owned PPTX corpus files, embedded fonts, EMF/WMF clip regions, threaded comments (#70), chart trendlines and workbooks (#335), SmartArt written as a diagram, tags and custom XML kept, picture export DPI; duplicated rows and headers folded; previous: trivial, lines in scaled groups, #233))) · **Target:** Microsoft PowerPoint for Mac 16.113 (Microsoft 365)
+> **Last reviewed:** 2026-11-02 · **Last updated:** 2026-12-31 · **Change:** minor (streamed PNG reduction and BMP editing, scores unchanged).
+> Foundation handles gzip members with one shared limit. Each picture lookup now reuses the decoded bytes.
+> Previous update (presentation XML reader).
+> The Foundation reader accepts UTF-8 and UTF-16 parts and bounds XML depth, attributes, element count and source size.
+> Previous update (stream the native manifest into Foundation ZIP. Previous update: Foundation ZIP for presentation packages. Previous update: Foundation CSV chart sources with UTF-16 and legacy encodings. Previous update: a slide whose relationship is missing is reported in `lostSlides`; previous: minor (cell anchorCtr, vertOverflow/horzOverflow, compatLnSpc, normalizeH, thaiDist, table rtl, run altLang and reflection transforms round-trip; Reuse Slides brings referenced custom table styles; previous: minor (native chart payloads stored in bounded ZIP members; previous: major, community PR wave 2026-10-14: seven owned PPTX corpus files, embedded fonts, EMF/WMF clip regions, threaded comments (#70), chart trendlines and workbooks (#335), SmartArt written as a diagram, tags and custom XML kept, picture export DPI; duplicated rows and headers folded; previous: trivial, lines in scaled groups, #233))) · **Target:** Microsoft PowerPoint for Mac 16.113 (Microsoft 365)
 
 Every format PowerPoint reads or writes, Lámina's support, fidelity and how it is tested.
 Gaps are itemized in [gaps.md](gaps.md#file-formats). Dimension score: **~58% ready**
@@ -16,21 +20,28 @@ PowerPoint opens and saves; Viewer = opens only).
 
 | Format | PowerPoint | Lámina read | Lámina write | Fidelity / notes | Tested by |
 |---|---|---|---|---|---|
-| `.pptx` presentation | Editor | yes | yes | Broad (see below); an owned corpus of decks we author round-trips tables, charts, animations, media, sections, masters and layouts, comments, links and actions, custom shows, rotated groups, inherited placeholders, text effects and body layout, theme effects, fills, bevels, connectors, 3-D models and animation bounce end. Not measured against PowerPoint renders or decks from outside this repo | `crates/pptx/tests/it/corpus.rs`, `corpus_kinds.rs`, `corpus_elements.rs`, `corpus_style.rs`, `corpus_themes.rs`, `corpus_charts.rs`, `corpus_media.rs`, `roundtrip.rs`, `sample.rs`, `malformed.rs`, `sniff.rs`; opened in PowerPoint by hand 2026-10-06 |
+| `.pptx` presentation | Editor | yes | yes | The Foundation event reader builds one tree per XML part and retains qualified names and whitespace. Foundation ZIP checks the directory count before indexing. An independent decoder checks compressed XML and stored media. Broad (see below); an owned corpus of decks we author round-trips tables, charts, animations, media, sections, masters and layouts, comments, links and actions, custom shows, rotated groups, inherited placeholders, text effects and body layout, theme effects, fills, bevels, connectors, 3-D models and animation bounce end. Not measured against PowerPoint renders or decks from outside this repo | `crates/pptx/tests/it/corpus.rs`, `corpus_kinds.rs`, `corpus_elements.rs`, `corpus_style.rs`, `corpus_themes.rs`, `corpus_charts.rs`, `corpus_media.rs`, `roundtrip.rs`, `sample.rs`, `malformed.rs`, `sniff.rs`; opened in PowerPoint by hand 2026-10-06 |
 | `.potx` template | Editor | yes (as a presentation) | yes, with the template content type | `file.saveTemplate` is Save As under another name | `crates/pptx/tests/it/roundtrip.rs` |
 | `.ppsx` slide show | Editor | yes (as a presentation) | yes, with the slide-show content type | Handed over by the system (command line, file association) it starts the slide show, as in PowerPoint; File › Open opens it for editing. The macOS Finder event arrives with #432 | `crates/ui-egui/src/opening.rs` tests |
-| `.pptm` / `.potm` / `.ppsm` macro-enabled | Editor | no | no | Should open and keep `vbaProject.bin` without running it | none |
+| `.pptm` / `.potm` / `.ppsm` macro-enabled | Editor | yes | yes | `vbaProject.bin` and its signatures are kept byte for byte; macros are never run. Saving as a format without macros says so. Not yet opened in PowerPoint | `crates/pptx/tests/it/macros.rs` |
 | `.ppt` / `.pot` / `.pps` 97–2003 binary | Editor | no | no | Owner decision; import only would be enough | none |
 | `.odp` OpenDocument | Editor | no | no | | none |
 | `.thmx` Office theme | Viewer | theme only (Design › Browse for Themes…) | no | Browse for Themes takes a `.thmx`'s colours, fonts and effects; a `.pptx` or `.potx` brings its slide master and layouts as well, and slides move to the matching layouts (#807). A `.thmx`'s own master and layouts aren't read yet | `crates/pptx/src/lib.rs` (`import_theme_tests`), `crates/engine/src/cmd/design/browse_theme_tests.rs` |
-| `.lamina` native (zip + JSON) | n/a | yes (also `.slidecraft`) | yes | Lossless for the Lámina model, forward compatible; optional table RTL direction survives two saves | `crates/format` tests |
-| PDF | export | no | yes | Slides, notes pages, handouts (1–9); real-text layer with embedded subsets, links, bookmarks. Slide artwork is a raster image at print resolution, not vector | `crates/pdf` tests |
+| `.lamina` native (zip + JSON) | n/a | yes (also `.slidecraft`) | yes | Foundation ZIP reads native decks and writes the manifest incrementally. The adaptive fixture is 5,730 bytes versus 6,338 with the previous encoder. Both decode to identical parts. Lossless for the Lámina model, forward compatible; optional table RTL direction survives two saves | `crates/format` tests |
+| PDF | export | no | yes | Slides, notes pages, handouts (1–9); real-text layer with embedded subsets, links, bookmarks. Slide artwork is vector; a slide with blurred or masked effects is one picture at print resolution | `crates/pdf` tests |
 | Outline `.rtf` / `.txt` | export (RTF), import (outline) | `.txt` and `.rtf` outline; `.md` as Markdown (headings are slides, list items bullets) (open, drop, `slide.fromOutline`) | `.txt` and `.rtf` outline | — | format + engine tests |
-| PNG / JPEG slide images | export | n/a | yes (`file.export`, `lamina-cli render`) | Matches the editor's renderer. PNG `pHYs` and JPEG JFIF density are `scale` × 72 dpi (default scale 2 is 144 dpi), so Preview shows the slide's real size. PNG can leave the slide background out (`transparentBackground`, Export… “Transparent background”, `lamina-cli render --transparent`), so only the slide's content is opaque (#784) | render, engine, UI and CLI tests |
+| PNG / JPEG slide images | export | n/a | yes (`file.export`, `lamina-cli render`) | Matches the editor's renderer. The encoder buffer receives at most one PNG density tag. PNG `pHYs` and JPEG JFIF density are `scale` × 72 dpi (default scale 2 is 144 dpi), so Preview shows the slide's real size. PNG can leave the slide background out (`transparentBackground`, Export… “Transparent background”, `lamina-cli render --transparent`), so only the slide's content is opaque (#784) | render, engine, UI and CLI tests Slide PNG export converts one row at a time with Foundation. Tests compare decoded alpha and colour at 144 dpi and reject incomplete surfaces. |
 | TIFF / BMP / GIF slide images | export | n/a | no | Easy (the `image` crate writes them) | none |
 | Animated GIF of the deck | export | n/a | yes (`file.export` format `gif`, Export…, `lamina-cli`, MCP `export`) | One frame per slide from the slide renderer; size small/medium/large/extra large or 16–3840 px wide, 0.1–600 s per slide, loop forever or play once, slide range, hidden slides skipped; a 256-colour palette per frame (exact, or NeuQuant above 256 colours). Transitions and build animations are not animated | `crates/engine/src/gif_export.rs` tests (decoded frames, size, delay, loop, hidden slides, hostile params), MCP, CLI and export dialog tests |
 | MP4 / MOV video of the deck | export | n/a | no | Needs timeline render + H.264 encode | none |
 | Print | yes | n/a | yes (`file.print`, `file.printers`; Backstage ▸ Print) | Slides, handouts or notes pages to a chosen printer through the system queue (`lp` on Linux and macOS, XPS on Windows), with range, copies and two-sided; the PDF viewer is the fallback. No outline print, no OS print dialog | `crates/engine/tests/it/print.rs` (job building, ranges, copies, hostile params; the queue itself is not run in CI) |
+
+### Linked chart data
+
+CSV and TSV chart sources use `nodalia-csv` 1.0. Decode UTF-8, marked UTF-16 and likely
+Windows-1256 or Windows-1252 data. The scanner visits up to 4,000 rows and 1,024 fields
+per row. The visible table remains capped at 1,000 rows by 64 columns. A later label can
+move the left edge without losing empty cells. Spreadsheet file writing is unchanged.
 
 ## Pictures and media inside decks
 
@@ -52,8 +63,8 @@ intermediate build that required inline `bytes` cannot read the new referenced r
 
 | Kind | PowerPoint | Lámina | Notes |
 |---|---|---|---|
-| PNG, JPEG, GIF (animated), BMP, TIFF, WebP | yes | yes | `image` 0.25; animated GIFs play since #39 |
-| SVG, SVGZ | yes (SVG with PNG fallback) | yes | Drawn as vectors through `nodalia-svg` (bounded size, nesting, entities and embedded images) at the size the slide needs; SVG files insert as pictures, PowerPoint's icons draw from the SVG and keep the PNG fallback (`asvg:svgBlip`). Text is drawn only when the file turns it into paths. `crates/engine/tests/it/svg_picture.rs`, `crates/render/src/svgpic.rs` tests |
+| PNG, JPEG, GIF (animated), BMP, TIFF, WebP | yes | yes | Foundation reads static PNG samples in the editor and renderer. Large non-interlaced PNG reductions keep only active rows and straight channels. Picture editing uses Foundation for supported BMPs and keeps RGB and RGBA distinct. It checks PNG density checksums and reads both JFIF axes after other JPEG headers. Resized PNGs retain 8- or 16-bit samples, grayscale or RGB and optional alpha. Foundation also decodes standard Windows BMPs including RLE4, RLE8, RGB555 and RGB565. Other variants use `image` 0.25. Animated GIFs play since #39 |
+| SVG, SVGZ | yes (SVG with PNG fallback) | yes | SVGZ detection accepts consecutive gzip members up to 1 MiB total, checks each trailer and reuses the decoded bytes. Drawn as vectors through `nodalia-svg` (bounded size, nesting, entities and embedded images) at the size the slide needs; SVG files insert as pictures, PowerPoint's icons draw from the SVG and keep the PNG fallback (`asvg:svgBlip`). Text is drawn only when the file turns it into paths. `crates/engine/tests/it/svg_picture.rs`, `crates/render/src/svgpic.rs` tests |
 | EMF / WMF | yes | partial | Drawn as vectors (paths, pens, pattern and hatch brushes, bitmaps, text in the document's fonts with the file's character advances). Rectangle clip regions (`INTERSECTCLIPRECT`, `EXCLUDECLIPRECT`, `EXTSELECTCLIPRGN`) limit later drawing. EMF+ only pictures play every EMF+ drawing record (brushes incl. gradients and textures, pens, paths, curves, images, strings, transforms, clipping; see `crates/metafile/src/emfplus.rs` for the few exceptions). Legacy OLE objects (VML preview) and ActiveX controls show their pictures |
 | HEIC | yes (macOS) | no | |
 | Audio: MP3, AAC/M4A, ALAC, WAV, AIFF, CAF, FLAC, Ogg Vorbis, Opus | yes (Ogg/Opus partly) | yes | Pure-Rust decoders in `crates/media`; Opus from nodalia-audio (nodalia-libs) |
@@ -119,6 +130,19 @@ the round trip even though Lámina doesn't model it.
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-31 | minor | Lámina reduces large non-interlaced PNG pictures as Foundation reads their rows. Compression, artistic effects and background removal now use the native BMP reader where supported. Tests cover a damaged PNG trailer, colour under transparent pixels and the editing pixel budget. |
+| 2026-12-31 | minor | Foundation reads RLE4, RLE8, RGB555 and RGB565 directly into slide surfaces at native size. Unadjusted opaque pictures skip premultiplication. Tests cover alpha inversion and invalid runs. |
+| 2026-12-30 | minor | PDF export writes slide artwork as vectors; slides with effects stay pictures. |
+| 2026-12-30 | minor | Macro-enabled presentations open and save with their VBA project; macros are never run. |
+| 2026-12-30 | minor | Foundation decodes static PNG pictures for rendering, compression, background removal and artistic effects. Rendering writes directly into RGBA8 and editing retains the original sample depth. |
+| 2026-12-29 | minor | Picture compression keeps all eight integer PNG layouts. Artistic effects, background removal, SVG previews, pasted images and video posters use Foundation raster. |
+| 2026-12-29 | minor | Slide PNG export converts one row at a time with Foundation. Tests compare decoded alpha and colour at 144 dpi and reject incomplete surfaces. |
+| 2026-12-29 | minor | Read PNG and JFIF density with Foundation. Keep both axes and avoid duplicate PNG tags even after 80 text chunks. |
+| 2026-12-29 | minor | Keep both earlier deck fixtures. Compare seven ordered parts and the loaded presentation with the 5,563-byte reference. Test SVGZ padding, CRCs and the 1 MiB boundary. |
+| 2026-12-29 | minor | Check XML part limits, mixed text, namespaces and both UTF-16 byte orders with Foundation. No change in parity scores. |
+| 2026-12-28 | minor | Read and write native packages with Foundation ZIP 1.0. Preserve original package inputs and compare all parts with an independent reader. Scores unchanged. |
+| 2026-12-28 | minor | Use Foundation ZIP 1.0 for PPTX identification, input, output and workbook chart sources. The native format retains its byte-for-byte contract. Scores unchanged. |
+| 2026-12-28 | minor | Stream chart rows from delimited files through Foundation CSV 1.0. Keep UTF-16 and Windows labels. Scores unchanged. |
 | 2026-12-21 | minor | Media: Start Automatically, Play Across Slides and Rewind are read and written (0.18.1). Dimension score unchanged until files are opened in PowerPoint |
 | 2026-12-16 | minor | Equations (OMML) are read, drawn and written back, in shapes and table cells |
 | 2026-11-25 | minor | SVG pictures draw and insert; Print goes straight to the printer (0.4.0) |

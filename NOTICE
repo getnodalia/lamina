@@ -25,9 +25,9 @@ list (author, source, license) is in ATTRIBUTION.md.
   not in the web payload. Native builds may also embed STIX Two Math 2.13 (Copyright The STIX Fonts
   Project Authors, Reserved Font Name "TM Math") under OFL-1.1 for equations, from nodalia-fonts'
   math manifest; it is not in the web payload either.
-- Inter (the interface typeface of Nodalia Design, unmodified variable font via nodalia-design's
-  nodalia-typography crate; https://github.com/rsms/inter) — SIL Open Font License 1.1, Copyright
-  The Inter Project Authors. Its licence text ships with release packages and with the crate.
+- Nodalia Arco (the interface typeface of Nodalia Design, unmodified, via nodalia-design's
+  nodalia-arco crate; https://github.com/getnodalia/foundation/tree/nodalia/fonts) — SIL Open Font
+  License 1.1, Copyright 2026 The Nodalia Project Authors. Its licence text ships with the crate.
 - Lucide icon paths embedded in crates/engine/src/icon_data.rs (Insert › Icons), release 1.56.0,
   commit 440a1e1dfb1e712505308da46bead3c28b1f1398, https://github.com/lucide-icons/lucide.
   ISC License, Copyright (c) 2026 Lucide Icons and Contributors. Icons Lucide derives from Feather

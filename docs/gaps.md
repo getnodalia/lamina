@@ -1,6 +1,10 @@
 # Where Lámina falls short of PowerPoint
 
-> **Last reviewed:** 2026-10-30 · **Last updated:** 2026-11-04 · **Change:** trivial (workflow-breaking regression fixed: Ctrl+C/X/V use the system clipboard again; #1414 to re-test on Windows; previous: trivial, run alternate language and reflection transforms survive saves; reused slide contents scale to the destination, picker thumbnails remain a gap; previous: trivial (locked No Fill and no-outline click-through regression coverage added; No Fill hit-testing follows resolved fill instead of the presence of a style (#1621); scores unchanged)) · **Target:** Microsoft PowerPoint for Mac 16.113 (Microsoft 365)
+> **Last reviewed:** 2026-10-30 · **Last updated:** 2026-12-30 · **Change:** minor (vector PDF export; previous: picture and poster encoding, scores unchanged).
+> Foundation handles gzip members with one shared limit. Each picture lookup now reuses the decoded bytes.
+> Previous update (presentation XML reader).
+> The Foundation reader accepts UTF-8 and UTF-16 parts and bounds XML depth, attributes, element count and source size.
+> Previous update (workflow-breaking regression fixed: Ctrl+C/X/V use the system clipboard again; #1414 to re-test on Windows; previous: trivial, run alternate language and reflection transforms survive saves; reused slide contents scale to the destination, picker thumbnails remain a gap; previous: trivial (locked No Fill and no-outline click-through regression coverage added; No Fill hit-testing follows resolved fill instead of the presence of a style (#1621); scores unchanged)) · **Target:** Microsoft PowerPoint for Mac 16.113 (Microsoft 365)
 
 Every known shortfall, one entry each, ranked by how much it stops someone who presents with
 PowerPoint from switching. This is the work list: pick from the top. Numbers are summarized in
@@ -13,23 +17,22 @@ tests (calibration in [target-app-parity.md](target-app-parity.md#calibration-ho
 When a gap closes, delete its entry, update the parity doc it points to, and add a line to the
 revision history.
 
-## Ranked: the top 13
+## Ranked: the top 12
 
 | # | Gap | Category | Beta | Hours | Doc |
 |---|---|---|:-:|---|---|
-| 1 | PPTX corpus is only decks we author (no PowerPoint reference renders) | File format | B | 20–35 | [file-format-parity.md](file-format-parity.md) |
+| 1 | PPTX corpus is only decks we author (UTF-16 and truncated XML parts tested, no PowerPoint reference renders) | File format | B | 20–35 | [file-format-parity.md](file-format-parity.md) |
 | 2 | Crashes on common paths (#40, #59) | Stability | B | 6–12 | this file |
 | 3 | No localization: English only | Localization | B (infra + 5 languages) | 55–90 | [localization-parity.md](localization-parity.md) |
 | 4 | Printing has no OS print dialog or preview; no outline print | Feature | | 3–5 | [file-format-parity.md](file-format-parity.md) |
-| 5 | Fonts: only Regular, Bold and Italic faces (#69) | Feature | B | 3–5 | [ui-parity.md](ui-parity.md) |
-| 6 | Image paste fails on Windows (#1414); Linux not re-checked | Feature | B | 2–4 | [ui-parity.md](ui-parity.md) |
-| 7 | Presenter view isn't placed on the second display | Hardware | B | 3–5 | [slideshow-parity.md](slideshow-parity.md) |
-| 8 | Animation Pane: 64 of ~190 effects, effect options (timeline and Play From done) | Feature | B (pane) | 7–13 | [animation-parity.md](animation-parity.md) |
-| 9 | Charts: data grid editing, elements, `chartex` types | Feature | B (data, elements) | 12–20 | [parity-checklist.md](parity-checklist.md) |
-| 10 | Format Shape pane thinner than PowerPoint's | UI/UX | B | 6–10 | [ui-parity.md](ui-parity.md) |
-| 11 | No native macOS menu bar | UI/UX | B | 3–5 | [ui-parity.md](ui-parity.md) |
-| 12 | PDF export rasterizes slide artwork | File format | B | 5–8 | [file-format-parity.md](file-format-parity.md) |
-| 13 | Slides rasterize on the CPU; no performance baseline | Performance / hardware | | 15–30 | [hardware-parity.md](hardware-parity.md) |
+| 5 | Image paste fails on Windows (#1414); Linux not re-checked | Feature | B | 2–4 | [ui-parity.md](ui-parity.md) |
+| 6 | Presenter view isn't placed on the second display | Hardware | B | 3–5 | [slideshow-parity.md](slideshow-parity.md) |
+| 7 | Animation Pane: 64 of ~190 effects, effect options (timeline and Play From done) | Feature | B (pane) | 7–13 | [animation-parity.md](animation-parity.md) |
+| 8 | Charts: data grid editing, elements, `chartex` types | Feature | B (data, elements) | 11–19 | [parity-checklist.md](parity-checklist.md) |
+| 9 | Format Shape pane thinner than PowerPoint's | UI/UX | B | 6–10 | [ui-parity.md](ui-parity.md) |
+| 10 | No native macOS menu bar | UI/UX | B | 3–5 | [ui-parity.md](ui-parity.md) |
+| 11 | PDF export turns slides with effects into pictures | File format | | 3–5 | [file-format-parity.md](file-format-parity.md) |
+| 12 | Slides rasterize on the CPU; no performance baseline | Performance / hardware | | 15–30 | [hardware-parity.md](hardware-parity.md) |
 
 ## Stability
 
@@ -63,6 +66,8 @@ revision history.
 
 Detail in [file-format-parity.md](file-format-parity.md).
 
+The PNG and JPEG header tests use generated files. They do not compare placement against PowerPoint on external decks.
+
 ### PPTX corpus is only decks we author
 - **Evidence:** every PPTX test (`crates/pptx/tests`) uses decks built in this repo; the
   2026-10-07 alpha checklist already listed this as open, and no reference renders from PowerPoint
@@ -82,17 +87,13 @@ Detail in [file-format-parity.md](file-format-parity.md).
   repeat, bounce end and triggers). Losses these checks found are fixed: notes- and handout-master
   text, paragraph default run properties (`defRPr`, including a link), action sounds, a run's
   inner shadow, reflection and soft edge, a bevel preset with no kept `sp3d`, and text Mouse Over
-  actions. Still open: a corpus of decks from outside this repo.
+  actions. The renderer checks identical dimensions and pixels for a generated SVG and a
+  padded multi-member SVGZ in `crates/render/src/svgpic.rs`. This does not test external decks.
+  Still open: a corpus of decks from outside this repo.
 - **Impact:** the main reason to switch is "open my PowerPoint decks". Fidelity on real decks
   (corporate templates, SmartArt, `chartex` charts, embedded fonts, EMF) is still mostly unknown.
 - **Estimate:** 20–35 h: grow the owned corpus in `getnodalia/nodalia-corpus`, add render checks, have the owner open outputs in PowerPoint, fix
   what breaks. **Beta blocker.**
-
-### Macro-enabled variants aren't recognized
-- **Evidence:** `.pptx`, `.potx` and `.ppsx` open and save with their own main content types
-  (`crates/pptx/src/lib.rs` `export_as`); `.pptm`/`.potm`/`.ppsm` aren't recognized.
-- **Impact:** macro decks can't be opened even to view.
-- **Estimate:** 2–4 h (content types; keep `vbaProject.bin` untouched without running it).
 
 ### No legacy `.ppt`/`.pot`/`.pps` import
 - **Evidence:** PowerPoint for Mac still opens and saves the 97–2003 binary formats
@@ -106,11 +107,12 @@ Detail in [file-format-parity.md](file-format-parity.md).
 - **Impact:** LibreOffice users and public-sector exchange.
 - **Estimate:** 12–20 h (read and write the common subset).
 
-### PDF export rasterizes slide artwork
-- **Evidence:** `crates/pdf` places each slide as an image under a selectable text layer, links and
-  bookmarks.
-- **Impact:** large PDFs; blurry when zoomed or printed.
-- **Estimate:** 5–8 h (vector paths, fills and text through the PDF writer). **Beta blocker.**
+### PDF export turns slides with effects into pictures
+- **Evidence:** `crates/pdf` writes slide artwork as paths, gradients and pictures. A slide with
+  blurred or masked effects (shadows, glow, soft edges, reflections, inner shadows, text shadows,
+  Porter-Duff colour glyphs) is placed as one picture at print resolution under its text layer.
+- **Impact:** those slides make larger PDFs that blur when zoomed.
+- **Estimate:** 3–5 h (keep the vector artwork and rasterize only the effect).
 
 ### Printing has no OS print dialog or preview
 - **Evidence:** `file.print` (Backstage ▸ Print) sends slides, handouts or notes pages straight to
@@ -136,11 +138,6 @@ Detail in [file-format-parity.md](file-format-parity.md).
 - **Estimate:** 3–5 h.
 
 ## Features
-
-### Font weights beyond Regular, Bold and Italic (#69)
-- **Evidence:** #69; the font database maps a family to four faces.
-- **Impact:** Light, Medium and Semibold headings (common in modern templates) render wrong.
-- **Estimate:** 3–5 h. **Beta blocker.**
 
 ### Image paste fails on Windows (#1414)
 - **Evidence:** #53 is closed (PR #88 pastes an image-only clipboard as a picture); #1414 (Ctrl+V fails to paste external images on Windows) is open. From the egui 0.37 migration (#1350, v0.11.1) to 0.15.0 the desktop build left out eframe's `clipboard` feature, so egui simulated a clipboard inside the app and Ctrl+V never read the system clipboard on any platform. Fixed 2026-11-01, as is a browser's Copy Image on Linux, which pasted its link because Ctrl+V preferred any text over the picture. #1414 may have either cause: re-test on Windows.
@@ -168,7 +165,9 @@ Detail in [file-format-parity.md](file-format-parity.md).
   also survive `.lamina` save/reopen (`crates/engine/tests/it/chart_native.rs`), with binary
   payloads in bounded ZIP entries sharing the media load budget (`crates/format` tests).
 - **Impact:** most business decks have charts; editing their data is routine.
-- **Estimate:** 12–20 h. Data and elements are **beta blockers** (6–10 h).
+- **Add Chart Element:** Chart Design switches the title, data labels, axis titles, major and minor gridlines and the legend. Still missing: error bars, data table, up/down bars and trendlines from the menu, per-element positions, and editing a title's text on the slide.
+- **Edit Data:** the grid reads numbers in the interface language, takes a tab-separated block pasted from a spreadsheet and removes rows and series. It still has no cell navigation with the arrow keys, no column insert in the middle and no embedded-workbook editing.
+- **Estimate:** 9–16 h. Data and elements are **beta blockers** (3–6 h).
 
 ### SmartArt editing is shallow
 - **Evidence:** a SmartArt graphic keeps its outline (`Shape.diagram`) and has a Text Pane, Add
@@ -366,6 +365,16 @@ Detail in [localization-parity.md](localization-parity.md).
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-30 | minor | Chart Design gets Add Chart Element (title, labels, axis titles, gridlines, legend). |
+| 2026-12-30 | minor | Edit Data takes comma decimals and pasted spreadsheet ranges, and removes rows and series. |
+| 2026-12-30 | minor | Font weights: the menu lists them by their Windows names, and variable fonts' weights are found by those names. |
+| 2026-12-30 | minor | PDF export writes slide artwork as vectors; only slides with effects are still pictures. |
+| 2026-12-30 | minor | Macro-enabled presentations open and save with their VBA project; macros are never run. |
+| 2026-12-29 | minor | Picture compression keeps all eight integer PNG layouts. Artistic effects, background removal, SVG previews, pasted images and video posters use Foundation raster. |
+| 2026-12-29 | minor | Slide PNG export converts one row at a time with Foundation. Tests compare decoded alpha and colour at 144 dpi and reject incomplete surfaces. |
+| 2026-12-29 | minor | Read PNG and JFIF density with Foundation. Keep both axes and avoid duplicate PNG tags even after 80 text chunks. |
+| 2026-12-29 | minor | Check multi-member SVGZ pictures, padding, CRC failures and the 1 MiB boundary. SVG picture score stays D. |
+| 2026-12-29 | minor | Check XML part limits, mixed text, namespaces and both UTF-16 byte orders with Foundation. No change in parity scores. |
 | 2026-12-22 | minor | Pens: pressure on macOS and Linux, every point of a stroke, the eraser end, the dot of a tap, pressure in the slide show's pen |
 | 2026-12-21 | minor | Closed: media playback options lost on a PPTX save (#74). Start Automatically, Play Across Slides and Rewind now round-trip like the others (0.18.1) |
 | 2026-12-16 | minor | Equations: drawn as mathematics, kept on save, inserted from linear text; the entry now lists what is left (in-place editing, line breaks, web font) |

@@ -487,8 +487,24 @@ pub fn poster_frame(bytes: &Bytes, t: f64) -> Result<Frame> {
 /// [`poster_frame`] as PNG bytes.
 pub fn poster_png(bytes: &Bytes, t: f64) -> Result<Vec<u8>> {
     let f = poster_frame(bytes, t)?;
-    let img = image::RgbaImage::from_raw(f.width, f.height, f.rgba).ok_or(MediaError::Corrupt("bad picture size".into()))?;
-    let mut out = Vec::new();
-    image::DynamicImage::ImageRgba8(img).write_to(&mut std::io::Cursor::new(&mut out), image::ImageFormat::Png).map_err(dec_err)?;
-    Ok(out)
+    encode_poster(&f)
+}
+
+fn encode_poster(f: &Frame) -> Result<Vec<u8>> {
+    nodalia_raster::encode::rgba8(f.width, f.height, &f.rgba, nodalia_raster::encode::Color::Untagged)
+        .map_err(|e| MediaError::Corrupt(format!("poster image: {e:?}")))
+}
+
+#[cfg(test)]
+mod poster_tests {
+    use super::{Frame, encode_poster};
+
+    #[test]
+    fn poster_pixels_match_the_decoded_frame() {
+        let mut frame = Frame { time: 0.0, width: 1, height: 2, rgba: vec![23, 45, 99, 0, 51, 73, 100, 255] };
+        let png = encode_poster(&frame).unwrap();
+        assert_eq!(image::load_from_memory(&png).unwrap().to_rgba8().into_raw(), frame.rgba);
+        frame.height = 1;
+        assert!(encode_poster(&frame).is_err());
+    }
 }

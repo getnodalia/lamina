@@ -177,7 +177,7 @@ pub fn apply(ctx: &egui::Context, t: &Tokens) {
     });
 }
 
-/// UI fonts: Inter (Nodalia's interface typeface, from `nodalia-typography`), a Japanese UI face for
+/// UI fonts: Nodalia Arco (Nodalia's interface typeface, from `nodalia-arco`), a Japanese UI face for
 /// CJK, then egui's.
 pub fn install_fonts(ctx: &egui::Context) {
     install_fonts_with(ctx, &[]);
@@ -190,8 +190,9 @@ pub fn install_fonts_with(ctx: &egui::Context, extra: &[std::sync::Arc<lamina_fo
     ctx.set_fonts(font_definitions(extra));
 }
 
-const INTER_REGULAR: &str = "ndl-inter-400";
-const INTER_SEMIBOLD: &str = "ndl-inter-600";
+const ARCO_REGULAR: &str = "ndl-arco-400";
+const ARCO_SEMIBOLD: &str = "ndl-arco-600";
+const ARCO_MONO: &str = "ndl-arco-mono";
 
 /// The interface font definitions; see [`install_fonts_with`].
 pub fn font_definitions(extra: &[std::sync::Arc<lamina_fonts::FontFace>]) -> FontDefinitions {
@@ -220,20 +221,24 @@ pub fn font_definitions(extra: &[std::sync::Arc<lamina_fonts::FontFace>]) -> Fon
             list.insert(k, n.clone());
         }
     }
-    // Inter leads, so the interface looks the same on every desktop; the faces above and egui's
-    // stay behind it for what Inter lacks.
-    for (key, weight) in [(INTER_REGULAR, nodalia_typography::weight::REGULAR), (INTER_SEMIBOLD, nodalia_typography::weight::SEMIBOLD)] {
-        let mut data = FontData::from_static(nodalia_typography::INTER);
-        data.tweak.coords = egui::epaint::text::VariationCoords::new([(*b"wght", weight)]);
-        defs.font_data.insert(key.to_string(), std::sync::Arc::new(data));
+    // Nodalia Arco leads, so the interface looks the same on every desktop; the faces above and
+    // egui's stay behind it for what Arco lacks. Slides keep the fonts of their theme.
+    let [regular_face, _, semibold_face, _] = nodalia_arco::UI;
+    for (key, face) in [(ARCO_REGULAR, regular_face), (ARCO_SEMIBOLD, semibold_face)] {
+        defs.font_data.insert(key.to_string(), std::sync::Arc::new(FontData::from_static(face)));
     }
     if let Some(list) = defs.families.get_mut(&FontFamily::Proportional) {
-        list.insert(0, INTER_REGULAR.to_string());
+        list.insert(0, ARCO_REGULAR.to_string());
     }
     // A bold family for headings and selected tabs.
-    let mut bold: Vec<String> = vec![INTER_SEMIBOLD.to_string()];
+    let mut bold: Vec<String> = vec![ARCO_SEMIBOLD.to_string()];
     bold.extend(defs.families.get(&FontFamily::Proportional).cloned().unwrap_or_default());
     defs.families.insert(FontFamily::Name("bold".into()), bold);
+    // Fixed-width interface text leads with Arco Mono.
+    defs.font_data.insert(ARCO_MONO.to_string(), std::sync::Arc::new(FontData::from_static(nodalia_arco::MONO)));
+    defs.families.entry(FontFamily::Monospace).or_default().insert(0, ARCO_MONO.to_string());
+    // Korean, Arabic and Armenian in Arco's own drawing, right behind it.
+    nodalia_arco::scripts!(egui, defs);
     // Hack is already bundled for Monospace and covers the interface's arrows and triangles.
     // Keep it after every proportional face so ordinary text metrics stay unchanged.
     if defs.font_data.contains_key("Hack") {
@@ -244,7 +249,7 @@ pub fn font_definitions(extra: &[std::sync::Arc<lamina_fonts::FontFace>]) -> Fon
         }
     }
     add_fallback_faces(&mut defs, extra);
-    // The Japanese interface face (the first one when Inter isn't embedded) hints its en and em
+    // The Japanese interface face (behind Arco) hints its en and em
     // dashes, bars thinner than a pixel, down to nothing, so they drew as gaps in interface text;
     // unhinted, they draw.
     for (name, d) in defs.font_data.iter_mut() {
@@ -254,7 +259,7 @@ pub fn font_definitions(extra: &[std::sync::Arc<lamina_fonts::FontFace>]) -> Fon
             *d = std::sync::Arc::new(data);
         }
     }
-    nodalia_arco::install!(egui, defs, UI);
+    nodalia_arco::install_emoji(&mut defs);
     defs
 }
 
@@ -290,14 +295,12 @@ pub fn to_color32(c: lamina_color::Rgba) -> Color32 {
 mod tests {
 
     #[test]
-    fn arco_leads_the_interface_and_keeps_inter() {
+    fn the_interface_chains_lead_with_arco() {
         let defs = font_definitions(&[]);
         let first = |fam: FontFamily| defs.families.get(&fam).and_then(|c| c.first()).cloned();
-        assert_eq!(first(FontFamily::Proportional).as_deref(), Some("Nodalia-UI-Regular"));
-        assert_eq!(first(FontFamily::Name("bold".into())).as_deref(), Some("Nodalia-UI-Bold"));
-        assert_eq!(defs.families[&FontFamily::Proportional][1], "ndl-inter-400");
-        assert_eq!(defs.families[&FontFamily::Name("bold".into())][1], "ndl-inter-600");
-        assert!(defs.font_data.contains_key("ndl-inter-400") && defs.font_data.contains_key("ndl-inter-600"));
+        assert_eq!(first(FontFamily::Proportional).as_deref(), Some("ndl-arco-400"));
+        assert_eq!(first(FontFamily::Name("bold".into())).as_deref(), Some("ndl-arco-600"));
+        assert!(defs.font_data.contains_key("ndl-arco-400") && defs.font_data.contains_key("ndl-arco-600"));
     }
     use super::*;
 

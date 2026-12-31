@@ -37,7 +37,7 @@ pub fn specs() -> Vec<CommandSpec> {
         cmd!(noundo "file.saveAs", "Save As…", ["File"], Some("Cmd+Shift+S"), "{path, format?}", has_doc, save_as),
         cmd!(noundo "file.saveTemplate", "Save as Template…", ["File"], None, "{path}", has_doc, save_as),
         cmd!(query "file.saveBytes", "Save to Data", [], None, "{format?: lamina|pptx} → {data: base64}", has_doc, save_bytes_cmd),
-        cmd!(noundo "file.export", "Export…", ["File"], None, "{path, format?: png|jpeg|pptx|lamina|outline|rtf|pdf|gif (else by path), slide?: index, all?: bool, scale?: px per pt, layout?: slides|notes|handouts (pdf), perPage?: 1|2|3|4|6|9, paper?: letter|a4|legal|a3 (pdf), orientation?: portrait|landscape (pdf), dpi?, slides?: [index]|range (\"1-3,5\"), includeHidden?, textLayer?, frame?, transparentBackground?: bool (png: leave the slide background out), width?: px 16-3840|small|medium|large|extraLarge (gif), secondsPerSlide?: 0.1-600 (gif; 5), loop?: bool (gif; true: forever)} → {path, bytes} or {files} (png, jpeg); gif adds frames, width, height, secondsPerSlide", has_doc, export),
+        cmd!(noundo "file.export", "Export…", ["File"], None, "{path, format?: png|jpeg|pptx|lamina|outline|rtf|pdf|gif (else by path), slide?: index, all?: bool, scale?: px per pt, layout?: slides|notes|handouts (pdf), perPage?: 1|2|3|4|6|9, paper?: letter|a4|legal|a3 (pdf), orientation?: portrait|landscape (pdf), dpi?, slides?: [index]|range (\"1-3,5\"), includeHidden?, textLayer?, frame?, raster?: bool (pdf: every slide as a picture), transparentBackground?: bool (png: leave the slide background out), width?: px 16-3840|small|medium|large|extraLarge (gif), secondsPerSlide?: 0.1-600 (gif; 5), loop?: bool (gif; true: forever)} → {path, bytes} or {files} (png, jpeg); gif adds frames, width, height, secondsPerSlide", has_doc, export),
         cmd!(
             query "file.info",
             "Info",
@@ -362,10 +362,14 @@ fn report_damage(s: &mut Session, damaged: &Damage) -> Result<()> {
     Ok(())
 }
 
-/// Encode the presentation in `format` (`lamina`, `pptx`, `potx`, `ppsx`, `outline`, `pdf`, `gif`).
+/// Shown after saving a presentation that has macros in a format that can't hold them.
+pub const MACROS_DROPPED: &str = "Saved without macros: that format can't hold them. Save as .pptm to keep them.";
+
+/// Encode the presentation in `format` (`lamina`, `pptx`, `potx`, `ppsx` and their macro-enabled
+/// `pptm`, `potm`, `ppsm`, `outline`, `pdf`, `gif`).
 pub fn save_bytes(doc: &Presentation, format: &str) -> Result<Vec<u8>> {
     match format {
-        f @ ("pptx" | "potx" | "ppsx") => lamina_pptx::export_as(doc, f).map_err(|e| EngineError::Other(e.to_string())),
+        f @ ("pptx" | "potx" | "ppsx" | "pptm" | "potm" | "ppsm") => lamina_pptx::export_as(doc, f).map_err(|e| EngineError::Other(e.to_string())),
         "outline" | "txt" => Ok(lamina_format::slides_to_outline(doc).into_bytes()),
         "rtf" => Ok(lamina_format::rtf::slides_to_rtf(doc).into_bytes()),
         "pdf" => lamina_pdf::export(doc, &Default::default()).map_err(|e| EngineError::Other(e.to_string())),
@@ -379,7 +383,7 @@ pub fn save_bytes(doc: &Presentation, format: &str) -> Result<Vec<u8>> {
 pub use lamina_pdf::{PAPERS, paper_size};
 
 /// PDF options from command params: `{layout: slides|notes|handouts, perPage, dpi, slides,
-/// includeHidden, textLayer, frame, paper: letter|a4|legal|a3, orientation: portrait|landscape}` for a presentation of `count` slides. `slides` is a list of
+/// includeHidden, textLayer, frame, raster, paper: letter|a4|legal|a3, orientation: portrait|landscape}` for a presentation of `count` slides. `slides` is a list of
 /// 0-based indices or a range as typed in PowerPoint's Print page (`"1-3, 5"`, 1-based).
 pub fn pdf_options(p: &Value, count: usize) -> Result<lamina_pdf::PdfOptions> {
     let mut o = lamina_pdf::PdfOptions { layout: lamina_pdf::PageLayout::Slides, ..Default::default() };
@@ -402,6 +406,7 @@ pub fn pdf_options(p: &Value, count: usize) -> Result<lamina_pdf::PdfOptions> {
     };
     o.include_hidden = bool_or(p, "includeHidden", false);
     o.text_layer = bool_or(p, "textLayer", true);
+    o.raster = bool_or(p, "raster", false);
     o.frame_slides = bool_or(p, "frame", true);
     let landscape = match str_param(p, "orientation").unwrap_or("portrait") {
         "portrait" => false,
@@ -455,11 +460,12 @@ pub fn pdf_bytes(doc: &Presentation, p: &Value) -> Result<Vec<u8>> {
 }
 
 /// The output extensions [`format_for_path`] maps to a writer of that format.
-pub const WRITABLE_EXTENSIONS: &[&str] = &["lamina", "pptx", "potx", "ppsx", "pdf", "png", "jpg", "jpeg", "gif", "txt", "md", "rtf"];
+pub const WRITABLE_EXTENSIONS: &[&str] =
+    &["lam", "lamina", "pptx", "potx", "ppsx", "pptm", "potm", "ppsm", "pdf", "png", "jpg", "jpeg", "gif", "txt", "md", "rtf"];
 
 /// The format a file named `path` is written in, or `None` when its extension names no format
 /// Lámina writes (`.odp`, `.svg`, no extension …): [`format_for_path`] would save
-/// those as native `.lamina` bytes under the wrong name.
+/// those as native bytes under the wrong name.
 pub fn writable_format_for_path(path: &str) -> Option<&'static str> {
     let ext = std::path::Path::new(path).extension()?.to_str()?.to_ascii_lowercase();
     WRITABLE_EXTENSIONS.contains(&ext.as_str()).then(|| format_for_path(path))
@@ -478,6 +484,12 @@ pub fn format_for_path(path: &str) -> &'static str {
         "potx"
     } else if l.ends_with(".ppsx") {
         "ppsx"
+    } else if l.ends_with(".pptm") {
+        "pptm"
+    } else if l.ends_with(".potm") {
+        "potm"
+    } else if l.ends_with(".ppsm") {
+        "ppsm"
     } else if l.ends_with(".png") {
         "png"
     } else if l.ends_with(".jpg") || l.ends_with(".jpeg") {
@@ -527,6 +539,9 @@ fn save(s: &mut Session, p: &Value) -> Result<Value> {
     let bytes = save_bytes(&s.doc()?.doc, format)?;
     write_file(&path, &bytes)?;
     mark_saved(s, Some(path.clone()))?;
+    if matches!(format, "pptx" | "potx" | "ppsx") && !s.doc()?.doc.vba.is_empty() {
+        s.ui_requests.push(crate::UiRequest::Message { text: MACROS_DROPPED.into() });
+    }
     Ok(json!({"path": path, "bytes": bytes.len()}))
 }
 
@@ -680,7 +695,7 @@ pub fn export_presentation(doc: &Presentation, current: usize, p: &Value) -> Res
                 "secondsPerSlide": f64::from(out.delay_cs) / 100.0,
             }))
         }
-        "pptx" | "potx" | "ppsx" | "lamina" | "outline" | "txt" | "rtf" => {
+        "pptx" | "potx" | "ppsx" | "pptm" | "potm" | "ppsm" | "lamina" | "outline" | "txt" | "rtf" => {
             let bytes = save_bytes(doc, &format)?;
             write_file(&path, &bytes)?;
             Ok(json!({"path": path, "bytes": bytes.len()}))
@@ -705,6 +720,7 @@ fn info(s: &mut Session, _p: &Value) -> Result<Value> {
         "slides": doc.slides.len(),
         "hiddenSlides": doc.slides.iter().filter(|sl| sl.hidden).count(),
         "sections": doc.sections.len(),
+        "macros": !doc.vba.is_empty(),
         "bytes": bytes,
         "properties": serde_json::to_value(&doc.props).unwrap_or_default(),
     }))

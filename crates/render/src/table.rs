@@ -1,5 +1,6 @@
 //! Tables: cell fills from the table style (or overrides), borders, and cell text.
 
+use crate::canvas::Canvas as RenderContext;
 use kurbo::{Affine, BezPath, Rect, Shape as _};
 use lamina_color::{ColorTransform, Rgba, SchemeSlot};
 use lamina_model::resolve::Ctx;
@@ -8,7 +9,7 @@ use lamina_model::table::{Cell, Table, TableBorder, TablePart, TablePartStyle, T
 use lamina_model::text::{Anchor, TextBody, TextDir};
 use lamina_model::{Presentation, Shape};
 use lamina_text::Fields;
-use vello_cpu::{RenderContext, peniko};
+use vello_cpu::peniko;
 
 use crate::color;
 

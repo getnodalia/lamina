@@ -51,7 +51,8 @@ pub fn sniff(bytes: &[u8]) -> bool {
     if !bytes.starts_with(b"PK") {
         return false;
     }
-    zip::ZipArchive::new(std::io::Cursor::new(bytes)).map(|z| z.index_for_name("[Content_Types].xml").is_some()).unwrap_or(false)
+    let limits = nodalia_zip::Limits { max_entries: opc::MAX_ENTRIES as u64, max_total_bytes: 0 };
+    nodalia_zip::Archive::open(bytes, limits).is_ok_and(|z| !z.has_duplicate_names() && z.declared_size("[Content_Types].xml").is_some())
 }
 
 /// Is this a password-protected presentation (an encrypted package inside a compound file)?
@@ -59,7 +60,7 @@ pub fn is_encrypted(bytes: &[u8]) -> bool {
     cfb::is_encrypted(bytes)
 }
 
-/// Read a `.pptx` / `.potx` / `.ppsx` package.
+/// Read a `.pptx` / `.potx` / `.ppsx` package, or a macro-enabled one (`.pptm` / `.potm` / `.ppsm`).
 pub fn import(bytes: &[u8]) -> Result<Presentation, PptxError> {
     read::import(bytes)
 }
@@ -95,11 +96,14 @@ pub fn export(p: &Presentation) -> Result<Vec<u8>, PptxError> {
 }
 
 /// Write a package for `ext`: `potx` (template) and `ppsx` (slide show) differ from `pptx` only in
-/// the main part's content type.
+/// the main part's content type. `pptm`, `potm` and `ppsm` also carry the VBA project.
 pub fn export_as(p: &Presentation, ext: &str) -> Result<Vec<u8>, PptxError> {
     let ct = match ext {
         "potx" => write::CT_TEMPLATE,
         "ppsx" => write::CT_SHOW,
+        "pptm" => write::CT_PRES_MACRO,
+        "potm" => write::CT_TEMPLATE_MACRO,
+        "ppsm" => write::CT_SHOW_MACRO,
         _ => write::CT_PRES,
     };
     write::export(p, ct)

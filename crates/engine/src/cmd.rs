@@ -620,7 +620,7 @@ fn param_optional(alt: &str) -> Option<bool> {
 
 /// Base64 (standard alphabet) for binary payloads in JSON params and results.
 pub fn base64_encode(data: &[u8]) -> String {
-    nodalia_mime::base64::STANDARD.encode(data)
+    nodalia_base64::encode(data)
 }
 
 pub fn base64_decode(s: &str) -> Option<Vec<u8>> {
@@ -641,7 +641,7 @@ pub fn base64_decode(s: &str) -> Option<Vec<u8>> {
     if symbols_mod_four == 1 {
         return None;
     }
-    nodalia_mime::base64_compat::decode(s).ok()
+    nodalia_base64::decode_compat(s)
 }
 
 #[cfg(test)]

@@ -23,6 +23,12 @@ use crate::xml::{A, W};
 pub(crate) const CT_PRES: &str = "application/vnd.openxmlformats-officedocument.presentationml.presentation.main+xml";
 pub(crate) const CT_TEMPLATE: &str = "application/vnd.openxmlformats-officedocument.presentationml.template.main+xml";
 pub(crate) const CT_SHOW: &str = "application/vnd.openxmlformats-officedocument.presentationml.slideshow.main+xml";
+pub(crate) const CT_PRES_MACRO: &str = "application/vnd.ms-powerpoint.presentation.macroEnabled.main+xml";
+pub(crate) const CT_TEMPLATE_MACRO: &str = "application/vnd.ms-powerpoint.template.macroEnabled.main+xml";
+pub(crate) const CT_SHOW_MACRO: &str = "application/vnd.ms-powerpoint.slideshow.macroEnabled.main+xml";
+pub(crate) const RT_VBA: &str = "http://schemas.microsoft.com/office/2006/relationships/vbaProject";
+/// Prefix of the three signature relationship types (legacy, agile, V3).
+pub(crate) const RT_VBA_SIGNATURE: &str = "http://schemas.microsoft.com/office/";
 const CT_SLIDE: &str = "application/vnd.openxmlformats-officedocument.presentationml.slide+xml";
 const CT_LAYOUT: &str = "application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml";
 const CT_MASTER: &str = "application/vnd.openxmlformats-officedocument.presentationml.slideMaster+xml";
@@ -537,6 +543,33 @@ fn sanitized(p: &Presentation) -> std::borrow::Cow<'_, Presentation> {
     std::borrow::Cow::Owned(q)
 }
 
+/// A macro part name we read and write: `ppt/vba….bin`, so it can't collide with a written part.
+pub(crate) fn vba_name(name: &str) -> bool {
+    let n = name.to_ascii_lowercase();
+    n.strip_prefix("ppt/vba").and_then(|r| r.strip_suffix(".bin")).is_some_and(|r| r.bytes().all(|c| c.is_ascii_alphanumeric()))
+}
+
+/// The VBA project and its signatures, for a macro-enabled main part only: PowerPoint refuses
+/// macros inside a `.pptx`.
+fn write_vba(x: &mut Exp, pres: &mut Out, main_ct: &str) {
+    if ![CT_PRES_MACRO, CT_TEMPLATE_MACRO, CT_SHOW_MACRO].contains(&main_ct) {
+        return;
+    }
+    let p = x.p;
+    let parts: Vec<_> = p.vba.iter().filter(|v| vba_name(&v.name) && !v.content_type.is_empty()).take(lamina_model::MAX_VBA_PARTS).collect();
+    for v in &parts {
+        x.pkg.xml_part(&v.name, &v.content_type, v.data.as_ref().clone());
+    }
+    for v in parts.iter().filter(|v| v.owner == "ppt/presentation.xml") {
+        pres.rels.add_new(&v.rel_type, &opc::relative("ppt/presentation.xml", &v.name), false);
+        let mut own = RelsOut::default();
+        for s in parts.iter().filter(|s| s.owner == v.name) {
+            own.add_new(&s.rel_type, &opc::relative(&v.name, &s.name), false);
+        }
+        x.pkg.rels(&v.name, &own);
+    }
+}
+
 pub fn export(p: &Presentation, main_ct: &str) -> Result<Vec<u8>, PptxError> {
     let p = sanitized(p);
     let p: &Presentation = &p;
@@ -749,6 +782,7 @@ pub fn export(p: &Presentation, main_ct: &str) -> Result<Vec<u8>, PptxError> {
     for k in kept.iter().filter(|k| !k.rel_type.is_empty() && !k.from_root) {
         pres.rels.add_new(&k.rel_type, &opc::relative("ppt/presentation.xml", &k.name), false);
     }
+    write_vba(&mut x, &mut pres, main_ct);
     x.pkg.rels("ppt/presentation.xml", &pres.rels);
     for k in &kept {
         if k.content_type.is_empty() {

@@ -6,12 +6,13 @@ use std::path::Path;
 
 use lamina_engine::Session;
 use lamina_engine::cmd::base64_encode;
-use lamina_engine::cmd::file::{format_for_path, save_bytes};
+use lamina_engine::cmd::file::{format_for_path, save_bytes, writable_format_for_path};
 use serde_json::json;
 
 /// What a double-click in the file manager is meant to open, with the MIME type the desktop
 /// entry declares for it.
 const ASSOCIATED: &[(&str, &str)] = &[
+    ("lam", "application/x-lamina"),
     ("lamina", "application/x-lamina"),
     ("pptx", "application/vnd.openxmlformats-officedocument.presentationml.presentation"),
     ("potx", "application/vnd.openxmlformats-officedocument.presentationml.template"),
@@ -30,8 +31,8 @@ fn every_installer_names_every_associated_extension() {
     let wix = packaging("windows/lamina.wxs");
     for (ext, _) in ASSOCIATED {
         // The Linux package defines only Lámina's own type; Office's come with shared-mime-info.
-        if *ext == "lamina" {
-            assert!(mime.contains("pattern=\"*.lamina\""), "mime.xml: .lamina");
+        if matches!(*ext, "lam" | "lamina") {
+            assert!(mime.contains(&format!("pattern=\"*.{ext}\"")), "mime.xml: .{ext}");
         }
         assert!(plist.contains(&format!("<string>{ext}</string>")), "Info.plist.in: .{ext}");
         assert!(wix.contains(&format!("Name=\".{ext}\"")), "lamina.wxs: .{ext}");
@@ -58,8 +59,11 @@ fn every_associated_format_opens_again_with_its_slides() {
 
     for (ext, _) in ASSOCIATED {
         let name = format!("deck.{ext}");
-        assert_eq!(format_for_path(&name), *ext, "{name} is written as itself");
-        let bytes = save_bytes(&s.doc().unwrap().doc, ext).unwrap_or_else(|e| panic!(".{ext}: {e}"));
+        // Both native extensions are written by the one native format.
+        let format = if *ext == "lam" { "lamina" } else { ext };
+        assert_eq!(format_for_path(&name), format, "{name} is written as itself");
+        assert_eq!(writable_format_for_path(&name), Some(format), "{name} can be saved to");
+        let bytes = save_bytes(&s.doc().unwrap().doc, format).unwrap_or_else(|e| panic!(".{ext}: {e}"));
         let mut reopened = Session::new();
         reopened.execute("file.openBytes", &json!({"name": name, "data": base64_encode(&bytes)})).unwrap_or_else(|e| panic!(".{ext}: {e}"));
         assert_eq!(reopened.doc().unwrap().doc.slides.len(), slides, ".{ext}");

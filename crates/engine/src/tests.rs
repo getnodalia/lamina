@@ -6990,6 +6990,33 @@ fn chart_of(s: &Session, id: u64) -> lamina_model::Chart {
     }
 }
 
+/// Chart Design › Add Chart Element: axis titles and minor gridlines, refused on charts without axes.
+#[test]
+fn chart_options_sets_axis_titles_and_minor_gridlines() {
+    let mut s = Session::new();
+    s.execute("file.new", &json!({})).unwrap();
+    let id = s.execute("insert.chart", &json!({})).unwrap()["id"].clone();
+    let chart = |s: &Session| {
+        let st = s.active().unwrap();
+        st.selected_shapes()
+            .into_iter()
+            .find_map(|x| if let lamina_model::ShapeKind::Chart(c) = &x.kind { Some((**c).clone()) } else { None })
+            .unwrap()
+    };
+    s.execute("chart.options", &json!({"id": id, "axisTitles": {"category": "Quarter", "value": "EUR"}, "minorGridlines": true})).unwrap();
+    let c = chart(&s);
+    assert_eq!(c.axis_titles, (Some("Quarter".into()), Some("EUR".into())));
+    assert!(c.minor_gridlines);
+    s.execute("chart.options", &json!({"id": id, "axisTitles": {"value": null}})).unwrap();
+    assert_eq!(chart(&s).axis_titles, (Some("Quarter".into()), None));
+    assert!(s.execute("chart.options", &json!({"id": id, "axisTitles": "x"})).is_err());
+    assert!(s.execute("chart.options", &json!({"id": id, "axisTitles": {"value": 3}})).is_err());
+
+    s.execute("chart.type", &json!({"id": id, "type": "pie"})).unwrap();
+    assert!(s.execute("chart.options", &json!({"id": id, "minorGridlines": true})).is_err());
+    assert!(s.execute("chart.options", &json!({"id": id, "axisTitles": {"value": "EUR"}})).is_err());
+}
+
 /// A chart's text (title, axes, legend, labels) can be coloured: `chart.options {textColor}` sets
 /// it, `null` goes back to the default, and a colour that isn't one is refused.
 #[test]
@@ -7658,4 +7685,37 @@ fn insert_equation_makes_a_math_run_that_survives_pptx() {
     assert!(s.execute("insert.equation", &json!({})).is_err());
     assert!(s.execute("insert.equation", &json!({"linear": "x".repeat(3000)})).is_err());
     s.execute("insert.equation", &json!({"linear": "((((^^__//", "size": f64::MAX, "rect": [0, 0, 0, 0]})).unwrap();
+}
+
+#[test]
+fn macro_decks_keep_their_project_and_say_when_a_format_drops_it() {
+    let vba = vec![lamina_model::VbaPart {
+        name: "ppt/vbaProject.bin".into(),
+        content_type: "application/vnd.ms-office.vbaProject".into(),
+        rel_type: "http://schemas.microsoft.com/office/2006/relationships/vbaProject".into(),
+        owner: "ppt/presentation.xml".into(),
+        data: std::sync::Arc::new(b"synthetic project".to_vec()),
+    }];
+    let deck = lamina_model::Presentation { vba, ..Default::default() };
+    let dir = std::env::temp_dir().join(format!("lamina-macros-{}", std::process::id()));
+    std::fs::create_dir_all(&dir).unwrap();
+    let path = |name: &str| dir.join(name).to_string_lossy().into_owned();
+    std::fs::write(path("in.pptm"), crate::cmd::file::save_bytes(&deck, "pptm").unwrap()).unwrap();
+
+    let mut s = Session::new();
+    s.execute("file.open", &json!({"path": path("in.pptm")})).unwrap();
+    assert_eq!(s.doc().unwrap().doc.vba, deck.vba);
+
+    for name in ["out.lamina", "out.pptm"] {
+        s.execute("file.saveAs", &json!({"path": path(name)})).unwrap();
+        assert!(s.ui_requests.iter().all(|r| !matches!(r, crate::UiRequest::Message { .. })), "{name}");
+        let back = crate::cmd::file::read_presentation_file(&path(name)).unwrap();
+        assert_eq!(back.doc.vba, deck.vba, "{name}");
+    }
+
+    s.ui_requests.clear();
+    s.execute("file.saveAs", &json!({"path": path("out.pptx")})).unwrap();
+    assert!(s.ui_requests.iter().any(|r| matches!(r, crate::UiRequest::Message { text } if text == crate::cmd::file::MACROS_DROPPED)));
+    assert!(crate::cmd::file::read_presentation_file(&path("out.pptx")).unwrap().doc.vba.is_empty());
+    let _ = std::fs::remove_dir_all(&dir);
 }

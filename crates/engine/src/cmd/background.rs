@@ -147,15 +147,13 @@ fn remove_background(s: &mut Session, p: &Value) -> Result<Value> {
             if u64::from(iw) * u64::from(ih) > MAX_PIXELS {
                 return Err(bad("picture.removeBackground", format!("{iw}×{ih} pixels is too large; compress the picture first")));
             }
-            let Ok(dynimg) = image::load_from_memory(&item.data) else { continue };
-            let mut img = dynimg.to_rgba8();
+            let Some(decoded) = super::compress::editing_image(&item.data, MAX_PIXELS) else { continue };
+            let mut img = decoded.into_rgba8();
             if matte(&mut img, tolerance) == 0 {
                 continue;
             }
-            let mut png = vec![];
-            if image::DynamicImage::ImageRgba8(img).write_to(&mut std::io::Cursor::new(&mut png), image::ImageFormat::Png).is_err() {
-                continue;
-            }
+            use nodalia_raster::encode::{Color, rgba8};
+            let Ok(png) = rgba8(img.width(), img.height(), img.as_raw(), Color::Untagged) else { continue };
             let stem = item.name.rsplit_once('.').map_or(item.name.as_str(), |(a, _)| a);
             done.push((*id, format!("{stem}-no-background.png"), png));
         }
@@ -241,6 +239,9 @@ mod tests {
         assert_eq!(item.name, "disc-no-background.png");
         let img = image::load_from_memory(&item.data).unwrap().to_rgba8();
         assert_eq!(img.get_pixel(0, 0).0[3], 0);
+        let mut expected = disc();
+        matte(&mut expected, 20.0);
+        assert_eq!(img, expected, "keep every channel, including RGB under transparent pixels");
         s.execute("edit.undo", &json!({})).unwrap();
         assert_eq!(media_of(&s), before);
         // Not a picture: refused.
