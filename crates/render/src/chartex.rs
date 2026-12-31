@@ -2,12 +2,12 @@
 //! boxes of a box and whisker chart (waterfall bars are drawn by [`crate::chart`], histograms as
 //! the column chart of their bins).
 
+use crate::canvas::Canvas as RenderContext;
 use kurbo::{Affine, BezPath, Point, Rect, Shape as _};
 use lamina_color::Rgba;
 use lamina_model::chart::{BoxStats, Chart, ChartType, TreeNode};
 use lamina_model::resolve::Ctx;
 use lamina_model::text::{Align, Anchor};
-use vello_cpu::RenderContext;
 
 use crate::chart::{label, series_color};
 use crate::color;

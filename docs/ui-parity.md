@@ -107,7 +107,7 @@ menu colours taken from the theme tokens (menu `chrome`, page `card`).
 | Drag and drop of files and between thumbnails | yes | yes; several selected slides move together as one run, in one undo step, in the thumbnail pane and the Slide Sorter |
 | Slide Sorter sections: a bar per section, add, rename in place, collapse, drag the whole section (its slides move with it) | yes | yes |
 | Image paste from the clipboard | yes | macOS pastes a picture when the paste carries no text (TIFF), and rich text copies and pastes as HTML (bold, italic, underline). Windows image paste stays open (#1414) |
-| Font menu: every installed family with its faces | yes | families yes; only Regular/Bold/Italic faces (#69) |
+| Font menu: every installed family with its faces | yes | yes; other weights are listed as their own families ("Segoe UI Light"), as on Windows |
 
 ## Keyboard shortcuts
 

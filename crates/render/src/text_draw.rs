@@ -64,7 +64,7 @@ pub(crate) fn glyph(face: &lamina_fonts::FontFace, gid: u32) -> Arc<BezPath> {
 }
 
 /// Draw a text body into shape space `m` within the text rect `opts.rect`.
-pub fn draw_text(ctx: &mut RenderContext, rctx: &Ctx, s: &Shape, body: &TextBody, m: Affine, opts: &Opts) {
+pub(crate) fn draw_text(ctx: &mut RenderContext, rctx: &Ctx, s: &Shape, body: &TextBody, m: Affine, opts: &Opts) {
     let l = lamina_text::layout(rctx, s, body, opts);
     draw_layout(ctx, &l, opts.rect, m);
 }
@@ -105,12 +105,12 @@ pub fn text_warp(rctx: &Ctx, s: &Shape, tr: Rect) -> Option<lamina_geom::warp::W
 }
 
 /// Draw an already laid-out text block.
-pub fn draw_layout(ctx: &mut RenderContext, l: &lamina_text::TextLayout, tr: Rect, m: Affine) {
+pub(crate) fn draw_layout(ctx: &mut RenderContext, l: &lamina_text::TextLayout, tr: Rect, m: Affine) {
     draw_layout_with(ctx, l, tr, m, &[]);
 }
 
 /// Draw a laid-out text block with per-paragraph animation states.
-pub fn draw_layout_with(ctx: &mut RenderContext, l: &lamina_text::TextLayout, tr: Rect, m: Affine, paras: &[(usize, ParaState)]) {
+pub(crate) fn draw_layout_with(ctx: &mut RenderContext, l: &lamina_text::TextLayout, tr: Rect, m: Affine, paras: &[(usize, ParaState)]) {
     let para = |i: usize| paras.iter().find(|(p, _)| *p == i).map(|(_, s)| *s).unwrap_or_default();
     let m = text_transform(m, tr, l.rotation);
     let lines_of = LineIndex::new(l);

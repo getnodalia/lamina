@@ -1,7 +1,7 @@
 //! PDF export.
 //!
-//! Each slide is drawn by the Lámina renderer at print resolution (so the PDF looks exactly like
-//! the slide, effects included) and overlaid with an invisible layer of real text from the text
+//! Each slide is drawn by the Lámina renderer as PDF paths, gradients and pictures, or, when it
+//! has effects only pixels can show (blurs, masks), as a picture at print resolution, and overlaid with an invisible layer of real text from the text
 //! layout engine with embedded font subsets, so the text can be searched, selected and copied.
 //! Hyperlinks and shape actions become link annotations, slide titles become bookmarks.
 //!
@@ -12,6 +12,8 @@
 #![forbid(unsafe_code)]
 
 use std::collections::HashMap;
+
+mod vector;
 
 use nodalia_pdf::write::{self, Metadata, Writer, backend as krilla};
 
@@ -66,8 +68,10 @@ pub enum PageLayout {
 #[serde(default, rename_all = "camelCase")]
 pub struct PdfOptions {
     pub layout: PageLayout,
-    /// Raster resolution of slide artwork (dots per inch), lowered for a slide whose raster would pass 64M pixels.
+    /// Resolution of pictures and rasterised slides (dots per inch), lowered for a slide whose raster would pass 64M pixels.
     pub dpi: f64,
+    /// Export each slide as a picture, even one that paths could draw.
+    pub raster: bool,
     /// Slide indices to export (0-based); `None` = all.
     pub slides: Option<Vec<usize>>,
     pub include_hidden: bool,
@@ -86,6 +90,7 @@ impl Default for PdfOptions {
         PdfOptions {
             layout: PageLayout::Slides,
             dpi: 200.0,
+            raster: false,
             slides: None,
             include_hidden: false,
             text_layer: true,
@@ -523,30 +528,14 @@ impl Exporter<'_> {
         let scale = raster_scale(b.width(), (sw, sh), self.opts.dpi);
         // One clock reading for the raster and the text layer, so a date field cannot differ between them.
         let ropts = RenderOpts { scale, threads: 4, now: lamina_text::datetime::DateTime::now_local(), ..Default::default() };
-        // Two rasters per slide: the backdrop (background, master and layout graphics) is the same
-        // on every slide that shares its layout, so the writer stores it once, and the slide's own
-        // shapes draw over it (#845).
-        let mut back = lamina_render::render_slide_part(pres, i, lamina_render::SlidePart::Backdrop, &ropts);
-        opaque(&mut back.pixels);
-        let front = lamina_render::render_slide_part(pres, i, lamina_render::SlidePart::Content, &ropts);
-        let (w, h) = (back.width, back.height);
-        if w > 0
-            && h > 0
-            && let Some(size) = Size::from_wh(b.width() as f32, b.height() as f32)
-        {
-            s.push_transform(&Transform::from_translate(b.x0 as f32, b.y0 as f32));
-            // Taken, not copied: a print-resolution slide is ~16 MB.
-            let mut rgba = front.pixels;
-            let content = rgba.as_chunks::<4>().0.iter().any(|px| px[3] != 0);
-            if content {
-                fill_clear(&mut rgba, &back.pixels);
-                straight(&mut rgba);
-            }
-            s.draw_image(self.backdrops.image(back), size);
-            if content {
-                s.draw_image(Image::from_rgba8(rgba, w, h), size);
-            }
-            s.pop();
+        let vectors = [lamina_render::SlidePart::Backdrop, lamina_render::SlidePart::Content].map(|part| {
+            let ops = (!self.opts.raster).then(|| lamina_render::record_slide_part(pres, i, part, &ropts)).flatten();
+            ops.filter(|ops| vector::drawable(ops))
+        });
+        if let [Some(back), Some(front)] = vectors {
+            self.vector_slide(s, b, lamina_render::output_size(pres, &ropts), &[back, front]);
+        } else {
+            self.raster_slide(s, i, b, &ropts);
         }
         if self.opts.frame_slides && self.opts.layout != PageLayout::Slides {
             let p = kurbo::Shape::to_path(&b, 0.1);
@@ -571,7 +560,51 @@ impl Exporter<'_> {
         Ok(())
     }
 
-    /// Invisible glyphs exactly over the rasterised text.
+    /// The slide as PDF paths, gradients and pictures, from operations in `size` pixels.
+    fn vector_slide(&self, s: &mut Surface, b: Rect, size: (u16, u16), parts: &[Vec<lamina_render::VectorOp>]) {
+        let (w, h) = (f64::from(size.0.max(1)), f64::from(size.1.max(1)));
+        let Some(clip) = to_path(&kurbo::Shape::to_path(&b, 0.1)) else { return };
+        // As on screen, nothing shows outside the slide.
+        s.push_clip_path(&clip, &krilla::paint::FillRule::NonZero);
+        s.push_transform(&tf(Affine::translate((b.x0, b.y0)) * Affine::scale_non_uniform(b.width() / w, b.height() / h)));
+        for ops in parts {
+            vector::draw(s, ops);
+        }
+        s.pop();
+        s.pop();
+    }
+
+    /// The slide as pictures, for what paths cannot show (blurred effects).
+    fn raster_slide(&mut self, s: &mut Surface, i: usize, b: Rect, ropts: &RenderOpts) {
+        let pres = self.pres;
+        // Two rasters per slide: the backdrop (background, master and layout graphics) is the same
+        // on every slide that shares its layout, so the writer stores it once, and the slide's own
+        // shapes draw over it (#845).
+        let mut back = lamina_render::render_slide_part(pres, i, lamina_render::SlidePart::Backdrop, ropts);
+        opaque(&mut back.pixels);
+        let front = lamina_render::render_slide_part(pres, i, lamina_render::SlidePart::Content, ropts);
+        let (w, h) = (back.width, back.height);
+        if w > 0
+            && h > 0
+            && let Some(size) = Size::from_wh(b.width() as f32, b.height() as f32)
+        {
+            s.push_transform(&Transform::from_translate(b.x0 as f32, b.y0 as f32));
+            // Taken, not copied: a print-resolution slide is ~16 MB.
+            let mut rgba = front.pixels;
+            let content = rgba.as_chunks::<4>().0.iter().any(|px| px[3] != 0);
+            if content {
+                fill_clear(&mut rgba, &back.pixels);
+                straight(&mut rgba);
+            }
+            s.draw_image(self.backdrops.image(back), size);
+            if content {
+                s.draw_image(Image::from_rgba8(rgba, w, h), size);
+            }
+            s.pop();
+        }
+    }
+
+    /// Invisible glyphs exactly over the drawn text.
     fn text_layer(&mut self, s: &mut Surface, pt: &PlacedText, view: Affine, visible: bool) -> Result<()> {
         // Each paragraph's characters, gathered once: a long paragraph wraps into many runs.
         let mut para_chars: HashMap<usize, Vec<char>> = HashMap::new();

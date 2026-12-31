@@ -2,6 +2,7 @@
 
 use std::collections::HashMap;
 
+use crate::canvas::Canvas as RenderContext;
 use kurbo::{Affine, BezPath, Point, Rect, Shape as _};
 use lamina_color::{ColorTransform, Rgba, SchemeSlot};
 use lamina_model::Shape;
@@ -9,7 +10,6 @@ use lamina_model::chart::{Chart, ChartType, TrendlineType, axis_scale};
 use lamina_model::resolve::Ctx;
 use lamina_model::style::{ColorRef, Fill};
 use lamina_model::text::{Align, Anchor, Bullet, TextBody};
-use vello_cpu::RenderContext;
 
 use crate::color;
 

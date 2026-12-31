@@ -6,6 +6,12 @@ pull request that adds this file.
 
 ## Current state
 
+2026-12-31 · `nodalia-raster` · Lámina reduces large non-interlaced PNG pictures as Foundation reads their rows. Compression, artistic effects and background removal now use the native BMP reader where supported. Tests cover a damaged PNG trailer, colour under transparent pixels and the editing pixel budget. Adam7 files keep the full decoder. The low-height and extreme-width paths retain the previous filter.
+
+2026-12-31 · `nodalia-raster` · Foundation reads RLE4, RLE8, RGB555 and RGB565 directly into slide surfaces at native size. Unadjusted opaque pictures skip premultiplication. Tests cover alpha inversion and invalid runs.
+
+2026-12-30 · `nodalia-raster` · Uncompressed Windows BMPs can fill a slide surface directly. Tests cover bounded decoding, missing data and alpha inversion before premultiplication.
+
 2026-12-30 · `nodalia-raster` · Foundation reduces slide pictures and animated GIF frames with one intermediate float row. The filter keeps straight samples until slide adjustments finish. Tests compare uneven reductions and alpha inversion with the reference filter.
 
 Pure-Rust presentation app (egui), MIT OR Apache-2.0. Cargo git dependencies come from

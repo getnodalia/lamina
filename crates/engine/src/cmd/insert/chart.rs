@@ -168,6 +168,22 @@ fn apply_subtotals_and_bars(c: &mut lamina_model::chart::Chart, p: &Value, subto
     }
 }
 
+/// `axisTitles: {category?, value?}`, each a text or null to remove it; `None` leaves it alone.
+type AxisTitleParams = (Option<Option<String>>, Option<Option<String>>);
+
+fn axis_title_params(p: &Value) -> Result<AxisTitleParams> {
+    let Some(v) = p.get("axisTitles") else { return Ok((None, None)) };
+    let wrong = || bad("chart.options", "`axisTitles` is {category?: text|null, value?: text|null}");
+    let map = v.as_object().ok_or_else(wrong)?;
+    let one = |key: &str| match map.get(key) {
+        None => Ok(None),
+        Some(Value::Null) => Ok(Some(None)),
+        Some(Value::String(t)) => Ok(Some(Some(t.clone()))),
+        Some(_) => Err(wrong()),
+    };
+    Ok((one("category")?, one("value")?))
+}
+
 pub(super) fn chart_options(s: &mut Session, p: &Value) -> Result<Value> {
     // Histogram bins: a count or a width (setting one clears the other; null for automatic).
     let bin_count = p.get("binCount").map(|v| v.as_u64().map(|n| n.clamp(1, lamina_model::chart::MAX_BINS as u64) as u32));
@@ -187,7 +203,22 @@ pub(super) fn chart_options(s: &mut Session, p: &Value) -> Result<Value> {
             Some(Some(color_value(v).ok_or_else(|| bad("chart.options", "`textColor` is a colour: #RRGGBB, accent1…accent6, tx1…, or null"))?))
         }
     };
+    let minor_gridlines = bool_param(p, "minorGridlines");
+    let axis_titles = axis_title_params(p)?;
     with_chart(s, p, "chart.options", |c| {
+        let wants_axes = axis_titles != (None, None) || minor_gridlines == Some(true);
+        if wants_axes && !c.kind.has_axes() {
+            return Err(bad("chart.options", "this chart type has no axes"));
+        }
+        if let Some(v) = minor_gridlines {
+            c.minor_gridlines = v;
+        }
+        if let Some(t) = &axis_titles.0 {
+            c.axis_titles.0.clone_from(t);
+        }
+        if let Some(t) = &axis_titles.1 {
+            c.axis_titles.1.clone_from(t);
+        }
         if let Some(t) = &text_color {
             c.text_color = t.clone();
             c.legend_entries.iter_mut().for_each(|e| e.color = None);

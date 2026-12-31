@@ -51,10 +51,38 @@ fn decode(data: &[u8], format: image::ImageFormat) -> Option<image::DynamicImage
 /// applies even to an artistic effect that scales the picture down later.
 pub(super) fn editing_image(data: &[u8], max_pixels: u64) -> Option<image::DynamicImage> {
     let format = image::guess_format(data).ok()?;
-    if format == image::ImageFormat::Png { decode_with_limit(data, format, max_pixels) } else { image::load_from_memory(data).ok() }
+    if matches!(format, image::ImageFormat::Png | image::ImageFormat::Bmp) {
+        decode_with_limit(data, format, max_pixels)
+    } else {
+        image::load_from_memory(data).ok()
+    }
 }
 
 fn decode_with_limit(data: &[u8], format: image::ImageFormat, max_pixels: u64) -> Option<image::DynamicImage> {
+    if format == image::ImageFormat::Bmp {
+        use nodalia_raster::{
+            decode::{Decoder, Error},
+            encode::Layout,
+        };
+        match Decoder::bmp(data) {
+            Ok(reader) => {
+                let (w, h) = reader.dimensions();
+                if u64::from(w) * u64::from(h) > max_pixels {
+                    return None;
+                }
+                // Adopt the decoded samples directly. Do not lose colour under transparent
+                // pixels, or allocate an alpha plane for an opaque image.
+                let pixels = reader.samples8(MAX_DECODE_BYTES).ok()?;
+                return match reader.layout() {
+                    Layout::Rgb => image::RgbImage::from_raw(w, h, pixels).map(image::DynamicImage::ImageRgb8),
+                    Layout::Rgba => image::RgbaImage::from_raw(w, h, pixels).map(image::DynamicImage::ImageRgba8),
+                    _ => None,
+                };
+            }
+            Err(Error::Unsupported) => {}
+            Err(_) => return None,
+        }
+    }
     if format == image::ImageFormat::Png {
         use nodalia_raster::png::decode::{Decoder, Error};
         match Decoder::new(data, max_pixels, MAX_DECODE_BYTES) {
@@ -294,6 +322,23 @@ fn compress(s: &mut Session, p: &Value) -> Result<Value> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn bmp_edits_preserve_native_channels_and_enforce_pixel_limits() {
+        use nodalia_raster::{bmp, encode::Layout};
+        let mut b = bmp::indexed(3, 1, &[1, 0, 1], &[[10, 20, 30], [40, 50, 60]]).expect("fixture");
+        b[28] = 4;
+        b[30] = 2;
+        b[62..].copy_from_slice(&[3, 0x10, 0, 1]);
+        let img = editing_image(&b, 3).expect("native indexed BMP");
+        assert_eq!(img.as_bytes(), &[40, 50, 60, 10, 20, 30, 40, 50, 60]);
+        assert!(editing_image(&b, 2).is_none());
+        assert!(editing_image(&b[..b.len() - 1], 3).is_none());
+        let pixels = [13, 5, 177, 0, 211, 1, 60, 127];
+        let rgba = bmp::samples8(2, 1, Layout::Rgba, &pixels).expect("masked BMP");
+        assert_eq!(decode(&rgba, image::ImageFormat::Bmp).expect("RGBA").as_bytes(), pixels);
+        assert!(editing_image(&rgba, 1).is_none());
+    }
 
     fn png(w: u32, h: u32) -> Vec<u8> {
         let img = image::RgbImage::from_fn(w, h, |x, y| image::Rgb([(x * 7 % 256) as u8, (y * 5 % 256) as u8, ((x ^ y) % 256) as u8]));

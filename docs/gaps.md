@@ -1,6 +1,6 @@
 # Where Lámina falls short of PowerPoint
 
-> **Last reviewed:** 2026-10-30 · **Last updated:** 2026-12-29 · **Change:** minor (picture and poster encoding, scores unchanged).
+> **Last reviewed:** 2026-10-30 · **Last updated:** 2026-12-30 · **Change:** minor (vector PDF export; previous: picture and poster encoding, scores unchanged).
 > Foundation handles gzip members with one shared limit. Each picture lookup now reuses the decoded bytes.
 > Previous update (presentation XML reader).
 > The Foundation reader accepts UTF-8 and UTF-16 parts and bounds XML depth, attributes, element count and source size.
@@ -17,7 +17,7 @@ tests (calibration in [target-app-parity.md](target-app-parity.md#calibration-ho
 When a gap closes, delete its entry, update the parity doc it points to, and add a line to the
 revision history.
 
-## Ranked: the top 13
+## Ranked: the top 12
 
 | # | Gap | Category | Beta | Hours | Doc |
 |---|---|---|:-:|---|---|
@@ -25,15 +25,14 @@ revision history.
 | 2 | Crashes on common paths (#40, #59) | Stability | B | 6–12 | this file |
 | 3 | No localization: English only | Localization | B (infra + 5 languages) | 55–90 | [localization-parity.md](localization-parity.md) |
 | 4 | Printing has no OS print dialog or preview; no outline print | Feature | | 3–5 | [file-format-parity.md](file-format-parity.md) |
-| 5 | Fonts: only Regular, Bold and Italic faces (#69) | Feature | B | 3–5 | [ui-parity.md](ui-parity.md) |
-| 6 | Image paste fails on Windows (#1414); Linux not re-checked | Feature | B | 2–4 | [ui-parity.md](ui-parity.md) |
-| 7 | Presenter view isn't placed on the second display | Hardware | B | 3–5 | [slideshow-parity.md](slideshow-parity.md) |
-| 8 | Animation Pane: 64 of ~190 effects, effect options (timeline and Play From done) | Feature | B (pane) | 7–13 | [animation-parity.md](animation-parity.md) |
-| 9 | Charts: data grid editing, elements, `chartex` types | Feature | B (data, elements) | 12–20 | [parity-checklist.md](parity-checklist.md) |
-| 10 | Format Shape pane thinner than PowerPoint's | UI/UX | B | 6–10 | [ui-parity.md](ui-parity.md) |
-| 11 | No native macOS menu bar | UI/UX | B | 3–5 | [ui-parity.md](ui-parity.md) |
-| 12 | PDF export rasterizes slide artwork | File format | B | 5–8 | [file-format-parity.md](file-format-parity.md) |
-| 13 | Slides rasterize on the CPU; no performance baseline | Performance / hardware | | 15–30 | [hardware-parity.md](hardware-parity.md) |
+| 5 | Image paste fails on Windows (#1414); Linux not re-checked | Feature | B | 2–4 | [ui-parity.md](ui-parity.md) |
+| 6 | Presenter view isn't placed on the second display | Hardware | B | 3–5 | [slideshow-parity.md](slideshow-parity.md) |
+| 7 | Animation Pane: 64 of ~190 effects, effect options (timeline and Play From done) | Feature | B (pane) | 7–13 | [animation-parity.md](animation-parity.md) |
+| 8 | Charts: data grid editing, elements, `chartex` types | Feature | B (data, elements) | 11–19 | [parity-checklist.md](parity-checklist.md) |
+| 9 | Format Shape pane thinner than PowerPoint's | UI/UX | B | 6–10 | [ui-parity.md](ui-parity.md) |
+| 10 | No native macOS menu bar | UI/UX | B | 3–5 | [ui-parity.md](ui-parity.md) |
+| 11 | PDF export turns slides with effects into pictures | File format | | 3–5 | [file-format-parity.md](file-format-parity.md) |
+| 12 | Slides rasterize on the CPU; no performance baseline | Performance / hardware | | 15–30 | [hardware-parity.md](hardware-parity.md) |
 
 ## Stability
 
@@ -108,11 +107,12 @@ The PNG and JPEG header tests use generated files. They do not compare placement
 - **Impact:** LibreOffice users and public-sector exchange.
 - **Estimate:** 12–20 h (read and write the common subset).
 
-### PDF export rasterizes slide artwork
-- **Evidence:** `crates/pdf` places each slide as an image under a selectable text layer, links and
-  bookmarks.
-- **Impact:** large PDFs; blurry when zoomed or printed.
-- **Estimate:** 5–8 h (vector paths, fills and text through the PDF writer). **Beta blocker.**
+### PDF export turns slides with effects into pictures
+- **Evidence:** `crates/pdf` writes slide artwork as paths, gradients and pictures. A slide with
+  blurred or masked effects (shadows, glow, soft edges, reflections, inner shadows, text shadows,
+  Porter-Duff colour glyphs) is placed as one picture at print resolution under its text layer.
+- **Impact:** those slides make larger PDFs that blur when zoomed.
+- **Estimate:** 3–5 h (keep the vector artwork and rasterize only the effect).
 
 ### Printing has no OS print dialog or preview
 - **Evidence:** `file.print` (Backstage ▸ Print) sends slides, handouts or notes pages straight to
@@ -138,11 +138,6 @@ The PNG and JPEG header tests use generated files. They do not compare placement
 - **Estimate:** 3–5 h.
 
 ## Features
-
-### Font weights beyond Regular, Bold and Italic (#69)
-- **Evidence:** #69; the font database maps a family to four faces.
-- **Impact:** Light, Medium and Semibold headings (common in modern templates) render wrong.
-- **Estimate:** 3–5 h. **Beta blocker.**
 
 ### Image paste fails on Windows (#1414)
 - **Evidence:** #53 is closed (PR #88 pastes an image-only clipboard as a picture); #1414 (Ctrl+V fails to paste external images on Windows) is open. From the egui 0.37 migration (#1350, v0.11.1) to 0.15.0 the desktop build left out eframe's `clipboard` feature, so egui simulated a clipboard inside the app and Ctrl+V never read the system clipboard on any platform. Fixed 2026-11-01, as is a browser's Copy Image on Linux, which pasted its link because Ctrl+V preferred any text over the picture. #1414 may have either cause: re-test on Windows.
@@ -170,7 +165,9 @@ The PNG and JPEG header tests use generated files. They do not compare placement
   also survive `.lamina` save/reopen (`crates/engine/tests/it/chart_native.rs`), with binary
   payloads in bounded ZIP entries sharing the media load budget (`crates/format` tests).
 - **Impact:** most business decks have charts; editing their data is routine.
-- **Estimate:** 12–20 h. Data and elements are **beta blockers** (6–10 h).
+- **Add Chart Element:** Chart Design switches the title, data labels, axis titles, major and minor gridlines and the legend. Still missing: error bars, data table, up/down bars and trendlines from the menu, per-element positions, and editing a title's text on the slide.
+- **Edit Data:** the grid reads numbers in the interface language, takes a tab-separated block pasted from a spreadsheet and removes rows and series. It still has no cell navigation with the arrow keys, no column insert in the middle and no embedded-workbook editing.
+- **Estimate:** 9–16 h. Data and elements are **beta blockers** (3–6 h).
 
 ### SmartArt editing is shallow
 - **Evidence:** a SmartArt graphic keeps its outline (`Shape.diagram`) and has a Text Pane, Add
@@ -368,6 +365,10 @@ Detail in [localization-parity.md](localization-parity.md).
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-30 | minor | Chart Design gets Add Chart Element (title, labels, axis titles, gridlines, legend). |
+| 2026-12-30 | minor | Edit Data takes comma decimals and pasted spreadsheet ranges, and removes rows and series. |
+| 2026-12-30 | minor | Font weights: the menu lists them by their Windows names, and variable fonts' weights are found by those names. |
+| 2026-12-30 | minor | PDF export writes slide artwork as vectors; only slides with effects are still pictures. |
 | 2026-12-30 | minor | Macro-enabled presentations open and save with their VBA project; macros are never run. |
 | 2026-12-29 | minor | Picture compression keeps all eight integer PNG layouts. Artistic effects, background removal, SVG previews, pasted images and video posters use Foundation raster. |
 | 2026-12-29 | minor | Slide PNG export converts one row at a time with Foundation. Tests compare decoded alpha and colour at 144 dpi and reject incomplete surfaces. |

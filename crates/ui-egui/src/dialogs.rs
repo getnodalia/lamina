@@ -227,6 +227,7 @@ use lamina_text::datetime::DATE_KINDS;
 mod about;
 mod alt_text;
 mod body;
+mod chart_data;
 mod chart_from_sheet;
 mod columns;
 mod date_time;
@@ -324,7 +325,9 @@ mod font_dialog_tests;
 pub(super) mod updates_ui;
 
 #[cfg(test)]
-mod size_position_tests;
+mod chart_data_tests;
+#[cfg(test)]
+pub(crate) mod size_position_tests;
 
 #[cfg(test)]
 mod columns_dialog_tests;

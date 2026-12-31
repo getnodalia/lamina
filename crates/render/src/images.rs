@@ -168,6 +168,17 @@ fn fits(w: u32, h: u32, max: u64) -> bool {
 /// Decode a raster picture to RGBA, refusing (before decoding, by its header, and again before
 /// the RGBA conversion) any whose RGBA would exceed `max` bytes.
 fn decode_raster(bytes: &[u8], max: u64) -> Option<image::RgbaImage> {
+    if bytes.starts_with(b"BM") {
+        use nodalia_raster::decode::{Decoder, Error};
+        match Decoder::bmp(bytes) {
+            Ok(reader) => {
+                let (w, h) = reader.dimensions();
+                return image::RgbaImage::from_raw(w, h, reader.rgba8(max).ok()?);
+            }
+            Err(Error::Unsupported) => {}
+            Err(_) => return None,
+        }
+    }
     if bytes.starts_with(b"\x89PNG\r\n\x1a\n") {
         use nodalia_raster::png::decode::{Decoder, Error};
         match Decoder::new(bytes, max / 4, MAX_RGBA) {
@@ -199,6 +210,14 @@ fn decode_raster(bytes: &[u8], max: u64) -> Option<image::RgbaImage> {
 
 // Placement only needs the header. Decode and validate the pixels separately in decode_raster.
 fn raster_dimensions(bytes: &[u8]) -> Option<(u32, u32)> {
+    if bytes.starts_with(b"BM") {
+        use nodalia_raster::decode::{Decoder, Error};
+        match Decoder::bmp(bytes) {
+            Ok(reader) => return Some(reader.dimensions()),
+            Err(Error::Unsupported) => {}
+            Err(_) => return None,
+        }
+    }
     if bytes.starts_with(b"\x89PNG\r\n\x1a\n") {
         use nodalia_raster::png::decode::{Error, header};
         match header(bytes) {
@@ -295,14 +314,64 @@ fn needs_resize(w: u32, h: u32, target: u32) -> bool {
     w.max(h) > target.max(16) && w.max(h) > 4096.min(target * 2)
 }
 
+fn fit_long_side(w: u32, h: u32, target: u32) -> (u32, u32) {
+    let k = target as f64 / w.max(h) as f64;
+    (((w as f64 * k).round() as u32).max(1), ((h as f64 * k).round() as u32).max(1))
+}
+
+// For non-interlaced slides, reduce the picture as it is inflated. A short
+// strip costs less as resident pixels than as several floating point rows.
+// Keep the full decoder for Adam7, extensions and very wide coordinates.
+fn slide_png(bytes: &[u8], target: u32) -> Result<Option<image::RgbaImage>, nodalia_raster::png::decode::Error> {
+    use nodalia_raster::png::decode::{Error, Rows, header};
+    let info = header(bytes)?;
+    let (w, h) = (info.width, info.height);
+    if info.interlaced || h < 16 || w.max(h) > 1 << 22 || !needs_resize(w, h, target) {
+        return Ok(None);
+    }
+    let rows = Rows::progressive(bytes, MAX_RGBA / 4, MAX_RGBA)?;
+    let (nw, nh) = fit_long_side(w, h, target);
+    let data = nodalia_raster::reduce::triangle_png_rgba8(rows, (nw, nh))?;
+    image::RgbaImage::from_raw(nw, nh, data).map(Some).ok_or(Error::Invalid)
+}
+
 /// The cached surface can be the only full-size pixel allocation for static
-/// PNGs. Resizing still needs straight channels for the triangle filter.
+/// PNGs and supported Windows BMPs. Resizing still needs straight channels for the triangle filter.
 fn placed_pixmap(bytes: &[u8], target: u32, adj: &PictureAdjust) -> Option<Arc<Pixmap>> {
     use nodalia_raster::png::decode::{Decoder, Error};
     if bytes.len() > 512 << 20 {
         return None;
     }
+    if bytes.starts_with(b"BM")
+        && let Ok(reader) = nodalia_raster::decode::Decoder::bmp(bytes)
+    {
+        let (w, h) = reader.dimensions();
+        if !fits(w, h, MAX_RGBA) {
+            return None;
+        }
+        if !needs_resize(w, h, target) {
+            // Validate every source row before allocating a slide surface.
+            reader.check_payload().ok()?;
+            let mut pm = Pixmap::new(w.try_into().ok()?, h.try_into().ok()?);
+            reader.read_rgba8_into(pm.data_as_u8_slice_mut()).ok()?;
+            // RGB sources are already opaque. Colour keys and inverted alpha
+            // still need the straight samples before premultiplication.
+            if reader.layout() != nodalia_raster::encode::Layout::Rgb || !unadjusted(adj) {
+                finish_straight(&mut pm, adj);
+            }
+            pm.recompute_may_have_transparency();
+            return Some(Arc::new(pm));
+        }
+    }
     let mut img = if bytes.starts_with(b"\x89PNG\r\n\x1a\n") {
+        match slide_png(bytes, target) {
+            Ok(Some(mut img)) => {
+                apply_adjust(&mut img, adj);
+                return pixmap(&img);
+            }
+            Ok(None) | Err(Error::Unsupported) => {}
+            Err(_) => return None,
+        }
         match Decoder::new(bytes, MAX_RGBA / 4, MAX_RGBA) {
             Ok(reader) => {
                 let (w, h) = reader.dimensions();
@@ -319,8 +388,7 @@ fn placed_pixmap(bytes: &[u8], target: u32, adj: &PictureAdjust) -> Option<Arc<P
     };
     let (w, h) = img.dimensions();
     if needs_resize(w, h, target) {
-        let k = target as f64 / w.max(h) as f64;
-        let (nw, nh) = (((w as f64 * k).round() as u32).max(1), ((h as f64 * k).round() as u32).max(1));
+        let (nw, nh) = fit_long_side(w, h, target);
         img = reduced(&img, nw, nh)?;
     }
     apply_adjust(&mut img, adj);
@@ -347,13 +415,17 @@ fn png_surface(reader: &nodalia_raster::png::decode::Decoder<'_>, adj: &PictureA
         // Keep hidden colour until alpha inversion and colour-keying are complete.
         let data = pm.data_as_u8_slice_mut();
         reader.read_rgba8_into(data).ok()?;
-        apply_adjust(data, adj);
-        for p in pm.data_mut() {
-            *p = premultiply([p.r, p.g, p.b, p.a]);
-        }
+        finish_straight(&mut pm, adj);
     }
     pm.recompute_may_have_transparency();
     Some(Arc::new(pm))
+}
+
+fn finish_straight(pm: &mut Pixmap, adj: &PictureAdjust) {
+    apply_adjust(pm.data_as_u8_slice_mut(), adj);
+    for p in pm.data_mut() {
+        *p = premultiply([p.r, p.g, p.b, p.a]);
+    }
 }
 
 fn premultiply([r, g, b, a]: [u8; 4]) -> vello_cpu::color::PremulRgba8 {
@@ -544,6 +616,37 @@ mod tests {
     }
 
     #[test]
+    fn rle_bitmap_surface_keeps_skipped_pixels_opaque_until_adjusted() {
+        let mut bmp = nodalia_raster::bmp::indexed(3, 1, &[1, 1, 0], &[[7, 9, 10], [2, 4, 6]]).expect("fixture");
+        bmp[30] = 1;
+        bmp[62..].copy_from_slice(&[2, 1, 0, 1]);
+        assert_eq!(raster_dimensions(&bmp[..62]), Some((3, 1)));
+        assert!(decode_raster(&bmp, 11).is_none());
+        let pm = placed_pixmap(&bmp, 16, &PictureAdjust::default()).expect("RLE8 surface");
+        assert_eq!(pm.data_as_u8_slice(), &[2, 4, 6, 255, 2, 4, 6, 255, 0, 0, 0, 255]);
+        let inv = PictureAdjust { alpha_inv: true, ..Default::default() };
+        assert_eq!(placed_pixmap(&bmp, 16, &inv).expect("inverted").data_as_u8_slice(), &[0; 12]);
+        bmp[62] = 4;
+        assert!(placed_pixmap(&bmp, 16, &inv).is_none());
+    }
+
+    #[test]
+    fn bitmap_surface_applies_adjustments_before_premultiplying() {
+        let pixels = [255, 50, 12, 0, 0, 48, 255, 128, 200, 100, 10, 255];
+        let bmp = nodalia_raster::bmp::samples8(3, 1, nodalia_raster::encode::Layout::Rgba, &pixels).expect("fixture");
+        assert_eq!(raster_dimensions(&bmp[..122]), Some((3, 1)));
+        assert_eq!(decode_raster(&bmp, 12).expect("fits").as_raw(), &pixels);
+        assert!(decode_raster(&bmp, 11).is_none());
+        for adj in [PictureAdjust::default(), PictureAdjust { alpha_inv: true, ..Default::default() }] {
+            let pm = placed_pixmap(&bmp, 16, &adj).expect("bitmap");
+            let mut reference = image::RgbaImage::from_raw(3, 1, pixels.to_vec()).expect("pixels");
+            apply_adjust(&mut reference, &adj);
+            assert_eq!(pm.data_as_u8_slice(), pixmap(&reference).expect("reference").data_as_u8_slice());
+            assert!(placed_pixmap(&bmp[..bmp.len() - 1], 16, &adj).is_none());
+        }
+    }
+
+    #[test]
     fn png_render_converts_sixteen_bit_gray_alpha_at_the_output_budget() {
         use nodalia_raster::encode::{Color, Layout, samples16};
         let png = samples16(2, 1, Layout::GrayAlpha, &[128, 0, 129, 65535], Color::Untagged).expect("fixture");
@@ -580,6 +683,21 @@ mod tests {
         apply_adjust(&mut reference, &adj);
         let actual = placed_pixmap(&png, 16, &adj).expect("reduced");
         assert_eq!(actual.data_as_u8_slice(), pixmap(&reference).expect("reference").data_as_u8_slice());
+    }
+
+    #[test]
+    fn slide_png_streams_reductions_and_rejects_damaged_tails() {
+        use nodalia_raster::encode::{Color, Layout, samples16};
+        let words = (0..65 * 43 * 2).map(|i| (i * 1093) as u16).collect::<Vec<_>>();
+        let mut png = samples16(65, 43, Layout::GrayAlpha, &words, Color::Untagged).expect("picture");
+        let original = decode_raster(&png, MAX_RGBA).expect("resident");
+        let expected = reduced(&original, 16, 11).expect("triangle");
+        assert_eq!(slide_png(&png, 16).expect("stream"), Some(expected));
+        assert!(slide_png(&png, 64).expect("full size").is_none());
+        let tail = png.len() - 13;
+        png[tail] ^= 1;
+        assert!(slide_png(&png, 16).is_err());
+        assert!(placed_pixmap(&png, 16, &PictureAdjust::default()).is_none());
     }
 
     #[test]
