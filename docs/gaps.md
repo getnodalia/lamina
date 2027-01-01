@@ -5,6 +5,7 @@
 > Previous update (presentation XML reader).
 > The Foundation reader accepts UTF-8 and UTF-16 parts and bounds XML depth, attributes, element count and source size.
 > Previous update (workflow-breaking regression fixed: Ctrl+C/X/V use the system clipboard again; #1414 to re-test on Windows; previous: trivial, run alternate language and reflection transforms survive saves; reused slide contents scale to the destination, picker thumbnails remain a gap; previous: trivial (locked No Fill and no-outline click-through regression coverage added; No Fill hit-testing follows resolved fill instead of the presence of a style (#1621); scores unchanged)) · **Target:** Microsoft PowerPoint for Mac 16.113 (Microsoft 365)
+> **Picture effects update · 2027-01-02** · The picture effects gap remains at 15 missing effects.
 
 Every known shortfall, one entry each, ranked by how much it stops someone who presents with
 PowerPoint from switching. This is the work list: pick from the top. Numbers are summarized in
@@ -275,6 +276,9 @@ and starts at that effect. The pane has an advanced timeline with draggable bars
 - **Estimate:** 10–16 h for in-place editing with the Equation tab.
 
 ### Smaller missing rows
+
+Five of the seven existing artistic effects share Raster’s Gaussian filter.
+Matching the remaining PowerPoint effects still requires 15 new implementations.
 Zoom: live thumbnails, the zoom-in animation and the native `p166:sldZm` element (3–5 h;
 `insert.zoom` makes linked pictures with Return to Zoom), reuse slides pane with thumbnails
 (1–2 h; `slide.reuseList` picks which slides of a file to insert, #1103; reused content now fits the destination size), laser pointer from the presenter window (1–2 h),
@@ -362,6 +366,8 @@ Detail in [localization-parity.md](localization-parity.md).
   for subtitles, translation) need an owner decision on licensed models. 20–40 h.
 
 ## Revision history
+
+**2027-01-02 · minor** · Separated the filter migration from the remaining work on effect coverage.
 
 | Date | Change | Summary |
 |---|---|---|

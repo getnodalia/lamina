@@ -4,6 +4,15 @@ Category: secondary app.
 Status: renamed to Lámina throughout, own release workflows, as of 2026-11-13. Evidence: the
 pull request that adds this file.
 
+## Picture filters
+
+2027-01-02 · Foundation `6db80a9e` · Raster now supplies the Gaussian filter in
+`picture.artisticEffect`. Blur filters all four channels. Cutout reuses the filtered
+colour buffer and restores the source alpha. Pencil Grayscale, Line Drawing and
+Photocopy smooth the luminance before edge detection and keep the source alpha.
+The working rows depend on the filter radius. The ZIP and image codecs still
+share the same compression libraries at `97dd9b9d`.
+
 ## Current state
 
 2027-01-01 · Foundation `97dd9b9d` · Background removal now shares the renderer’s bounded Raster reader. Ordinary RGB8 PNGs expand from progressive rows directly into the working RGBA image. A failed final checksum discards the result. The command still rejects pictures over 16 MP before decoding. Album creation uses the dimensions of each validated photo and retains the SVG default. Compression keeps native channel depth. The Cargo pins are unchanged.

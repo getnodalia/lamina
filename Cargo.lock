@@ -3842,7 +3842,7 @@ dependencies = [
 [[package]]
 name = "nodalia-raster"
 version = "1.0.0"
-source = "git+https://github.com/getnodalia/foundation?rev=97dd9b9d6ae3eb95a69c3544d3179b717c6efd75#97dd9b9d6ae3eb95a69c3544d3179b717c6efd75"
+source = "git+https://github.com/getnodalia/foundation?rev=6db80a9ebf87d6a673e3c5cbadeac74090e59a59#6db80a9ebf87d6a673e3c5cbadeac74090e59a59"
 dependencies = [
  "nodalia-inflate",
  "nodalia-zlib",

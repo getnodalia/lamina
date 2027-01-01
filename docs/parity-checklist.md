@@ -1,5 +1,7 @@
 # PowerPoint feature checklist
 
+> **Picture effects update · 2027-01-02** · Artistic effects remain partial after the filter migration.
+
 > **Generated:** 2026-10-14 (bullets/numbering remain D after empty-line marker review; summary by `cargo xtask parity`; rows re-scored by the 2026-10-14 community PR wave, duplicate Thesaurus, AutoCorrect, Artistic effects and Corrections rows folded; Preview in editor re-scored 2026-10-13; earlier rows re-scored 2026-10-10 against PowerPoint for Mac 16.113.4; video/animated GIF row re-scored 2026-10-11, #171) · **Target:** Microsoft PowerPoint for Mac 16.113 (Microsoft 365)
 
 > **Last updated:** 2027-01-01 · Background removal reads straight RGBA into the working image. Photo albums reuse validated pixel dimensions. Scores are unchanged.
@@ -49,6 +51,9 @@ The summary between `<!-- SUMMARY -->
 Open P0 items: Contextual tabs (Shape Format, Picture Format, Table Design/Layout, Chart Design), Export to PDF (slides, notes pages, handouts; text layer, links, bookmarks; vector artwork except slides with effects), Format Shape pane, Edit chart data, Crop (and crop to shape, aspect ratio), Paste image from clipboard (fails on Windows, #1414, re-test after the 2026-11-01 OS-clipboard fix), Audio/video playback in the show (WMA/WMV not decodable yet), Animation pane (reorder, timing), Presenter view (notes, next slide, timer), macOS, Windows, Linux builds.
 
 ## Rows
+
+**Pictures · Artistic effects (P2)** stays **P**. Seven of 22 effects are implemented.
+The Raster filter changes how five of them process pixels and preserves the existing effect names.
 
 | Area | Feature | Priority | Status |
 |---|---|---|---|
@@ -246,6 +251,8 @@ Open P0 items: Contextual tabs (Shape Format, Picture Format, Table Design/Layou
 | Platforms (✱) | BSD build | P2 | P |
 
 ## Revision history
+
+**2027-01-02 · minor** · Reviewed Artistic effects. The same seven effects are available, so the P2 row stays P.
 
 | Date | Change | Summary |
 |---|---|---|

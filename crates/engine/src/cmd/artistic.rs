@@ -7,6 +7,7 @@
 use image::{GrayImage, Rgba, RgbaImage};
 use lamina_model::ShapeKind;
 use lamina_model::style::Artistic;
+use nodalia_raster::{blur::gaussian8, encode::Layout};
 use serde_json::{Value, json};
 
 use super::{CommandSpec, NO_ID_SPACE, bad, cmd, has_selection, str_param, targets};
@@ -58,15 +59,29 @@ fn edges(g: &GrayImage) -> GrayImage {
     })
 }
 
-/// Applies `effect` to `img` (alpha kept).
+fn soften(img: &RgbaImage, sigma: f32) -> Option<RgbaImage> {
+    let bytes = gaussian8(img.as_raw(), img.dimensions(), Layout::Rgba, sigma).ok()?;
+    RgbaImage::from_raw(img.width(), img.height(), bytes)
+}
+
+fn soften_gray(img: &RgbaImage, sigma: f32) -> Option<GrayImage> {
+    let bytes = gaussian8(gray(img).as_raw(), img.dimensions(), Layout::Gray, sigma).ok()?;
+    GrayImage::from_raw(img.width(), img.height(), bytes)
+}
+
+/// Blur filters straight colour and alpha independently. Other effects
+/// preserve each input pixel's original opacity.
 pub fn apply(effect: &str, img: &RgbaImage) -> Option<RgbaImage> {
     let (w, h) = img.dimensions();
-    let scale = ((w * w + h * h) as f32).sqrt() / 1000.0;
+    if w == 0 || h == 0 {
+        return None;
+    }
+    let scale = ((w as f32).powi(2) + (h as f32).powi(2)).sqrt() / 1000.0;
     let alpha = |x: u32, y: u32| img.get_pixel(x, y)[3];
     let out = match effect {
-        "artisticBlur" => image::imageops::blur(img, (6.0 * scale).max(1.0)),
+        "artisticBlur" => soften(img, (6.0 * scale).max(1.0))?,
         "artisticPencilGrayscale" | "artisticLineDrawing" | "artisticPhotocopy" => {
-            let soft = image::imageops::blur(&gray(img), (0.8 * scale).max(0.5));
+            let soft = soften_gray(img, (0.8 * scale).max(0.5))?;
             let e = edges(&soft);
             RgbaImage::from_fn(w, h, |x, y| {
                 let ev = e.get_pixel(x, y)[0] as f32;
@@ -106,12 +121,14 @@ pub fn apply(effect: &str, img: &RgbaImage) -> Option<RgbaImage> {
             })
         }
         "artisticCutout" => {
-            let soft = image::imageops::blur(img, (1.5 * scale).max(0.5));
-            RgbaImage::from_fn(w, h, |x, y| {
-                let p = soft.get_pixel(x, y);
-                let q = |v: u8| ((v as f32 / 255.0 * 3.0).round() / 3.0 * 255.0) as u8;
-                Rgba([q(p[0]), q(p[1]), q(p[2]), alpha(x, y)])
-            })
+            // Reuse the filtered buffer for quantization instead of allocating
+            // another full picture. Cutout keeps the source alpha.
+            let mut soft = soften(img, (1.5 * scale).max(0.5))?;
+            let q = |v: u8| ((v as f32 / 255.0 * 3.0).round() / 3.0 * 255.0) as u8;
+            for (p, source) in soft.pixels_mut().zip(img.pixels()) {
+                *p = Rgba([q(p[0]), q(p[1]), q(p[2]), source[3]]);
+            }
+            soft
         }
         "artisticGlowEdges" => {
             let e = edges(&gray(img));
@@ -209,5 +226,37 @@ mod tests {
             assert_eq!(image::load_from_memory(&png).unwrap().to_rgba8(), apply(effect, &src).unwrap(), "{effect}");
         }
         assert!(process("unknown", input.get_ref()).is_err());
+    }
+
+    #[test]
+    fn raster_blur_matches_the_previous_filter_on_gray_and_rgba() {
+        for (w, h) in [(1, 25), (37, 1), (9, 13), (78, 123), (311, 43)] {
+            let src = RgbaImage::from_fn(w, h, |x, y| Rgba([(x * 19) as u8, (y * 53) as u8, ((x + y) * 11) as u8, ((x ^ y) * 23) as u8]));
+            for sigma in [0.5, 0.8, 1.0, 1.5, 4.25, 9.0, 25.46] {
+                assert!(soften(&src, sigma).unwrap() == image::imageops::blur(&src, sigma), "RGBA {w}x{h} sigma {sigma}");
+                assert!(soften_gray(&src, sigma).unwrap() == image::imageops::blur(&gray(&src), sigma), "gray {w}x{h} sigma {sigma}");
+            }
+        }
+    }
+
+    #[test]
+    fn blur_filters_alpha_while_cutout_and_ink_preserve_it() {
+        let src = RgbaImage::from_fn(29, 21, |x, y| Rgba([(x * 27) as u8, (y * 43) as u8, 115, if x < 12 { 0 } else { 255 }]));
+        let blurred = apply("artisticBlur", &src).unwrap();
+        assert_eq!(blurred, image::imageops::blur(&src, 1.0));
+        assert!(blurred.get_pixel(11, 0)[3] > 0);
+        let cutout = apply("artisticCutout", &src).unwrap();
+        let reference = image::imageops::blur(&src, 0.5);
+        for ((p, base), soft) in cutout.pixels().zip(src.pixels()).zip(reference.pixels()) {
+            for i in 0..3 {
+                assert_eq!(p[i], ((u16::from(soft[i]) + 42) / 85 * 85) as u8);
+            }
+            assert_eq!(p[3], base[3]);
+        }
+        for effect in ["artisticPencilGrayscale", "artisticLineDrawing", "artisticPhotocopy"] {
+            let result = apply(effect, &src).unwrap();
+            assert!(result.pixels().zip(src.pixels()).all(|(p, base)| p[3] == base[3]));
+        }
+        assert!(apply("artisticBlur", &RgbaImage::new(0, 2)).is_none());
     }
 }
