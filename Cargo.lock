@@ -3576,10 +3576,10 @@ source = "git+https://github.com/getnodalia/foundation?rev=6538375ff4f9dc0726716
 [[package]]
 name = "nodalia-cloud"
 version = "0.1.0-alpha.1"
-source = "git+https://github.com/getnodalia/nodalia-design?rev=268888c7e0d7b21922feac9e083f64dff336e489#268888c7e0d7b21922feac9e083f64dff336e489"
+source = "git+https://github.com/getnodalia/nodalia-design?rev=76e3be684bffad4b06efc293cea5339fb292bfe8#76e3be684bffad4b06efc293cea5339fb292bfe8"
 dependencies = [
  "keyring",
- "nodalia-secrets 0.1.0-alpha.1 (git+https://github.com/getnodalia/nodalia-design?rev=268888c7e0d7b21922feac9e083f64dff336e489)",
+ "nodalia-secrets 0.1.0-alpha.1 (git+https://github.com/getnodalia/nodalia-design?rev=76e3be684bffad4b06efc293cea5339fb292bfe8)",
  "quick-xml",
  "serde_json",
  "ureq",
@@ -3588,10 +3588,11 @@ dependencies = [
 [[package]]
 name = "nodalia-cloud-ui"
 version = "0.1.0-alpha.1"
-source = "git+https://github.com/getnodalia/nodalia-design?rev=268888c7e0d7b21922feac9e083f64dff336e489#268888c7e0d7b21922feac9e083f64dff336e489"
+source = "git+https://github.com/getnodalia/nodalia-design?rev=76e3be684bffad4b06efc293cea5339fb292bfe8#76e3be684bffad4b06efc293cea5339fb292bfe8"
 dependencies = [
  "egui",
  "nodalia-cloud",
+ "nodalia-microsoft",
  "nodalia-theme",
  "rfd",
 ]
@@ -3769,6 +3770,19 @@ dependencies = [
 ]
 
 [[package]]
+name = "nodalia-microsoft"
+version = "0.1.0-alpha.1"
+source = "git+https://github.com/getnodalia/nodalia-design?rev=76e3be684bffad4b06efc293cea5339fb292bfe8#76e3be684bffad4b06efc293cea5339fb292bfe8"
+dependencies = [
+ "base64 0.22.1",
+ "getrandom 0.4.3",
+ "serde_json",
+ "sha2 0.10.9",
+ "ureq",
+ "url",
+]
+
+[[package]]
 name = "nodalia-mime"
 version = "0.1.0"
 source = "git+https://github.com/getnodalia/foundation?rev=049560c6017d516cd64ddd0c46d85a40f68067ef#049560c6017d516cd64ddd0c46d85a40f68067ef"
@@ -3864,7 +3878,7 @@ dependencies = [
 [[package]]
 name = "nodalia-secrets"
 version = "0.1.0-alpha.1"
-source = "git+https://github.com/getnodalia/nodalia-design?rev=268888c7e0d7b21922feac9e083f64dff336e489#268888c7e0d7b21922feac9e083f64dff336e489"
+source = "git+https://github.com/getnodalia/nodalia-design?rev=76e3be684bffad4b06efc293cea5339fb292bfe8#76e3be684bffad4b06efc293cea5339fb292bfe8"
 dependencies = [
  "security-framework",
 ]
