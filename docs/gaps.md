@@ -1,6 +1,7 @@
 # Where Lámina falls short of PowerPoint
 
-> **Last reviewed:** 2026-10-30 · **Last updated:** 2026-12-30 · **Change:** minor (vector PDF export; previous: picture and poster encoding, scores unchanged).
+> **Last reviewed:** 2026-10-30 · **Last updated:** 2027-01-01 · **Change:** minor (artistic effect memory use, scores unchanged).
+> Artistic effects now reduce large non-interlaced PNGs row by row. All seven effects retain the same 3000 px limit.
 > Foundation handles gzip members with one shared limit. Each picture lookup now reuses the decoded bytes.
 > Previous update (presentation XML reader).
 > The Foundation reader accepts UTF-8 and UTF-16 parts and bounds XML depth, attributes, element count and source size.
@@ -278,7 +279,7 @@ and starts at that effect. The pane has an advanced timeline with draggable bars
 Zoom: live thumbnails, the zoom-in animation and the native `p166:sldZm` element (3–5 h;
 `insert.zoom` makes linked pictures with Return to Zoom), reuse slides pane with thumbnails
 (1–2 h; `slide.reuseList` picks which slides of a file to insert, #1103; reused content now fits the destination size), laser pointer from the presenter window (1–2 h),
-artistic effects (3–6 h for the other 15 of 22; 7 approximated and round-tripped), remove
+artistic effects (3–6 h for 15 missing effects. The 7 existing effects support round trips and streamed PNG reduction), remove
 background (6–10 h; needs a model or a classical matte), insert screenshot (2–3 h), record
 audio/screen and record slide show (8–12 h), compare presentations beyond accepting and rejecting each revision, or all (#850; per-object accept and reject, markers on the slide: 2–4 h), password protection (4–6 h, ECMA-376
 agile encryption), ink to text and math beyond Ink to Shape (6–10 h), 3-D models and stock content
@@ -365,6 +366,7 @@ Detail in [localization-parity.md](localization-parity.md).
 
 | Date | Change | Summary |
 |---|---|---|
+| 2027-01-01 | minor | The seven implemented effects can reduce large non-interlaced PNGs during decoding. Fifteen effects are still missing. |
 | 2026-12-31 | minor | Copied table cells paste as cells. |
 | 2026-12-30 | minor | Chart Design gets Add Chart Element (title, labels, axis titles, gridlines, legend). |
 | 2026-12-30 | minor | Edit Data takes comma decimals and pasted spreadsheet ranges, and removes rows and series. |

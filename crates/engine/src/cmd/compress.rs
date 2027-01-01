@@ -47,15 +47,43 @@ fn decode(data: &[u8], format: image::ImageFormat) -> Option<image::DynamicImage
     decode_with_limit(data, format, MAX_PIXELS)
 }
 
-/// Keep each editing operation's pixel policy. The decoded byte ceiling
-/// applies even to an artistic effect that scales the picture down later.
-pub(super) fn editing_image(data: &[u8], max_pixels: u64) -> Option<image::DynamicImage> {
+/// Keep the artistic effect's size limit even for compatibility formats.
+pub(super) fn effect_image(data: &[u8], max_side: u32) -> Option<image::DynamicImage> {
     let format = image::guess_format(data).ok()?;
-    if matches!(format, image::ImageFormat::Png | image::ImageFormat::Bmp) {
-        decode_with_limit(data, format, max_pixels)
-    } else {
-        image::load_from_memory(data).ok()
+    if format == image::ImageFormat::Png {
+        match reduced_png(data, max_side) {
+            Ok(Some(img)) => return Some(img),
+            Ok(None) | Err(nodalia_raster::png::decode::Error::Unsupported) => {}
+            Err(_) => return None,
+        }
     }
+    let img = if matches!(format, image::ImageFormat::Png | image::ImageFormat::Bmp) {
+        decode_with_limit(data, format, u64::MAX)?
+    } else {
+        image::load_from_memory(data).ok()?
+    };
+    Some(if img.width().max(img.height()) > max_side { img.thumbnail(max_side, max_side) } else { img })
+}
+
+/// Average straight native samples before converting to the effect's RGBA8 surface.
+/// Retain the full decoder for Adam7 and coordinates outside Raster's reduction range.
+fn reduced_png(data: &[u8], max_side: u32) -> std::result::Result<Option<image::DynamicImage>, nodalia_raster::png::decode::Error> {
+    use nodalia_raster::{
+        png::decode::{Rows, header},
+        reduce,
+    };
+    let info = header(data)?;
+    let longest = info.width.max(info.height);
+    if info.interlaced || longest <= max_side || longest > 1 << 22 {
+        return Ok(None);
+    }
+    let scale = f64::from(max_side) / f64::from(longest);
+    let scaled = |n: u32| ((f64::from(n) * scale).round() as u32).max(1);
+    let size = (scaled(info.width), scaled(info.height));
+    let rows = Rows::progressive(data, u64::MAX, MAX_DECODE_BYTES)?;
+    let layout = rows.layout();
+    let samples = if rows.is_16_bit() { Samples::Deep(reduce::thumbnail16(rows, size)?) } else { Samples::Byte(reduce::thumbnail8(rows, size)?) };
+    png_image(size, layout, samples).map(Some)
 }
 
 fn decode_with_limit(data: &[u8], format: image::ImageFormat, max_pixels: u64) -> Option<image::DynamicImage> {
@@ -86,7 +114,10 @@ fn decode_with_limit(data: &[u8], format: image::ImageFormat, max_pixels: u64) -
     if format == image::ImageFormat::Png {
         use nodalia_raster::png::decode::{Decoder, Error};
         match Decoder::new(data, max_pixels, MAX_DECODE_BYTES) {
-            Ok(reader) => return static_png(&reader).ok(),
+            Ok(reader) => {
+                let samples = if reader.is_16_bit() { Samples::Deep(reader.samples16().ok()?) } else { Samples::Byte(reader.samples8().ok()?) };
+                return png_image(reader.dimensions(), reader.layout(), samples).ok();
+            }
             Err(Error::Unsupported) => {}
             Err(_) => return None,
         }
@@ -104,27 +135,30 @@ fn decode_with_limit(data: &[u8], format: image::ImageFormat, max_pixels: u64) -
     reader.decode().ok()
 }
 
-// ImageBuffer takes ownership of the final samples. A 16-bit image
-// never needs a second image-sized allocation for endian conversion.
-fn static_png(reader: &nodalia_raster::png::decode::Decoder<'_>) -> std::result::Result<image::DynamicImage, nodalia_raster::png::decode::Error> {
+enum Samples {
+    Byte(Vec<u8>),
+    Deep(Vec<u16>),
+}
+
+// Full and reduced PNGs transfer their final samples without copying.
+fn png_image(
+    (w, h): (u32, u32),
+    layout: nodalia_raster::encode::Layout,
+    samples: Samples,
+) -> std::result::Result<image::DynamicImage, nodalia_raster::png::decode::Error> {
     use image::{DynamicImage as D, ImageBuffer};
     use nodalia_raster::{encode::Layout, png::decode::Error};
-    let (w, h) = reader.dimensions();
-    macro_rules! wrap {
-        ($image:ident,$read:ident) => {
-            ImageBuffer::from_raw(w, h, reader.$read()?).map(D::$image).ok_or(Error::Invalid)
-        };
+    match (samples, layout) {
+        (Samples::Byte(v), Layout::Gray) => ImageBuffer::from_raw(w, h, v).map(D::ImageLuma8),
+        (Samples::Byte(v), Layout::GrayAlpha) => ImageBuffer::from_raw(w, h, v).map(D::ImageLumaA8),
+        (Samples::Byte(v), Layout::Rgb) => ImageBuffer::from_raw(w, h, v).map(D::ImageRgb8),
+        (Samples::Byte(v), Layout::Rgba) => ImageBuffer::from_raw(w, h, v).map(D::ImageRgba8),
+        (Samples::Deep(v), Layout::Gray) => ImageBuffer::from_raw(w, h, v).map(D::ImageLuma16),
+        (Samples::Deep(v), Layout::GrayAlpha) => ImageBuffer::from_raw(w, h, v).map(D::ImageLumaA16),
+        (Samples::Deep(v), Layout::Rgb) => ImageBuffer::from_raw(w, h, v).map(D::ImageRgb16),
+        (Samples::Deep(v), Layout::Rgba) => ImageBuffer::from_raw(w, h, v).map(D::ImageRgba16),
     }
-    match (reader.is_16_bit(), reader.layout()) {
-        (false, Layout::Gray) => wrap!(ImageLuma8, samples8),
-        (false, Layout::GrayAlpha) => wrap!(ImageLumaA8, samples8),
-        (false, Layout::Rgb) => wrap!(ImageRgb8, samples8),
-        (false, Layout::Rgba) => wrap!(ImageRgba8, samples8),
-        (true, Layout::Gray) => wrap!(ImageLuma16, samples16),
-        (true, Layout::GrayAlpha) => wrap!(ImageLumaA16, samples16),
-        (true, Layout::Rgb) => wrap!(ImageRgb16, samples16),
-        (true, Layout::Rgba) => wrap!(ImageRgba16, samples16),
-    }
+    .ok_or(Error::Invalid)
 }
 
 /// Preserve the source channel count and sample precision after resizing.
@@ -330,14 +364,15 @@ mod tests {
         b[28] = 4;
         b[30] = 2;
         b[62..].copy_from_slice(&[3, 0x10, 0, 1]);
-        let img = editing_image(&b, 3).expect("native indexed BMP");
+        let img = decode_with_limit(&b, image::ImageFormat::Bmp, 3).expect("native indexed BMP");
         assert_eq!(img.as_bytes(), &[40, 50, 60, 10, 20, 30, 40, 50, 60]);
-        assert!(editing_image(&b, 2).is_none());
-        assert!(editing_image(&b[..b.len() - 1], 3).is_none());
+        assert_eq!(effect_image(&b, 2).unwrap(), img.thumbnail(2, 2));
+        assert!(decode_with_limit(&b, image::ImageFormat::Bmp, 2).is_none());
+        assert!(effect_image(&b[..b.len() - 1], 3).is_none());
         let pixels = [13, 5, 177, 0, 211, 1, 60, 127];
         let rgba = bmp::samples8(2, 1, Layout::Rgba, &pixels).expect("masked BMP");
         assert_eq!(decode(&rgba, image::ImageFormat::Bmp).expect("RGBA").as_bytes(), pixels);
-        assert!(editing_image(&rgba, 1).is_none());
+        assert!(decode_with_limit(&rgba, image::ImageFormat::Bmp, 1).is_none());
     }
 
     fn png(w: u32, h: u32) -> Vec<u8> {
@@ -369,6 +404,47 @@ mod tests {
             assert_eq!(decoded.color(), img.color());
             assert_eq!(decoded.as_bytes(), img.as_bytes());
         }
+    }
+
+    #[test]
+    fn artistic_png_reduction_preserves_native_samples() {
+        use nodalia_raster::encode::{Color, Layout, samples8, samples16};
+        for (layout, channels) in [(Layout::Gray, 1), (Layout::GrayAlpha, 2), (Layout::Rgb, 3), (Layout::Rgba, 4)] {
+            for (w, h) in [(12, 8), (7, 11), (1, 21), (15, 1)] {
+                let deep = (0..w * h * channels).map(|i| (i * 9117) as u16).collect::<Vec<_>>();
+                let bytes = deep.iter().map(|&v| v as u8).collect::<Vec<_>>();
+                for file in [samples8(w, h, layout, &bytes, Color::Untagged), samples16(w, h, layout, &deep, Color::Untagged)] {
+                    let data = file.unwrap();
+                    let reference = image::load_from_memory(&data).unwrap();
+                    let reduced = reduced_png(&data, 6).unwrap().unwrap();
+                    let expected = reference.thumbnail(6, 6);
+                    assert_eq!(reduced.color(), reference.color());
+                    assert_eq!(reduced, expected);
+                    assert!(reduced_png(&data, w.max(h)).unwrap().is_none());
+                    assert_eq!(effect_image(&data, w.max(h)).unwrap(), reference);
+                }
+            }
+        }
+    }
+
+    #[test]
+    fn artistic_png_uses_exact_boundaries_and_checks_the_tail() {
+        use nodalia_raster::{
+            encode::{Color, Layout, samples8},
+            png::decode::Error,
+        };
+        // 125 is the boundary between cells 23 and 24. A floating-point
+        // right edge can otherwise count its brightness in both cells.
+        let mut line = [0; 250];
+        line[125] = 252;
+        let mut data = samples8(250, 1, Layout::Gray, &line, Color::Untagged).unwrap();
+        let img = effect_image(&data, 48).unwrap();
+        assert_eq!((img.width(), img.height()), (48, 1));
+        assert_eq!(&img.as_bytes()[23..25], &[0, 42]);
+        let last_crc_byte = data.len() - 13;
+        data[last_crc_byte] ^= 1;
+        assert!(effect_image(&data, 48).is_none());
+        assert_eq!(reduced_png(&png_header(16_384, 16_384), 48), Err(Error::Limit));
     }
 
     #[test]
@@ -530,7 +606,8 @@ mod tests {
         ihdr.extend([8, 2, 0, 0, 0]);
         let mut out = b"\x89PNG\r\n\x1a\n".to_vec();
         chunk(&mut out, b"IHDR", &ihdr);
-        chunk(&mut out, b"IDAT", &[]);
+        // A nonempty IDAT reaches the decoded-size guard before inflation.
+        chunk(&mut out, b"IDAT", &[0x78, 0x9c]);
         chunk(&mut out, b"IEND", &[]);
         out
     }
