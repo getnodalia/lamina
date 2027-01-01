@@ -1,5 +1,7 @@
 # Lámina roadmap
 
+> **Picture effects update · 2027-01-02** · Five artistic effects use Raster for Gaussian filtering.
+
 **Stage: alpha** · next: beta, ~20 points and ~120–210 h away
 
 > **Last reviewed:** 2026-11-04 · **Last updated:** 2027-01-01 · **Change:** minor (picture decoding and album layout, scores unchanged).
@@ -157,6 +159,8 @@ window, `render`, `convert`), from MCP (`lamina-cli mcp`, optionally `--connect 
 app's JSON control channel (`lamina --control PORT`).
 
 ## Progress log
+
+**2027-01-02 · M2** · Blur, Cutout, Pencil Grayscale, Line Drawing and Photocopy now use Raster. The filter keeps only the rows needed for each pass.
 
 | Date | What landed |
 |---|---|
@@ -388,6 +392,8 @@ app's JSON control channel (`lamina --control PORT`).
 | 2026-10-05 | M0: workspace, model, geometry, fonts, text, renderer, engine, MCP, CLI, PowerPoint-style egui UI, slide show engine |
 
 ## Revision history
+
+**2027-01-02 · minor** · M2 · Moved colour and grayscale smoothing to Raster. Cutout quantizes its result in place.
 
 | Date | Change | Summary |
 |---|---|---|

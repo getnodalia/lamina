@@ -13,7 +13,7 @@ repository = "https://github.com/getnodalia/lamina"
 [workspace.dependencies]
 nodalia-atomic = { git = "https://github.com/getnodalia/foundation", rev = "f4988fbaea19a2e9d1e0fe98a61f7aec0aa92b51", version = "=1.0.0" }
 nodalia-region = { git = "https://github.com/getnodalia/nodalia-design", rev = "52cb30424ba9668129deaf54a210c6ba4ea83802" }
-nodalia-raster = { git = "https://github.com/getnodalia/foundation", rev = "97dd9b9d6ae3eb95a69c3544d3179b717c6efd75", version = "=1.0.0" }
+nodalia-raster = { git = "https://github.com/getnodalia/foundation", rev = "6db80a9ebf87d6a673e3c5cbadeac74090e59a59", version = "=1.0.0" }
 # OPC part-name primitives; relationship admission stays app-local.
 nodalia-zip = { git = "https://github.com/getnodalia/foundation", rev = "97dd9b9d6ae3eb95a69c3544d3179b717c6efd75", version = "=1.0.0" }
 nodalia-opc = { git = "https://github.com/getnodalia/foundation", rev = "cb1ddef6da96ded78753d1c4e228326d522599bb", version = "0.1.0" }
