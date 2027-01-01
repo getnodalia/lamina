@@ -165,9 +165,33 @@ fn fits(w: u32, h: u32, max: u64) -> bool {
     w > 0 && h > 0 && u64::from(w) * u64::from(h) <= max / 4
 }
 
-/// Decode a raster picture to RGBA, refusing (before decoding, by its header, and again before
-/// the RGBA conversion) any whose RGBA would exceed `max` bytes.
-fn decode_raster(bytes: &[u8], max: u64) -> Option<image::RgbaImage> {
+// Expand ordinary RGB photos into the final buffer as their rows arrive.
+// Avoid zeroing a full RGBA image first. Very short strips stay on the
+// full decoder so that a scratch row never costs a substantial image copy.
+fn rgb_png(bytes: &[u8], max: u64) -> Result<Option<image::RgbaImage>, nodalia_raster::png::decode::Error> {
+    use nodalia_raster::encode::Layout;
+    use nodalia_raster::png::decode::{Error, Rows, header};
+    let info = header(bytes)?;
+    if info.interlaced || info.deep || info.layout != Layout::Rgb || info.height < 16 {
+        return Ok(None);
+    }
+    let mut rows = Rows::progressive(bytes, max / 4, MAX_RGBA)?;
+    let (w, h) = rows.dimensions();
+    let mut pixels = Vec::new();
+    pixels.try_reserve_exact((w as usize).checked_mul(h as usize).ok_or(Error::Limit)?).map_err(|_| Error::Limit)?;
+    let mut line = Vec::new();
+    line.try_reserve_exact(rows.row_bytes()).map_err(|_| Error::Limit)?;
+    line.resize(rows.row_bytes(), 0);
+    while rows.read_row(&mut line)? {
+        pixels.extend(line.as_chunks::<3>().0.iter().map(|&[r, g, b]| [r, g, b, 255]));
+    }
+    image::RgbaImage::from_raw(w, h, pixels.into_flattened()).map(Some).ok_or(Error::Invalid)
+}
+
+/// Decode a bitmap to straight RGBA8. The output budget is in bytes and is
+/// capped at the renderer's 512 MiB ceiling. Vector graphics are excluded.
+pub fn decode_raster(bytes: &[u8], max: u64) -> Option<image::RgbaImage> {
+    let max = max.min(MAX_RGBA);
     if bytes.starts_with(b"BM") {
         use nodalia_raster::decode::{Decoder, Error};
         match Decoder::bmp(bytes) {
@@ -181,6 +205,11 @@ fn decode_raster(bytes: &[u8], max: u64) -> Option<image::RgbaImage> {
     }
     if bytes.starts_with(b"\x89PNG\r\n\x1a\n") {
         use nodalia_raster::png::decode::{Decoder, Error};
+        match rgb_png(bytes, max) {
+            Ok(Some(picture)) => return Some(picture),
+            Ok(None) | Err(Error::Unsupported) => {}
+            Err(_) => return None,
+        }
         match Decoder::new(bytes, max / 4, MAX_RGBA) {
             Ok(reader) => {
                 let (w, h) = reader.dimensions();
@@ -208,8 +237,9 @@ fn decode_raster(bytes: &[u8], max: u64) -> Option<image::RgbaImage> {
     Some(img.into_rgba8())
 }
 
-// Placement only needs the header. Decode and validate the pixels separately in decode_raster.
-fn raster_dimensions(bytes: &[u8]) -> Option<(u32, u32)> {
+/// Read the stored pixel dimensions without applying display density.
+/// A valid header still needs pixel validation through [`decode_raster`].
+pub fn raster_dimensions(bytes: &[u8]) -> Option<(u32, u32)> {
     if bytes.starts_with(b"BM") {
         use nodalia_raster::decode::{Decoder, Error};
         match Decoder::bmp(bytes) {
@@ -644,6 +674,22 @@ mod tests {
             assert_eq!(pm.data_as_u8_slice(), pixmap(&reference).expect("reference").data_as_u8_slice());
             assert!(placed_pixmap(&bmp[..bmp.len() - 1], 16, &adj).is_none());
         }
+    }
+
+    #[test]
+    fn rgb_rows_expand_into_the_final_buffer_only_after_validation() {
+        use nodalia_raster::encode::{Color, Layout, samples8};
+        let rgb: Vec<u8> = (0..37 * 17 * 3).map(|i| (i * 13) as u8).collect();
+        let png = samples8(37, 17, Layout::Rgb, &rgb, Color::Untagged).expect("fixture");
+        let cap = 37 * 17 * 4;
+        let img = rgb_png(&png, cap).expect("valid").expect("row path");
+        assert_eq!(img, image::load_from_memory(&png).expect("reference").into_rgba8());
+        assert!(decode_raster(&png, cap - 1).is_none());
+        assert!(decode_raster(&png[..png.len() - 12], cap).is_none());
+        let mut damaged = png;
+        let crc = damaged.len() - 13;
+        damaged[crc] ^= 1;
+        assert!(decode_raster(&damaged, cap).is_none());
     }
 
     #[test]

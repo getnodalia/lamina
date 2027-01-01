@@ -1,6 +1,8 @@
 # Lámina vs Microsoft PowerPoint: parity assessment
 
-> **Last reviewed:** 2026-10-14 · **Last updated:** 2026-12-31 · **Change:** minor (Foundation native presentation containers, scores unchanged).
+> **Last reviewed:** 2026-10-14 · **Last updated:** 2027-01-01 · **Change:** minor (picture decoding and album layout, scores unchanged).
+> Background removal reads straight RGBA into the working image. Photo albums reuse validated pixel dimensions. Scores are unchanged.
+> Previous update (Foundation native presentation containers).
 > Foundation handles gzip members with one shared limit. Each picture lookup now reuses the decoded bytes.
 > Previous update (presentation XML reader).
 > The Foundation reader accepts UTF-8 and UTF-16 parts and bounds XML depth, attributes, element count and source size.
@@ -108,7 +110,7 @@ PowerPoint is taken out of the areas and charged once, as a discount.
 | Slides, layouts, sections, views | 10 | 82 | Checklist 90% breadth in both areas |
 | Masters, themes, backgrounds | 8 | 75 | Slide Master view, 8 themes; Notes/Handout masters rarely used |
 | Shapes, format, arrange | 14 | 75 | Presets, connectors, smart guides; Format Shape pane thinner |
-| Pictures: insert, crop, styles | 8 | 62 | `paste_png_matches_owned_premultiplied_pixels` compares the borrowed PNG to the previous input layout. `paste_png_rejects_invalid_geometry_and_pixel_counts` checks malformed pastes. `slide_png_streams_reductions_and_rejects_damaged_tails` and `bmp_edits_preserve_native_channels_and_enforce_pixel_limits` cover large PNG placement and BMP editing. `bitmap_surface_applies_adjustments_before_premultiplying` covers BMP placement. `rle_bitmap_surface_keeps_skipped_pixels_opaque_until_adjusted` checks sparse surfaces and alpha inversion. `slide_reduction_matches_triangle_before_alpha_inversion` checks straight-channel filtering against the reference. `png_surface` tests check premultiplication after alpha inversion and the resize threshold. Placement tests check physical size from the PNG header and reject an invalid checksum. Tests check 16-bit grayscale rendering at the exact RGBA byte budget. Tests decode every artistic effect and all eight integer PNG layouts. Tests cover late PNG resolution, damaged metadata and JFIF after a comment. Works from file; paste fails on Windows (#1414); crop partial Slide PNG export converts one row at a time with Foundation. Tests compare decoded alpha and colour at 144 dpi and reject incomplete surfaces. |
+| Pictures: insert, crop, styles | 8 | 62 | `background_decode_keeps_the_subject_and_rejects_truncated_pixels` checks the matte on 16-bit RGB. `album_uses_validated_pixel_dimensions_and_keeps_the_svg_default` covers PNG, indexed BMP and SVG. `paste_png_matches_owned_premultiplied_pixels` compares the borrowed PNG to the previous input layout. `paste_png_rejects_invalid_geometry_and_pixel_counts` checks malformed pastes. `slide_png_streams_reductions_and_rejects_damaged_tails` and `bmp_edits_preserve_native_channels_and_enforce_pixel_limits` cover large PNG placement and BMP editing. `bitmap_surface_applies_adjustments_before_premultiplying` covers BMP placement. `rle_bitmap_surface_keeps_skipped_pixels_opaque_until_adjusted` checks sparse surfaces and alpha inversion. `slide_reduction_matches_triangle_before_alpha_inversion` checks straight-channel filtering against the reference. `png_surface` tests check premultiplication after alpha inversion and the resize threshold. Placement tests check physical size from the PNG header and reject an invalid checksum. Tests check 16-bit grayscale rendering at the exact RGBA byte budget. Tests decode every artistic effect and all eight integer PNG layouts. Tests cover late PNG resolution, damaged metadata and JFIF after a comment. Works from file; paste fails on Windows (#1414); crop partial Slide PNG export converts one row at a time with Foundation. Tests compare decoded alpha and colour at 144 dpi and reject incomplete surfaces. |
 | Tables | 5 | 78 | Styles, merge/split, grow-to-fit |
 | Charts: column, bar, line, pie with data | 6 | 58 | Chart Data dialog; elements partial |
 | Transitions and common animations | 8 | 76 | 48/48 transitions; effects cover ~85% of use; pane has no timeline |
@@ -294,6 +296,7 @@ scored done (16 open issues).
 
 | Date | Change | Summary |
 |---|---|---|
+| 2027-01-01 | minor | Background removal reads straight RGBA into the working image. Photo albums reuse validated pixel dimensions. Scores are unchanged. |
 | 2026-12-31 | minor | The native presentation reader and writer use Foundation's `nodalia-lamina-format` 1.0. The edit and reopen test checks all three historical packages, including the five media and chart entries in each. |
 | 2026-12-31 | minor | Lámina passes clipboard and screenshot pixels directly from NodUI to Foundation Raster. Both paths avoid one full RGBA copy and check the pixel count before encoding. The 16 MP paste limit and screenshot reservations are unchanged. |
 | 2026-12-31 | minor | Lámina reduces large non-interlaced PNG pictures as Foundation reads their rows. Compression, artistic effects and background removal now use the native BMP reader where supported. Tests cover a damaged PNG trailer, colour under transparent pixels and the editing pixel budget. |

@@ -295,10 +295,7 @@ fn album_items(p: &Value) -> Result<Vec<AlbumItem>> {
         if !ct.starts_with("image/") {
             return Err(bad("insert.photoAlbum", format!("{name} is not a picture")));
         }
-        if ct != "image/svg+xml" && lamina_render::decode_image(&bytes).is_none() {
-            return Err(bad("insert.photoAlbum", format!("{name}: the picture can't be read")));
-        }
-        let (px_w, px_h) = image_px(&bytes);
+        let (px_w, px_h) = image_px(&bytes, ct).ok_or_else(|| bad("insert.photoAlbum", format!("{name}: the picture can't be read")))?;
         items.push(AlbumItem::Picture(AlbumPic {
             name,
             bytes,
@@ -312,14 +309,14 @@ fn album_items(p: &Value) -> Result<Vec<AlbumItem>> {
     Ok(items)
 }
 
-fn image_px(bytes: &[u8]) -> (f64, f64) {
-    image::ImageReader::new(std::io::Cursor::new(bytes))
-        .with_guessed_format()
-        .ok()
-        .and_then(|r| r.into_dimensions().ok())
-        .map(|(w, h)| (w as f64, h as f64))
-        .filter(|(w, h)| *w > 0.0 && *h > 0.0)
-        .unwrap_or((4.0, 3.0))
+fn image_px(bytes: &[u8], ct: &str) -> Option<(f64, f64)> {
+    if ct == "image/svg+xml" {
+        return Some((4.0, 3.0));
+    }
+    // Keep the pixel aspect ratio from validation. A readable header alone
+    // cannot guarantee that a photo will display in the finished album.
+    let (w, h) = lamina_render::decode_image(bytes)?.dimensions();
+    Some((f64::from(w), f64::from(h)))
 }
 
 fn file_stem(name: &str) -> String {
@@ -776,6 +773,17 @@ mod seed_tests {
     use lamina_model::{Shape, ShapeId, defaults};
 
     use super::*;
+
+    #[test]
+    fn album_uses_validated_pixel_dimensions_and_keeps_the_svg_default() {
+        use nodalia_raster::encode::{Color, rgba8};
+        let png = rgba8(2, 5, &[120; 40], Color::Untagged).unwrap();
+        assert_eq!(image_px(&png, "image/png"), Some((2.0, 5.0)));
+        assert_eq!(image_px(&png[..png.len() - 12], "image/png"), None);
+        let bmp = nodalia_raster::bmp::indexed(3, 1, &[1, 0, 1], &[[1, 2, 3], [4, 5, 6]]).unwrap();
+        assert_eq!(image_px(&bmp, "image/bmp"), Some((3.0, 1.0)));
+        assert_eq!(image_px(b"<svg/>", "image/svg+xml"), Some((4.0, 3.0)));
+    }
 
     #[test]
     fn reopening_an_album_seeds_at_most_the_items_an_album_takes() {

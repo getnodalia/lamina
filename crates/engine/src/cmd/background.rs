@@ -142,13 +142,12 @@ fn remove_background(s: &mut Session, p: &Value) -> Result<Value> {
             let Some(sh) = st.shape(*id) else { continue };
             let ShapeKind::Picture { fill } = &sh.kind else { continue };
             let Some(item) = st.doc.media(fill.media) else { continue };
-            let Ok(reader) = image::ImageReader::new(std::io::Cursor::new(item.data.as_slice())).with_guessed_format() else { continue };
-            let Ok((iw, ih)) = reader.into_dimensions() else { continue };
+            let Some((iw, ih)) = lamina_render::raster_dimensions(&item.data) else { continue };
             if u64::from(iw) * u64::from(ih) > MAX_PIXELS {
                 return Err(bad("picture.removeBackground", format!("{iw}×{ih} pixels is too large; compress the picture first")));
             }
-            let Some(decoded) = super::compress::editing_image(&item.data, MAX_PIXELS) else { continue };
-            let mut img = decoded.into_rgba8();
+            // Matte works on straight RGBA8. Decode directly into the buffer it edits.
+            let Some(mut img) = lamina_render::decode_raster(&item.data, MAX_PIXELS * 4) else { continue };
             if matte(&mut img, tolerance) == 0 {
                 continue;
             }
@@ -218,6 +217,21 @@ mod tests {
         let mut flat = image::RgbaImage::from_pixel(10, 10, image::Rgba([10, 200, 10, 255]));
         assert_eq!(matte(&mut flat, 20.0), 0);
         assert!(flat.pixels().all(|p| p.0[3] == 255));
+    }
+
+    #[test]
+    fn background_decode_keeps_the_subject_and_rejects_truncated_pixels() {
+        use nodalia_raster::encode::{Color, Layout, samples16};
+        let pixels: Vec<u16> = disc().pixels().flat_map(|p| [p[0], p[1], p[2]]).map(|v| u16::from(v) * 257).collect();
+        let png = samples16(80, 60, Layout::Rgb, &pixels, Color::Untagged).unwrap();
+        assert_eq!(lamina_render::raster_dimensions(&png), Some((80, 60)));
+        let bytes = 80 * 60 * 4;
+        assert!(lamina_render::decode_raster(&png, bytes - 1).is_none());
+        assert!(lamina_render::decode_raster(&png[..png.len() - 12], bytes).is_none());
+        let mut img = lamina_render::decode_raster(&png, bytes).unwrap();
+        let mut expected = disc();
+        assert_eq!(matte(&mut img, 20.0), matte(&mut expected, 20.0));
+        assert_eq!(img, expected);
     }
 
     #[test]

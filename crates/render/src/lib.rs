@@ -52,7 +52,7 @@ use vello_cpu::Resources;
 
 pub use canvas::{VectorOp, VectorPaint};
 pub use extent::{Region, TILE, layout_extent, pasteboard_region, slide_extent};
-pub use images::{decode as decode_image, gif_frame, natural_size as picture_natural_size};
+pub use images::{decode as decode_image, decode_raster, gif_frame, natural_size as picture_natural_size, raster_dimensions};
 pub use lamina_anim::{transition_frame, transition_layers, uses_slide_parts};
 pub use morph_path::PathMorph;
 pub use morph_text::TextMorph;
