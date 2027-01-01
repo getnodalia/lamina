@@ -6,6 +6,8 @@ pull request that adds this file.
 
 ## Current state
 
+2027-01-01 · Foundation `97dd9b9d` · Artistic effects reduce large, non-interlaced PNGs as Raster reads each row. The filter keeps 8-bit or 16-bit samples and averages colour and alpha independently before the effect runs. Integer cell boundaries count each source pixel once. When the scale is fractional, this can change edge pixels compared with the previous floating-point calculation. The 3000 px working size and 512 MiB decoded PNG limit still apply. Adam7, unsupported extensions and dimensions beyond Raster’s reduction range keep their existing decoding path.
+
 2027-01-01 · Foundation `97dd9b9d` · Background removal now shares the renderer’s bounded Raster reader. Ordinary RGB8 PNGs expand from progressive rows directly into the working RGBA image. A failed final checksum discards the result. The command still rejects pictures over 16 MP before decoding. Album creation uses the dimensions of each validated photo and retains the SVG default. Compression keeps native channel depth. The Cargo pins are unchanged.
 
 2026-12-31 · Foundation `7297f099` · The native presentation reader and writer use Foundation's `nodalia-lamina-format` 1.0. The edit and reopen test checks all three historical packages, including the five media and chart entries in each. The manifest schema remains at version 1. OPC, PPTX, RTF, SVG and native presentations retain the shared ZIP and text decoding revisions from `97dd9b9d`.

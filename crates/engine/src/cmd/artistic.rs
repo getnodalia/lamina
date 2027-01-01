@@ -130,8 +130,7 @@ pub fn apply(effect: &str, img: &RgbaImage) -> Option<RgbaImage> {
 /// Decodes `data`, applies `effect` and encodes a PNG.
 fn process(effect: &str, data: &[u8]) -> Result<Vec<u8>> {
     let img =
-        super::compress::editing_image(data, u64::MAX).ok_or_else(|| bad("picture.artisticEffect", "this picture's format can't be processed"))?;
-    let img = if img.width().max(img.height()) > MAX_SIDE { img.thumbnail(MAX_SIDE, MAX_SIDE) } else { img };
+        super::compress::effect_image(data, MAX_SIDE).ok_or_else(|| bad("picture.artisticEffect", "this picture's format can't be processed"))?;
     let out = apply(effect, &img.into_rgba8()).ok_or_else(|| bad("picture.artisticEffect", "unknown effect"))?;
     nodalia_raster::encode::rgba8(out.width(), out.height(), out.as_raw(), nodalia_raster::encode::Color::Untagged)
         .map_err(|_| bad("picture.artisticEffect", "the processed picture couldn't be stored"))
@@ -198,6 +197,16 @@ fn artistic_effect(s: &mut Session, p: &Value) -> Result<Value> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn artistic_effect_reduces_large_transparent_pngs_before_filtering() {
+        // Keep the real 3000 px boundary without needing a large fixture.
+        let src = RgbaImage::from_fn(2 * MAX_SIDE, 4, |x, y| Rgba([x as u8, (x / 7) as u8, (y * 51) as u8, (x % 3 * 120) as u8]));
+        let data = nodalia_raster::encode::rgba8(src.width(), src.height(), src.as_raw(), nodalia_raster::encode::Color::Untagged).unwrap();
+        let reduced = image::DynamicImage::ImageRgba8(src).thumbnail(MAX_SIDE, MAX_SIDE).into_rgba8();
+        let png = process("artisticCutout", &data).unwrap();
+        assert_eq!(image::load_from_memory(&png).unwrap().into_rgba8(), apply("artisticCutout", &reduced).unwrap());
+    }
 
     #[test]
     fn processed_png_preserves_effect_pixels_and_alpha() {

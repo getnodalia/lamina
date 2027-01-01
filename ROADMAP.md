@@ -2,7 +2,9 @@
 
 **Stage: alpha** · next: beta, ~20 points and ~120–210 h away
 
-> **Last reviewed:** 2026-11-04 · **Last updated:** 2027-01-01 · **Change:** minor (picture decoding and album layout, scores unchanged).
+> **Last reviewed:** 2026-11-04 · **Last updated:** 2027-01-01 · **Change:** minor (artistic effects, scores unchanged).
+> Artistic effects now reduce large non-interlaced PNGs row by row. All seven effects retain the same 3000 px limit.
+> Previous update (picture decoding and album layout).
 > Background removal reads straight RGBA into the working image. Photo albums reuse validated pixel dimensions. Scores are unchanged.
 > Previous update (Foundation native presentation containers).
 > Foundation handles gzip members with one shared limit. Each picture lookup now reuses the decoded bytes.
@@ -160,6 +162,7 @@ app's JSON control channel (`lamina --control PORT`).
 
 | Date | What landed |
 |---|---|
+| 2027-01-01 | M2 · Use Raster to reduce non-interlaced PNGs before applying artistic effects, keeping the source depth until the final conversion. |
 | 2027-01-01 | M2 · Decode static PNG and supported BMP pictures directly into the background removal buffer. Reuse validated photo dimensions in albums. |
 | 2026-12-31 | M2 · Save and open native presentations with the shared Foundation package reader and writer. Preserve media and chart parts when editing older files. |
 | 2026-12-31 | M2 · Lámina passes clipboard and screenshot pixels directly from NodUI to Foundation Raster. Both paths avoid one full RGBA copy and check the pixel count before encoding. The 16 MP paste limit and screenshot reservations are unchanged. |
@@ -391,6 +394,7 @@ app's JSON control channel (`lamina --control PORT`).
 
 | Date | Change | Summary |
 |---|---|---|
+| 2027-01-01 | minor | Artistic effects now reduce large non-interlaced PNGs row by row. All seven effects retain the same 3000 px limit. |
 | 2027-01-01 | minor | Background removal reads straight RGBA into the working image. Photo albums reuse validated pixel dimensions. Scores are unchanged. |
 | 2026-12-31 | minor | The native presentation reader and writer use Foundation's `nodalia-lamina-format` 1.0. The edit and reopen test checks all three historical packages, including the five media and chart entries in each. |
 | 2026-12-31 | minor | The clipboard and control channel share the renderer's borrowed PNG encoder. Tests cover partial alpha and malformed pixel counts. |

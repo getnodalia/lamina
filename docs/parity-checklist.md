@@ -2,7 +2,9 @@
 
 > **Generated:** 2026-10-14 (bullets/numbering remain D after empty-line marker review; summary by `cargo xtask parity`; rows re-scored by the 2026-10-14 community PR wave, duplicate Thesaurus, AutoCorrect, Artistic effects and Corrections rows folded; Preview in editor re-scored 2026-10-13; earlier rows re-scored 2026-10-10 against PowerPoint for Mac 16.113.4; video/animated GIF row re-scored 2026-10-11, #171) · **Target:** Microsoft PowerPoint for Mac 16.113 (Microsoft 365)
 
-> **Last updated:** 2027-01-01 · Background removal reads straight RGBA into the working image. Photo albums reuse validated pixel dimensions. Scores are unchanged.
+> **Last updated:** 2027-01-01 · Artistic effects now reduce large non-interlaced PNGs row by row. All seven effects retain the same 3000 px limit. Scores are unchanged.
+
+> **Previously (2027-01-01)** · Background removal reads straight RGBA into the working image. Photo albums reuse validated pixel dimensions. Scores are unchanged.
 
 > **Previously (2026-12-30)** · Static PNG rendering writes RGBA directly. Picture insertion remains D. Picture compression preserves channel depth. Scores are unchanged. PNG and JPEG resolution checks now cover late metadata. SVG pictures remain D. The renderer reuses the bounded SVGZ output for sizing or drawing.
 >
@@ -193,7 +195,7 @@ Open P0 items: Contextual tabs (Shape Format, Picture Format, Table Design/Layou
 | Pictures | SVG pictures (including bounded SVGZ) | P1 | D |
 | Pictures | Crop (and crop to shape, aspect ratio) | P0 | P |
 | Pictures | Corrections, colour, transparency (recolor and Set Transparent Color done; sharpen/soften and colour temperature pending) | P1 | P |
-| Pictures | Artistic effects | P2 | P |
+| Pictures | Artistic effects (7 of 22, with streamed reduction for large non-interlaced PNGs) | P2 | P |
 | Pictures | Remove background (automatic edge matte with a 16 MP limit, manual refinement outstanding) | P2 | M |
 | Pictures | Picture styles and borders | P1 | D |
 | Pictures | Change / reset picture | P1 | D |
@@ -249,6 +251,7 @@ Open P0 items: Contextual tabs (Shape Format, Picture Format, Table Design/Layou
 
 | Date | Change | Summary |
 |---|---|---|
+| 2027-01-01 | minor | Artistic effects now reduce large non-interlaced PNGs row by row. All seven effects retain the same 3000 px limit. |
 | 2027-01-01 | minor | Background removal reads straight RGBA into the working image. Photo albums reuse validated pixel dimensions. Scores are unchanged. |
 | 2026-12-30 | minor | Macro-enabled presentations open and save with their VBA project; macros are never run. |
 | 2026-12-30 | minor | Foundation decodes static PNG pictures for rendering, compression, background removal and artistic effects. Rendering writes directly into RGBA8 and editing retains the original sample depth. |
