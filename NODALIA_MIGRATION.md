@@ -6,6 +6,8 @@ pull request that adds this file.
 
 ## Current state
 
+2027-01-01 · Foundation `97dd9b9d` · Background removal now shares the renderer’s bounded Raster reader. Ordinary RGB8 PNGs expand from progressive rows directly into the working RGBA image. A failed final checksum discards the result. The command still rejects pictures over 16 MP before decoding. Album creation uses the dimensions of each validated photo and retains the SVG default. Compression keeps native channel depth. The Cargo pins are unchanged.
+
 2026-12-31 · Foundation `7297f099` · The native presentation reader and writer use Foundation's `nodalia-lamina-format` 1.0. The edit and reopen test checks all three historical packages, including the five media and chart entries in each. The manifest schema remains at version 1. OPC, PPTX, RTF, SVG and native presentations retain the shared ZIP and text decoding revisions from `97dd9b9d`.
 
 2026-12-31 · `nodalia-raster` · Lámina passes clipboard and screenshot pixels directly from NodUI to Foundation Raster. Both paths avoid one full RGBA copy and check the pixel count before encoding. The 16 MP paste limit and screenshot reservations are unchanged. NodUI exposes the packed premultiplied RGBA bytes through `ColorImage::as_raw`. The renderer passes them to the same untagged PNG encoder as owned images.
