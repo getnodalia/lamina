@@ -67,20 +67,27 @@ impl Image {
 
     /// JPEG of this image. `dpi` is stored as JFIF density in dots per inch when it is in range.
     pub fn to_jpeg_at(&self, quality: u8, dpi: Option<f64>) -> Vec<u8> {
-        let straight = self.to_straight();
-        let rgb: Vec<u8> = straight.as_chunks::<4>().0.iter().flat_map(|p| [p[0], p[1], p[2]]).collect();
-        let Some(img) = image::RgbImage::from_raw(self.width, self.height, rgb) else { return Vec::new() };
-        let mut buf = Vec::new();
-        let mut enc = image::codecs::jpeg::JpegEncoder::new_with_quality(&mut buf, quality.clamp(1, 100));
-        if let Some(d) = dpi.and_then(dpi_u16) {
-            enc.set_pixel_density(image::codecs::jpeg::PixelDensity::dpi(d));
-        }
-        if let Err(e) = img.write_with_encoder(enc) {
-            log::error!("JPEG encode: {e}");
+        let (w, h) = (self.width, self.height);
+        if w == 0 || h == 0 || w > u32::from(u16::MAX) || h > u32::from(u16::MAX) || u64::from(w) * u64::from(h) * 4 != self.pixels.len() as u64 {
             return Vec::new();
         }
-        buf
+        // Both JPEG writers ignore alpha. Borrow the render buffer unless
+        // some colours actually need to be unpremultiplied.
+        let straight;
+        let pixels = if self.pixels.as_chunks::<4>().0.iter().any(|p| !matches!(p[3], 0 | 255)) {
+            straight = self.to_straight();
+            &straight
+        } else {
+            &self.pixels
+        };
+        jpeg::<image::Rgba<u8>>(pixels, w, h, quality, dpi.and_then(dpi_u16)).unwrap_or_default()
     }
+
+    /// Encode straight RGB samples after a picture crop or reduction.
+    pub fn encode_rgb_jpeg(rgb: &image::RgbImage, quality: u8) -> Option<Vec<u8>> {
+        jpeg::<image::Rgb<u8>>(rgb.as_raw(), rgb.width(), rgb.height(), quality, None)
+    }
+
     /// Pixel at (x, y) as straight RGBA.
     pub fn pixel(&self, x: u32, y: u32) -> [u8; 4] {
         let i = (y as usize * self.width as usize + x as usize) * 4;
@@ -112,4 +119,82 @@ fn dpi_u16(dpi: f64) -> Option<u16> {
 /// Resolution a PNG (`pHYs`) or JPEG (JFIF) records, in whole dots per inch.
 pub fn image_dpi(bytes: &[u8]) -> Option<(f64, f64)> {
     images::dpi(bytes)
+}
+
+// The optimized encoder keeps symbols for the whole picture. Count padded
+// 8 × 8 units so even a one-pixel strip stays within the budget. At 4:4:4
+// this caps the raw symbols at 192 MiB (three blocks of 64 u32s per unit).
+const MAX_JPEG_UNITS: u64 = 262_144;
+
+fn fits_jpeg_budget(w: u32, h: u32) -> bool {
+    u64::from(w.div_ceil(8)) * u64::from(h.div_ceil(8)) <= MAX_JPEG_UNITS
+}
+
+fn jpeg<P: image::PixelWithColorType<Subpixel = u8>>(pixels: &[u8], w: u32, h: u32, quality: u8, dpi: Option<u16>) -> Option<Vec<u8>> {
+    let quality = quality.clamp(1, 100);
+    if !fits_jpeg_budget(w, h) {
+        // Keep the streaming writer for unusually large slides and photographs.
+        let img = image::ImageBuffer::<P, _>::from_raw(w, h, pixels)?;
+        let mut out = Vec::new();
+        let mut encoder = image::codecs::jpeg::JpegEncoder::new_with_quality(&mut out, quality);
+        if let Some(d) = dpi {
+            encoder.set_pixel_density(image::codecs::jpeg::PixelDensity::dpi(d));
+        }
+        encoder.encode_image(&img).ok()?;
+        return Some(out);
+    }
+
+    // JFIF 1.02, dots per inch on both axes, no thumbnail. Without a
+    // requested density the encoder supplies its own unitless header.
+    let jfif = dpi.map(|d| {
+        let [hi, lo] = d.to_be_bytes();
+        (0xe0, vec![b'J', b'F', b'I', b'F', 0, 1, 2, 1, hi, lo, hi, lo, 0, 0])
+    });
+    nodalia_jpeg::encode_baseline(
+        pixels,
+        w as usize,
+        h as usize,
+        usize::from(P::CHANNEL_COUNT),
+        quality,
+        nodalia_jpeg::ChromaSubsampling::S444,
+        jfif.as_slice(),
+    )
+    .inspect_err(|e| log::error!("JPEG encode: {e}"))
+    .ok()
+}
+
+#[cfg(test)]
+mod jpeg_tests {
+    use super::{Image, fits_jpeg_budget, image_dpi};
+
+    #[test]
+    fn slide_jpeg_preserves_density_and_straight_colour_after_restart_markers() {
+        let (w, h) = (33, 25);
+        let img = Image { width: w, height: h, pixels: [48, 96, 24, 128].repeat((w * h) as usize) };
+        let jpeg = img.to_jpeg_at(92, Some(299.8));
+        assert_eq!(image_dpi(&jpeg), Some((300.0, 300.0)));
+        let mut segments = nodalia_raster::jpeg::segments(&jpeg);
+        assert!(segments.any(|(marker, _)| marker == 0xdd), "independent JPEG bands");
+        let decoded = image::load_from_memory(&jpeg).unwrap().to_rgb8();
+        assert_eq!(decoded.dimensions(), (w, h));
+        for pixel in decoded.pixels() {
+            for (actual, expected) in pixel.0.into_iter().zip([96, 191, 48]) {
+                assert!(actual.abs_diff(expected) <= 3, "{pixel:?}");
+            }
+        }
+        let rgb = image::RgbImage::from_pixel(w, h, image::Rgb([96, 191, 48]));
+        assert_eq!(Image::encode_rgb_jpeg(&rgb, 92).unwrap(), img.to_jpeg_at(92, Some(f64::NAN)));
+    }
+
+    #[test]
+    fn jpeg_uses_padded_blocks_and_rejects_mismatched_surfaces() {
+        assert!(fits_jpeg_budget(4096, 4096));
+        assert!(!fits_jpeg_budget(4097, 4096));
+        assert!(!fits_jpeg_budget(65535, 257));
+        assert!(!fits_jpeg_budget(u32::MAX, u32::MAX));
+        for (width, height) in [(0, 1), (3, 1), (1, 3), (1, 1), (u32::MAX, u32::MAX)] {
+            let img = Image { width, height, pixels: vec![255; 8] };
+            assert!(img.to_jpeg(90).is_empty());
+        }
+    }
 }

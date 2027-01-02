@@ -44,6 +44,15 @@ Resolved: fonts, translations and the shared libraries come from getnodalia/foun
 
 ## Reusable Nodalia components
 
+2027-01-02 · Foundation `f87f0b39` · Lámina uses `nodalia-jpeg` for slide export and
+picture recompression. It borrows opaque pixels, preserves full chroma and writes
+the requested print density for slides. The optimized encoder stores a table of
+symbols, so images above 262,144 padded 8 × 8 units keep the streaming encoder.
+`nodalia-gif` takes ownership of each composited frame and writes the animation
+one slide at a time. It still uses the `gif` crate for palette quantization and
+encoding. The desktop app uses `image` directly only in tests. Rendering and
+picture editing still use it for decoding, resizing and large JPEG output.
+
 The command engine uses Foundation’s `nodalia-base64`. The app strips data URL prefixes
 and retains the existing command alphabet and padding rules through `decode_compat`.
 

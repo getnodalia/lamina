@@ -6,6 +6,8 @@
 > The Foundation reader accepts UTF-8 and UTF-16 parts and bounds XML depth, attributes, element count and source size.
 > Previous update (workflow-breaking regression fixed: Ctrl+C/X/V use the system clipboard again; #1414 to re-test on Windows; previous: trivial, run alternate language and reflection transforms survive saves; reused slide contents scale to the destination, picker thumbnails remain a gap; previous: trivial (locked No Fill and no-outline click-through regression coverage added; No Fill hit-testing follows resolved fill instead of the presence of a style (#1621); scores unchanged)) · **Target:** Microsoft PowerPoint for Mac 16.113 (Microsoft 365)
 
+> **Image exports · 2027-01-02** · Animated GIF still shows the final state of each slide.
+
 Every known shortfall, one entry each, ranked by how much it stops someone who presents with
 PowerPoint from switching. This is the work list: pick from the top. Numbers are summarized in
 [target-app-parity.md](target-app-parity.md); the feature-by-feature scores are in
@@ -126,8 +128,8 @@ The PNG and JPEG header tests use generated files. They do not compare placement
 
 ### No video export; the animated GIF has no transitions or builds
 - **Evidence:** checklist row "Export video (MP4) / animated GIF" is partial: `file.export` writes
-  an animated GIF with one frame per slide (#171), but there is no MP4/MOV export, and the GIF
-  doesn't animate transitions or build animations.
+  an animated GIF with one frame per slide (#171). Foundation preserves the delay, order,
+  looping and disposal of full frames. MP4/MOV, animated transitions and builds are still missing.
 - **Impact:** sharing a talk as a video is a common request.
 - **Estimate:** 10–16 h (render the timeline frame by frame, which the GIF can then reuse for
   transitions and builds; an H.264 encoder is the hard part, Toma has one to copy).
@@ -362,6 +364,7 @@ Detail in [localization-parity.md](localization-parity.md).
   for subtitles, translation) need an owner decision on licensed models. 20–40 h.
 
 ## Revision history
+**2027-01-02 · minor** · Updated the evidence for the remaining video and animation work.
 
 | Date | Change | Summary |
 |---|---|---|

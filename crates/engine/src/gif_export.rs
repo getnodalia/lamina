@@ -181,13 +181,13 @@ pub fn frame_size(doc: &Presentation, width: u32) -> (u32, u32) {
 
 /// Straight RGBA of a premultiplied render composited onto white (GIF has no partial alpha, and
 /// fully transparent pixels would otherwise become see-through).
-fn on_white(img: &lamina_render::Image, w: u32, h: u32) -> Vec<u8> {
+fn on_white(img: lamina_render::Image, w: u32, h: u32) -> Vec<u8> {
     let len = (w as usize).saturating_mul(h as usize).saturating_mul(4);
     if img.width != w || img.height != h || img.pixels.len() != len {
         log::error!("GIF export: a slide rendered at {}×{} instead of {w}×{h}; writing a blank frame", img.width, img.height);
         return vec![255; len];
     }
-    let mut px = img.pixels.clone();
+    let mut px = img.pixels;
     for p in px.as_chunks_mut::<4>().0 {
         let back = 255 - p[3];
         p[0] = p[0].saturating_add(back);
@@ -200,7 +200,7 @@ fn on_white(img: &lamina_render::Image, w: u32, h: u32) -> Vec<u8> {
 
 /// Render and encode the GIF.
 pub fn encode(doc: &Presentation, opts: &GifOptions) -> Result<GifOutput> {
-    use image::codecs::gif::{GifEncoder, Repeat};
+    use nodalia_gif::write::{AnimationWriter, Disposal, Options, prepare_frame};
 
     let frames = opts.frames(doc)?;
     let delay_cs = opts.delay_cs()?;
@@ -211,22 +211,15 @@ pub fn encode(doc: &Presentation, opts: &GifOptions) -> Result<GifOutput> {
     }
     let scale = f64::from(w) / doc.slide_size.width;
     let scale = if scale.is_finite() && scale > 0.0 { scale } else { 1.0 };
-    let enc_err = |e: image::ImageError| EngineError::Other(format!("GIF encoding failed: {e}"));
-    let mut bytes = Vec::new();
-    {
-        let mut enc = GifEncoder::new_with_speed(&mut bytes, QUANTIZER_SPEED);
-        // No repeat block at all means "play once"; a repeat count of 0 means "forever".
-        if opts.loop_forever {
-            enc.set_repeat(Repeat::Infinite).map_err(enc_err)?;
-        }
-        for i in &frames {
-            let img = lamina_render::render_slide(doc, *i, &lamina_render::RenderOpts { scale, size: Some((w, h)), ..Default::default() });
-            let buffer = image::RgbaImage::from_raw(w, h, on_white(&img, w, h))
-                .ok_or_else(|| EngineError::Other(format!("GIF export: slide {i} has no pixels")))?;
-            let delay = image::Delay::from_numer_denom_ms(u32::from(delay_cs) * 10, 1);
-            enc.encode_frame(image::Frame::from_parts(buffer, 0, 0, delay)).map_err(enc_err)?;
-        }
+    let enc_err = |e: nodalia_gif::write::Error| EngineError::Other(format!("GIF encoding failed: {e}"));
+    let options = Options { loop_forever: opts.loop_forever, disposal: Disposal::Background, speed: QUANTIZER_SPEED };
+    let mut writer = AnimationWriter::new(Vec::new(), w, h, options).map_err(enc_err)?;
+    for &i in &frames {
+        let img = lamina_render::render_slide(doc, i, &lamina_render::RenderOpts { scale, size: Some((w, h)), ..Default::default() });
+        let frame = prepare_frame(w, h, on_white(img, w, h), options.speed).map_err(enc_err)?;
+        writer.write_prepared_frame(frame, delay_cs).map_err(enc_err)?;
     }
+    let bytes = writer.finish().map_err(enc_err)?;
     Ok(GifOutput { bytes, frames: frames.len(), width: w, height: h, delay_cs })
 }
 
@@ -280,6 +273,34 @@ mod tests {
 
     fn close(a: [u8; 4], b: [u8; 3]) -> bool {
         (0..3).all(|k| (i32::from(a[k]) - i32::from(b[k])).abs() <= 12) && a[3] == 255
+    }
+
+    #[test]
+    fn gif_flattens_the_owned_render_in_place() {
+        let img = lamina_render::Image { width: 3, height: 1, pixels: vec![0, 0, 0, 0, 60, 30, 10, 128, 9, 7, 5, 255] };
+        let original = img.pixels.as_ptr();
+        let pixels = on_white(img, 3, 1);
+        assert_eq!(pixels.as_ptr(), original);
+        assert_eq!(pixels, [255, 255, 255, 255, 187, 157, 137, 255, 9, 7, 5, 255]);
+        assert_eq!(on_white(lamina_render::Image::default(), 2, 1), [255; 8]);
+    }
+
+    #[test]
+    fn gif_preserves_long_delays_and_disposal_for_repeated_slides() {
+        let s = deck();
+        let opts = GifOptions { width: 65, seconds_per_slide: MAX_SECONDS, slides: Some(vec![1, 0, 1]), ..Default::default() };
+        let out = encode(&s.doc().unwrap().doc, &opts).unwrap();
+        let info = nodalia_gif::scan(&out.bytes, MAX_FRAMES).unwrap();
+        assert!(info.complete);
+        assert_eq!(info.loop_count, Some(0));
+        assert_eq!(info.frames.len(), 3);
+        assert!(info.frames.iter().all(|f| f.disposal == 2 && f.delay_cs == 60_000 && f.transparent.is_none()));
+        let (_, frames) = decode(&out.bytes);
+        assert_eq!(frames.len(), 3);
+        for (frame, i) in frames.iter().zip([1, 0, 1]) {
+            assert_eq!(frame.delay().numer_denom_ms(), (600_000, 1));
+            assert!(close(frame.buffer().get_pixel(32, 18).0, COLOURS[i].1));
+        }
     }
 
     #[test]
