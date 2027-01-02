@@ -1,4 +1,5 @@
 # Where Lámina falls short of PowerPoint
+> **GIF playback · 2027-01-02** · GIF playback changed. Video and animation export gaps remain open.
 
 > **Last reviewed:** 2026-10-30 · **Last updated:** 2026-12-30 · **Change:** minor (vector PDF export; previous: picture and poster encoding, scores unchanged).
 > Foundation handles gzip members with one shared limit. Each picture lookup now reuses the decoded bytes.
@@ -131,6 +132,7 @@ The PNG and JPEG header tests use generated files. They do not compare placement
 - **Impact:** sharing a talk as a video is a common request.
 - **Estimate:** 10–16 h (render the timeline frame by frame, which the GIF can then reuse for
   transitions and builds; an H.264 encoder is the hard part, Toma has one to copy).
+- **Playback scope** · Decoding a GIF placed on a slide leaves the export timeline unchanged.
 
 ### Embedded MicroType Express font subsets aren't drawn
 - **Evidence:** `p:embeddedFontLst` is read and written. A raw TrueType/OpenType face, or one inside an Embedded OpenType wrapper, is loaded and used to draw. A MicroType Express subset (`application/x-fontdata` with neither form) is kept and written back, and the text still uses a stand-in.
@@ -463,3 +465,4 @@ Detail in [localization-parity.md](localization-parity.md).
 | 2026-10-11 | minor | Animated GIF export landed (#171); the entry now covers video export and animating transitions in the GIF |
 | 2026-10-10 | minor | Noted that no gap blocks alpha (core-workflow gate passes) |
 | 2026-10-10 | major | Created: every gap from the 2026-10-10 re-measure and the 16 open GitHub issues, ranked, with beta blockers marked |
+| 2027-01-02 | minor | Reviewed the video and GIF export gap after the decoder change. No estimate changed. |

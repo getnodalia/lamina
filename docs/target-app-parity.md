@@ -1,4 +1,5 @@
 # Lámina vs Microsoft PowerPoint: parity assessment
+> **GIF playback · 2027-01-02** · Raster handles playback. Scores are unchanged.
 
 > **Last reviewed:** 2026-10-14 · **Last updated:** 2027-01-01 · **Change:** minor (picture decoding and album layout, scores unchanged).
 > Background removal reads straight RGBA into the working image. Photo albums reuse validated pixel dimensions. Scores are unchanged.
@@ -350,3 +351,4 @@ scored done (16 open issues).
 | 2026-10-10 | minor | Added the mainstream practitioner (~53%) and essentials user (~62%) numbers with written weights, discounts and user evidence. Features dimension recomputed from written area weights (66% judgement → 62.4% weighted mean), which moves ready for real work from ~56% to ~55%; stage unchanged |
 | 2026-10-10 | minor | Stage checked against the core-workflow gate (all six pass); stays alpha |
 | 2026-10-10 | major | Created from ROADMAP.md's "How far from full parity" and "Status" sections; full re-measure against PowerPoint for Mac 16.113.4 (Info.plist, lproj, menu dump), 226 commands, 191-row checklist (79%), weighted dimension table (~56% ready), hours recalibrated from git history |
+| 2027-01-02 | minor | Verified slide playback timing and partial frames. The existing playback capability keeps its score. |

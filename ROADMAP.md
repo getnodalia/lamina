@@ -1,4 +1,5 @@
 # Lámina roadmap
+> **GIF playback · 2027-01-02** · Foundation Raster reads still and animated GIFs.
 
 **Stage: alpha** · next: beta, ~20 points and ~120–210 h away
 
@@ -387,6 +388,8 @@ app's JSON control channel (`lamina --control PORT`).
 | 2026-10-06 | Renamed SlideCraft to Lámina. PPTX import/export, PDF export, media playback with pure-Rust codecs, connectors with glue, freeform tools, merge shapes, AutoRecover, gradient editor, web build, release CI, parity catalogue |
 | 2026-10-05 | M0: workspace, model, geometry, fonts, text, renderer, engine, MCP, CLI, PowerPoint-style egui UI, slide show engine |
 
+**2027-01-02 · M2** · Reuse the GIF canvas for partial updates. Keep the existing animation limits and short-delay policy.
+
 ## Revision history
 
 | Date | Change | Summary |
@@ -520,3 +523,4 @@ app's JSON control channel (`lamina --control PORT`).
 | 2026-10-10 | minor | Stage checked against the new core-workflow gate: passes, stays alpha |
 | 2026-10-10 | major | Restructured: stage, two numbers, dimensions, features, languages; parity estimate moved to docs/target-app-parity.md, "Working today" to its evidence section, the alpha checklist to docs/roadmap.md |
 | 2026-10-07 | major | Alpha checklist (~80% to a self-defined alpha), breadth ~80%, overall ~62%, ~190 h to full parity |
+| 2027-01-02 | minor | Recorded the GIF reader change for pictures in slides. No change to parity estimates. |
