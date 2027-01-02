@@ -3012,6 +3012,7 @@ dependencies = [
  "nodalia-atomic",
  "nodalia-base64",
  "nodalia-csv",
+ "nodalia-gif",
  "nodalia-print",
  "nodalia-raster",
  "nodalia-sheet",
@@ -3143,6 +3144,7 @@ dependencies = [
  "lamina-model",
  "lamina-text",
  "log",
+ "nodalia-jpeg",
  "nodalia-metafile",
  "nodalia-raster",
  "nodalia-svg",
@@ -3654,6 +3656,14 @@ version = "1.0.0"
 source = "git+https://github.com/getnodalia/foundation?rev=98a42a44e8260daa522c950fb3f2a79a62761b12#98a42a44e8260daa522c950fb3f2a79a62761b12"
 
 [[package]]
+name = "nodalia-gif"
+version = "0.1.0"
+source = "git+https://github.com/getnodalia/foundation?rev=f87f0b3997d5636023ef4ea7a66cb7e336f32489#f87f0b3997d5636023ef4ea7a66cb7e336f32489"
+dependencies = [
+ "gif",
+]
+
+[[package]]
 name = "nodalia-global-menu"
 version = "0.1.0-alpha.1"
 source = "git+https://github.com/getnodalia/nodalia-design?rev=fa9f561bd22930a4f75dad023234125e4f8192ae#fa9f561bd22930a4f75dad023234125e4f8192ae"
@@ -3730,6 +3740,7 @@ name = "nodalia-jpeg"
 version = "0.1.0"
 source = "git+https://github.com/getnodalia/foundation?rev=f87f0b3997d5636023ef4ea7a66cb7e336f32489#f87f0b3997d5636023ef4ea7a66cb7e336f32489"
 dependencies = [
+ "rayon",
  "thiserror 2.0.21",
 ]
 

@@ -196,9 +196,7 @@ fn pack(data: &[u8], crop: [f64; 4], w_pt: f64, h_pt: f64, ppi: f64, delete_crop
     // Only the JPEG path flattens to RGB. PNG needs no alpha scan or RGBA copy.
     let (bytes, content_type) = if format == F::Jpeg && !img.color().has_alpha() {
         let rgb = img.into_rgb8();
-        let mut out = Vec::new();
-        image::codecs::jpeg::JpegEncoder::new_with_quality(&mut out, 85).encode_image(&rgb).ok()?;
-        (out, "image/jpeg")
+        (lamina_render::Image::encode_rgb_jpeg(&rgb, 85)?, "image/jpeg")
     } else {
         (picture_png(&img)?, "image/png")
     };
@@ -322,6 +320,22 @@ fn compress(s: &mut Session, p: &Value) -> Result<Value> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn jpeg_crop_uses_the_export_encoder_and_keeps_straight_rgb() {
+        let picture = image::RgbImage::from_fn(80, 57, |x, _| if x < 40 { image::Rgb([190, 22, 52]) } else { image::Rgb([35, 83, 230]) });
+        let mut input = Vec::new();
+        image::codecs::jpeg::JpegEncoder::new_with_quality(&mut input, 95).encode_image(&picture).unwrap();
+        let packed = pack(&input, [0.5, 0.0, 0.0, 0.0], 72.0, 72.0, 96.0, true).unwrap();
+        assert_eq!(packed.content_type, "image/jpeg");
+        assert_eq!(packed.crop, [0.0; 4]);
+        let decoded = image::load_from_memory(&packed.bytes).unwrap().to_rgb8();
+        assert_eq!(decoded.dimensions(), (40, 57));
+        let [r, g, b] = decoded.get_pixel(20, 28).0;
+        assert!(r < 50 && g.abs_diff(83) < 6 && b > 220);
+        let source = image::load_from_memory(&input).unwrap().crop_imm(40, 0, 40, 57).into_rgb8();
+        assert_eq!(packed.bytes, lamina_render::Image::encode_rgb_jpeg(&source, 85).unwrap());
+    }
 
     #[test]
     fn bmp_edits_preserve_native_channels_and_enforce_pixel_limits() {

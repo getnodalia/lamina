@@ -10,6 +10,8 @@
 > Recovery copies, their descriptions and desktop settings use private Foundation writes. A leftover temporary file no longer shares a name with the next save.
 > Previous update (stream the native manifest into Foundation ZIP. Previous update: Foundation ZIP for presentation packages. Previous update: Foundation CSV chart sources with UTF-16 and legacy encodings. Previous update: reused slide contents fit the destination size; thumbnails remain; parity estimates unchanged) · **Target:** Microsoft PowerPoint for Mac 16.113 (Microsoft 365)
 
+> **Image exports · 2027-01-02** · The export formats and scores are unchanged.
+
 The authoritative answer to "how close is Lámina to PowerPoint, and how much work is left?".
 [ROADMAP.md](../ROADMAP.md) summarizes it; [gaps.md](gaps.md) itemizes every shortfall;
 [parity-checklist.md](parity-checklist.md) is the row-by-row feature checklist behind the breadth
@@ -73,7 +75,7 @@ The weights are what those users actually depend on, written down so the total c
 | Dimension | Weight | Ready | Hours to full | Doc | Evidence |
 |---|---:|---:|---|---|---|
 | Features (breadth × depth) | 30% | ~62% | 140–240 | [parity-checklist.md](parity-checklist.md), [animation-parity.md](animation-parity.md), [slideshow-parity.md](slideshow-parity.md) | Breadth 84% measured. Depth lags: partial rows remain, and users found depth bugs in rows scored done within two days (#53, #60, #69, #70, #74, #77, #78) |
-| File formats | 20% | ~58% | 60–110 | [file-format-parity.md](file-format-parity.md) | Foundation handles native package identity, manifest recovery and media limits. It reads presentation XML, including UTF-16 parts without a byte order mark. Foundation ZIP now handles native reads, incremental manifest writes and PPTX import and export with separate work and retained-byte limits. PPTX reads and writes every main part and keeps unknown objects; files open in PowerPoint without repair. SVGZ pictures use Foundation gzip with a 1 MiB limit. SVG text still requires paths. External decks remain untested, comments and media settings are lost on round trip, and there is no `.ppt`, `.pptm`, `.odp`, video or GIF export |
+| File formats | 20% | ~58% | 60–110 | [file-format-parity.md](file-format-parity.md) | JPEG export preserves JFIF density and GIF export retains centisecond delays. Foundation handles native package identity, manifest recovery and media limits. It reads presentation XML, including UTF-16 parts without a byte order mark. Foundation ZIP now handles native reads, incremental manifest writes and PPTX import and export with separate work and retained-byte limits. PPTX reads and writes every main part and keeps unknown objects; files open in PowerPoint without repair. SVGZ pictures use Foundation gzip with a 1 MiB limit. SVG text still requires paths. External decks remain untested, comments and media settings are lost on round trip, and there is no `.ppt`, `.pptm`, `.odp`, video or GIF export |
 | UI/UX fidelity | 15% | ~60% | 30–50 | [ui-parity.md](ui-parity.md) | All 10 ribbon tabs and the contextual tabs exist; Format Shape pane, Animation Pane, dialogs and menus are thinner than PowerPoint's; no native macOS menu bar; user reports #17, #71, #73, #76 |
 | Stability | 10% | ~60% | 10–20 | [gaps.md](gaps.md) | Never-crash rules, a panic guard round every command, PPTX fuzz/malformed tests. But startup crashes on some Windows GPUs (#40, #59) |
 | Performance | 5% | ~55% | 10–20 | [hardware-parity.md](hardware-parity.md) | Unmeasured against PowerPoint. Slides rasterize on the CPU (`vello_cpu`); Morph aligns outlines once per transition (#67) |
@@ -293,6 +295,7 @@ and video export, a real-deck PPTX corpus, AI features, and the depth bugs users
 scored done (16 open issues).
 
 ## Revision history
+**2027-01-02 · minor** · Added evidence for print density, colour fidelity and GIF timing.
 
 | Date | Change | Summary |
 |---|---|---|

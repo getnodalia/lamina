@@ -4,6 +4,7 @@
 
 > **Last updated:** 2027-01-01 · Background removal reads straight RGBA into the working image. Photo albums reuse validated pixel dimensions. Scores are unchanged.
 
+> **Image exports · 2027-01-02** · Slide image export remains D and video export remains P.
 > **Previously (2026-12-30)** · Static PNG rendering writes RGBA directly. Picture insertion remains D. Picture compression preserves channel depth. Scores are unchanged. PNG and JPEG resolution checks now cover late metadata. SVG pictures remain D. The renderer reuses the bounded SVGZ output for sizing or drawing.
 >
 > **Previously (2026-11-03):** Community PR wave 10: reflection transforms survive resaves (row stays P, rendering partial); Reuse Slides fits the destination size and brings referenced custom table styles (row stays P, picker has no thumbnails); Compress Pictures measures grouped pictures at displayed size (stays D). Scores unchanged.
@@ -73,9 +74,9 @@ Open P0 items: Contextual tabs (Shape Format, Picture Format, Table Design/Layou
 | Files | Autosave and crash recovery | P0 | D |
 | Files | Document properties | P2 | D |
 | Files | Export to PDF (slides, notes pages, handouts; text layer, links, bookmarks; vector artwork except slides with effects) | P0 | P |
-| Files | Export slides as PNG/JPEG | P0 | D |
+| Files | Export slides as PNG/JPEG with print density | P0 | D |
 | Files | Export outline / RTF | P2 | D |
-| Files | Export video (MP4) / animated GIF (GIF: one frame per slide, no transitions; no video) | P2 | P |
+| Files | Export video (MP4) / animated GIF (one frame per slide with timing and looping, no transitions or video) | P2 | P |
 | Files | Print (slides, handouts, notes, outline) | P1 | P |
 | Files | Password protection | P2 | M |
 | Files | Reuse slides from another file | P1 | P |
@@ -246,6 +247,7 @@ Open P0 items: Contextual tabs (Shape Format, Picture Format, Table Design/Layou
 | Platforms (✱) | BSD build | P2 | P |
 
 ## Revision history
+**2027-01-02 · minor** · Checked JPEG colour and density, GIF replay and long delays.
 
 | Date | Change | Summary |
 |---|---|---|
