@@ -399,10 +399,7 @@ pub(super) fn export(app: &mut SlideApp, ui: &mut Ui, bs: &mut Backstage) {
     match bs.export {
         ExportTask::Pdf => {
             ui.label(RichText::new(crate::i18n::t("Create a PDF Document")).font(theme::font(16.0)).color(t.text));
-            bullets(
-                ui,
-                &["Keeps the layout, fonts and pictures", "Opens on any device with a PDF viewer", "The presentation keeps its own file"],
-            );
+            bullets(ui, &["Keeps the layout, fonts and pictures", "Opens on any device with a PDF viewer", "The presentation keeps its own file"]);
             ui.checkbox(&mut bs.pdf_hidden, crate::i18n::t("Include hidden slides"));
             ui.add_space(10.0);
             if super::primary(ui, Icon::File, "Create PDF", true).clicked() {
