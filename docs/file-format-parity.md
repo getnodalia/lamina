@@ -1,6 +1,8 @@
 # File-format parity with PowerPoint
 
-> **Last reviewed:** 2026-11-02 · **Last updated:** 2026-12-31 · **Change:** minor (streamed PNG reduction and BMP editing, scores unchanged).
+> **Last reviewed:** 2026-11-02 · **Last updated:** 2027-01-01 · **Change:** minor (picture decoding and album layout, scores unchanged).
+> Background removal reads straight RGBA into the working image. Photo albums reuse validated pixel dimensions. Scores are unchanged.
+> Previous update (Foundation native presentation containers).
 > Foundation handles gzip members with one shared limit. Each picture lookup now reuses the decoded bytes.
 > Previous update (presentation XML reader).
 > The Foundation reader accepts UTF-8 and UTF-16 parts and bounds XML depth, attributes, element count and source size.
@@ -27,7 +29,7 @@ PowerPoint opens and saves; Viewer = opens only).
 | `.ppt` / `.pot` / `.pps` 97–2003 binary | Editor | no | no | Owner decision; import only would be enough | none |
 | `.odp` OpenDocument | Editor | no | no | | none |
 | `.thmx` Office theme | Viewer | theme only (Design › Browse for Themes…) | no | Browse for Themes takes a `.thmx`'s colours, fonts and effects; a `.pptx` or `.potx` brings its slide master and layouts as well, and slides move to the matching layouts (#807). A `.thmx`'s own master and layouts aren't read yet | `crates/pptx/src/lib.rs` (`import_theme_tests`), `crates/engine/src/cmd/design/browse_theme_tests.rs` |
-| `.lamina` native (zip + JSON) | n/a | yes (also `.slidecraft`) | yes | Foundation ZIP reads native decks and writes the manifest incrementally. The adaptive fixture is 5,730 bytes versus 6,338 with the previous encoder. Both decode to identical parts. Lossless for the Lámina model, forward compatible; optional table RTL direction survives two saves | `crates/format` tests |
+| `.lamina` native (zip + JSON) | n/a | yes (also `.slidecraft`) | yes | Foundation reads the three ZIP generations (6,338, 5,730 and 5,563 bytes) and streams the JSON manifest on save. `editing_a_native_deck_preserves_media_and_chart_parts` checks binary payloads after an edit. Lossless for the Lámina model, forward compatible; optional table RTL direction survives two saves | `crates/format` tests |
 | PDF | export | no | yes | Slides, notes pages, handouts (1–9); real-text layer with embedded subsets, links, bookmarks. Slide artwork is vector; a slide with blurred or masked effects is one picture at print resolution | `crates/pdf` tests |
 | Outline `.rtf` / `.txt` | export (RTF), import (outline) | `.txt` and `.rtf` outline; `.md` as Markdown (headings are slides, list items bullets) (open, drop, `slide.fromOutline`) | `.txt` and `.rtf` outline | — | format + engine tests |
 | PNG / JPEG slide images | export | n/a | yes (`file.export`, `lamina-cli render`) | Matches the editor's renderer. The encoder buffer receives at most one PNG density tag. PNG `pHYs` and JPEG JFIF density are `scale` × 72 dpi (default scale 2 is 144 dpi), so Preview shows the slide's real size. PNG can leave the slide background out (`transparentBackground`, Export… “Transparent background”, `lamina-cli render --transparent`), so only the slide's content is opaque (#784) | render, engine, UI and CLI tests Slide PNG export converts one row at a time with Foundation. Tests compare decoded alpha and colour at 144 dpi and reject incomplete surfaces. |
@@ -63,7 +65,7 @@ intermediate build that required inline `bytes` cannot read the new referenced r
 
 | Kind | PowerPoint | Lámina | Notes |
 |---|---|---|---|
-| PNG, JPEG, GIF (animated), BMP, TIFF, WebP | yes | yes | Foundation reads static PNG samples in the editor and renderer. Large non-interlaced PNG reductions keep only active rows and straight channels. Picture editing uses Foundation for supported BMPs and keeps RGB and RGBA distinct. It checks PNG density checksums and reads both JFIF axes after other JPEG headers. Resized PNGs retain 8- or 16-bit samples, grayscale or RGB and optional alpha. Foundation also decodes standard Windows BMPs including RLE4, RLE8, RGB555 and RGB565. Other variants use `image` 0.25. Animated GIFs play since #39 |
+| PNG, JPEG, GIF (animated), BMP, TIFF, WebP | yes | yes | Background removal reads PNG and BMP into straight RGBA8 within 16 MP. Non-interlaced RGB8 PNGs of at least 16 rows expand one row at a time. Albums retain pixel dimensions from validation. Foundation reads static PNG samples in the editor and renderer. Large non-interlaced PNG reductions keep only active rows and straight channels. Picture editing uses Foundation for supported BMPs and keeps RGB and RGBA distinct. It checks PNG density checksums and reads both JFIF axes after other JPEG headers. Resized PNGs retain 8- or 16-bit samples, grayscale or RGB and optional alpha. Foundation also decodes standard Windows BMPs including RLE4, RLE8, RGB555 and RGB565. Other variants use `image` 0.25. Animated GIFs play since #39 |
 | SVG, SVGZ | yes (SVG with PNG fallback) | yes | SVGZ detection accepts consecutive gzip members up to 1 MiB total, checks each trailer and reuses the decoded bytes. Drawn as vectors through `nodalia-svg` (bounded size, nesting, entities and embedded images) at the size the slide needs; SVG files insert as pictures, PowerPoint's icons draw from the SVG and keep the PNG fallback (`asvg:svgBlip`). Text is drawn only when the file turns it into paths. `crates/engine/tests/it/svg_picture.rs`, `crates/render/src/svgpic.rs` tests |
 | EMF / WMF | yes | partial | Drawn as vectors (paths, pens, pattern and hatch brushes, bitmaps, text in the document's fonts with the file's character advances). Rectangle clip regions (`INTERSECTCLIPRECT`, `EXCLUDECLIPRECT`, `EXTSELECTCLIPRGN`) limit later drawing. EMF+ only pictures play every EMF+ drawing record (brushes incl. gradients and textures, pens, paths, curves, images, strings, transforms, clipping; see `crates/metafile/src/emfplus.rs` for the few exceptions). Legacy OLE objects (VML preview) and ActiveX controls show their pictures |
 | HEIC | yes (macOS) | no | |
@@ -130,6 +132,8 @@ the round trip even though Lámina doesn't model it.
 
 | Date | Change | Summary |
 |---|---|---|
+| 2027-01-01 | minor | Background removal reads straight RGBA into the working image. Photo albums reuse validated pixel dimensions. Scores are unchanged. |
+| 2026-12-31 | minor | The native presentation reader and writer use Foundation's `nodalia-lamina-format` 1.0. The edit and reopen test checks all three historical packages, including the five media and chart entries in each. |
 | 2026-12-31 | minor | Lámina reduces large non-interlaced PNG pictures as Foundation reads their rows. Compression, artistic effects and background removal now use the native BMP reader where supported. Tests cover a damaged PNG trailer, colour under transparent pixels and the editing pixel budget. |
 | 2026-12-31 | minor | Foundation reads RLE4, RLE8, RGB555 and RGB565 directly into slide surfaces at native size. Unadjusted opaque pictures skip premultiplication. Tests cover alpha inversion and invalid runs. |
 | 2026-12-30 | minor | PDF export writes slide artwork as vectors; slides with effects stay pictures. |

@@ -235,7 +235,7 @@ pub fn key_name(key: egui::Key) -> &'static str {
 
 /// Largest clipboard image accepted into the document: 16 megapixels, the same bound as
 /// background removal. The image was already allocated by the integration; this keeps the
-/// RGBA copy, PNG and base64 from multiplying an arbitrarily large paste before `insert.picture`.
+/// PNG and base64 buffers bounded before `insert.picture`.
 const MAX_PASTE_IMAGE_PIXELS: usize = 16_000_000;
 
 /// Encode an egui color image as the PNG bytes `insert.picture` stores.
@@ -248,6 +248,41 @@ fn color_image_png(image: &egui::ColorImage) -> Result<Vec<u8>, String> {
     if pixels > MAX_PASTE_IMAGE_PIXELS {
         return Err(format!("the pasted image is {w}×{h} pixels; the limit is 16 megapixels"));
     }
-    let rgba: Vec<u8> = image.pixels.iter().flat_map(|c| c.to_array()).collect();
-    Ok(lamina_render::Image { width: w as u32, height: h as u32, pixels: rgba }.to_png())
+    if image.pixels.len() != pixels {
+        return Err("the pasted image pixel data does not match its size".into());
+    }
+    let png = lamina_render::Image::encode_premultiplied_png(w as u32, h as u32, image.as_raw());
+    if png.is_empty() {
+        return Err("the pasted image could not be encoded".into());
+    }
+    Ok(png)
+}
+
+#[cfg(test)]
+mod tests {
+    use egui::{Color32, ColorImage};
+
+    use super::color_image_png;
+
+    #[test]
+    fn paste_png_matches_owned_premultiplied_pixels() {
+        let half = Color32::from_rgba_premultiplied(63, 31, 7, 128);
+        let faint = Color32::from_rgba_premultiplied(0, 1, 0, 1);
+        let image = ColorImage::new([2, 2], vec![Color32::TRANSPARENT, half, faint, Color32::from_rgb(7, 41, 211)]);
+        let pixels = image.pixels.iter().flat_map(|c| c.to_array()).collect();
+        let owned = lamina_render::Image { width: 2, height: 2, pixels };
+        let expected = owned.to_png();
+        assert!(!expected.is_empty());
+        assert_eq!(color_image_png(&image), Ok(expected));
+    }
+
+    #[test]
+    fn paste_png_rejects_invalid_geometry_and_pixel_counts() {
+        let mut image = ColorImage::filled([1, 1], Color32::WHITE);
+        let cases = [([0, 1], "empty"), ([2, 1], "pixel data"), ([4001, 4000], "16 megapixels"), ([usize::MAX, 2], "too large")];
+        for (size, reason) in cases {
+            image.size = size;
+            assert!(color_image_png(&image).is_err_and(|e| e.contains(reason)));
+        }
+    }
 }

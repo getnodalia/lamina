@@ -104,7 +104,11 @@ fn copy_inner(s: &mut Session, p: &Value) -> Result<String> {
     }
     // Selected table cells copy as their text: a tab between cells and a paragraph per row.
     if let Some(plain) = super::table::selected_cells_text(st).filter(|_| p.get("id").is_none() && p.get("ids").is_none()) {
-        s.clipboard = crate::Clipboard { text: Some(TextBody::from_text(&plain)), plain: plain.clone(), ..Default::default() };
+        let cells = super::table::selected_cells_block(st);
+        let mids = cells.as_ref().map_or_else(Vec::new, |c| crate::media_refs::shapes_media(std::slice::from_ref(c)));
+        let media = st.doc.media.iter().filter(|m| mids.contains(&m.id)).cloned().collect();
+        let text = Some(TextBody::from_text(&plain));
+        s.clipboard = crate::Clipboard { text, plain: plain.clone(), cells: cells.map(Box::new), media, ..Default::default() };
         return Ok(plain);
     }
     let mut shapes: Vec<Shape> = st
@@ -330,6 +334,9 @@ fn paste(s: &mut Session, p: &Value) -> Result<Value> {
         return paste_plain(s, t);
     }
     let editing = s.doc()?.selection.text.is_some();
+    if let Some(r) = paste_copied_cells(s, editing)? {
+        return Ok(r);
+    }
     if editing {
         if let Some(body) = s.clipboard.text.clone() {
             return super::text::paste_body(s, &body);
@@ -418,6 +425,46 @@ fn paste(s: &mut Session, p: &Value) -> Result<Value> {
         return paste_plain(s, &t);
     }
     ok()
+}
+
+/// Copied table cells go into the table being worked on, or onto the slide as a new table.
+/// `None` when they should paste as text: one cell, or into a text box.
+fn paste_copied_cells(s: &mut Session, editing: bool) -> Result<Option<Value>> {
+    let Some(mut shape) = s.clipboard.cells.as_deref().cloned() else { return Ok(None) };
+    let media = s.clipboard.media.clone();
+    // Media from another deck gets this deck's ids before the cells land in a table.
+    let st = s.doc()?;
+    let foreign = media.iter().any(|m| st.doc.media(m.id).is_none_or(|x| x.data != m.data));
+    if foreign {
+        s.edit(|doc, _| {
+            let map = bring_media("edit.paste", doc, &media)?;
+            crate::media_refs::visit_mut::shapes(std::slice::from_mut(&mut shape), &mut remap_media(&map));
+            Ok(())
+        })?;
+    }
+    let lamina_model::ShapeKind::Table(table) = &shape.kind else { return Ok(None) };
+    if let Some(r) = super::table::paste_cells(s, table)? {
+        return Ok(Some(r));
+    }
+    if editing || (table.rows.len() == 1 && table.cols.len() == 1) {
+        return Ok(None);
+    }
+    let size = s.doc()?.doc.slide_size;
+    let (w, h) = (table.width(), table.height());
+    shape.xfrm = Some(lamina_geom::Xfrm::new((size.width - w) / 2.0, (size.height - h).max(0.0) / 2.0, w, h));
+    s.edit(|doc, sel| {
+        let mut shapes = [shape];
+        reid("edit.paste", doc, &mut shapes)?;
+        let [mut shape] = shapes;
+        let (taken, count) = super::current_names(doc, sel);
+        shape.name = super::insert::first_free_name("Table", &taken, count);
+        let id = shape.id;
+        crate::shapes_mut(doc, sel).ok_or_else(|| bad("edit.paste", "no slide"))?.push(shape);
+        sel.shapes = vec![id];
+        sel.text = None;
+        sel.cells = None;
+        Ok(Some(json!({"ids": [id]})))
+    })
 }
 
 fn paste_external_body(s: &mut Session, body: &TextBody) -> Result<Value> {

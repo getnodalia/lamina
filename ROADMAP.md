@@ -2,7 +2,9 @@
 
 **Stage: alpha** · next: beta, ~20 points and ~120–210 h away
 
-> **Last reviewed:** 2026-11-04 · **Last updated:** 2026-12-30 · **Change:** minor (BMP placement, scores unchanged).
+> **Last reviewed:** 2026-11-04 · **Last updated:** 2027-01-01 · **Change:** minor (picture decoding and album layout, scores unchanged).
+> Background removal reads straight RGBA into the working image. Photo albums reuse validated pixel dimensions. Scores are unchanged.
+> Previous update (Foundation native presentation containers).
 > Foundation handles gzip members with one shared limit. Each picture lookup now reuses the decoded bytes.
 > Previous update (presentation XML reader).
 > The Foundation reader accepts UTF-8 and UTF-16 parts and bounds XML depth, attributes, element count and source size.
@@ -158,9 +160,13 @@ app's JSON control channel (`lamina --control PORT`).
 
 | Date | What landed |
 |---|---|
+| 2027-01-01 | M2 · Decode static PNG and supported BMP pictures directly into the background removal buffer. Reuse validated photo dimensions in albums. |
+| 2026-12-31 | M2 · Save and open native presentations with the shared Foundation package reader and writer. Preserve media and chart parts when editing older files. |
+| 2026-12-31 | M2 · Lámina passes clipboard and screenshot pixels directly from NodUI to Foundation Raster. Both paths avoid one full RGBA copy and check the pixel count before encoding. The 16 MP paste limit and screenshot reservations are unchanged. |
 | 2026-12-31 | M2 · Lámina reduces large non-interlaced PNG pictures as Foundation reads their rows. Compression, artistic effects and background removal now use the native BMP reader where supported. Tests cover a damaged PNG trailer, colour under transparent pixels and the editing pixel budget. |
 | 2026-12-30 | M2 · Edit Data takes comma decimals (3,5 was dropped) and pasted spreadsheet ranges, and removes rows and series. |
 | 2026-12-30 | M2 · Chart Design › Add Chart Element: title, data labels, axis titles, major and minor gridlines, legend. |
+| 2026-12-31 | M2 · Copied table cells paste as cells: from the selected cell on, or as a new table. |
 | 2026-12-30 | M2 · Font weights: the Font box lists Light, Semibold and other weights by their Windows names, and a deck that names a variable font's weight gets it (#69). |
 | 2026-12-30 | M2 · PDF export writes slide artwork as paths, gradients and pictures. Slides with blurred or masked effects stay pictures. |
 | 2026-12-30 | M2 · Macro-enabled presentations (.pptm, .potm, .ppsm) open and save. The VBA project and its signatures are kept and never run; other formats say the macros were left out. |
@@ -385,6 +391,9 @@ app's JSON control channel (`lamina --control PORT`).
 
 | Date | Change | Summary |
 |---|---|---|
+| 2027-01-01 | minor | Background removal reads straight RGBA into the working image. Photo albums reuse validated pixel dimensions. Scores are unchanged. |
+| 2026-12-31 | minor | The native presentation reader and writer use Foundation's `nodalia-lamina-format` 1.0. The edit and reopen test checks all three historical packages, including the five media and chart entries in each. |
+| 2026-12-31 | minor | The clipboard and control channel share the renderer's borrowed PNG encoder. Tests cover partial alpha and malformed pixel counts. |
 | 2026-12-30 | minor | Uncompressed Windows BMPs can fill a slide surface directly. Tests cover bounded decoding, missing data and alpha inversion before premultiplication. |
 | 2026-12-30 | minor | Foundation reduces slide pictures and animated GIF frames with one intermediate float row. The filter keeps straight samples until slide adjustments finish. Tests compare uneven reductions and alpha inversion with the reference filter. |
 | 2026-12-30 | minor | Foundation decodes static PNG pictures for rendering, compression, background removal and artistic effects. Rendering writes directly into RGBA8 and editing retains the original sample depth. |

@@ -1,6 +1,6 @@
 use super::{
-    Align2, Backstage, CONTENT_W, Color32, CornerRadius, Icon, Outcome, Page, Rect, RichText, Sense, SlideApp, Stroke, StrokeKind, Tokens, Ui, Value,
-    arrow_link, dim, heading, icons, json, pos2, search, theme, vec2,
+    Align2, Backstage, CONTENT_W, Color32, CornerRadius, Icon, Outcome, Page, Rect, Sense, SlideApp, Stroke, StrokeKind, Tokens, Ui, Value, dim,
+    heading, icons, json, pos2, search, theme, vec2,
 };
 
 /// A new-presentation tile: a theme preview drawn in code (or a blank slide) over its name.
@@ -30,9 +30,8 @@ fn tile(ui: &mut Ui, label: &str, theme: Option<&lamina_model::Theme>, big: bool
     resp
 }
 
-/// The built-in themes and the sample deck, filtered by `query` (after a blank presentation when
-/// `blank`); at most `limit` theme tiles. False when nothing matched.
-fn new_tiles(app: &mut SlideApp, ui: &mut Ui, query: &str, limit: usize, blank: bool) -> bool {
+/// The built-in themes and the sample deck, filtered by `query`. False when nothing matched.
+fn new_tiles(app: &mut SlideApp, ui: &mut Ui, query: &str) -> bool {
     let q = query.trim().to_lowercase();
     let themes: Vec<lamina_model::Theme> =
         lamina_model::theme::builtin_themes().into_iter().filter(|th| q.is_empty() || th.name.to_lowercase().contains(&q)).collect();
@@ -42,20 +41,12 @@ fn new_tiles(app: &mut SlideApp, ui: &mut Ui, query: &str, limit: usize, blank: 
     }
     ui.horizontal_wrapped(|ui| {
         ui.spacing_mut().item_spacing = vec2(10.0, 10.0);
-        if blank && tile(ui, "Blank Presentation", None, false).clicked() {
-            let _ = app.run("file.new", json!({}));
-        }
-        let mut shown = 0;
         for th in themes {
-            if shown >= limit {
-                break;
-            }
             if tile(ui, &th.name, Some(&th), false).clicked() {
                 let _ = app.run("file.new", json!({"theme": th.name}));
             }
-            shown += 1;
         }
-        if sample && shown < limit {
+        if sample {
             let th = lamina_model::theme::builtin_themes().into_iter().find(|t| t.name == "Lámina");
             if tile(ui, "Sample deck: Northern Lights", th.as_ref(), false).clicked()
                 && let Err(e) = lamina_engine::sample::open_sample(&mut app.session)
@@ -82,8 +73,8 @@ fn lang_code(lang: lamina_engine::templates::Lang) -> &'static str {
     }
 }
 
-/// Starter decks whose name, summary, theme or a slide title matches `query`, at most `limit` tiles.
-fn template_tiles(app: &mut SlideApp, ui: &mut Ui, query: &str, limit: usize) -> bool {
+/// Starter decks whose name, summary, theme or a slide title matches `query`.
+fn template_tiles(app: &mut SlideApp, ui: &mut Ui, query: &str) -> bool {
     let lang = starter_lang();
     let list = lamina_engine::templates::matching(query, lang);
     if list.is_empty() {
@@ -91,7 +82,7 @@ fn template_tiles(app: &mut SlideApp, ui: &mut Ui, query: &str, limit: usize) ->
     }
     ui.horizontal_wrapped(|ui| {
         ui.spacing_mut().item_spacing = vec2(10.0, 10.0);
-        for starter in list.into_iter().take(limit) {
+        for starter in list {
             let theme = lamina_model::theme::builtin_themes().into_iter().find(|th| th.name == starter.theme);
             let text = starter.text(lang);
             if tile(ui, text.name, theme.as_ref(), false).on_hover_text(text.summary).clicked() {
@@ -110,17 +101,16 @@ pub fn split_path(path: &str) -> (String, String) {
     (name, folder)
 }
 
-/// Recent presentations whose name matches `query`, newest first, at most `limit`. Opening one is
-/// the user's explicit choice.
-fn recent_list(app: &mut SlideApp, ui: &mut Ui, query: &str, limit: usize) {
+/// Recent presentations whose name matches `query`, newest first. Opening one is the user's
+/// explicit choice.
+fn recent_list(app: &mut SlideApp, ui: &mut Ui, query: &str) {
     let t = Tokens::get(ui.ctx());
     if app.ui.recent.is_empty() {
         dim(ui, "Presentations you open show up here. Use Open to browse for one.");
         return;
     }
     let q = query.trim().to_lowercase();
-    let list: Vec<String> =
-        app.ui.recent.iter().filter(|p| q.is_empty() || split_path(p).0.to_lowercase().contains(&q)).take(limit).cloned().collect();
+    let list: Vec<String> = app.ui.recent.iter().filter(|p| q.is_empty() || split_path(p).0.to_lowercase().contains(&q)).cloned().collect();
     if list.is_empty() {
         dim(ui, &crate::i18n::tf("No recent presentations match “{query}”.", &[("query", &query.trim())]));
         return;
@@ -217,40 +207,63 @@ pub(super) fn task(ui: &mut Ui, icon: Icon, title: &str, detail: &str, enabled: 
 
 // ---------------------------------------------------------------- pages
 
-/// Home: new presentations (the first themes, with a link to New) and recent
-/// presentations (with a link to Open). The same page is the start screen.
+/// The starter decks Home offers after the blank presentation (the rest are on New).
+const HOME_STARTERS: [&str; 4] = ["pitch", "lesson", "briefing", "field notes"];
+
+/// Home: the last presentation, large, to carry on with; a few ways to start a new one; the recent
+/// presentations as a table with a search field (`nodalia_theme::office_home`, the page the
+/// Nodalia office apps share). The same page is the start screen.
 pub(super) fn home(app: &mut SlideApp, ui: &mut Ui, bs: &mut Backstage, out: &mut Outcome) {
-    let t = Tokens::get(ui.ctx());
-    ui.horizontal(|ui| {
-        ui.label(RichText::new(crate::i18n::t("New")).font(theme::bold(16.0)).color(t.text));
-        ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-            if arrow_link(ui, "More themes and templates") {
-                out.page = Some(Page::New);
+    use nodalia_theme::office_home::{self, Act};
+    let words = office_home::words(crate::i18n::current().code());
+    let lang = starter_lang();
+    let starters: Vec<_> = HOME_STARTERS.iter().filter_map(|id| lamina_engine::templates::find(id)).collect();
+    let themes = lamina_model::theme::builtin_themes();
+    let draws: Vec<_> = starters
+        .iter()
+        .map(|starter| {
+            let theme = themes.iter().find(|th| th.name == starter.theme);
+            move |p: &egui::Painter, r: Rect| {
+                if let Some(theme) = theme {
+                    // The page draws the outline: the tile's own stays outside.
+                    crate::ribbon::paint_theme_tile(p, r.expand(1.0), theme);
+                }
             }
-        });
-    });
-    ui.add_space(6.0);
-    // One row is a shortcut; the whole gallery and the templates are New's, a click away.
-    new_tiles(app, ui, "", 3, true);
-    ui.add_space(22.0);
-    ui.horizontal(|ui| {
-        ui.label(RichText::new(crate::i18n::t("Recent")).font(theme::bold(16.0)).color(t.text));
-        ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-            search(ui, &mut bs.query, "Search for a file", 280.0);
-        });
-    });
-    ui.add_space(6.0);
-    recent_list(app, ui, &bs.query.clone(), 8);
-    if app.ui.recent.len() > 8 {
-        ui.add_space(6.0);
-        ui.with_layout(egui::Layout::right_to_left(egui::Align::Min), |ui| {
-            if arrow_link(ui, "More presentations") {
-                out.page = Some(Page::Open);
-            }
-        });
+        })
+        .collect();
+    let details = [words.pitch, words.lesson, words.briefing, words.field_notes];
+    let mut starts = vec![office_home::Start { name: crate::i18n::t("Blank Presentation"), detail: words.blank, draw: None }];
+    for ((starter, detail), draw) in starters.iter().zip(details).zip(&draws) {
+        starts.push(office_home::Start { name: starter.text(lang).name, detail, draw: Some(draw) });
     }
+    let recent = app.ui.recent.clone();
+    // Why a file didn't open, among others: the status bar is hidden behind this page (#172).
+    let note = app.fresh_status().unwrap_or_default();
+    if !note.is_empty() {
+        ui.ctx().request_repaint_after(std::time::Duration::from_millis(500));
+    }
+    let home = office_home::Home { starts: &starts, recent: &recent, note: &note, ..office_home::Home::new(words, office_home::Shape::Slide) };
+    crate::recent_thumbs::set_enabled(app.ui.recent_thumbnails && !cfg!(target_arch = "wasm32"));
+    let shown = office_home::home(ui, &super::look(ui), &home, &mut bs.home, &mut |ctx, path, large| {
+        if large { crate::recent_thumbs::large(ctx, path) } else { crate::recent_thumbs::get(ctx, path) }
+    });
     ui.add_space(30.0);
     ui.hyperlink_to(crate::i18n::t("Report a problem or suggest an idea"), lamina_engine::links::DISCORD);
+    let path = |i: usize| recent.get(i).map_or("", String::as_str);
+    match shown.act {
+        Some(Act::Open(i)) => app.open_path_in_background(path(i)),
+        Some(Act::OpenCopy(i)) => app.open_copy_in_background(path(i)),
+        Some(Act::Remove(i)) => app.forget_recent(path(i)),
+        Some(Act::Start(i)) => {
+            let params = match i.checked_sub(1).and_then(|i| starters.get(i)) {
+                Some(starter) => json!({"template": starter.id, "lang": lang_code(lang)}),
+                None => json!({}),
+            };
+            let _ = app.run("file.new", params);
+        }
+        Some(Act::Templates) => out.page = Some(Page::New),
+        None => {}
+    }
 }
 
 /// New: a blank presentation, then every theme and starter template, with a search box.
@@ -267,11 +280,11 @@ pub(super) fn new_page(app: &mut SlideApp, ui: &mut Ui, bs: &mut Backstage) {
     search(ui, &mut bs.query, "Search for themes and templates", 380.0);
     ui.add_space(14.0);
     let q = bs.query.clone();
-    let themes = new_tiles(app, ui, &q, usize::MAX, false);
+    let themes = new_tiles(app, ui, &q);
     let templates = if q.trim().is_empty() || !lamina_engine::templates::matching(&q, starter_lang()).is_empty() {
         ui.add_space(18.0);
         heading(ui, "Templates");
-        template_tiles(app, ui, &q, usize::MAX)
+        template_tiles(app, ui, &q)
     } else {
         false
     };
@@ -314,7 +327,7 @@ pub(super) fn open_page(app: &mut SlideApp, ui: &mut Ui, bs: &mut Backstage) {
             ui.add_space(12.0);
             heading(ui, "Presentations");
             let q = bs.query.clone();
-            recent_list(app, ui, &q, usize::MAX);
+            recent_list(app, ui, &q);
         });
     });
 }

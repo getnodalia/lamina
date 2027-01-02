@@ -251,7 +251,7 @@ fn new_creates_a_presentation() {
     assert!(h.state().backstage.is_none(), "the new presentation shows");
 
     let theme = lamina_model::theme::builtin_themes().into_iter().nth(1).unwrap();
-    h.state_mut().run("app.backstage", json!({})).unwrap();
+    h.state_mut().run("app.backstage", json!({"page": "new"})).unwrap();
     h.run_steps(3);
     h.get_by_label(&theme.name).click();
     h.run_steps(3);
@@ -568,7 +568,10 @@ fn a_missing_recent_file_does_not_hide_the_thumbnails_of_the_others() {
     lamina_engine::sample::open_sample(&mut session).unwrap();
     session.execute("file.saveAs", &json!({ "path": deck })).unwrap();
     let mut app = SlideApp::new(Session::new(), Services::default());
-    app.ui.recent = vec![deck.to_string_lossy().into(), dir.join("gone.pptx").to_string_lossy().into()];
+    // The first one is the large document at the top; the table has the other two.
+    let last = dir.join("last.pptx");
+    std::fs::copy(&deck, &last).unwrap();
+    app.ui.recent = [last, deck, dir.join("gone.pptx")].map(|p| p.to_string_lossy().into()).to_vec();
     let mut h = harness(app);
     assert_eq!(page(&h), Some(Page::Home));
     for _ in 0..500 {
@@ -907,16 +910,51 @@ fn pages_name_the_presentation_and_offer_their_commands() {
     }
 }
 
-/// Home is a shortcut, not a second New page: one row of themes with a link to the rest, and no
-/// templates of its own.
+/// Home is a shortcut, not a second New page: a few starter decks, no themes, and a link to New.
 #[test]
-fn home_shows_one_row_of_themes_and_leaves_templates_to_new() {
+fn home_shows_a_few_starters_and_leads_to_new() {
     let mut h = harness(new_app());
     h.state_mut().run("app.backstage", json!({"page": "home"})).unwrap();
     h.run_steps(3);
     assert!(h.query_by_label("Blank Presentation").is_some());
-    assert!(h.query_by_label("Briefing").is_none(), "templates are on New");
+    assert!(h.query_by_label("Briefing").is_some() && h.query_by_label("Quarterly").is_none(), "a few of the starters");
     let themes = lamina_model::theme::builtin_themes();
-    assert!(h.query_by_label(&themes[2].name).is_some() && h.query_by_label(&themes[3].name).is_none(), "three themes after the blank one");
-    assert!(h.query_all_by_label_contains("More themes and templates").next().is_some());
+    assert!(h.query_by_label(&themes[2].name).is_none(), "themes are on New");
+    h.get_by_role_and_label(Role::Link, "Templates").click();
+    h.run_steps(3);
+    assert_eq!(page(&h), Some(Page::New));
+}
+
+/// Home's large presentation: Continue opens it; Open a copy starts a new presentation with its
+/// slides. The × takes a file off the list.
+#[test]
+fn home_continues_the_last_presentation_or_opens_a_copy() {
+    let dir = temp_dir("home");
+    let path = dir.join("Talk.pptx").to_string_lossy().to_string();
+    let mut s = Session::with_new();
+    s.execute("slide.new", &json!({})).unwrap();
+    s.execute("file.saveAs", &json!({"path": path})).unwrap();
+    for (button, own_file) in [("Continue", true), ("Open a copy", false)] {
+        let mut app = SlideApp::new(Session::new(), Services::default());
+        app.ui.recent = vec![path.clone(), dir.join("Gone.pptx").to_string_lossy().to_string()];
+        let mut h = harness(app);
+        assert_eq!(page(&h), Some(Page::Home));
+        h.get_by_label("Remove from Recent").click();
+        h.run_steps(2);
+        assert_eq!(h.state().ui.recent, std::slice::from_ref(&path), "only the other file has a row to remove");
+        h.get_by_role_and_label(Role::Button, button).click();
+        h.run_steps(2);
+        for _ in 0..300 {
+            if h.state().opening.is_none() {
+                break;
+            }
+            std::thread::sleep(std::time::Duration::from_millis(10));
+            h.run_steps(1);
+        }
+        h.run_steps(3);
+        assert!(h.state().backstage.is_none(), "{button} shows the presentation");
+        let doc = h.state().session.active().unwrap();
+        assert_eq!((doc.doc.slides.len(), doc.path.as_deref()), (2, own_file.then_some(path.as_str())), "{button}");
+    }
+    let _ = std::fs::remove_dir_all(&dir);
 }
