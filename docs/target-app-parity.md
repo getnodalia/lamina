@@ -1,6 +1,7 @@
 # Lámina vs Microsoft PowerPoint: parity assessment
 
-> **Last reviewed:** 2026-10-14 · **Last updated:** 2027-01-01 · **Change:** minor (picture decoding and album layout, scores unchanged).
+> **Last reviewed:** 2026-10-14 · **Last updated:** 2027-01-02 · **Change:** minor (picture decoding and album layout, scores unchanged).
+> Preferences and Export adapt to narrower windows. The export task and output format now have distinct selected states with suite icons. Scores unchanged.
 > Background removal reads straight RGBA into the working image. Photo albums reuse validated pixel dimensions. Scores are unchanged.
 > Previous update (Foundation native presentation containers).
 > Foundation handles gzip members with one shared limit. Each picture lookup now reuses the decoded bytes.
