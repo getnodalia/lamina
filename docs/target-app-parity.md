@@ -1,6 +1,6 @@
 # Lámina vs Microsoft PowerPoint: parity assessment
 
-> **Last reviewed:** 2026-10-14 · **Last updated:** 2027-01-01 · **Change:** minor (Microsoft 365 shared links pilot, scores unchanged). Previously trivial (reused slide contents fit the destination size; thumbnails remain; parity estimates unchanged) · **Target:** Microsoft PowerPoint for Mac 16.113 (Microsoft 365)
+> **Last reviewed:** 2026-10-14 · **Last updated:** 2027-01-02 · **Change:** minor (Microsoft 365 sign-in and consent, scores unchanged). Previously trivial (reused slide contents fit the destination size; thumbnails remain; parity estimates unchanged) · **Target:** Microsoft PowerPoint for Mac 16.113 (Microsoft 365)
 
 The authoritative answer to "how close is Lámina to PowerPoint, and how much work is left?".
 [ROADMAP.md](../ROADMAP.md) summarizes it; [gaps.md](gaps.md) itemizes every shortfall;
@@ -179,7 +179,7 @@ Features row of the dimension table keeps ~62% until the next full re-measure). 
 | Area | Weight | Breadth (measured) | Ready (est.) | Hours | Main shortfalls | Doc |
 |---|---:|---:|---:|---|---|---|
 | Application shell | 5 | 81% | ~55% | 8–14 | No native macOS menu bar, contextual tabs and multiple-window handling thinner than PowerPoint's | [ui-parity.md](ui-parity.md) |
-| Files (commands) | 4 | 75% | ~50% | see file formats | Print, passwords, legacy and macro formats, video export; reuse content now fits destination size, but the picker still lacks thumbnails | [file-format-parity.md](file-format-parity.md) Desktop Open and Save As can transfer independent PPTX copies to and from the selected WebDAV account (64 MB). Edit in cloud binds Ctrl+S or Cmd+S to the opened version. Stale writes fail. No live co-editing. Opt-in Microsoft 365 links open independent PPTX copies on desktop. Saving a copy leaves the shared original intact. Live tenant verification pending. |
+| Files (commands) | 4 | 75% | ~50% | see file formats | Print, passwords, legacy and macro formats, video export; reuse content now fits destination size, but the picker still lacks thumbnails | [file-format-parity.md](file-format-parity.md) Desktop Open and Save As can transfer independent PPTX copies to and from the selected WebDAV account (64 MB). Edit in cloud binds Ctrl+S or Cmd+S to the opened version. Stale writes fail. No live co-editing. Opt-in Microsoft 365 links open independent PPTX copies on desktop. Saving a copy leaves the shared original intact. The public desktop client and publisher domain are registered. User consent remains subject to each organization’s policies. Authorized testing is pending. |
 | Slides and sections | 6 | 92% | ~85% | 3–5 | Zoom (summary/section/slide) is partial, copying slides between decks keeps formatting only partly | [parity-checklist.md](parity-checklist.md) |
 | Views | 4 | 98% | ~80% | 3–6 | Arrange All (Grid Options and New Window are in) | [ui-parity.md](ui-parity.md) |
 | Masters and themes | 7 | 92% | ~70% | 8–14 | Notes/Handout master view polish, effect-scheme depth, Designer suggestions | [parity-checklist.md](parity-checklist.md) |
@@ -288,6 +288,7 @@ scored done (16 open issues).
 
 | Date | Change | Summary |
 |---|---|---|
+| 2027-01-02 | minor | The pilot supplies the Microsoft client ID by default. Users can switch accounts if Microsoft requires administrator approval. Opening an independent copy still leaves the original intact. No score change. |
 | 2027-01-01 | minor | Microsoft 365 shared links pilot. Opt-in Microsoft 365 links open independent PPTX copies on desktop. Saving a copy leaves the shared original intact. Live tenant verification pending. Scores unchanged. |
 | 2026-12-21 | trivial | Media: playback options no longer lost on a PPTX round trip (#74). Percentages unchanged |
 | 2026-11-02 | trivial | Reused slide content scales to the destination; picker thumbnails remain; parity estimates unchanged |
