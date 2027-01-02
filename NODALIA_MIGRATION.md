@@ -35,6 +35,15 @@ one choice away in Save As; `.deckcraft` and `.slidecraft` files still open.
 
 Resolved: fonts, translations and the shared libraries come from getnodalia/foundation's vendor branches, and nothing in `Cargo.toml` names another organisation.
 
+### GIF reading and playback · 2027-01-02
+
+Lámina uses [Foundation Raster](https://github.com/getnodalia/foundation/pull/214)
+at `12732b26` for GIF dimensions, still pictures and animation in the renderer.
+A still preserves colour under transparent pixels. Playback borrows the composite
+screen and applies adjustments only to the display copy. The reader charges a
+whole screen even for a small update. A broken later frame leaves the completed
+prefix playable. This does not change GIF writing or other formats.
+
 ## Technical debt
 
 - Windows ARM64 is not packaged yet (the inherited workflow was removed); `release-windows.yml`

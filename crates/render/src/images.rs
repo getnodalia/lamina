@@ -5,6 +5,7 @@ use std::collections::{HashMap, VecDeque};
 use std::sync::{Arc, Mutex};
 
 use lamina_model::style::PictureAdjust;
+use nodalia_raster::gif;
 use vello_cpu::Pixmap;
 
 const BUDGET: usize = 512 << 20;
@@ -192,6 +193,12 @@ fn rgb_png(bytes: &[u8], max: u64) -> Result<Option<image::RgbaImage>, nodalia_r
 /// capped at the renderer's 512 MiB ceiling. Vector graphics are excluded.
 pub fn decode_raster(bytes: &[u8], max: u64) -> Option<image::RgbaImage> {
     let max = max.min(MAX_RGBA);
+    if bytes.starts_with(b"GIF8") {
+        let limits = gif::Limits { max_pixels: max / 4, max_frames: 1, max_total_pixels: max / 4 };
+        let reader = gif::Decoder::new(bytes, limits).ok()?;
+        let (w, h) = reader.dimensions();
+        return image::RgbaImage::from_raw(w, h, reader.into_first_rgba8().ok()?);
+    }
     if bytes.starts_with(b"BM") {
         use nodalia_raster::decode::{Decoder, Error};
         match Decoder::bmp(bytes) {
@@ -240,6 +247,9 @@ pub fn decode_raster(bytes: &[u8], max: u64) -> Option<image::RgbaImage> {
 /// Read the stored pixel dimensions without applying display density.
 /// A valid header still needs pixel validation through [`decode_raster`].
 pub fn raster_dimensions(bytes: &[u8]) -> Option<(u32, u32)> {
+    if bytes.starts_with(b"GIF8") {
+        return gif::dimensions(bytes).ok();
+    }
     if bytes.starts_with(b"BM") {
         use nodalia_raster::decode::{Decoder, Error};
         match Decoder::bmp(bytes) {
@@ -473,44 +483,45 @@ fn pixmap(img: &image::RgbaImage) -> Option<Arc<Pixmap>> {
     Some(Arc::new(Pixmap::from_parts(data, w as u16, h as u16)))
 }
 
-/// Decode every frame of an animated GIF (`None` for a still or broken one).
-fn decode_anim(bytes: &[u8], adj: &PictureAdjust) -> Option<Anim> {
-    use image::{AnimationDecoder, ImageDecoder};
-    let mut dec = image::codecs::gif::GifDecoder::new(std::io::Cursor::new(bytes)).ok()?;
-    dec.set_limits(image::Limits::default()).ok()?;
-    let (w, h) = dec.dimensions();
-    if w == 0 || h == 0 || (w as u64) * (h as u64) > GIF_MAX_CANVAS {
-        return None;
-    }
-    let k = (GIF_SIDE as f64 / w.max(h) as f64).min(1.0);
-    let (nw, nh) = (((w as f64 * k).round() as u32).max(1), ((h as f64 * k).round() as u32).max(1));
-    let size = nw as usize * nh as usize * 4;
-    let canvas_pixels = (w as u64) * (h as u64);
-    let mut total_canvas_pixels: u64 = 0;
-    let (mut frames, mut ends, mut t) = (Vec::new(), Vec::new(), 0.0);
-    let mut iter = dec.into_frames();
-    loop {
-        if frames.len() >= GIF_MAX_FRAMES || (frames.len() + 1) * size > GIF_BUDGET {
-            log::info!("animated GIF: keeping its first {} frames", frames.len());
-            break;
-        }
-        if total_canvas_pixels.saturating_add(canvas_pixels) > GIF_MAX_TOTAL_CANVAS_PIXELS {
-            log::info!("animated GIF: canvas pixel limit reached");
-            break;
-        }
-        let Some(f) = iter.next() else { break };
-        let Ok(f) = f else { break };
-        total_canvas_pixels = total_canvas_pixels.saturating_add(canvas_pixels);
-        let (n, d) = f.delay().numer_denom_ms();
-        let ms = if d == 0 { 0.0 } else { n as f64 / d as f64 };
-        // Like browsers: frames of 10 ms or less show for 100 ms.
-        t += if ms <= 10.0 { 0.1 } else { ms / 1000.0 };
-        let mut img = f.into_buffer();
-        if img.dimensions() != (nw, nh) {
-            img = reduced(&img, nw, nh)?;
-        }
+/// Keep the reader's canvas intact for later subframes. Adjust only the display copy.
+fn gif_surface(rgba: &[u8], from: (u32, u32), to: (u32, u32), adj: &PictureAdjust) -> Option<Arc<Pixmap>> {
+    let (w, h) = to;
+    if from != to {
+        let samples = nodalia_raster::reduce::triangle_rgba8(rgba, from, to).ok()?;
+        let mut img = image::RgbaImage::from_raw(w, h, samples)?;
         apply_adjust(&mut img, adj);
-        frames.push(pixmap(&img)?);
+        return pixmap(&img);
+    }
+    let mut pm = Pixmap::new(w.try_into().ok()?, h.try_into().ok()?);
+    pm.data_as_u8_slice_mut().copy_from_slice(rgba);
+    // GIF composition yields only opaque colours or transparent black.
+    if !unadjusted(adj) {
+        finish_straight(&mut pm, adj);
+    }
+    pm.recompute_may_have_transparency();
+    Some(Arc::new(pm))
+}
+
+/// A still has no animation. Keep complete frames if a later image is broken or over budget.
+fn decode_anim(bytes: &[u8], adj: &PictureAdjust) -> Option<Anim> {
+    let limits = gif::Limits { max_pixels: GIF_MAX_CANVAS, max_frames: GIF_MAX_FRAMES, max_total_pixels: GIF_MAX_TOTAL_CANVAS_PIXELS };
+    let mut dec = gif::Decoder::new(bytes, limits).ok()?;
+    let (w, h) = dec.dimensions();
+    let target = if w.max(h) > GIF_SIDE { fit_long_side(w, h, GIF_SIDE) } else { (w, h) };
+    let capacity = GIF_BUDGET / (target.0 as usize * target.1 as usize * 4);
+    let (mut frames, mut ends, mut t) = (Vec::new(), Vec::new(), 0.0);
+    while frames.len() < capacity {
+        let frame = match dec.next_frame() {
+            Ok(Some(frame)) => frame,
+            Ok(None) => break,
+            Err(error) => {
+                log::info!("animated GIF: keeping its first {} frames ({error:?})", frames.len());
+                break;
+            }
+        };
+        // Like browsers, display delays of 10 ms or less for 100 ms.
+        t += if frame.delay_cs <= 1 { 0.1 } else { f64::from(frame.delay_cs) / 100.0 };
+        frames.push(gif_surface(frame.rgba, (w, h), target, adj)?);
         ends.push(t);
     }
     (frames.len() > 1).then_some(Anim { frames, ends })
@@ -920,6 +931,50 @@ mod tests {
         let d = PictureAdjust { brightness: -0.4, contrast: 0.4, ..Default::default() };
         assert_ne!(adjust_key(&c), adjust_key(&d));
         assert_eq!(adjust_key(&a), adjust_key(&a.clone()));
+    }
+
+    #[test]
+    fn gif_still_preserves_hidden_colour_and_checks_the_exact_byte_limit() {
+        let bytes = b"GIF89a\x01\0\x01\0\x80\0\0\x11\x22\x33\x44\x55\x66\x21\xf9\x04\x01\0\0\0\0\x2c\0\0\0\0\x01\0\x01\0\0\x02\x02\x44\x01\0;";
+        assert_eq!(natural_size(&bytes[..19]), Some((1.0, 1.0)));
+        assert!(decode_raster(&bytes[..19], 4).is_none());
+        assert!(decode_raster(bytes, 3).is_none());
+        assert_eq!(decode_raster(bytes, 4).expect("still").into_raw(), [17, 34, 51, 0]);
+        assert!(decode_anim(bytes, &PictureAdjust::default()).is_none());
+    }
+
+    #[test]
+    fn gif_adjustments_leave_the_next_partial_frame_and_timing_intact() {
+        let mut bytes = b"GIF89a\x02\0\x01\0\x80\0\0\xff\0\0\0\0\xff".to_vec();
+        for (x, delay, code) in [(0, 1, 0x44), (1, 7, 0x4c)] {
+            bytes.extend_from_slice(&[0x21, 0xf9, 4, 4, delay, 0, 0, 0, 0x2c, x, 0, 0, 0, 1, 0, 1, 0, 0, 2, 2, code, 1, 0]);
+        }
+        bytes.extend_from_slice(&[0x2c, 1]); // Truncated third descriptor.
+        let adj = PictureAdjust { brightness: 0.2, ..Default::default() };
+        let anim = decode_anim(&bytes, &adj).expect("complete prefix");
+        assert_eq!(anim.ends, [0.1, 0.1 + 0.07]);
+        assert_eq!(anim.frames[0].data_as_u8_slice(), [255, 51, 51, 255, 0, 0, 0, 0]);
+        assert_eq!(anim.frames[1].data_as_u8_slice(), [255, 51, 51, 255, 51, 51, 255, 255]);
+        bytes[6..10].copy_from_slice(&[1, 16, 0, 16]); // 4097 x 4096.
+        assert!(decode_anim(&bytes, &adj).is_none());
+    }
+
+    #[test]
+    fn gif_reduction_matches_the_reference_before_adjustment() {
+        use image::{AnimationDecoder, Frame, Rgba, RgbaImage};
+        let frames = [0, 1]
+            .map(|n| Frame::new(RgbaImage::from_fn(2048, 4, |x, _| if (x + n) % 3 == 0 { Rgba([0, 0, 0, 0]) } else { Rgba([100, 50, 20, 255]) })));
+        let mut bytes = Vec::new();
+        image::codecs::gif::GifEncoder::new(&mut bytes).encode_frames(frames).expect("encode");
+        let adj = PictureAdjust { alpha_inv: true, ..Default::default() };
+        let anim = decode_anim(&bytes, &adj).expect("animation");
+        let reference = image::codecs::gif::GifDecoder::new(std::io::Cursor::new(&bytes)).expect("reference").into_frames();
+        assert_eq!(anim.frames.len(), 2);
+        for (actual, frame) in anim.frames.iter().zip(reference) {
+            let mut expected = reduced(frame.expect("frame").buffer(), 1024, 2).expect("reduced");
+            apply_adjust(&mut expected, &adj);
+            assert_eq!(actual.data_as_u8_slice(), pixmap(&expected).expect("surface").data_as_u8_slice());
+        }
     }
 
     #[test]
